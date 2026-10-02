@@ -1,24 +1,37 @@
 name: Render Video
 
+# Full pipeline: parse script -> beat sync -> images -> clips -> render.
+# Start it from the Actions tab with "Run workflow".
 on:
   workflow_dispatch:
     inputs:
-      title:
-        description: "Video title"
-        required: false
-        default: "Hello YouTube"
+      script:
+        description: "Script file in the repo"
+        required: true
+        default: "scripts/example.txt"
       audio:
-        description: "Audio filename in /public (optional, enables beat sync)"
+        description: "Audio: a file in the repo (public/audio/...), a URL, or empty for a generated demo beat"
         required: false
         default: ""
-  push:
-    branches: [main]
-    paths: ["src/**", "public/**", "sync.py"]
+      images_per_scene:
+        description: "Images to download per scene"
+        required: false
+        default: "3"
+      image_license:
+        description: "Only use images with this license"
+        type: choice
+        options: [any, public, share, modify, commercial]
+        default: any
 
 jobs:
   render:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 300
+    env:
+      SCRIPT: ${{ inputs.script }}
+      AUDIO: ${{ inputs.audio }}
+      IMAGES_PER_SCENE: ${{ inputs.images_per_scene }}
+      IMAGE_LICENSE: ${{ inputs.image_license }}
     steps:
       - uses: actions/checkout@v4
 
@@ -30,33 +43,57 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+          cache: pip
 
-      - name: Install system dependencies
+      - name: Install ffmpeg
         run: sudo apt-get update && sudo apt-get install -y ffmpeg
 
-      - name: Install Node dependencies
-        run: npm ci
-
-      - name: Install Python dependencies
-        run: pip install -r requirements.txt
-
-      - name: Build props (beat sync)
-        env:
-          TITLE: ${{ github.event.inputs.title || 'Hello YouTube' }}
-          AUDIO: ${{ github.event.inputs.audio }}
+      - name: Install dependencies
         run: |
-          if [ -n "$AUDIO" ]; then
-            python sync.py "public/$AUDIO" -o beats.json
-          else
-            echo '{"beats": []}' > beats.json
-          fi
-          python -c "import json, os; b = json.load(open('beats.json')); json.dump({'title': os.environ['TITLE'], 'beats': b['beats'], 'audio': os.environ['AUDIO'] or None}, open('props.json', 'w'))"
-          cat props.json
+          npm ci
+          pip install -r requirements.txt
 
-      - name: Render video
-        run: npx remotion render src/index.js VideoComposition out/video.mp4 --props=props.json
+      - name: Get audio
+        run: |
+          mkdir -p public/audio out
+          if [ -z "$AUDIO" ]; then
+            python demo_audio.py public/audio/track.wav --seconds 40
+            echo "AUDIO_FILE=public/audio/track.wav" >> "$GITHUB_ENV"
+          elif [[ "$AUDIO" =~ ^https?:// ]]; then
+            # yt-dlp handles YouTube links and direct audio URLs
+            yt-dlp -x --audio-format mp3 -o "public/audio/track.%(ext)s" "$AUDIO"
+            echo "AUDIO_FILE=public/audio/track.mp3" >> "$GITHUB_ENV"
+          elif [ -f "$AUDIO" ]; then
+            echo "AUDIO_FILE=$AUDIO" >> "$GITHUB_ENV"
+          else
+            echo "::error::Audio file '$AUDIO' not found in the repo"; exit 1
+          fi
+
+      - name: 1. Parse script
+        run: python parse_script.py "$SCRIPT" -o out/scenes.json > /dev/null
+
+      - name: 2. Sync scenes to beats
+        run: python beat_sync.py out/scenes.json "$AUDIO_FILE"
+
+      - name: 3. Download images
+        run: python image_search.py out/scenes.json --per-scene "$IMAGES_PER_SCENE" --license "$IMAGE_LICENSE"
+
+      - name: 4. Download clips
+        # YouTube often blocks cloud servers; the render continues without
+        # the clips that failed (scenes fall back to images).
+        continue-on-error: true
+        run: python clip_download.py out/scenes.json
+
+      - name: Write credits
+        run: python credits.py out/scenes.json -o out/credits.txt
+
+      - name: 5. Render 1080p MP4
+        run: npx remotion render src/index.js VideoComposition out/video.mp4 --props=out/scenes.json --crf=18
 
       - uses: actions/upload-artifact@v4
         with:
           name: rendered-video
-          path: out/video.mp4
+          path: |
+            out/video.mp4
+            out/scenes.json
+            out/credits.txt

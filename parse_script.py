@@ -3,6 +3,7 @@
 Script format (tags go on their own line; everything else is narration):
 
     [TITLE: My Video]
+    [CHANNEL: My Channel]                   optional, shown as the on-screen channel bug
 
     [SCENE: Opening]
     [KEYWORDS: elon musk, tesla factory]    optional, auto-extracted if missing
@@ -10,6 +11,8 @@ Script format (tags go on their own line; everything else is narration):
     [CLIP: https://youtu.be/abc 1:20-1:25]  optional, repeatable YouTube clip
     [TRANSITION: fade]                      optional: cut fade slide zoom wipe glitch
     [DURATION: 6s]                          optional, otherwise timed from audio
+    [LOWER: Elon Musk | CEO, SpaceX]        optional, repeatable lower third (name | role)
+    [TEXT: "We will land on Mars by 2030"]  optional, repeatable on-screen text call-out
     Narration text for this scene...
 
 Usage:
@@ -124,6 +127,8 @@ def new_scene(index, title, line_no):
         "clips": [],
         "transition": DEFAULT_TRANSITION,
         "duration_ms": None,
+        "lower_thirds": [],
+        "callouts": [],
     }
 
 
@@ -157,6 +162,11 @@ def apply_tag(scene, name, value, line_no, errors, warnings):
             warnings.append(f"{where}: unknown transition '{value}', using '{DEFAULT_TRANSITION}'")
             t = DEFAULT_TRANSITION
         scene["transition"] = t
+    elif name == "LOWER":
+        title, _, role = value.partition("|")
+        scene["lower_thirds"].append({"name": title.strip(), "role": role.strip()})
+    elif name == "TEXT":
+        scene["callouts"].append(value.strip().strip('"“”'))
     elif name == "DURATION":
         try:
             scene["duration_ms"] = parse_duration(value)
@@ -187,7 +197,7 @@ def finish_scene(scene, warnings):
 
 
 def parse_script(text):
-    title, scenes, errors, warnings = None, [], [], []
+    title, channel, scenes, errors, warnings = None, None, [], [], []
     scene = None
 
     for line_no, raw in enumerate(text.splitlines(), 1):
@@ -204,6 +214,8 @@ def parse_script(text):
         name, value = m.group(1).upper(), (m.group(2) or "").strip()
         if name == "TITLE":
             title = value
+        elif name == "CHANNEL":
+            channel = value
         elif name == "SCENE":
             if scene is not None:
                 scenes.append(finish_scene(scene, warnings))
@@ -219,7 +231,7 @@ def parse_script(text):
         errors.append("script has no scenes")
     if errors:
         raise ScriptError("\n".join(errors))
-    return {"title": title, "scenes": scenes}, warnings
+    return {"title": title, "channel": channel, "scenes": scenes}, warnings
 
 
 def main():

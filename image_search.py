@@ -36,6 +36,12 @@ WATERMARKED_DOMAINS = (
     "dreamstime.com", "depositphotos.com", "123rf.com", "sciencephoto.com",
     "stock.adobe.com", "bigstockphoto.com", "agefotostock.com", "pond5.com",
 )
+# Logos/graphics look bad full-screen; AI images shouldn't pass as real photos
+REJECT_WORDS = (
+    "logo", "icon", "clipart", "clip-art", "vector", "infographic", "cartoon",
+    "ai-generated", "ai generated", "ai_generated", "midjourney", "dall-e", "dalle",
+    "stable-diffusion", "gemini_generated", "generated_image",
+)
 LICENSES = {"any": None, "public": "Public", "share": "Share",
             "modify": "Modify", "commercial": "ModifyCommercially"}
 MAGIC = {b"\xff\xd8\xff": ".jpg", b"\x89PNG": ".png", b"RIFF": ".webp", b"GIF8": ".gif"}
@@ -70,6 +76,9 @@ def is_relevant(result, query):
 def is_usable(result, query):
     host = urlparse(result.get("image", "")).netloc + urlparse(result.get("url", "")).netloc
     if any(d in host for d in WATERMARKED_DOMAINS):
+        return False
+    text = " ".join(result.get(k) or "" for k in ("title", "url", "image")).lower()
+    if any(w in text for w in REJECT_WORDS):
         return False
     try:
         width, height = int(result.get("width", 0)), int(result.get("height", 0))

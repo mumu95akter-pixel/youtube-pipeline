@@ -10,6 +10,7 @@ Usage:
 import argparse
 import bisect
 import json
+import os
 import sys
 
 import librosa
@@ -91,8 +92,14 @@ def main():
         print(f"Error: {e}", file=sys.stderr)
         sys.exit(1)
 
-    data["audio"] = {"path": args.audio, "duration_ms": total_ms,
-                     "tempo": round(tempo, 2), "beats_ms": beats}
+    # Remotion loads audio with staticFile(), which needs a path inside public/
+    rel = os.path.relpath(os.path.abspath(args.audio), os.path.abspath("public"))
+    if rel.startswith(".."):
+        rel = None
+        print("Warning: audio is not inside public/, so the video will be silent. "
+              "Move it to public/audio/.", file=sys.stderr)
+    data["audio"] = {"path": args.audio, "file": rel and rel.replace(os.sep, "/"),
+                     "duration_ms": total_ms, "tempo": round(tempo, 2), "beats_ms": beats}
 
     output = args.output or args.scenes
     with open(output, "w", encoding="utf-8") as f:

@@ -1,17 +1,25 @@
 [TITLE: The Race to Mars]
+[CHANNEL: Deep Orbit]
 
 [SCENE: Opening]
 [TRANSITION: fade]
-[DURATION: 6s]
+[DURATION: 7s]
 The race to Mars is heating up. NASA and SpaceX are both promising crewed missions within a decade.
 
 [SCENE: The Billionaire Bet]
-[CLIP: https://www.youtube.com/watch?v=dQw4w9WgXcQ 1:20-1:25]
-[TRANSITION: zoom]
+[TRANSITION: glitch]
+[LOWER: Elon Musk | CEO, SpaceX]
 Elon Musk says Starship will carry the first humans. Critics at the European Space Agency remain skeptical about the timeline.
+
+[SCENE: Touchdown]
+[CLIP: https://www.youtube.com/watch?v=rzmd7RouGrM 1:00-1:05]
+[IMAGE: Perseverance rover Jezero crater]
+[TRANSITION: zoom]
+In 2021 NASA's Perseverance rover proved a precise landing is possible, touching down inside Jezero crater.
 
 [SCENE: The Science]
 [KEYWORDS: mars surface, red planet]
-[IMAGE: Perseverance rover Jezero crater]
+[IMAGE: Mars dust storm]
 [TRANSITION: slide]
-Radiation, dust storms and months of travel make the journey brutal. Scientists say radiation shielding is the biggest unsolved problem.
+[TEXT: Radiation shielding is the biggest unsolved problem]
+Radiation, dust storms and months of travel make the journey brutal. Scientists say shielding astronauts is the hardest part.
