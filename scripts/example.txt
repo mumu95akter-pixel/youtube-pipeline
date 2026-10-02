@@ -1,0 +1,17 @@
+[TITLE: The Race to Mars]
+
+[SCENE: Opening]
+[TRANSITION: fade]
+[DURATION: 6s]
+The race to Mars is heating up. NASA and SpaceX are both promising crewed missions within a decade.
+
+[SCENE: The Billionaire Bet]
+[CLIP: https://www.youtube.com/watch?v=dQw4w9WgXcQ 1:20-1:25]
+[TRANSITION: zoom]
+Elon Musk says Starship will carry the first humans. Critics at the European Space Agency remain skeptical about the timeline.
+
+[SCENE: The Science]
+[KEYWORDS: mars surface, red planet]
+[IMAGE: Perseverance rover Jezero crater]
+[TRANSITION: slide]
+Radiation, dust storms and months of travel make the journey brutal. Scientists say radiation shielding is the biggest unsolved problem.
