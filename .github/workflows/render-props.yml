@@ -1,0 +1,60 @@
+name: Render Prepared Video
+
+# Renders a finished scenes.json whose media is already committed under
+# public/ (e.g. after voice sync and manual media review). No downloads.
+on:
+  workflow_dispatch:
+    inputs:
+      props:
+        description: "Prepared scenes JSON in the repo"
+        required: true
+        default: "renders/db-cooper.json"
+      output:
+        description: "Output file name"
+        required: true
+        default: "DB-Cooper-The-Man-Who-Vanished.mp4"
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    env:
+      PROPS: ${{ inputs.props }}
+      OUTPUT: ${{ inputs.output }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install ffmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Check media referenced by the props exists
+        run: |
+          node -e '
+            const fs = require("fs");
+            const d = JSON.parse(fs.readFileSync(process.env.PROPS, "utf8"));
+            const files = new Set([d.voiceover?.file, d.music?.file, d.audio?.file].filter(Boolean));
+            for (const g of Object.values(d.sfx || {})) for (const x of g) files.add(x.file);
+            for (const s of d.scenes) for (const k of ["image_files", "clip_files", "sfx_files"])
+              for (const m of s[k] || []) files.add(m.file);
+            const missing = [...files].filter((f) => !fs.existsSync("public/" + f));
+            if (missing.length) { console.error("Missing:", missing); process.exit(1); }
+            console.log(files.size + " media files found");
+          '
+
+      - name: Render 1080p MP4
+        run: |
+          mkdir -p out
+          npx remotion render src/index.js VideoComposition "out/$OUTPUT" --props="$PROPS" --crf=18
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rendered-video
+          path: out/${{ inputs.output }}

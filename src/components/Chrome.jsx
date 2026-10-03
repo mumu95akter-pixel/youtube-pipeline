@@ -65,18 +65,18 @@ export const ChannelBug = ({ channel }) => {
 
 // Vignette + film grain. The grain is a small tiled noise texture shifted to
 // a random offset each frame - far cheaper to render than an SVG noise filter.
-export const FilmLook = () => {
+export const FilmLook = ({ vignette = 0.55, grain = 0.08 }) => {
   const frame = useCurrentFrame();
   const x = Math.floor(random(`grain-x-${frame}`) * 256);
   const y = Math.floor(random(`grain-y-${frame}`) * 256);
   return (
     <AbsoluteFill style={{ pointerEvents: 'none' }}>
-      <AbsoluteFill style={{ background: 'radial-gradient(ellipse at center, rgba(0,0,0,0) 55%, rgba(0,0,0,0.55) 100%)' }} />
+      <AbsoluteFill style={{ background: `radial-gradient(ellipse at center, rgba(0,0,0,0) 50%, rgba(0,0,0,${vignette}) 100%)` }} />
       <AbsoluteFill
         style={{
           backgroundImage: `url(${staticFile('grain.png')})`,
           backgroundPosition: `${x}px ${y}px`,
-          opacity: 0.08,
+          opacity: grain,
           mixBlendMode: 'overlay',
         }}
       />

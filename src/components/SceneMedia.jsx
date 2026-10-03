@@ -17,12 +17,13 @@ const CLIP_VOLUME = 0.25; // keep clip audio under the music/voice-over
 const fill = { width: '100%', height: '100%', objectFit: 'cover' };
 
 // Slow documentary push-in, alternating pan direction per image
-const KenBurns = ({ file, slotIndex, frames }) => {
+const KenBurns = ({ file, slotIndex, frames, slowmo }) => {
   const frame = useCurrentFrame();
   const p = Math.min(frame / Math.max(frames, 1), 1);
   const dir = slotIndex % 2 === 0 ? 1 : -1;
-  const scale = interpolate(p, [0, 1], [1.06, 1.16]);
-  const x = interpolate(p, [0, 1], [-1.5 * dir, 1.5 * dir]);
+  const drift = slowmo ? 0.5 : 1;
+  const scale = interpolate(p, [0, 1], [1.06, 1.06 + 0.1 * drift]);
+  const x = interpolate(p, [0, 1], [-1.5 * dir * drift, 1.5 * dir * drift]);
   return (
     <AbsoluteFill style={{ transform: `scale(${scale}) translateX(${x}%)` }}>
       <Img src={staticFile(file)} style={fill} />
@@ -30,19 +31,25 @@ const KenBurns = ({ file, slotIndex, frames }) => {
   );
 };
 
-// Plays the clip, then holds its last frame if the slot is longer
-const Clip = ({ file, clipFrames, muted }) => (
-  <>
-    <Sequence durationInFrames={clipFrames} layout="none">
-      <OffthreadVideo src={staticFile(file)} style={fill} volume={muted ? 0 : CLIP_VOLUME} />
-    </Sequence>
-    <Sequence from={clipFrames} layout="none">
-      <Freeze frame={clipFrames - 1}>
-        <OffthreadVideo src={staticFile(file)} style={fill} muted />
-      </Freeze>
-    </Sequence>
-  </>
-);
+const SLOWMO_RATE = 0.5;
+
+// Plays the clip, then holds its last frame if the slot is longer.
+// At playbackRate r the clip lasts clipFrames / r frames on the timeline.
+const Clip = ({ file, clipFrames, muted, rate = 1 }) => {
+  const playFrames = Math.max(Math.floor(clipFrames / rate), 1);
+  return (
+    <>
+      <Sequence durationInFrames={playFrames} layout="none">
+        <OffthreadVideo src={staticFile(file)} style={fill} playbackRate={rate} volume={muted ? 0 : CLIP_VOLUME} />
+      </Sequence>
+      <Sequence from={playFrames} layout="none">
+        <Freeze frame={playFrames - 1}>
+          <OffthreadVideo src={staticFile(file)} style={fill} playbackRate={rate} muted />
+        </Freeze>
+      </Sequence>
+    </>
+  );
+};
 
 // Used when a scene has no images or clips: drifting keyword typography
 const TypeBackground = ({ scene }) => {
@@ -74,7 +81,7 @@ const TypeBackground = ({ scene }) => {
   );
 };
 
-export const SceneMedia = ({ scene, extraFrames, muted = false }) => {
+export const SceneMedia = ({ scene, extraFrames, muted = false, slowmo = false }) => {
   const { fps } = useVideoConfig();
   const slots = planMediaSlots(scene);
   if (!slots.length) return <TypeBackground scene={scene} />;
@@ -87,9 +94,14 @@ export const SceneMedia = ({ scene, extraFrames, muted = false }) => {
         return (
           <Sequence key={slot.key} from={from} durationInFrames={Math.max(frames, 1)}>
             {slot.type === 'image' ? (
-              <KenBurns file={slot.file} slotIndex={i} frames={frames} />
+              <KenBurns file={slot.file} slotIndex={i} frames={frames} slowmo={slowmo} />
             ) : (
-              <Clip file={slot.file} clipFrames={Math.max(msToFrames(slot.clipMs, fps), 1)} muted={muted} />
+              <Clip
+                file={slot.file}
+                clipFrames={Math.max(msToFrames(slot.clipMs, fps), 1)}
+                muted={muted}
+                rate={slowmo ? SLOWMO_RATE : 1}
+              />
             )}
           </Sequence>
         );

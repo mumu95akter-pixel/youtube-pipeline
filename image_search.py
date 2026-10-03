@@ -110,7 +110,10 @@ def download(url, referer=None):
 def fetch_scene_images(ddgs, scene, per_scene, license_image, seen_hashes):
     folder = os.path.join(ASSETS_DIR, f"scene-{scene['index']:02d}")
     saved = []
-    queries = scene["image_queries"] or scene["keywords"][:1]
+    # Scenes using stock video or clips only get images they asked for
+    queries = scene["image_queries"]
+    if not queries and not (scene.get("stock_queries") or scene.get("clips")):
+        queries = scene["keywords"][:1]
 
     # Interleave results so each query contributes before any gets a second pick
     pools = []
@@ -121,18 +124,24 @@ def fetch_scene_images(ddgs, scene, per_scene, license_image, seen_hashes):
         time.sleep(1)  # be gentle with DuckDuckGo
     candidates = [c for group in zip_longest_flat(pools) for c in group]
 
+    # Prefer images not used elsewhere in the video, but reuse one (e.g. the
+    # same suspect sketch) rather than leave the scene empty
+    picked, reused, scene_hashes = [], [], set()
     for query, result in candidates:
-        if len(saved) >= per_scene:
+        if len(picked) >= per_scene:
             break
         got = download(result["image"], referer=result.get("url"))
         if not got:
             continue
-        data, ext = got
-        digest = hashlib.sha1(data).hexdigest()
-        if digest in seen_hashes:
+        digest = hashlib.sha1(got[0]).hexdigest()
+        if digest in scene_hashes:
             continue
-        seen_hashes.add(digest)
+        scene_hashes.add(digest)
+        (reused if digest in seen_hashes else picked).append((query, result, got))
+    picked += reused[: per_scene - len(picked)]
 
+    for query, result, (data, ext) in picked:
+        seen_hashes.add(hashlib.sha1(data).hexdigest())
         os.makedirs(folder, exist_ok=True)
         name = f"img-{len(saved) + 1:02d}{ext}"
         with open(os.path.join(folder, name), "wb") as f:

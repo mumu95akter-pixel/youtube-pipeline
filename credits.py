@@ -19,6 +19,18 @@ def build_credits(data):
             lines.append(f"Scene {scene['index']}: {scene['title']}")
             lines += items
             lines.append("")
+
+    # Freesound CC-BY sounds must be credited; CC0 listed as a courtesy
+    sounds = {s["file"]: s for s in (
+        [x for group in data.get("sfx", {}).values() for x in group]
+        + [x for scene in data["scenes"] for x in scene.get("sfx_files", [])])}
+    if sounds:
+        lines.append("Sound effects (freesound.org):")
+        lines += [f"  {s['title']} by {s['author']} - {s['license']} - {s['source_page']}"
+                  for s in sounds.values()]
+        lines.append("")
+    if data.get("music"):
+        lines.append(f"Music: {data['music']['title']}")
     return "\n".join(lines)
 
 

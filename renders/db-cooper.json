@@ -1,0 +1,5957 @@
+{
+  "title": "The Man Who Vanished",
+  "channel": "Cold Files",
+  "grade": "noir",
+  "scenes": [
+    {
+      "index": 1,
+      "title": "The Note",
+      "line": 5,
+      "keywords": [
+        "november",
+        "man",
+        "black",
+        "suit",
+        "hands"
+      ],
+      "clips": [],
+      "transition": "fade",
+      "duration_ms": 10310,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": "The Note",
+      "mood": "tense",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "airplane interior"
+      ],
+      "sfx_queries": [
+        "airplane cabin ambience"
+      ],
+      "narration": "November 24th, 1971. A man in a black suit hands a flight attendant a note. She assumes it's a phone number and slips it into her purse, unread.",
+      "entities": [],
+      "image_queries": [
+        "Northwest Orient Boeing 727 1971"
+      ],
+      "start_ms": 0,
+      "end_ms": 10310,
+      "words": [
+        [
+          "november",
+          0
+        ],
+        [
+          "1971",
+          1280
+        ],
+        [
+          "a",
+          3120
+        ],
+        [
+          "man",
+          3140
+        ],
+        [
+          "in",
+          3320
+        ],
+        [
+          "a",
+          3480
+        ],
+        [
+          "black",
+          3560
+        ],
+        [
+          "suit",
+          3720
+        ],
+        [
+          "hands",
+          4100
+        ],
+        [
+          "a",
+          4460
+        ],
+        [
+          "flight",
+          4620
+        ],
+        [
+          "attendant",
+          4820
+        ],
+        [
+          "a",
+          5080
+        ],
+        [
+          "note",
+          5420
+        ],
+        [
+          "she",
+          6320
+        ],
+        [
+          "assumes",
+          6480
+        ],
+        [
+          "it's",
+          6660
+        ],
+        [
+          "a",
+          7020
+        ],
+        [
+          "phone",
+          7120
+        ],
+        [
+          "number",
+          7280
+        ],
+        [
+          "and",
+          7620
+        ],
+        [
+          "slips",
+          7880
+        ],
+        [
+          "it",
+          8060
+        ],
+        [
+          "into",
+          8300
+        ],
+        [
+          "her",
+          8500
+        ],
+        [
+          "purse",
+          8660
+        ],
+        [
+          "unread",
+          9420
+        ]
+      ],
+      "speech_ms": [
+        0,
+        9720
+      ],
+      "beats_ms": [],
+      "image_files": [
+        {
+          "file": "assets/scene-01/img-02.jpg",
+          "query": "Northwest Orient Boeing 727 1971",
+          "title": "The Problem With The Boeing 727's Rear Door - Simple Flying",
+          "source_page": "https://simpleflying.com/boeing-727-rear-door-problem/",
+          "image_url": "https://simpleflying.com/wp-content/uploads/2020/07/Boeing_727-51C_Northwest_Orient_Airlines_JP6399046-1000x661.jpg",
+          "width": 1000,
+          "height": 661
+        }
+      ],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/scene-01/stock-01.mp4",
+          "url": "https://www.pexels.com/video/passenger-boarding-in-airplane-cabin-interior-37177216/",
+          "start_ms": 0,
+          "end_ms": 9000,
+          "title": "Pexels video 37177216 ('airplane interior')",
+          "channel": "K",
+          "source_page": "https://www.pexels.com/video/passenger-boarding-in-airplane-cabin-interior-37177216/",
+          "license": "Pexels License"
+        }
+      ],
+      "sfx_files": [
+        {
+          "file": "assets/sfx/scene-airplane-cabin-ambience.mp3",
+          "title": "In-Cabin Lifoff.flac",
+          "author": "qubodup",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "source_page": "https://freesound.org/people/qubodup/sounds/197253/",
+          "duration_ms": 60000,
+          "query": "airplane cabin ambience"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "title": "I Have A Bomb",
+      "line": 14,
+      "keywords": [
+        "leans",
+        "whispers",
+        "miss",
+        "you'd",
+        "better"
+      ],
+      "clips": [],
+      "transition": "zoom",
+      "duration_ms": 5720,
+      "lower_thirds": [],
+      "callouts": [
+        "Miss, you'd better look at that note. I have a bomb."
+      ],
+      "chapter": null,
+      "mood": "dramatic",
+      "fx": [
+        "alert",
+        "shake"
+      ],
+      "fx_at": {
+        "alert": "bomb"
+      },
+      "title_card": false,
+      "stock_queries": [],
+      "sfx_queries": [
+        "heartbeat"
+      ],
+      "narration": "He leans in and whispers: \"Miss, you'd better look at that note. I have a bomb.\"",
+      "entities": [],
+      "image_queries": [
+        "DB Cooper FBI composite sketch"
+      ],
+      "start_ms": 10310,
+      "end_ms": 16030,
+      "words": [
+        [
+          "he",
+          250
+        ],
+        [
+          "leans",
+          310
+        ],
+        [
+          "in",
+          490
+        ],
+        [
+          "and",
+          790
+        ],
+        [
+          "whispers",
+          1010
+        ],
+        [
+          "miss",
+          2110
+        ],
+        [
+          "you'd",
+          2810
+        ],
+        [
+          "better",
+          3030
+        ],
+        [
+          "look",
+          3150
+        ],
+        [
+          "at",
+          3450
+        ],
+        [
+          "that",
+          3530
+        ],
+        [
+          "note",
+          3670
+        ],
+        [
+          "i",
+          4450
+        ],
+        [
+          "have",
+          4630
+        ],
+        [
+          "a",
+          4770
+        ],
+        [
+          "bomb",
+          4870
+        ]
+      ],
+      "speech_ms": [
+        10560,
+        15460
+      ],
+      "beats_ms": [],
+      "image_files": [
+        {
+          "file": "assets/scene-02/img-01.jpg",
+          "query": "DB Cooper FBI composite sketch",
+          "title": "DB Cooper – A retrospective on the development of the sketches | The ...",
+          "source_page": "https://themountainnewswa.net/2020/06/29/db-cooper-a-retrospective-on-the-development-of-the-sketches/",
+          "image_url": "https://themountainnewswa.net/wp-content/uploads/2020/06/composites-cs-practice-for-b-w-sunglasses.jpg",
+          "width": 1000,
+          "height": 975
+        },
+        {
+          "file": "assets/scene-02/img-02.jpg",
+          "query": "DB Cooper FBI composite sketch",
+          "title": "Bombing Cases In Search of DB Cooper",
+          "source_page": "https://www.eatlife.net/fbi/db-cooper.php",
+          "image_url": "https://www.eatlife.net/fbi/images/dan-cooper-composite-sketch.jpg",
+          "width": 2000,
+          "height": 1500
+        }
+      ],
+      "clip_files": [],
+      "sfx_files": [
+        {
+          "file": "assets/sfx/scene-heartbeat.mp3",
+          "title": "RWHeart.wav",
+          "author": "bluejello13",
+          "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+          "source_page": "https://freesound.org/people/bluejello13/sounds/232481/",
+          "duration_ms": 5681,
+          "query": "heartbeat"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "title": "The Plan",
+      "line": 23,
+      "keywords": [
+        "Boeing",
+        "within",
+        "hours",
+        "he'll",
+        "two",
+        "hundred"
+      ],
+      "clips": [],
+      "transition": "zoom",
+      "duration_ms": 9100,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": null,
+      "mood": "dramatic",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "counting us dollars",
+        "rain night window"
+      ],
+      "sfx_queries": [
+        "paper money counting"
+      ],
+      "narration": "Within a few hours, he'll have two hundred thousand dollars, four parachutes, and a plan to jump out of a Boeing 727, at night, in the rain.",
+      "entities": [
+        "Boeing"
+      ],
+      "image_queries": [],
+      "start_ms": 16030,
+      "end_ms": 25130,
+      "words": [
+        [
+          "within",
+          250
+        ],
+        [
+          "a",
+          349
+        ],
+        [
+          "few",
+          550
+        ],
+        [
+          "hours",
+          710
+        ],
+        [
+          "he'll",
+          1390
+        ],
+        [
+          "have",
+          1550
+        ],
+        [
+          "four",
+          3490
+        ],
+        [
+          "parachutes",
+          3570
+        ],
+        [
+          "and",
+          4490
+        ],
+        [
+          "a",
+          4630
+        ],
+        [
+          "plan",
+          4710
+        ],
+        [
+          "to",
+          4950
+        ],
+        [
+          "jump",
+          5130
+        ],
+        [
+          "out",
+          5370
+        ],
+        [
+          "of",
+          5570
+        ],
+        [
+          "a",
+          5670
+        ],
+        [
+          "boeing",
+          5770
+        ],
+        [
+          "727",
+          5990
+        ],
+        [
+          "at",
+          6590
+        ],
+        [
+          "night",
+          7450
+        ],
+        [
+          "in",
+          7750
+        ],
+        [
+          "the",
+          8250
+        ],
+        [
+          "rain",
+          8370
+        ]
+      ],
+      "speech_ms": [
+        16280,
+        24600
+      ],
+      "beats_ms": [],
+      "image_files": [],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/scene-03/stock-01.mp4",
+          "url": "https://www.pexels.com/video/a-person-counting-money-5466769/",
+          "start_ms": 0,
+          "end_ms": 14000,
+          "title": "Pexels video 5466769 ('counting us dollars')",
+          "channel": "olia danilevich",
+          "source_page": "https://www.pexels.com/video/a-person-counting-money-5466769/",
+          "license": "Pexels License"
+        },
+        {
+          "source": "pexels",
+          "file": "assets/scene-03/stock-02.mp4",
+          "url": "https://www.pexels.com/video/moody-rainy-night-urban-building-scene-34977302/",
+          "start_ms": 0,
+          "end_ms": 10000,
+          "title": "Pexels video 34977302 ('rain night window')",
+          "channel": "tokyo phoulike",
+          "source_page": "https://www.pexels.com/video/moody-rainy-night-urban-building-scene-34977302/",
+          "license": "Pexels License"
+        }
+      ],
+      "sfx_files": [
+        {
+          "file": "assets/sfx/scene-paper-money-counting.mp3",
+          "title": "Moolah! Counting Out Bills.wav",
+          "author": "Coral_Island_Studios",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "source_page": "https://freesound.org/people/Coral_Island_Studios/sounds/459546/",
+          "duration_ms": 4270,
+          "query": "paper money counting"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "title": "Vanished",
+      "line": 31,
+      "keywords": [
+        "FBI",
+        "vanishes",
+        "fifty",
+        "later",
+        "can't",
+        "tell"
+      ],
+      "clips": [],
+      "transition": "glitch",
+      "duration_ms": 6500,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": null,
+      "mood": "mystery",
+      "fx": [
+        "archive"
+      ],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "forest fog night"
+      ],
+      "sfx_queries": [],
+      "narration": "And then he vanishes. More than fifty years later, the FBI still can't tell you who he was.",
+      "entities": [
+        "FBI"
+      ],
+      "image_queries": [
+        "DB Cooper FBI wanted poster"
+      ],
+      "start_ms": 25130,
+      "end_ms": 31630,
+      "words": [
+        [
+          "and",
+          250
+        ],
+        [
+          "then",
+          290
+        ],
+        [
+          "he",
+          490
+        ],
+        [
+          "vanishes",
+          910
+        ],
+        [
+          "more",
+          1890
+        ],
+        [
+          "than",
+          2370
+        ],
+        [
+          "years",
+          2790
+        ],
+        [
+          "later",
+          3170
+        ],
+        [
+          "the",
+          3910
+        ],
+        [
+          "fbi",
+          3930
+        ],
+        [
+          "still",
+          4090
+        ],
+        [
+          "can't",
+          4710
+        ],
+        [
+          "tell",
+          5090
+        ],
+        [
+          "you",
+          5250
+        ],
+        [
+          "who",
+          5410
+        ],
+        [
+          "he",
+          5550
+        ],
+        [
+          "was",
+          5690
+        ]
+      ],
+      "speech_ms": [
+        25380,
+        31060
+      ],
+      "beats_ms": [],
+      "image_files": [
+        {
+          "file": "assets/scene-04/img-01.jpg",
+          "query": "DB Cooper FBI wanted poster",
+          "title": "DB Cooper Wanted Poster - Criminal, FBI, Plane Hijacking, Unsolved ...",
+          "source_page": "https://www.etsy.com/listing/896232069/db-cooper-wanted-poster-criminal-fbi",
+          "image_url": "https://i.etsystatic.com/20116867/r/il/1ab436/2674965139/il_1080xN.2674965139_sx8w.jpg",
+          "width": 1080,
+          "height": 1080
+        }
+      ],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/scene-04/stock-01.mp4",
+          "url": "https://www.pexels.com/video/a-person-walking-in-dark-forest-5582521/",
+          "start_ms": 0,
+          "end_ms": 15000,
+          "title": "Pexels video 5582521 ('forest fog night')",
+          "channel": "Åke Wall",
+          "source_page": "https://www.pexels.com/video/a-person-walking-in-dark-forest-5582521/",
+          "license": "Pexels License"
+        }
+      ],
+      "sfx_files": []
+    },
+    {
+      "index": 5,
+      "title": "Stay With Me",
+      "line": 39,
+      "keywords": [
+        "stay",
+        "detail",
+        "case",
+        "almost",
+        "nobody"
+      ],
+      "clips": [],
+      "transition": "fade",
+      "duration_ms": 7260,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": null,
+      "mood": "mystery",
+      "fx": [],
+      "fx_at": {},
+      "title_card": true,
+      "stock_queries": [
+        "dark forest rain night"
+      ],
+      "sfx_queries": [
+        "forest night ambience"
+      ],
+      "narration": "Stay with me, because there's one detail in this case that almost nobody talks about, and it changes how you think about what happened.",
+      "entities": [],
+      "image_queries": [],
+      "start_ms": 31630,
+      "end_ms": 38890,
+      "words": [
+        [
+          "stay",
+          250
+        ],
+        [
+          "with",
+          470
+        ],
+        [
+          "me",
+          650
+        ],
+        [
+          "because",
+          1070
+        ],
+        [
+          "there's",
+          1290
+        ],
+        [
+          "one",
+          1550
+        ],
+        [
+          "detail",
+          1790
+        ],
+        [
+          "in",
+          2110
+        ],
+        [
+          "this",
+          2350
+        ],
+        [
+          "case",
+          2470
+        ],
+        [
+          "that",
+          2730
+        ],
+        [
+          "almost",
+          2950
+        ],
+        [
+          "nobody",
+          3150
+        ],
+        [
+          "talks",
+          3630
+        ],
+        [
+          "about",
+          4090
+        ],
+        [
+          "and",
+          4810
+        ],
+        [
+          "it",
+          4890
+        ],
+        [
+          "changes",
+          5010
+        ],
+        [
+          "how",
+          5230
+        ],
+        [
+          "you",
+          5610
+        ],
+        [
+          "think",
+          5730
+        ],
+        [
+          "about",
+          5910
+        ],
+        [
+          "what",
+          6130
+        ],
+        [
+          "happened",
+          6310
+        ]
+      ],
+      "speech_ms": [
+        31880,
+        38280
+      ],
+      "beats_ms": [],
+      "image_files": [],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/scene-05/stock-01.mp4",
+          "url": "https://www.pexels.com/video/a-swamp-forest-6993167/",
+          "start_ms": 0,
+          "end_ms": 15000,
+          "title": "Pexels video 6993167 ('dark forest rain night')",
+          "channel": "James Cover",
+          "source_page": "https://www.pexels.com/video/a-swamp-forest-6993167/",
+          "license": "Pexels License"
+        }
+      ],
+      "sfx_files": [
+        {
+          "file": "assets/sfx/scene-forest-night-ambience.mp3",
+          "title": "Amb_Forest_Thunder_Rain_Night_KA",
+          "author": "Kristoffer_Andersson",
+          "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+          "source_page": "https://freesound.org/people/Kristoffer_Andersson/sounds/728687/",
+          "duration_ms": 118400,
+          "query": "forest night ambience"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "title": "Flight 305",
+      "line": 47,
+      "keywords": [
+        "Thanksgiving",
+        "Northwest Orient Flight",
+        "Portland",
+        "Seattle Thirty-six",
+        "day",
+        "short",
+        "hop",
+        "passengers"
+      ],
+      "clips": [],
+      "transition": "zoom",
+      "duration_ms": 8500,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": "Flight 305",
+      "mood": "calm",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [],
+      "sfx_queries": [
+        "airport terminal ambience"
+      ],
+      "narration": "It's the day before Thanksgiving, and Northwest Orient Flight 305 is a short hop from Portland to Seattle. Thirty-six passengers on board.",
+      "entities": [
+        "Thanksgiving",
+        "Northwest Orient Flight",
+        "Portland",
+        "Seattle Thirty-six"
+      ],
+      "image_queries": [
+        "Northwest Orient Airlines Boeing 727",
+        "Portland International Airport 1970s"
+      ],
+      "start_ms": 38890,
+      "end_ms": 47390,
+      "words": [
+        [
+          "it's",
+          250
+        ],
+        [
+          "the",
+          390
+        ],
+        [
+          "day",
+          490
+        ],
+        [
+          "before",
+          670
+        ],
+        [
+          "thanksgiving",
+          870
+        ],
+        [
+          "and",
+          1830
+        ],
+        [
+          "northwest",
+          1970
+        ],
+        [
+          "orient",
+          2230
+        ],
+        [
+          "flight",
+          2790
+        ],
+        [
+          "305",
+          3030
+        ],
+        [
+          "is",
+          3450
+        ],
+        [
+          "a",
+          4050
+        ],
+        [
+          "short",
+          4170
+        ],
+        [
+          "hop",
+          4370
+        ],
+        [
+          "from",
+          4650
+        ],
+        [
+          "portland",
+          4890
+        ],
+        [
+          "to",
+          5170
+        ],
+        [
+          "seattle",
+          5530
+        ],
+        [
+          "passengers",
+          6790
+        ],
+        [
+          "on",
+          7370
+        ],
+        [
+          "board",
+          7710
+        ]
+      ],
+      "speech_ms": [
+        39140,
+        46800
+      ],
+      "beats_ms": [],
+      "image_files": [
+        {
+          "file": "assets/scene-06/img-01.jpg",
+          "query": "Portland International Airport 1970s",
+          "title": "Portland International Airport in 1973 | Airport design inspiration ...",
+          "source_page": "https://www.pinterest.com/pin/portland-international-airport-circa-1973-courtesy-port-of-portland--189784571773353360/",
+          "image_url": "https://i.pinimg.com/originals/65/4c/b5/654cb515e8a7858aadea9a6a2f2ffd2f.jpg",
+          "width": 800,
+          "height": 600
+        },
+        {
+          "file": "assets/scene-06/img-02.jpg",
+          "query": "Portland International Airport 1970s",
+          "title": "Portland International Airport",
+          "source_page": "https://www.oregonencyclopedia.org/articles/portland_international_airport/",
+          "image_url": "https://www.oregonencyclopedia.org/media/uploads/new_Flightcraft_Inc_private_aviation_terminal_at_pdx_1961_014392_s.jpg",
+          "width": 1174,
+          "height": 907
+        }
+      ],
+      "clip_files": [],
+      "sfx_files": [
+        {
+          "file": "assets/sfx/scene-airport-terminal-ambience.mp3",
+          "title": "Ambiente aeropuerto T4 Barajas",
+          "author": "felinorama",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "source_page": "https://freesound.org/people/felinorama/sounds/723149/",
+          "duration_ms": 85750,
+          "query": "airport terminal ambience"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "title": "Dan Cooper",
+      "line": 56,
+      "keywords": [
+        "Dan Cooper",
+        "man",
+        "buys",
+        "one-way",
+        "ticket",
+        "paying"
+      ],
+      "clips": [],
+      "transition": "fade",
+      "duration_ms": 5980,
+      "lower_thirds": [
+        {
+          "name": "\"Dan Cooper\"",
+          "role": "The name on the ticket"
+        }
+      ],
+      "callouts": [],
+      "chapter": null,
+      "mood": "tense",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "airport ticket counter"
+      ],
+      "sfx_queries": [],
+      "narration": "One man buys a one-way ticket, paying twenty dollars in cash. He gives the name \"Dan Cooper.\"",
+      "entities": [
+        "Dan Cooper"
+      ],
+      "image_queries": [
+        "Northwest Orient airline ticket 1970s"
+      ],
+      "start_ms": 47390,
+      "end_ms": 53370,
+      "words": [
+        [
+          "one",
+          250
+        ],
+        [
+          "man",
+          370
+        ],
+        [
+          "buys",
+          590
+        ],
+        [
+          "a",
+          830
+        ],
+        [
+          "one",
+          990
+        ],
+        [
+          "way",
+          1170
+        ],
+        [
+          "ticket",
+          1330
+        ],
+        [
+          "paying",
+          1890
+        ],
+        [
+          "in",
+          2490
+        ],
+        [
+          "cash",
+          2950
+        ],
+        [
+          "he",
+          3150
+        ],
+        [
+          "gives",
+          3810
+        ],
+        [
+          "the",
+          4190
+        ],
+        [
+          "name",
+          4370
+        ],
+        [
+          "dan",
+          4610
+        ],
+        [
+          "cooper",
+          5110
+        ]
+      ],
+      "speech_ms": [
+        47640,
+        52860
+      ],
+      "beats_ms": [],
+      "image_files": [
+        {
+          "file": "assets/scene-07/img-01.jpg",
+          "query": "Northwest Orient airline ticket 1970s",
+          "title": "[Ticket envelope for Northwest Orient Airlines] | Museum of Flight ...",
+          "source_page": "https://digitalcollections.museumofflight.org/nodes/view/27175",
+          "image_url": "https://digitalcollections.museumofflight.org/assets/display/225817-max?u=5ac2ccb5f8e1967aa6563eadbaf067d0",
+          "width": 1092,
+          "height": 959
+        }
+      ],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/scene-07/stock-01.mp4",
+          "url": "https://www.pexels.com/video/bustling-airport-terminal-with-travelers-34940684/",
+          "start_ms": 0,
+          "end_ms": 10000,
+          "title": "Pexels video 34940684 ('airport ticket counter')",
+          "channel": "Aamir Somewhere",
+          "source_page": "https://www.pexels.com/video/bustling-airport-terminal-with-travelers-34940684/",
+          "license": "Pexels License"
+        }
+      ],
+      "sfx_files": []
+    },
+    {
+      "index": 8,
+      "title": "Forgettable",
+      "line": 64,
+      "keywords": [
+        "Sunglasses He",
+        "dark",
+        "suit",
+        "black",
+        "tie",
+        "orders"
+      ],
+      "clips": [],
+      "transition": "zoom",
+      "duration_ms": 6720,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": null,
+      "mood": "tense",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "whiskey glass pouring"
+      ],
+      "sfx_queries": [],
+      "narration": "Dark suit. Black tie. Sunglasses. He orders a bourbon and soda, and nobody looks at him twice.",
+      "entities": [
+        "Sunglasses He"
+      ],
+      "image_queries": [
+        "DB Cooper sketch FBI"
+      ],
+      "start_ms": 53370,
+      "end_ms": 60090,
+      "words": [
+        [
+          "dark",
+          250
+        ],
+        [
+          "suit",
+          470
+        ],
+        [
+          "black",
+          1090
+        ],
+        [
+          "tie",
+          1350
+        ],
+        [
+          "sunglasses",
+          2070
+        ],
+        [
+          "he",
+          3430
+        ],
+        [
+          "orders",
+          3570
+        ],
+        [
+          "a",
+          3810
+        ],
+        [
+          "bourbon",
+          3950
+        ],
+        [
+          "and",
+          4210
+        ],
+        [
+          "soda",
+          4390
+        ],
+        [
+          "and",
+          5030
+        ],
+        [
+          "nobody",
+          5070
+        ],
+        [
+          "looks",
+          5350
+        ],
+        [
+          "at",
+          5670
+        ],
+        [
+          "him",
+          5850
+        ],
+        [
+          "twice",
+          5950
+        ]
+      ],
+      "speech_ms": [
+        53620,
+        59500
+      ],
+      "beats_ms": [],
+      "image_files": [
+        {
+          "file": "assets/scene-08/img-01.jpg",
+          "query": "DB Cooper sketch FBI",
+          "title": "FBI closes case on the last skyjacker | The Independent | The Independent",
+          "source_page": "https://www.independent.co.uk/news/world/world-history/fbi-closes-case-on-the-last-skyjacker-a7142226.html",
+          "image_url": "https://static.independent.co.uk/s3fs-public/thumbnails/image/2016/07/15/12/db-cooper-an102668523file.jpg",
+          "width": 2048,
+          "height": 1536
+        },
+        {
+          "file": "assets/scene-08/img-02.jpg",
+          "query": "DB Cooper sketch FBI",
+          "title": "Part 4: Who Is D.B. Cooper? FBI’s ‘One-In-A-Billion’ Parachute Returns ...",
+          "source_page": "https://cowboystatedaily.com/2026/02/22/fbis-one-in-a-billion-parachute-returns-and-revives-d-b-cooper-mystery/",
+          "image_url": "https://cowboystatedaily.imgix.net/DB-Cooper-3-FBI-sketch-12.15.24.jpg?ixlib=js-3.8.0&q=75&auto=format,compress",
+          "width": 1600,
+          "height": 900
+        }
+      ],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/scene-08/stock-01.mp4",
+          "url": "https://www.pexels.com/video/macro-video-of-the-tip-of-a-liquor-bottle-7255074/",
+          "start_ms": 0,
+          "end_ms": 15000,
+          "title": "Pexels video 7255074 ('whiskey glass pouring')",
+          "channel": "Eva Bronzini",
+          "source_page": "https://www.pexels.com/video/macro-video-of-the-tip-of-a-liquor-bottle-7255074/",
+          "license": "Pexels License"
+        }
+      ],
+      "sfx_files": []
+    },
+    {
+      "index": 9,
+      "title": "The Perfect Crime",
+      "line": 71,
+      "keywords": [
+        "perfect",
+        "crime",
+        "starts",
+        "forgettable"
+      ],
+      "clips": [],
+      "transition": "glitch",
+      "duration_ms": 3780,
+      "lower_thirds": [],
+      "callouts": [
+        "The perfect crime starts with being forgettable."
+      ],
+      "chapter": null,
+      "mood": "mystery",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "airplane window clouds"
+      ],
+      "sfx_queries": [],
+      "narration": "That's the thing about the perfect crime. It starts with being forgettable.",
+      "entities": [],
+      "image_queries": [],
+      "start_ms": 60090,
+      "end_ms": 63870,
+      "words": [
+        [
+          "that's",
+          250
+        ],
+        [
+          "the",
+          470
+        ],
+        [
+          "thing",
+          570
+        ],
+        [
+          "about",
+          750
+        ],
+        [
+          "the",
+          950
+        ],
+        [
+          "perfect",
+          1090
+        ],
+        [
+          "crime",
+          1330
+        ],
+        [
+          "it",
+          2210
+        ],
+        [
+          "starts",
+          2290
+        ],
+        [
+          "with",
+          2530
+        ],
+        [
+          "being",
+          2870
+        ],
+        [
+          "forgettable",
+          3050
+        ]
+      ],
+      "speech_ms": [
+        60340,
+        63700
+      ],
+      "beats_ms": [],
+      "image_files": [],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/scene-09/stock-01.mp4",
+          "url": "https://www.pexels.com/video/airplane-wing-while-flying-in-the-sky-6472910/",
+          "start_ms": 0,
+          "end_ms": 15000,
+          "title": "Pexels video 6472910 ('airplane window clouds')",
+          "channel": "Camilo Calderón",
+          "source_page": "https://www.pexels.com/video/airplane-wing-while-flying-in-the-sky-6472910/",
+          "license": "Pexels License"
+        }
+      ],
+      "sfx_files": []
+    },
+    {
+      "index": 10,
+      "title": "The Briefcase",
+      "line": 78,
+      "keywords": [
+        "Cooper",
+        "plane",
+        "air",
+        "opens",
+        "briefcase",
+        "long"
+      ],
+      "clips": [],
+      "transition": "zoom",
+      "duration_ms": 8820,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": "The Demands",
+      "mood": "dramatic",
+      "fx": [
+        "alert",
+        "shake"
+      ],
+      "fx_at": {
+        "alert": "wires"
+      },
+      "title_card": false,
+      "stock_queries": [
+        "opening briefcase",
+        "wires electronics close up"
+      ],
+      "sfx_queries": [
+        "heartbeat tense"
+      ],
+      "narration": "Once the plane is in the air, Cooper opens his briefcase just long enough for the flight attendant to see it: wires, red cylinders, a battery.",
+      "entities": [
+        "Cooper"
+      ],
+      "image_queries": [],
+      "start_ms": 63870,
+      "end_ms": 72690,
+      "words": [
+        [
+          "once",
+          250
+        ],
+        [
+          "the",
+          690
+        ],
+        [
+          "plane",
+          869
+        ],
+        [
+          "is",
+          1030
+        ],
+        [
+          "in",
+          1190
+        ],
+        [
+          "the",
+          1330
+        ],
+        [
+          "air",
+          1410
+        ],
+        [
+          "cooper",
+          1910
+        ],
+        [
+          "opens",
+          2070
+        ],
+        [
+          "his",
+          2510
+        ],
+        [
+          "briefcase",
+          2710
+        ],
+        [
+          "just",
+          3190
+        ],
+        [
+          "long",
+          3530
+        ],
+        [
+          "enough",
+          3830
+        ],
+        [
+          "for",
+          4070
+        ],
+        [
+          "the",
+          4270
+        ],
+        [
+          "flight",
+          4350
+        ],
+        [
+          "attendant",
+          4550
+        ],
+        [
+          "to",
+          4730
+        ],
+        [
+          "see",
+          5110
+        ],
+        [
+          "it",
+          5330
+        ],
+        [
+          "wires",
+          5990
+        ],
+        [
+          "red",
+          6910
+        ],
+        [
+          "cylinders",
+          6930
+        ],
+        [
+          "a",
+          7970
+        ],
+        [
+          "battery",
+          8010
+        ]
+      ],
+      "speech_ms": [
+        64120,
+        72120
+      ],
+      "beats_ms": [],
+      "image_files": [],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/scene-10/stock-01.mp4",
+          "url": "https://www.pexels.com/video/crop-person-with-brown-leather-briefcase-6649895/",
+          "start_ms": 0,
+          "end_ms": 15000,
+          "title": "Pexels video 6649895 ('opening briefcase')",
+          "channel": "cottonbro studio",
+          "source_page": "https://www.pexels.com/video/crop-person-with-brown-leather-briefcase-6649895/",
+          "license": "Pexels License"
+        },
+        {
+          "source": "pexels",
+          "file": "assets/scene-10/stock-02.mp4",
+          "url": "https://www.pexels.com/video/soldering-wires-on-board-13576748/",
+          "start_ms": 0,
+          "end_ms": 15000,
+          "title": "Pexels video 13576748 ('wires electronics close up')",
+          "channel": "PureRaw: Camera & Film Grain",
+          "source_page": "https://www.pexels.com/video/soldering-wires-on-board-13576748/",
+          "license": "Pexels License"
+        }
+      ],
+      "sfx_files": [
+        {
+          "file": "assets/sfx/scene-heartbeat-tense.mp3",
+          "title": "Heartbeat: steady, deep rhythmic thumps, pulsing with intensity. Occasional pauses, faint echoes, accelerating beats, resonating through a quiet, tense silence.",
+          "author": "ABloemarts242029",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "source_page": "https://freesound.org/people/ABloemarts242029/sounds/765132/",
+          "duration_ms": 10000,
+          "query": "heartbeat tense"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "title": "The Demands",
+      "line": 88,
+      "keywords": [
+        "gives",
+        "demands",
+        "two",
+        "hundred",
+        "thousand"
+      ],
+      "clips": [],
+      "transition": "zoom",
+      "duration_ms": 8820,
+      "lower_thirds": [],
+      "callouts": [
+        "$200,000 in twenties. Four parachutes."
+      ],
+      "chapter": null,
+      "mood": "dramatic",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "hundred dollar bills counting",
+        "silhouette people on parachutes"
+      ],
+      "sfx_queries": [
+        "paper money counting"
+      ],
+      "narration": "Then he gives his demands. Two hundred thousand dollars in twenty-dollar bills. And four parachutes. Both waiting on the ground when the plane lands.",
+      "entities": [],
+      "image_queries": [],
+      "start_ms": 72690,
+      "end_ms": 81510,
+      "words": [
+        [
+          "then",
+          250
+        ],
+        [
+          "he",
+          370
+        ],
+        [
+          "gives",
+          650
+        ],
+        [
+          "his",
+          850
+        ],
+        [
+          "demands",
+          1030
+        ],
+        [
+          "in",
+          3290
+        ],
+        [
+          "bills",
+          3950
+        ],
+        [
+          "and",
+          4890
+        ],
+        [
+          "four",
+          5030
+        ],
+        [
+          "parachutes",
+          5270
+        ],
+        [
+          "both",
+          5970
+        ],
+        [
+          "waiting",
+          6510
+        ],
+        [
+          "on",
+          6850
+        ],
+        [
+          "the",
+          7050
+        ],
+        [
+          "ground",
+          7130
+        ],
+        [
+          "when",
+          7350
+        ],
+        [
+          "the",
+          7610
+        ],
+        [
+          "plane",
+          7690
+        ],
+        [
+          "lands",
+          7910
+        ]
+      ],
+      "speech_ms": [
+        72940,
+        80840
+      ],
+      "beats_ms": [],
+      "image_files": [],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/scene-11/stock-01.mp4",
+          "url": "https://www.pexels.com/video/a-person-holding-money-5466773/",
+          "start_ms": 0,
+          "end_ms": 8000,
+          "title": "Pexels video 5466773 ('hundred dollar bills counting')",
+          "channel": "olia danilevich",
+          "source_page": "https://www.pexels.com/video/a-person-holding-money-5466773/",
+          "license": "Pexels License"
+        },
+        {
+          "source": "pexels",
+          "file": "assets/scene-11/stock-02.mp4",
+          "url": "https://www.pexels.com/video/silhouette-people-on-parachutes-14355064/",
+          "start_ms": 0,
+          "end_ms": 15000,
+          "title": "Pexels video 14355064 ('silhouette people on parachutes')",
+          "channel": "Bob Ronald",
+          "source_page": "https://www.pexels.com/video/silhouette-people-on-parachutes-14355064/",
+          "license": "Pexels License"
+        }
+      ],
+      "sfx_files": [
+        {
+          "file": "assets/sfx/scene-paper-money-counting.mp3",
+          "title": "Moolah! Counting Out Bills.wav",
+          "author": "Coral_Island_Studios",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "source_page": "https://freesound.org/people/Coral_Island_Studios/sounds/459546/",
+          "duration_ms": 4270,
+          "query": "paper money counting"
+        }
+      ]
+    },
+    {
+      "index": 12,
+      "title": "The FBI Scrambles",
+      "line": 97,
+      "keywords": [
+        "Seattle-Tacoma Airport",
+        "FBI",
+        "pilot",
+        "radios",
+        "scrambles"
+      ],
+      "clips": [],
+      "transition": "glitch",
+      "duration_ms": 4160,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": null,
+      "mood": "tense",
+      "fx": [
+        "archive"
+      ],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "vintage radio"
+      ],
+      "sfx_queries": [
+        "radio static"
+      ],
+      "narration": "The pilot radios Seattle-Tacoma Airport, and the FBI scrambles.",
+      "entities": [
+        "Seattle-Tacoma Airport",
+        "FBI"
+      ],
+      "image_queries": [
+        "Seattle-Tacoma International Airport 1970s"
+      ],
+      "start_ms": 81510,
+      "end_ms": 85670,
+      "words": [
+        [
+          "the",
+          250
+        ],
+        [
+          "pilot",
+          290
+        ],
+        [
+          "seattle",
+          890
+        ],
+        [
+          "tacoma",
+          1310
+        ],
+        [
+          "airport",
+          1610
+        ],
+        [
+          "and",
+          2070
+        ],
+        [
+          "the",
+          2610
+        ],
+        [
+          "fbi",
+          2710
+        ],
+        [
+          "scrambles",
+          3010
+        ]
+      ],
+      "speech_ms": [
+        81760,
+        85240
+      ],
+      "beats_ms": [],
+      "image_files": [
+        {
+          "file": "assets/scene-12/img-01.jpg",
+          "query": "Seattle-Tacoma International Airport 1970s",
+          "title": "Seattle Tacoma International Airport Seattle Washington vintage color ...",
+          "source_page": "https://www.ebay.com/itm/314263423026",
+          "image_url": "https://i.ebayimg.com/images/g/eCsAAOSwDLVjhirP/s-l960.jpg",
+          "width": 960,
+          "height": 729
+        }
+      ],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/scene-12/stock-01.mp4",
+          "url": "https://www.pexels.com/video/vintage-radio-on-rustic-shelf-interior-34579869/",
+          "start_ms": 0,
+          "end_ms": 15000,
+          "title": "Pexels video 34579869 ('vintage radio')",
+          "channel": "Ömer Derinyar",
+          "source_page": "https://www.pexels.com/video/vintage-radio-on-rustic-shelf-interior-34579869/",
+          "license": "Pexels License"
+        }
+      ],
+      "sfx_files": [
+        {
+          "file": "assets/sfx/scene-radio-static.mp3",
+          "title": "Foley_Object_Small_Radio_Interferences_Mono.wav",
+          "author": "Nox_Sound",
+          "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+          "source_page": "https://freesound.org/people/Nox_Sound/sounds/561847/",
+          "duration_ms": 43056,
+          "query": "radio static"
+        }
+      ]
+    },
+    {
+      "index": 13,
+      "title": "Too Calm",
+      "line": 106,
+      "keywords": [
+        "makes",
+        "strange",
+        "cooper",
+        "isn't",
+        "panicking"
+      ],
+      "clips": [],
+      "transition": "fade",
+      "duration_ms": 9140,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": null,
+      "mood": "mystery",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "airplane cabin seats empty"
+      ],
+      "sfx_queries": [
+        "airplane cabin ambience"
+      ],
+      "narration": "But here's what makes this strange. Cooper isn't panicking. He's calm. Polite, even. He asks about meals for the crew once they're on the ground.",
+      "entities": [],
+      "image_queries": [],
+      "start_ms": 85670,
+      "end_ms": 94810,
+      "words": [
+        [
+          "but",
+          250
+        ],
+        [
+          "here's",
+          390
+        ],
+        [
+          "what",
+          710
+        ],
+        [
+          "makes",
+          830
+        ],
+        [
+          "this",
+          990
+        ],
+        [
+          "strange",
+          1210
+        ],
+        [
+          "cooper",
+          2470
+        ],
+        [
+          "isn't",
+          2470
+        ],
+        [
+          "panicking",
+          2990
+        ],
+        [
+          "he's",
+          4030
+        ],
+        [
+          "calm",
+          4150
+        ],
+        [
+          "polite",
+          5290
+        ],
+        [
+          "even",
+          5290
+        ],
+        [
+          "he",
+          6270
+        ],
+        [
+          "asks",
+          6390
+        ],
+        [
+          "about",
+          6590
+        ],
+        [
+          "meals",
+          6890
+        ],
+        [
+          "for",
+          7110
+        ],
+        [
+          "the",
+          7410
+        ],
+        [
+          "crew",
+          7490
+        ],
+        [
+          "once",
+          7690
+        ],
+        [
+          "they're",
+          7990
+        ],
+        [
+          "on",
+          8150
+        ],
+        [
+          "the",
+          8270
+        ],
+        [
+          "ground",
+          8370
+        ]
+      ],
+      "speech_ms": [
+        85920,
+        94240
+      ],
+      "beats_ms": [],
+      "image_files": [],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/scene-13/stock-01.mp4",
+          "url": "https://www.pexels.com/video/the-interior-of-an-airplane-with-blue-seats-9512140/",
+          "start_ms": 0,
+          "end_ms": 13000,
+          "title": "Pexels video 9512140 ('airplane cabin seats empty')",
+          "channel": "Alexandr Shorban",
+          "source_page": "https://www.pexels.com/video/the-interior-of-an-airplane-with-blue-seats-9512140/",
+          "license": "Pexels License"
+        }
+      ],
+      "sfx_files": [
+        {
+          "file": "assets/sfx/scene-airplane-cabin-ambience.mp3",
+          "title": "In-Cabin Lifoff.flac",
+          "author": "qubodup",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "source_page": "https://freesound.org/people/qubodup/sounds/197253/",
+          "duration_ms": 60000,
+          "query": "airplane cabin ambience"
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "title": "The Math",
+      "line": 113,
+      "keywords": [
+        "man",
+        "ask",
+        "desperate",
+        "behaves",
+        "already"
+      ],
+      "clips": [],
+      "transition": "zoom",
+      "duration_ms": 6000,
+      "lower_thirds": [],
+      "callouts": [
+        "A desperate man... or a man who has already done the math?"
+      ],
+      "chapter": null,
+      "mood": "mystery",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [],
+      "sfx_queries": [],
+      "narration": "So ask yourself: is that how a desperate man behaves? Or a man who has already done the math?",
+      "entities": [],
+      "image_queries": [
+        "DB Cooper FBI composite sketch"
+      ],
+      "start_ms": 94810,
+      "end_ms": 100810,
+      "words": [
+        [
+          "so",
+          250
+        ],
+        [
+          "ask",
+          370
+        ],
+        [
+          "yourself",
+          530
+        ],
+        [
+          "is",
+          1150
+        ],
+        [
+          "that",
+          1570
+        ],
+        [
+          "how",
+          1710
+        ],
+        [
+          "a",
+          1930
+        ],
+        [
+          "desperate",
+          2030
+        ],
+        [
+          "man",
+          2410
+        ],
+        [
+          "behaves",
+          2650
+        ],
+        [
+          "or",
+          3610
+        ],
+        [
+          "a",
+          3750
+        ],
+        [
+          "man",
+          3830
+        ],
+        [
+          "who",
+          4010
+        ],
+        [
+          "has",
+          4210
+        ],
+        [
+          "already",
+          4310
+        ],
+        [
+          "done",
+          4630
+        ],
+        [
+          "the",
+          4910
+        ],
+        [
+          "math",
+          5030
+        ]
+      ],
+      "speech_ms": [
+        95060,
+        100080
+      ],
+      "beats_ms": [],
+      "image_files": [
+        {
+          "file": "assets/scene-14/img-01.jpg",
+          "query": "DB Cooper FBI composite sketch",
+          "title": "Part 4: Who Is D.B. Cooper? FBI’s ‘One-In-A-Billion’ Parachute Returns ...",
+          "source_page": "https://cowboystatedaily.com/2026/02/22/fbis-one-in-a-billion-parachute-returns-and-revives-d-b-cooper-mystery/",
+          "image_url": "https://cowboystatedaily.imgix.net/DB-Cooper-3-FBI-sketch-12.15.24.jpg?ixlib=js-3.8.0&q=75&auto=format,compress&fit=clip&w=2048",
+          "width": 2048,
+          "height": 1152
+        },
+        {
+          "file": "assets/scene-14/img-02.jpg",
+          "query": "DB Cooper FBI composite sketch",
+          "title": "DB Cooper – A retrospective on the development of the sketches | The ...",
+          "source_page": "https://themountainnewswa.net/2020/06/29/db-cooper-a-retrospective-on-the-development-of-the-sketches/",
+          "image_url": "https://themountainnewswa.net/wp-content/uploads/2020/06/composites-cs-practice-for-b-w-sunglasses.jpg",
+          "width": 1000,
+          "height": 975
+        }
+      ],
+      "clip_files": [],
+      "sfx_files": []
+    },
+    {
+      "index": 15,
+      "title": "The Money Arrives",
+      "line": 120,
+      "keywords": [
+        "Sea-Tac",
+        "FBI",
+        "money",
+        "arrives",
+        "ten",
+        "thousand",
+        "twenty-dollar"
+      ],
+      "clips": [],
+      "transition": "zoom",
+      "duration_ms": 7780,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": "Sea-Tac",
+      "mood": "tense",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "stack of dollar bills"
+      ],
+      "sfx_queries": [
+        "paper money counting"
+      ],
+      "narration": "At Sea-Tac, the money arrives. Ten thousand twenty-dollar bills, and the FBI quietly records every single serial number.",
+      "entities": [
+        "Sea-Tac",
+        "FBI"
+      ],
+      "image_queries": [
+        "DB Cooper ransom money serial numbers"
+      ],
+      "start_ms": 100810,
+      "end_ms": 108590,
+      "words": [
+        [
+          "at",
+          250
+        ],
+        [
+          "the",
+          1050
+        ],
+        [
+          "money",
+          1190
+        ],
+        [
+          "arrives",
+          1310
+        ],
+        [
+          "ten",
+          2290
+        ],
+        [
+          "bills",
+          3390
+        ],
+        [
+          "and",
+          4290
+        ],
+        [
+          "the",
+          4310
+        ],
+        [
+          "fbi",
+          4410
+        ],
+        [
+          "quietly",
+          4610
+        ],
+        [
+          "records",
+          5250
+        ],
+        [
+          "every",
+          5750
+        ],
+        [
+          "single",
+          6210
+        ],
+        [
+          "serial",
+          6750
+        ],
+        [
+          "number",
+          7010
+        ]
+      ],
+      "speech_ms": [
+        101060,
+        108200
+      ],
+      "beats_ms": [],
+      "image_files": [
+        {
+          "file": "assets/scene-15/img-01.jpg",
+          "query": "DB Cooper ransom money serial numbers",
+          "title": "Documentarian John Dower on “The Mystery of D.B. Cooper” - The Credits",
+          "source_page": "https://www.motionpictures.org/2020/11/documentarian-john-dower-on-the-mystery-of-d-b-cooper/",
+          "image_url": "https://www.motionpictures.org/wp-content/uploads/2020/11/recovered-money-from-db-cooper-s-ransom.jpg",
+          "width": 1400,
+          "height": 788
+        }
+      ],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/scene-15/stock-01.mp4",
+          "url": "https://www.pexels.com/video/person-counting-money-4275306/",
+          "start_ms": 0,
+          "end_ms": 15000,
+          "title": "Pexels video 4275306 ('stack of dollar bills')",
+          "channel": "Saif Abdulraheem",
+          "source_page": "https://www.pexels.com/video/person-counting-money-4275306/",
+          "license": "Pexels License"
+        }
+      ],
+      "sfx_files": [
+        {
+          "file": "assets/sfx/scene-paper-money-counting.mp3",
+          "title": "Moolah! Counting Out Bills.wav",
+          "author": "Coral_Island_Studios",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "source_page": "https://freesound.org/people/Coral_Island_Studios/sounds/459546/",
+          "duration_ms": 4270,
+          "query": "paper money counting"
+        }
+      ]
+    },
+    {
+      "index": 16,
+      "title": "Skeleton Crew",
+      "line": 129,
+      "keywords": [
+        "crew",
+        "cooper",
+        "lets",
+        "passengers",
+        "along"
+      ],
+      "clips": [],
+      "transition": "fade",
+      "duration_ms": 6120,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": null,
+      "mood": "tense",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "airport runway night"
+      ],
+      "sfx_queries": [
+        "airliner engine idle"
+      ],
+      "narration": "Cooper lets the passengers go, along with some of the crew. Now it's just him and a skeleton crew.",
+      "entities": [],
+      "image_queries": [
+        "Northwest Orient 727 Seattle Tacoma airport 1971"
+      ],
+      "start_ms": 108590,
+      "end_ms": 114710,
+      "words": [
+        [
+          "cooper",
+          250
+        ],
+        [
+          "lets",
+          450
+        ],
+        [
+          "the",
+          710
+        ],
+        [
+          "passengers",
+          890
+        ],
+        [
+          "go",
+          1150
+        ],
+        [
+          "along",
+          1930
+        ],
+        [
+          "with",
+          2110
+        ],
+        [
+          "some",
+          2370
+        ],
+        [
+          "of",
+          2530
+        ],
+        [
+          "the",
+          2630
+        ],
+        [
+          "crew",
+          2710
+        ],
+        [
+          "now",
+          3670
+        ],
+        [
+          "it's",
+          3830
+        ],
+        [
+          "just",
+          4190
+        ],
+        [
+          "him",
+          4330
+        ],
+        [
+          "and",
+          4630
+        ],
+        [
+          "a",
+          4930
+        ],
+        [
+          "skeleton",
+          5030
+        ],
+        [
+          "crew",
+          5330
+        ]
+      ],
+      "speech_ms": [
+        108840,
+        114260
+      ],
+      "beats_ms": [],
+      "image_files": [
+        {
+          "file": "assets/scene-16/img-01.jpg",
+          "query": "Northwest Orient 727 Seattle Tacoma airport 1971",
+          "title": "Northwest Orient Boeing 727-51C N493US SEA/KSEA Seattle-Tacoma Intl ...",
+          "source_page": "https://x.com/n194at/status/2065428527302824057",
+          "image_url": "https://pbs.twimg.com/media/HKngTLqXIAA9Szj.jpg",
+          "width": 1200,
+          "height": 906
+        }
+      ],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/scene-16/stock-01.mp4",
+          "url": "https://www.pexels.com/video/an-airline-plane-taxiing-on-the-runway-at-night-13973018/",
+          "start_ms": 0,
+          "end_ms": 15000,
+          "title": "Pexels video 13973018 ('airport runway night')",
+          "channel": "CoolPlaces4K  JC",
+          "source_page": "https://www.pexels.com/video/an-airline-plane-taxiing-on-the-runway-at-night-13973018/",
+          "license": "Pexels License"
+        }
+      ],
+      "sfx_files": []
+    },
+    {
+      "index": 17,
+      "title": "Precise Instructions",
+      "line": 137,
+      "keywords": [
+        "Mexico City Fly",
+        "instructions",
+        "precise",
+        "toward",
+        "slow",
+        "landing"
+      ],
+      "clips": [],
+      "transition": "zoom",
+      "duration_ms": 10440,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": null,
+      "mood": "tense",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "airplane cockpit night"
+      ],
+      "sfx_queries": [
+        "airplane cockpit ambience"
+      ],
+      "narration": "His next instructions are precise. Fly toward Mexico City. Fly slow. Landing gear down. Flaps set to fifteen degrees. Cabin unpressurized.",
+      "entities": [
+        "Mexico City Fly"
+      ],
+      "image_queries": [],
+      "start_ms": 114710,
+      "end_ms": 125150,
+      "words": [
+        [
+          "his",
+          250
+        ],
+        [
+          "next",
+          350
+        ],
+        [
+          "instructions",
+          530
+        ],
+        [
+          "are",
+          1050
+        ],
+        [
+          "precise",
+          1430
+        ],
+        [
+          "fly",
+          2850
+        ],
+        [
+          "toward",
+          2850
+        ],
+        [
+          "mexico",
+          3070
+        ],
+        [
+          "city",
+          3490
+        ],
+        [
+          "fly",
+          4450
+        ],
+        [
+          "slow",
+          4490
+        ],
+        [
+          "landing",
+          5790
+        ],
+        [
+          "gear",
+          5790
+        ],
+        [
+          "down",
+          5990
+        ],
+        [
+          "flaps",
+          6950
+        ],
+        [
+          "set",
+          7130
+        ],
+        [
+          "to",
+          7330
+        ],
+        [
+          "degrees",
+          7810
+        ],
+        [
+          "cabin",
+          8790
+        ],
+        [
+          "unpressurized",
+          9210
+        ]
+      ],
+      "speech_ms": [
+        114960,
+        124360
+      ],
+      "beats_ms": [],
+      "image_files": [],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/scene-17/stock-01.mp4",
+          "url": "https://www.pexels.com/video/a-pushback-tractor-pushing-a-plane-at-an-airport-11491951/",
+          "start_ms": 0,
+          "end_ms": 15000,
+          "title": "Pexels video 11491951 ('airplane cockpit night')",
+          "channel": "Alireza Akhlaghi",
+          "source_page": "https://www.pexels.com/video/a-pushback-tractor-pushing-a-plane-at-an-airport-11491951/",
+          "license": "Pexels License"
+        }
+      ],
+      "sfx_files": [
+        {
+          "file": "assets/sfx/scene-airplane-cockpit-ambience.mp3",
+          "title": "Ambience grnd.m4a",
+          "author": "sprietop",
+          "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+          "source_page": "https://freesound.org/people/sprietop/sounds/660303/",
+          "duration_ms": 14976,
+          "query": "airplane cockpit ambience"
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "title": "The Exact Settings",
+      "line": 144,
+      "keywords": [
+        "aren't",
+        "random",
+        "demands",
+        "exact",
+        "settings"
+      ],
+      "clips": [],
+      "transition": "zoom",
+      "duration_ms": 7060,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": null,
+      "mood": "dramatic",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "airplane wing flaps"
+      ],
+      "sfx_queries": [
+        "tension rise"
+      ],
+      "narration": "Those aren't random demands. Those are the exact settings that make it possible for a person to survive jumping out of that aircraft.",
+      "entities": [],
+      "image_queries": [
+        "Boeing 727 airstair"
+      ],
+      "start_ms": 125150,
+      "end_ms": 132210,
+      "words": [
+        [
+          "those",
+          250
+        ],
+        [
+          "aren't",
+          310
+        ],
+        [
+          "random",
+          610
+        ],
+        [
+          "demands",
+          850
+        ],
+        [
+          "those",
+          1970
+        ],
+        [
+          "are",
+          2070
+        ],
+        [
+          "the",
+          2210
+        ],
+        [
+          "exact",
+          2330
+        ],
+        [
+          "settings",
+          2530
+        ],
+        [
+          "that",
+          3150
+        ],
+        [
+          "make",
+          3350
+        ],
+        [
+          "it",
+          3510
+        ],
+        [
+          "possible",
+          3630
+        ],
+        [
+          "for",
+          3850
+        ],
+        [
+          "a",
+          4310
+        ],
+        [
+          "person",
+          4410
+        ],
+        [
+          "to",
+          4710
+        ],
+        [
+          "survive",
+          4889
+        ],
+        [
+          "jumping",
+          5230
+        ],
+        [
+          "out",
+          5670
+        ],
+        [
+          "of",
+          5970
+        ],
+        [
+          "that",
+          6050
+        ],
+        [
+          "aircraft",
+          6190
+        ]
+      ],
+      "speech_ms": [
+        125400,
+        131600
+      ],
+      "beats_ms": [],
+      "image_files": [],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/scene-18/stock-01.mp4",
+          "url": "https://www.pexels.com/video/a-wing-of-an-airplane-while-on-flight-up-in-the-sky-2897277/",
+          "start_ms": 0,
+          "end_ms": 15000,
+          "title": "Pexels video 2897277 ('airplane wing flaps')",
+          "channel": "Simplehada Studio",
+          "source_page": "https://www.pexels.com/video/a-wing-of-an-airplane-while-on-flight-up-in-the-sky-2897277/",
+          "license": "Pexels License"
+        }
+      ],
+      "sfx_files": [
+        {
+          "file": "assets/sfx/scene-tension-rise.mp3",
+          "title": "SusRise1",
+          "author": "Bigvegie",
+          "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+          "source_page": "https://freesound.org/people/Bigvegie/sounds/768645/",
+          "duration_ms": 74303,
+          "query": "tension rise"
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "title": "Hold On",
+      "line": 152,
+      "keywords": [
+        "hold",
+        "matters",
+        "later"
+      ],
+      "clips": [],
+      "transition": "glitch",
+      "duration_ms": 3000,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": null,
+      "mood": "mystery",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "clock ticking dark"
+      ],
+      "sfx_queries": [],
+      "narration": "Hold on to that. It matters later.",
+      "entities": [],
+      "image_queries": [],
+      "start_ms": 132210,
+      "end_ms": 135210,
+      "words": [
+        [
+          "hold",
+          250
+        ],
+        [
+          "on",
+          470
+        ],
+        [
+          "to",
+          610
+        ],
+        [
+          "that",
+          730
+        ],
+        [
+          "it",
+          1250
+        ],
+        [
+          "matters",
+          1350
+        ],
+        [
+          "later",
+          1510
+        ]
+      ],
+      "speech_ms": [
+        132460,
+        134080
+      ],
+      "beats_ms": [],
+      "image_files": [],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/scene-19/stock-01.mp4",
+          "url": "https://www.pexels.com/video/close-up-of-an-analog-clock-9160922/",
+          "start_ms": 0,
+          "end_ms": 15000,
+          "title": "Pexels video 9160922 ('clock ticking dark')",
+          "channel": "emirkhan bal",
+          "source_page": "https://www.pexels.com/video/close-up-of-an-analog-clock-9160922/",
+          "license": "Pexels License"
+        }
+      ],
+      "sfx_files": []
+    },
+    {
+      "index": 20,
+      "title": "The Warning Light",
+      "line": 158,
+      "keywords": [
+        "Pacific Northwest",
+        "around",
+        "eight",
+        "somewhere",
+        "warning",
+        "light"
+      ],
+      "clips": [],
+      "transition": "zoom",
+      "duration_ms": 7060,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": "The Jump",
+      "mood": "dramatic",
+      "fx": [
+        "shake"
+      ],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "airplane flying night storm",
+        "red warning light"
+      ],
+      "sfx_queries": [
+        "rain wind ambience"
+      ],
+      "narration": "Around eight p.m., somewhere over the Pacific Northwest, a warning light flickers in the cockpit. The rear airstair has been lowered.",
+      "entities": [
+        "Pacific Northwest"
+      ],
+      "image_queries": [],
+      "start_ms": 135210,
+      "end_ms": 142270,
+      "words": [
+        [
+          "around",
+          -130
+        ],
+        [
+          "eight",
+          -130
+        ],
+        [
+          "p",
+          170
+        ],
+        [
+          "m",
+          330
+        ],
+        [
+          "somewhere",
+          850
+        ],
+        [
+          "over",
+          990
+        ],
+        [
+          "the",
+          1430
+        ],
+        [
+          "pacific",
+          1530
+        ],
+        [
+          "northwest",
+          1830
+        ],
+        [
+          "a",
+          2770
+        ],
+        [
+          "warning",
+          2910
+        ],
+        [
+          "light",
+          3170
+        ],
+        [
+          "flickers",
+          3450
+        ],
+        [
+          "in",
+          3790
+        ],
+        [
+          "the",
+          3990
+        ],
+        [
+          "cockpit",
+          4070
+        ],
+        [
+          "the",
+          5030
+        ],
+        [
+          "rear",
+          5090
+        ],
+        [
+          "has",
+          5810
+        ],
+        [
+          "been",
+          6050
+        ],
+        [
+          "lowered",
+          6190
+        ]
+      ],
+      "speech_ms": [
+        135080,
+        141640
+      ],
+      "beats_ms": [],
+      "image_files": [],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/scene-20/stock-01.mp4",
+          "url": "https://www.pexels.com/video/an-aircraft-wing-5703847/",
+          "start_ms": 0,
+          "end_ms": 15000,
+          "title": "Pexels video 5703847 ('airplane flying night storm')",
+          "channel": "Claudio AFC",
+          "source_page": "https://www.pexels.com/video/an-aircraft-wing-5703847/",
+          "license": "Pexels License"
+        },
+        {
+          "source": "pexels",
+          "file": "assets/scene-20/stock-02.mp4",
+          "url": "https://www.pexels.com/video/a-lighted-exit-sign-for-direction-3134591/",
+          "start_ms": 0,
+          "end_ms": 9000,
+          "title": "Pexels video 3134591 ('red warning light')",
+          "channel": "Caleb Oquendo",
+          "source_page": "https://www.pexels.com/video/a-lighted-exit-sign-for-direction-3134591/",
+          "license": "Pexels License"
+        }
+      ],
+      "sfx_files": [
+        {
+          "file": "assets/sfx/scene-rain-wind-ambience.mp3",
+          "title": "wind gap indoors 001 170305_1100.wav",
+          "author": "klankbeeld",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "source_page": "https://freesound.org/people/klankbeeld/sounds/383139/",
+          "duration_ms": 110959,
+          "query": "rain wind ambience"
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "title": "Nothing",
+      "line": 168,
+      "keywords": [
+        "nothing"
+      ],
+      "clips": [],
+      "transition": "fade",
+      "duration_ms": 3000,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": null,
+      "mood": "mystery",
+      "fx": [
+        "slowmo"
+      ],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "skydiver night"
+      ],
+      "sfx_queries": [
+        "strong wind"
+      ],
+      "narration": "Then, nothing.",
+      "entities": [],
+      "image_queries": [],
+      "start_ms": 142270,
+      "end_ms": 145270,
+      "words": [
+        [
+          "then",
+          250
+        ],
+        [
+          "nothing",
+          730
+        ]
+      ],
+      "speech_ms": [
+        142520,
+        143360
+      ],
+      "beats_ms": [],
+      "image_files": [],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/scene-21/stock-01.mp4",
+          "url": "https://www.pexels.com/video/sky-diving-27635521/",
+          "start_ms": 0,
+          "end_ms": 15000,
+          "title": "Pexels video 27635521 ('skydiver night')",
+          "channel": "David Pickup |  Advertising & Marketing  🇬🇧",
+          "source_page": "https://www.pexels.com/video/sky-diving-27635521/",
+          "license": "Pexels License"
+        }
+      ],
+      "sfx_files": [
+        {
+          "file": "assets/sfx/scene-strong-wind.mp3",
+          "title": "strong wind bare trees 1249PM 230313_0570",
+          "author": "klankbeeld",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "source_page": "https://freesound.org/people/klankbeeld/sounds/701967/",
+          "duration_ms": 33729,
+          "query": "strong wind"
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "title": "Reno",
+      "line": 176,
+      "keywords": [
+        "Reno",
+        "Nevada The",
+        "crew",
+        "lands",
+        "airstair",
+        "seat",
+        "empty"
+      ],
+      "clips": [],
+      "transition": "zoom",
+      "duration_ms": 7260,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": null,
+      "mood": "tense",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "empty airplane seat"
+      ],
+      "sfx_queries": [
+        "airplane cabin ambience"
+      ],
+      "narration": "The crew lands in Reno, Nevada. The airstair is down. The seat is empty. Cooper is gone, along with the money and two of the parachutes.",
+      "entities": [
+        "Reno",
+        "Nevada The"
+      ],
+      "image_queries": [
+        "Boeing 727 Reno 1971 DB Cooper"
+      ],
+      "start_ms": 145270,
+      "end_ms": 152530,
+      "words": [
+        [
+          "the",
+          -1030
+        ],
+        [
+          "crew",
+          -970
+        ],
+        [
+          "lands",
+          -810
+        ],
+        [
+          "in",
+          -510
+        ],
+        [
+          "reno",
+          -270
+        ],
+        [
+          "nevada",
+          190
+        ],
+        [
+          "the",
+          1030
+        ],
+        [
+          "is",
+          1430
+        ],
+        [
+          "down",
+          1610
+        ],
+        [
+          "the",
+          2230
+        ],
+        [
+          "seat",
+          2310
+        ],
+        [
+          "is",
+          2550
+        ],
+        [
+          "empty",
+          2790
+        ],
+        [
+          "cooper",
+          3750
+        ],
+        [
+          "is",
+          3850
+        ],
+        [
+          "gone",
+          4210
+        ],
+        [
+          "along",
+          4930
+        ],
+        [
+          "with",
+          5110
+        ],
+        [
+          "the",
+          5390
+        ],
+        [
+          "money",
+          5490
+        ],
+        [
+          "and",
+          5710
+        ],
+        [
+          "two",
+          6050
+        ],
+        [
+          "of",
+          6310
+        ],
+        [
+          "the",
+          6490
+        ],
+        [
+          "parachutes",
+          6590
+        ]
+      ],
+      "speech_ms": [
+        144240,
+        152340
+      ],
+      "beats_ms": [],
+      "image_files": [
+        {
+          "file": "assets/scene-22/img-01.jpg",
+          "query": "Boeing 727 Reno 1971 DB Cooper",
+          "title": "D.B. Cooper - co stało się z legendarnym porywaczem samolotu ...",
+          "source_page": "https://niewyjasnione-zaginiecia.pl/db-cooper/",
+          "image_url": "https://niewyjasnione-zaginiecia.pl/wp-content/uploads/2022/06/boeing-727.jpg",
+          "width": 1024,
+          "height": 671
+        },
+        {
+          "file": "assets/scene-22/img-02.jpg",
+          "query": "Boeing 727 Reno 1971 DB Cooper",
+          "title": "50 Years Ago D.B. Cooper Hijacked And Escaped A Boeing 727",
+          "source_page": "https://simpleflying.com/db-cooper-boeing-727-50-years/",
+          "image_url": "https://static1.simpleflyingimages.com/wordpress/wp-content/uploads/2021/11/Boeing_727-51C_Northwest_Orient_Airlines_JP6399046.jpg",
+          "width": 1023,
+          "height": 676
+        }
+      ],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/scene-22/stock-01.mp4",
+          "url": "https://www.pexels.com/video/showcase-of-airplane-interior-12156395/",
+          "start_ms": 0,
+          "end_ms": 15000,
+          "title": "Pexels video 12156395 ('empty airplane seat')",
+          "channel": "D e n n y s ✨",
+          "source_page": "https://www.pexels.com/video/showcase-of-airplane-interior-12156395/",
+          "license": "Pexels License"
+        }
+      ],
+      "sfx_files": [
+        {
+          "file": "assets/sfx/scene-airplane-cabin-ambience.mp3",
+          "title": "In-Cabin Lifoff.flac",
+          "author": "qubodup",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "source_page": "https://freesound.org/people/qubodup/sounds/197253/",
+          "duration_ms": 60000,
+          "query": "airplane cabin ambience"
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "title": "The Wilderness",
+      "line": 184,
+      "keywords": [
+        "outside",
+        "darkness",
+        "freezing",
+        "wind",
+        "rain"
+      ],
+      "clips": [],
+      "transition": "fade",
+      "duration_ms": 8060,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": null,
+      "mood": "dramatic",
+      "fx": [
+        "slowmo",
+        "shake"
+      ],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "forest rain night",
+        "mountains clouds aerial"
+      ],
+      "sfx_queries": [
+        "rain wind ambience"
+      ],
+      "narration": "Outside: darkness, freezing wind, rain, and below him, a wilderness of forests, rivers, and mountains.",
+      "entities": [],
+      "image_queries": [],
+      "start_ms": 152530,
+      "end_ms": 160590,
+      "words": [
+        [
+          "outside",
+          250
+        ],
+        [
+          "darkness",
+          1650
+        ],
+        [
+          "freezing",
+          2250
+        ],
+        [
+          "wind",
+          2350
+        ],
+        [
+          "rain",
+          3210
+        ],
+        [
+          "and",
+          3970
+        ],
+        [
+          "below",
+          4270
+        ],
+        [
+          "him",
+          4490
+        ],
+        [
+          "a",
+          5030
+        ],
+        [
+          "wilderness",
+          5150
+        ],
+        [
+          "of",
+          5410
+        ],
+        [
+          "forests",
+          5850
+        ],
+        [
+          "rivers",
+          6690
+        ],
+        [
+          "and",
+          7370
+        ],
+        [
+          "mountains",
+          7370
+        ]
+      ],
+      "speech_ms": [
+        152780,
+        160120
+      ],
+      "beats_ms": [],
+      "image_files": [],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/scene-23/stock-01.mp4",
+          "url": "https://www.pexels.com/video/close-up-of-a-lamppost-6183926/",
+          "start_ms": 0,
+          "end_ms": 15000,
+          "title": "Pexels video 6183926 ('forest rain night')",
+          "channel": "Yaroslav Shuraev",
+          "source_page": "https://www.pexels.com/video/close-up-of-a-lamppost-6183926/",
+          "license": "Pexels License"
+        },
+        {
+          "source": "pexels",
+          "file": "assets/scene-23/stock-02.mp4",
+          "url": "https://www.pexels.com/video/majestic-aerial-view-of-clouds-over-mountains-39054613/",
+          "start_ms": 0,
+          "end_ms": 15000,
+          "title": "Pexels video 39054613 ('mountains clouds aerial')",
+          "channel": "Yunus Terk",
+          "source_page": "https://www.pexels.com/video/majestic-aerial-view-of-clouds-over-mountains-39054613/",
+          "license": "Pexels License"
+        }
+      ],
+      "sfx_files": [
+        {
+          "file": "assets/sfx/scene-rain-wind-ambience.mp3",
+          "title": "wind gap indoors 001 170305_1100.wav",
+          "author": "klankbeeld",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "source_page": "https://freesound.org/people/klankbeeld/sounds/383139/",
+          "duration_ms": 110959,
+          "query": "rain wind ambience"
+        }
+      ]
+    },
+    {
+      "index": 24,
+      "title": "Could Anyone Survive",
+      "line": 193,
+      "keywords": [
+        "anyone",
+        "survive"
+      ],
+      "clips": [],
+      "transition": "zoom",
+      "duration_ms": 3000,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": null,
+      "mood": "mystery",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "dense forest aerial fog"
+      ],
+      "sfx_queries": [
+        "forest night ambience"
+      ],
+      "narration": "Could anyone survive that?",
+      "entities": [],
+      "image_queries": [],
+      "start_ms": 160590,
+      "end_ms": 163590,
+      "words": [
+        [
+          "could",
+          250
+        ],
+        [
+          "anyone",
+          550
+        ],
+        [
+          "survive",
+          890
+        ],
+        [
+          "that",
+          1310
+        ]
+      ],
+      "speech_ms": [
+        160840,
+        162320
+      ],
+      "beats_ms": [],
+      "image_files": [],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/scene-24/stock-01.mp4",
+          "url": "https://www.pexels.com/video/clouds-over-trees-in-forest-12228649/",
+          "start_ms": 0,
+          "end_ms": 15000,
+          "title": "Pexels video 12228649 ('dense forest aerial fog')",
+          "channel": "Danilo Arenas",
+          "source_page": "https://www.pexels.com/video/clouds-over-trees-in-forest-12228649/",
+          "license": "Pexels License"
+        }
+      ],
+      "sfx_files": [
+        {
+          "file": "assets/sfx/scene-forest-night-ambience.mp3",
+          "title": "Amb_Forest_Thunder_Rain_Night_KA",
+          "author": "Kristoffer_Andersson",
+          "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+          "source_page": "https://freesound.org/people/Kristoffer_Andersson/sounds/728687/",
+          "duration_ms": 118400,
+          "query": "forest night ambience"
+        }
+      ]
+    },
+    {
+      "index": 25,
+      "title": "The Manhunt",
+      "line": 200,
+      "keywords": [
+        "FBI",
+        "suspect",
+        "launches",
+        "largest",
+        "manhunts",
+        "history"
+      ],
+      "clips": [],
+      "transition": "glitch",
+      "duration_ms": 10560,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": "The Manhunt",
+      "mood": "tense",
+      "fx": [
+        "archive"
+      ],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "detective evidence board"
+      ],
+      "sfx_queries": [
+        "radio static"
+      ],
+      "narration": "The FBI launches one of the largest manhunts in its history. Over the years, agents chase more than a thousand leads. Suspect after suspect. None of them stick.",
+      "entities": [
+        "FBI"
+      ],
+      "image_queries": [
+        "FBI DB Cooper investigation 1971"
+      ],
+      "start_ms": 163590,
+      "end_ms": 174150,
+      "words": [
+        [
+          "the",
+          -590
+        ],
+        [
+          "fbi",
+          -470
+        ],
+        [
+          "launches",
+          -310
+        ],
+        [
+          "one",
+          370
+        ],
+        [
+          "of",
+          670
+        ],
+        [
+          "the",
+          790
+        ],
+        [
+          "largest",
+          910
+        ],
+        [
+          "in",
+          1870
+        ],
+        [
+          "its",
+          2150
+        ],
+        [
+          "history",
+          2270
+        ],
+        [
+          "over",
+          3430
+        ],
+        [
+          "the",
+          3530
+        ],
+        [
+          "years",
+          3750
+        ],
+        [
+          "agents",
+          4290
+        ],
+        [
+          "chase",
+          4590
+        ],
+        [
+          "more",
+          4910
+        ],
+        [
+          "than",
+          5230
+        ],
+        [
+          "a",
+          5390
+        ],
+        [
+          "thousand",
+          5490
+        ],
+        [
+          "leads",
+          5890
+        ],
+        [
+          "suspect",
+          6950
+        ],
+        [
+          "after",
+          7410
+        ],
+        [
+          "suspect",
+          7810
+        ],
+        [
+          "none",
+          9090
+        ],
+        [
+          "of",
+          9290
+        ],
+        [
+          "them",
+          9470
+        ],
+        [
+          "stick",
+          9590
+        ]
+      ],
+      "speech_ms": [
+        163000,
+        173420
+      ],
+      "beats_ms": [],
+      "image_files": [],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/scene-25/stock-01.mp4",
+          "url": "https://www.pexels.com/video/man-discussing-evidence-on-the-board-8369877/",
+          "start_ms": 0,
+          "end_ms": 15000,
+          "title": "Pexels video 8369877 ('detective evidence board')",
+          "channel": "cottonbro studio",
+          "source_page": "https://www.pexels.com/video/man-discussing-evidence-on-the-board-8369877/",
+          "license": "Pexels License"
+        }
+      ],
+      "sfx_files": [
+        {
+          "file": "assets/sfx/scene-radio-static.mp3",
+          "title": "Foley_Object_Small_Radio_Interferences_Mono.wav",
+          "author": "Nox_Sound",
+          "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+          "source_page": "https://freesound.org/people/Nox_Sound/sounds/561847/",
+          "duration_ms": 43056,
+          "query": "radio static"
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "title": "The Tie",
+      "line": 210,
+      "keywords": [
+        "Cooper",
+        "DNA",
+        "tie",
+        "analyzed",
+        "rare",
+        "elements",
+        "investigators"
+      ],
+      "clips": [],
+      "transition": "zoom",
+      "duration_ms": 7540,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": null,
+      "mood": "tense",
+      "fx": [
+        "archive"
+      ],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "forensic laboratory microscope"
+      ],
+      "sfx_queries": [],
+      "narration": "Cooper's tie is analyzed for rare elements. Investigators even recover traces of DNA from it. Still no match.",
+      "entities": [
+        "Cooper",
+        "DNA"
+      ],
+      "image_queries": [
+        "DB Cooper clip-on tie FBI evidence"
+      ],
+      "start_ms": 174150,
+      "end_ms": 181690,
+      "words": [
+        [
+          "cooper's",
+          250
+        ],
+        [
+          "tie",
+          410
+        ],
+        [
+          "is",
+          670
+        ],
+        [
+          "analyzed",
+          970
+        ],
+        [
+          "for",
+          1230
+        ],
+        [
+          "rare",
+          1710
+        ],
+        [
+          "elements",
+          1890
+        ],
+        [
+          "investigators",
+          3390
+        ],
+        [
+          "even",
+          3390
+        ],
+        [
+          "recover",
+          3890
+        ],
+        [
+          "traces",
+          4210
+        ],
+        [
+          "of",
+          4670
+        ],
+        [
+          "dna",
+          4970
+        ],
+        [
+          "from",
+          5190
+        ],
+        [
+          "it",
+          5650
+        ],
+        [
+          "still",
+          6250
+        ],
+        [
+          "no",
+          6550
+        ],
+        [
+          "match",
+          6790
+        ]
+      ],
+      "speech_ms": [
+        174400,
+        181140
+      ],
+      "beats_ms": [],
+      "image_files": [],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/scene-26/stock-01.mp4",
+          "url": "https://www.pexels.com/video/close-up-video-of-a-microscope-8852659/",
+          "start_ms": 0,
+          "end_ms": 15000,
+          "title": "Pexels video 8852659 ('forensic laboratory microscope')",
+          "channel": "Mikhail Nilov",
+          "source_page": "https://www.pexels.com/video/close-up-video-of-a-microscope-8852659/",
+          "license": "Pexels License"
+        }
+      ],
+      "sfx_files": []
+    },
+    {
+      "index": 27,
+      "title": "Brian Ingram",
+      "line": 218,
+      "keywords": [
+        "Brian Ingram",
+        "Columbia River",
+        "eight-year-old",
+        "boy",
+        "named",
+        "digging",
+        "spot"
+      ],
+      "clips": [],
+      "transition": "fade",
+      "duration_ms": 7100,
+      "lower_thirds": [
+        {
+          "name": "Brian Ingram",
+          "role": "Age 8, Columbia River, 1980"
+        }
+      ],
+      "callouts": [],
+      "chapter": "The Money",
+      "mood": "calm",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "campfire beach river"
+      ],
+      "sfx_queries": [
+        "river flowing gentle"
+      ],
+      "narration": "Then, in 1980, an eight-year-old boy named Brian Ingram is digging a spot for a campfire along the Columbia River.",
+      "entities": [
+        "Brian Ingram",
+        "Columbia River"
+      ],
+      "image_queries": [
+        "Columbia River Tena Bar"
+      ],
+      "start_ms": 181690,
+      "end_ms": 188790,
+      "words": [
+        [
+          "then",
+          250
+        ],
+        [
+          "in",
+          650
+        ],
+        [
+          "1980",
+          830
+        ],
+        [
+          "an",
+          1850
+        ],
+        [
+          "eight",
+          1910
+        ],
+        [
+          "year",
+          2150
+        ],
+        [
+          "old",
+          2330
+        ],
+        [
+          "boy",
+          2490
+        ],
+        [
+          "named",
+          2730
+        ],
+        [
+          "brian",
+          3010
+        ],
+        [
+          "ingram",
+          3390
+        ],
+        [
+          "is",
+          3730
+        ],
+        [
+          "digging",
+          4130
+        ],
+        [
+          "a",
+          4370
+        ],
+        [
+          "spot",
+          4610
+        ],
+        [
+          "for",
+          4810
+        ],
+        [
+          "a",
+          5070
+        ],
+        [
+          "campfire",
+          5190
+        ],
+        [
+          "along",
+          5690
+        ],
+        [
+          "the",
+          6010
+        ],
+        [
+          "columbia",
+          6230
+        ],
+        [
+          "river",
+          6390
+        ]
+      ],
+      "speech_ms": [
+        181940,
+        188520
+      ],
+      "beats_ms": [],
+      "image_files": [
+        {
+          "file": "assets/scene-27/img-02.jpg",
+          "query": "Columbia River Tena Bar",
+          "title": "All Over The Map: New search for DB Cooper clues along Columbia River’s ...",
+          "source_page": "https://mynorthwest.com/history/all-over-the-map-new-search-for-db-cooper-clues-tena-bar/3085512",
+          "image_url": "https://cdn.mynorthwest.com/mynw/wp-content/uploads/2021/08/05-CROP-WA_Vancouver_244447_1958_250000_geo-1024x779.jpg",
+          "width": 1024,
+          "height": 779
+        }
+      ],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/scene-27/stock-01.mp4",
+          "url": "https://www.pexels.com/video/tranquil-riverside-campfire-in-forest-setting-31544192/",
+          "start_ms": 0,
+          "end_ms": 15000,
+          "title": "Pexels video 31544192 ('campfire beach river')",
+          "channel": "K",
+          "source_page": "https://www.pexels.com/video/tranquil-riverside-campfire-in-forest-setting-31544192/",
+          "license": "Pexels License"
+        }
+      ],
+      "sfx_files": [
+        {
+          "file": "assets/sfx/scene-river-flowing-gentle.mp3",
+          "title": "Little river",
+          "author": "AudioPapkin",
+          "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+          "source_page": "https://freesound.org/people/AudioPapkin/sounds/815124/",
+          "duration_ms": 46202,
+          "query": "river flowing gentle"
+        }
+      ]
+    },
+    {
+      "index": 28,
+      "title": "The Bundle",
+      "line": 228,
+      "keywords": [
+        "uncovers",
+        "bundle",
+        "decayed",
+        "twenty-dollar",
+        "bills"
+      ],
+      "clips": [],
+      "transition": "zoom",
+      "duration_ms": 5700,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": null,
+      "mood": "dramatic",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "digging sand hands"
+      ],
+      "sfx_queries": [
+        "digging sand"
+      ],
+      "narration": "He uncovers a bundle of decayed twenty-dollar bills. About fifty-eight hundred dollars.",
+      "entities": [],
+      "image_queries": [
+        "DB Cooper money found Tena Bar 1980"
+      ],
+      "start_ms": 188790,
+      "end_ms": 194490,
+      "words": [
+        [
+          "he",
+          250
+        ],
+        [
+          "uncovers",
+          530
+        ],
+        [
+          "a",
+          1030
+        ],
+        [
+          "bundle",
+          1190
+        ],
+        [
+          "of",
+          1490
+        ],
+        [
+          "decayed",
+          1750
+        ],
+        [
+          "bills",
+          2710
+        ],
+        [
+          "about",
+          3850
+        ]
+      ],
+      "speech_ms": [
+        189040,
+        192780
+      ],
+      "beats_ms": [],
+      "image_files": [
+        {
+          "file": "assets/scene-28/img-01.jpg",
+          "query": "DB Cooper money found Tena Bar 1980",
+          "title": "DB COOPER - Money Found At Tena bAR",
+          "source_page": "https://www.thedbcooperforum.com/gallery/?sa=view;pic=5",
+          "image_url": "https://www.thedbcooperforum.com/gallery/1_14_05_14_7_22_23.jpeg",
+          "width": 840,
+          "height": 434
+        }
+      ],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/scene-28/stock-01.mp4",
+          "url": "https://www.pexels.com/video/father-and-son-playing-4958365/",
+          "start_ms": 0,
+          "end_ms": 4000,
+          "title": "Pexels video 4958365 ('digging sand hands')",
+          "channel": "Ketut Subiyanto",
+          "source_page": "https://www.pexels.com/video/father-and-son-playing-4958365/",
+          "license": "Pexels License"
+        }
+      ],
+      "sfx_files": [
+        {
+          "file": "assets/sfx/scene-digging-sand.mp3",
+          "title": "Dig wet sand-03.wav",
+          "author": "RUncELL",
+          "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+          "source_page": "https://freesound.org/people/RUncELL/sounds/349458/",
+          "duration_ms": 3579,
+          "query": "digging sand"
+        }
+      ]
+    },
+    {
+      "index": 29,
+      "title": "It Matches",
+      "line": 236,
+      "keywords": [
+        "serial",
+        "numbers",
+        "match",
+        "ransom"
+      ],
+      "clips": [],
+      "transition": "zoom",
+      "duration_ms": 3000,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": null,
+      "mood": "dramatic",
+      "fx": [
+        "shake"
+      ],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [],
+      "sfx_queries": [
+        "dramatic hit"
+      ],
+      "narration": "The serial numbers match the ransom.",
+      "entities": [],
+      "image_queries": [
+        "DB Cooper ransom money"
+      ],
+      "start_ms": 194490,
+      "end_ms": 197490,
+      "words": [
+        [
+          "the",
+          250
+        ],
+        [
+          "serial",
+          490
+        ],
+        [
+          "numbers",
+          730
+        ],
+        [
+          "match",
+          1150
+        ],
+        [
+          "the",
+          1630
+        ],
+        [
+          "ransom",
+          1870
+        ]
+      ],
+      "speech_ms": [
+        194740,
+        196540
+      ],
+      "beats_ms": [],
+      "image_files": [
+        {
+          "file": "assets/scene-29/img-01.jpg",
+          "query": "DB Cooper ransom money",
+          "title": "DB Cooper Skyjacking Mystery Deepens with New Find of Ransom Money ...",
+          "source_page": "https://www.thevintagenews.com/2020/08/08/db-cooper-ransom-money/",
+          "image_url": "https://www.thevintagenews.com/wp-content/uploads/sites/65/2020/08/db_cooper_ransom_money_found.jpg",
+          "width": 1200,
+          "height": 630
+        },
+        {
+          "file": "assets/scene-29/img-02.jpg",
+          "query": "DB Cooper ransom money",
+          "title": "What happened to DB Cooper and was his money found in 2020? – We Got ...",
+          "source_page": "https://wegotthiscovered.com/true-crime/what-happened-to-db-cooper-and-was-his-money-found-in-2020/",
+          "image_url": "https://wegotthiscovered.com/wp-content/uploads/2024/11/Untitled-design-33.jpg",
+          "width": 1200,
+          "height": 675
+        }
+      ],
+      "clip_files": [],
+      "sfx_files": [
+        {
+          "file": "assets/sfx/scene-dramatic-hit.mp3",
+          "title": "[Boom SFX] cinematic/drop/bomb effect",
+          "author": "waveplaySFX",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "source_page": "https://freesound.org/people/waveplaySFX/sounds/246384/",
+          "duration_ms": 19319,
+          "query": "dramatic hit"
+        }
+      ]
+    },
+    {
+      "index": 30,
+      "title": "Not One Other Bill",
+      "line": 244,
+      "keywords": [
+        "part",
+        "haunts",
+        "investigators",
+        "bill",
+        "ransom"
+      ],
+      "clips": [],
+      "transition": "glitch",
+      "duration_ms": 7560,
+      "lower_thirds": [],
+      "callouts": [
+        "Not one other bill has ever turned up."
+      ],
+      "chapter": null,
+      "mood": "mystery",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "old dollar bills close up"
+      ],
+      "sfx_queries": [],
+      "narration": "And here's the part that still haunts investigators: not one other bill from that ransom has ever turned up. Not one.",
+      "entities": [],
+      "image_queries": [],
+      "start_ms": 197490,
+      "end_ms": 205050,
+      "words": [
+        [
+          "and",
+          -190
+        ],
+        [
+          "here's",
+          -130
+        ],
+        [
+          "the",
+          190
+        ],
+        [
+          "part",
+          290
+        ],
+        [
+          "that",
+          510
+        ],
+        [
+          "still",
+          710
+        ],
+        [
+          "haunts",
+          1030
+        ],
+        [
+          "investigators",
+          1570
+        ],
+        [
+          "not",
+          2870
+        ],
+        [
+          "one",
+          3070
+        ],
+        [
+          "other",
+          3470
+        ],
+        [
+          "bill",
+          3750
+        ],
+        [
+          "from",
+          4070
+        ],
+        [
+          "that",
+          4310
+        ],
+        [
+          "ransom",
+          4430
+        ],
+        [
+          "has",
+          4790
+        ],
+        [
+          "ever",
+          5110
+        ],
+        [
+          "turned",
+          5510
+        ],
+        [
+          "up",
+          5790
+        ],
+        [
+          "not",
+          6510
+        ],
+        [
+          "one",
+          6770
+        ]
+      ],
+      "speech_ms": [
+        197300,
+        204620
+      ],
+      "beats_ms": [],
+      "image_files": [],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/scene-30/stock-01.mp4",
+          "url": "https://www.pexels.com/video/usa-money-american-bills-4145888/",
+          "start_ms": 0,
+          "end_ms": 15000,
+          "title": "Pexels video 4145888 ('old dollar bills close up')",
+          "channel": "Matthias Groeneveld",
+          "source_page": "https://www.pexels.com/video/usa-money-american-bills-4145888/",
+          "license": "Pexels License"
+        }
+      ],
+      "sfx_files": []
+    },
+    {
+      "index": 31,
+      "title": "The Detail",
+      "line": 251,
+      "keywords": [
+        "detail",
+        "promised"
+      ],
+      "clips": [],
+      "transition": "zoom",
+      "duration_ms": 3000,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": "The Detail",
+      "mood": "tense",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "map magnifying glass"
+      ],
+      "sfx_queries": [
+        "tension rise"
+      ],
+      "narration": "Now, here's the detail I promised you.",
+      "entities": [],
+      "image_queries": [],
+      "start_ms": 205050,
+      "end_ms": 208050,
+      "words": [
+        [
+          "now",
+          250
+        ],
+        [
+          "here's",
+          850
+        ],
+        [
+          "the",
+          1110
+        ],
+        [
+          "detail",
+          1210
+        ],
+        [
+          "i",
+          1510
+        ],
+        [
+          "promised",
+          1670
+        ],
+        [
+          "you",
+          1990
+        ]
+      ],
+      "speech_ms": [
+        205300,
+        207260
+      ],
+      "beats_ms": [],
+      "image_files": [],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/scene-31/stock-01.mp4",
+          "url": "https://www.pexels.com/video/smartphone-vintage-compass-world-map-7431509/",
+          "start_ms": 0,
+          "end_ms": 15000,
+          "title": "Pexels video 7431509 ('map magnifying glass')",
+          "channel": "Monstera Production",
+          "source_page": "https://www.pexels.com/video/smartphone-vintage-compass-world-map-7431509/",
+          "license": "Pexels License"
+        }
+      ],
+      "sfx_files": [
+        {
+          "file": "assets/sfx/scene-tension-rise.mp3",
+          "title": "SusRise1",
+          "author": "Bigvegie",
+          "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+          "source_page": "https://freesound.org/people/Bigvegie/sounds/768645/",
+          "duration_ms": 74303,
+          "query": "tension rise"
+        }
+      ]
+    },
+    {
+      "index": 32,
+      "title": "The River",
+      "line": 259,
+      "keywords": [
+        "Cooper",
+        "look",
+        "money",
+        "found",
+        "along",
+        "river"
+      ],
+      "clips": [],
+      "transition": "fade",
+      "duration_ms": 6620,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": null,
+      "mood": "mystery",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "river aerial forest"
+      ],
+      "sfx_queries": [
+        "river flowing gentle"
+      ],
+      "narration": "Look at where that money was found. It was along the river, miles away from where investigators expected Cooper to land.",
+      "entities": [
+        "Cooper"
+      ],
+      "image_queries": [
+        "Columbia River aerial Vancouver Washington"
+      ],
+      "start_ms": 208050,
+      "end_ms": 214670,
+      "words": [
+        [
+          "look",
+          -250
+        ],
+        [
+          "at",
+          -30
+        ],
+        [
+          "where",
+          110
+        ],
+        [
+          "that",
+          330
+        ],
+        [
+          "money",
+          550
+        ],
+        [
+          "was",
+          790
+        ],
+        [
+          "found",
+          970
+        ],
+        [
+          "it",
+          1870
+        ],
+        [
+          "was",
+          1930
+        ],
+        [
+          "along",
+          2050
+        ],
+        [
+          "the",
+          2290
+        ],
+        [
+          "river",
+          2550
+        ],
+        [
+          "miles",
+          3130
+        ],
+        [
+          "away",
+          3470
+        ],
+        [
+          "from",
+          3910
+        ],
+        [
+          "where",
+          4170
+        ],
+        [
+          "investigators",
+          4330
+        ],
+        [
+          "expected",
+          4690
+        ],
+        [
+          "cooper",
+          5390
+        ],
+        [
+          "to",
+          5750
+        ],
+        [
+          "land",
+          6030
+        ]
+      ],
+      "speech_ms": [
+        207800,
+        214300
+      ],
+      "beats_ms": [],
+      "image_files": [
+        {
+          "file": "assets/scene-32/img-01.jpg",
+          "query": "Columbia River aerial Vancouver Washington",
+          "title": "Aerial View of Vancouver, Washington and the Columbia River Photograph ...",
+          "source_page": "https://fineartamerica.com/featured/aerial-view-of-vancouver-washington-and-the-columbia-river-mountain-dreams.html",
+          "image_url": "https://images.fineartamerica.com/images/artworkimages/mediumlarge/3/aerial-view-of-vancouver-washington-and-the-columbia-river-mountain-dreams.jpg",
+          "width": 900,
+          "height": 473
+        }
+      ],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/scene-32/stock-01.mp4",
+          "url": "https://www.pexels.com/video/aerial-view-of-serene-river-landscape-29464432/",
+          "start_ms": 0,
+          "end_ms": 12000,
+          "title": "Pexels video 29464432 ('river aerial forest')",
+          "channel": "SALAR ♛",
+          "source_page": "https://www.pexels.com/video/aerial-view-of-serene-river-landscape-29464432/",
+          "license": "Pexels License"
+        }
+      ],
+      "sfx_files": [
+        {
+          "file": "assets/sfx/scene-river-flowing-gentle.mp3",
+          "title": "Little river",
+          "author": "AudioPapkin",
+          "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+          "source_page": "https://freesound.org/people/AudioPapkin/sounds/815124/",
+          "duration_ms": 46202,
+          "query": "river flowing gentle"
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "title": "Theory One",
+      "line": 267,
+      "keywords": [
+        "experts",
+        "proves",
+        "jump",
+        "killed",
+        "river"
+      ],
+      "clips": [],
+      "transition": "fade",
+      "duration_ms": 5140,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": null,
+      "mood": "mystery",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "river current dark"
+      ],
+      "sfx_queries": [],
+      "narration": "Some experts say that proves the jump killed him, and the river carried the cash downstream.",
+      "entities": [],
+      "image_queries": [],
+      "start_ms": 214670,
+      "end_ms": 219810,
+      "words": [
+        [
+          "some",
+          250
+        ],
+        [
+          "experts",
+          410
+        ],
+        [
+          "say",
+          690
+        ],
+        [
+          "that",
+          1110
+        ],
+        [
+          "proves",
+          1370
+        ],
+        [
+          "the",
+          1790
+        ],
+        [
+          "jump",
+          2090
+        ],
+        [
+          "killed",
+          2330
+        ],
+        [
+          "him",
+          2590
+        ],
+        [
+          "and",
+          2870
+        ],
+        [
+          "the",
+          3090
+        ],
+        [
+          "river",
+          3210
+        ],
+        [
+          "carried",
+          3410
+        ],
+        [
+          "the",
+          3710
+        ],
+        [
+          "cash",
+          3930
+        ],
+        [
+          "downstream",
+          4130
+        ]
+      ],
+      "speech_ms": [
+        214920,
+        219100
+      ],
+      "beats_ms": [],
+      "image_files": [],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/scene-33/stock-01.mp4",
+          "url": "https://www.pexels.com/video/river-water-855891/",
+          "start_ms": 0,
+          "end_ms": 15000,
+          "title": "Pexels video 855891 ('river current dark')",
+          "channel": "Pixabay",
+          "source_page": "https://www.pexels.com/video/river-water-855891/",
+          "license": "Pexels License"
+        }
+      ],
+      "sfx_files": []
+    },
+    {
+      "index": 34,
+      "title": "Theory Two",
+      "line": 273,
+      "keywords": [
+        "others",
+        "argue",
+        "money",
+        "another",
+        "entirely"
+      ],
+      "clips": [],
+      "transition": "glitch",
+      "duration_ms": 3300,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": null,
+      "mood": "mystery",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "dollar bills dark"
+      ],
+      "sfx_queries": [],
+      "narration": "Others argue the money got there another way entirely.",
+      "entities": [],
+      "image_queries": [],
+      "start_ms": 219810,
+      "end_ms": 223110,
+      "words": [
+        [
+          "others",
+          250
+        ],
+        [
+          "argue",
+          470
+        ],
+        [
+          "the",
+          850
+        ],
+        [
+          "money",
+          1050
+        ],
+        [
+          "got",
+          1230
+        ],
+        [
+          "there",
+          1490
+        ],
+        [
+          "another",
+          1710
+        ],
+        [
+          "way",
+          1970
+        ],
+        [
+          "entirely",
+          2350
+        ]
+      ],
+      "speech_ms": [
+        220060,
+        222540
+      ],
+      "beats_ms": [],
+      "image_files": [],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/scene-34/stock-01.mp4",
+          "url": "https://www.pexels.com/video/one-dollar-cash-6590464/",
+          "start_ms": 0,
+          "end_ms": 11000,
+          "title": "Pexels video 6590464 ('dollar bills dark')",
+          "channel": "Sergei Starostin",
+          "source_page": "https://www.pexels.com/video/one-dollar-cash-6590464/",
+          "license": "Pexels License"
+        }
+      ],
+      "sfx_files": []
+    },
+    {
+      "index": 35,
+      "title": "Unproven",
+      "line": 279,
+      "keywords": [
+        "nobody",
+        "proven",
+        "true"
+      ],
+      "clips": [],
+      "transition": "fade",
+      "duration_ms": 3000,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": null,
+      "mood": "mystery",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "fog forest"
+      ],
+      "sfx_queries": [],
+      "narration": "Nobody has ever proven which one is true.",
+      "entities": [],
+      "image_queries": [],
+      "start_ms": 223110,
+      "end_ms": 226110,
+      "words": [
+        [
+          "nobody",
+          250
+        ],
+        [
+          "has",
+          490
+        ],
+        [
+          "ever",
+          810
+        ],
+        [
+          "proven",
+          1170
+        ],
+        [
+          "which",
+          1510
+        ],
+        [
+          "one",
+          1810
+        ],
+        [
+          "is",
+          1990
+        ],
+        [
+          "true",
+          2130
+        ]
+      ],
+      "speech_ms": [
+        223360,
+        225480
+      ],
+      "beats_ms": [],
+      "image_files": [],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/scene-35/stock-01.mp4",
+          "url": "https://www.pexels.com/video/aerial-view-of-misty-forest-in-autumn-29792712/",
+          "start_ms": 0,
+          "end_ms": 15000,
+          "title": "Pexels video 29792712 ('fog forest')",
+          "channel": "Julien Goettelmann",
+          "source_page": "https://www.pexels.com/video/aerial-view-of-misty-forest-in-autumn-29792712/",
+          "license": "Pexels License"
+        }
+      ],
+      "sfx_files": []
+    },
+    {
+      "index": 36,
+      "title": "Case Suspended",
+      "line": 285,
+      "keywords": [
+        "FBI",
+        "officially",
+        "suspended",
+        "active",
+        "investigation",
+        "forty-five"
+      ],
+      "clips": [],
+      "transition": "zoom",
+      "duration_ms": 10240,
+      "lower_thirds": [],
+      "callouts": [
+        "45 years. No body. No parachute. No identity."
+      ],
+      "chapter": "Cold Case",
+      "mood": "tense",
+      "fx": [
+        "archive"
+      ],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "case files archive boxes"
+      ],
+      "sfx_queries": [
+        "typewriter"
+      ],
+      "narration": "In 2016, the FBI officially suspended its active investigation. Forty-five years. No body. No parachute. No confirmed identity.",
+      "entities": [
+        "FBI"
+      ],
+      "image_queries": [
+        "FBI headquarters building"
+      ],
+      "start_ms": 226110,
+      "end_ms": 236350,
+      "words": [
+        [
+          "in",
+          30
+        ],
+        [
+          "2016",
+          110
+        ],
+        [
+          "the",
+          1170
+        ],
+        [
+          "fbi",
+          1250
+        ],
+        [
+          "officially",
+          1430
+        ],
+        [
+          "suspended",
+          2270
+        ],
+        [
+          "its",
+          2870
+        ],
+        [
+          "active",
+          3150
+        ],
+        [
+          "investigation",
+          3370
+        ],
+        [
+          "years",
+          5450
+        ],
+        [
+          "no",
+          7650
+        ],
+        [
+          "parachute",
+          7690
+        ],
+        [
+          "no",
+          8810
+        ],
+        [
+          "confirmed",
+          8850
+        ],
+        [
+          "identity",
+          9090
+        ]
+      ],
+      "speech_ms": [
+        226140,
+        235800
+      ],
+      "beats_ms": [],
+      "image_files": [
+        {
+          "file": "assets/scene-36/img-01.jpg",
+          "query": "FBI headquarters building",
+          "title": "The FBI Washington Headquarters Won’t Be Missed - Victor Davis Hanson",
+          "source_page": "https://victorhanson.com/the-fbi-washington-headquarters-wont-be-missed/",
+          "image_url": "https://victorhanson.com/wp-content/uploads/2025/05/20250519_vdh_fbi_hq_wont_be_missed-scaled.jpg",
+          "width": 2560,
+          "height": 1706
+        },
+        {
+          "file": "assets/scene-36/img-02.jpg",
+          "query": "FBI headquarters building",
+          "title": "As brutal as can be - the J Edgar Hoover FBI Building in Washington DC ...",
+          "source_page": "https://www.reddit.com/r/architecture/comments/11elw87/as_brutal_as_can_be_the_j_edgar_hoover_fbi/",
+          "image_url": "https://i.redd.it/5dtjuv3aq1la1.jpg",
+          "width": 4032,
+          "height": 3024
+        }
+      ],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/scene-36/stock-01.mp4",
+          "url": "https://www.pexels.com/video/person-looking-at-files-inside-a-cardboard-box-8371852/",
+          "start_ms": 0,
+          "end_ms": 15000,
+          "title": "Pexels video 8371852 ('case files archive boxes')",
+          "channel": "cottonbro studio",
+          "source_page": "https://www.pexels.com/video/person-looking-at-files-inside-a-cardboard-box-8371852/",
+          "license": "Pexels License"
+        }
+      ],
+      "sfx_files": [
+        {
+          "file": "assets/sfx/scene-typewriter.mp3",
+          "title": "daisy_wheel_word_processor.wav",
+          "author": "joedeshon",
+          "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+          "source_page": "https://freesound.org/people/joedeshon/sounds/466474/",
+          "duration_ms": 22752,
+          "query": "typewriter"
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "title": "One Man",
+      "line": 296,
+      "keywords": [
+        "man",
+        "bought",
+        "ticket",
+        "ordered",
+        "drink"
+      ],
+      "clips": [],
+      "transition": "fade",
+      "duration_ms": 5200,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": null,
+      "mood": "calm",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "airplane flying sunset"
+      ],
+      "sfx_queries": [],
+      "narration": "One man bought a ticket, ordered a drink, and rewrote the rules of what a crime could look like.",
+      "entities": [],
+      "image_queries": [
+        "DB Cooper FBI composite sketch"
+      ],
+      "start_ms": 236350,
+      "end_ms": 241550,
+      "words": [
+        [
+          "one",
+          250
+        ],
+        [
+          "man",
+          270
+        ],
+        [
+          "bought",
+          530
+        ],
+        [
+          "a",
+          790
+        ],
+        [
+          "ticket",
+          970
+        ],
+        [
+          "ordered",
+          1630
+        ],
+        [
+          "a",
+          1790
+        ],
+        [
+          "drink",
+          2030
+        ],
+        [
+          "and",
+          2610
+        ],
+        [
+          "rewrote",
+          2710
+        ],
+        [
+          "the",
+          3150
+        ],
+        [
+          "rules",
+          3310
+        ],
+        [
+          "of",
+          3530
+        ],
+        [
+          "what",
+          3770
+        ],
+        [
+          "a",
+          3910
+        ],
+        [
+          "crime",
+          3990
+        ],
+        [
+          "could",
+          4250
+        ],
+        [
+          "look",
+          4470
+        ],
+        [
+          "like",
+          4690
+        ]
+      ],
+      "speech_ms": [
+        236600,
+        241260
+      ],
+      "beats_ms": [],
+      "image_files": [
+        {
+          "file": "assets/scene-37/img-01.jpg",
+          "query": "DB Cooper FBI composite sketch",
+          "title": "DB Cooper – A retrospective on the development of the sketches | The ...",
+          "source_page": "https://themountainnewswa.net/2020/06/29/db-cooper-a-retrospective-on-the-development-of-the-sketches/",
+          "image_url": "https://themountainnewswa.net/wp-content/uploads/2020/06/composites-cs-practice-for-b-w-sunglasses.jpg",
+          "width": 1000,
+          "height": 975
+        },
+        {
+          "file": "assets/scene-37/img-02.jpg",
+          "query": "DB Cooper FBI composite sketch",
+          "title": "Bombing Cases In Search of DB Cooper",
+          "source_page": "https://www.eatlife.net/fbi/db-cooper.php",
+          "image_url": "https://www.eatlife.net/fbi/images/dan-cooper-composite-sketch.jpg",
+          "width": 2000,
+          "height": 1500
+        }
+      ],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/scene-37/stock-01.mp4",
+          "url": "https://www.pexels.com/video/view-of-sunset-from-an-airplane-in-flight-3740041/",
+          "start_ms": 0,
+          "end_ms": 11000,
+          "title": "Pexels video 3740041 ('airplane flying sunset')",
+          "channel": "K",
+          "source_page": "https://www.pexels.com/video/view-of-sunset-from-an-airplane-in-flight-3740041/",
+          "license": "Pexels License"
+        }
+      ],
+      "sfx_files": []
+    },
+    {
+      "index": 38,
+      "title": "Did He Make It",
+      "line": 303,
+      "keywords": [
+        "question",
+        "hanging",
+        "air"
+      ],
+      "clips": [],
+      "transition": "zoom",
+      "duration_ms": 3350,
+      "lower_thirds": [],
+      "callouts": [
+        "Did he make it?"
+      ],
+      "chapter": null,
+      "mood": "dramatic",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "airplane flying night clouds"
+      ],
+      "sfx_queries": [
+        "dramatic hit"
+      ],
+      "narration": "And the question is still hanging in the air: did he make it?",
+      "entities": [],
+      "image_queries": [],
+      "start_ms": 241550,
+      "end_ms": 244900,
+      "words": [
+        [
+          "and",
+          250
+        ],
+        [
+          "the",
+          350
+        ],
+        [
+          "question",
+          430
+        ],
+        [
+          "is",
+          730
+        ],
+        [
+          "still",
+          1010
+        ],
+        [
+          "hanging",
+          1250
+        ],
+        [
+          "in",
+          1610
+        ],
+        [
+          "the",
+          1830
+        ],
+        [
+          "air",
+          1930
+        ],
+        [
+          "did",
+          2770
+        ],
+        [
+          "he",
+          2850
+        ],
+        [
+          "make",
+          2990
+        ],
+        [
+          "it",
+          3170
+        ]
+      ],
+      "speech_ms": [
+        241800,
+        244900
+      ],
+      "beats_ms": [],
+      "image_files": [],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/scene-38/stock-01.mp4",
+          "url": "https://www.pexels.com/video/sea-of-clouds-6877506/",
+          "start_ms": 0,
+          "end_ms": 15000,
+          "title": "Pexels video 6877506 ('airplane flying night clouds')",
+          "channel": "Dario Fernandez Ruz",
+          "source_page": "https://www.pexels.com/video/sea-of-clouds-6877506/",
+          "license": "Pexels License"
+        }
+      ],
+      "sfx_files": [
+        {
+          "file": "assets/sfx/scene-dramatic-hit.mp3",
+          "title": "[Boom SFX] cinematic/drop/bomb effect",
+          "author": "waveplaySFX",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "source_page": "https://freesound.org/people/waveplaySFX/sounds/246384/",
+          "duration_ms": 19319,
+          "query": "dramatic hit"
+        }
+      ]
+    },
+    {
+      "index": 39,
+      "title": "Next Case",
+      "line": 311,
+      "keywords": [
+        "story",
+        "skin",
+        "case",
+        "stranger",
+        "heist"
+      ],
+      "clips": [],
+      "transition": "glitch",
+      "duration_ms": 10030,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": null,
+      "mood": "tense",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "police tape night"
+      ],
+      "sfx_queries": [],
+      "narration": "If this story got under your skin, the next case is even stranger. A heist where the thieves left the police a note. Click the video on your screen to watch it next.",
+      "entities": [],
+      "image_queries": [],
+      "start_ms": 244900,
+      "end_ms": 254930,
+      "words": [
+        [
+          "if",
+          0
+        ],
+        [
+          "this",
+          660
+        ],
+        [
+          "story",
+          880
+        ],
+        [
+          "got",
+          1120
+        ],
+        [
+          "under",
+          1340
+        ],
+        [
+          "your",
+          1520
+        ],
+        [
+          "skin",
+          1760
+        ],
+        [
+          "the",
+          2500
+        ],
+        [
+          "next",
+          2520
+        ],
+        [
+          "case",
+          2740
+        ],
+        [
+          "is",
+          3080
+        ],
+        [
+          "even",
+          3340
+        ],
+        [
+          "stranger",
+          3640
+        ],
+        [
+          "a",
+          4840
+        ],
+        [
+          "heist",
+          4860
+        ],
+        [
+          "where",
+          5280
+        ],
+        [
+          "the",
+          5460
+        ],
+        [
+          "thieves",
+          5600
+        ],
+        [
+          "left",
+          5900
+        ],
+        [
+          "the",
+          6180
+        ],
+        [
+          "police",
+          6340
+        ],
+        [
+          "a",
+          6680
+        ],
+        [
+          "note",
+          6940
+        ],
+        [
+          "click",
+          7820
+        ],
+        [
+          "the",
+          7960
+        ],
+        [
+          "video",
+          8120
+        ],
+        [
+          "on",
+          8360
+        ],
+        [
+          "your",
+          8540
+        ],
+        [
+          "screen",
+          8640
+        ],
+        [
+          "to",
+          8900
+        ],
+        [
+          "watch",
+          9140
+        ],
+        [
+          "it",
+          9300
+        ],
+        [
+          "next",
+          9460
+        ]
+      ],
+      "speech_ms": [
+        244900,
+        254540
+      ],
+      "beats_ms": [],
+      "image_files": [],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/scene-39/stock-01.mp4",
+          "url": "https://www.pexels.com/video/police-tape-at-crime-scene-10466486/",
+          "start_ms": 0,
+          "end_ms": 15000,
+          "title": "Pexels video 10466486 ('police tape night')",
+          "channel": "cottonbro studio",
+          "source_page": "https://www.pexels.com/video/police-tape-at-crime-scene-10466486/",
+          "license": "Pexels License"
+        }
+      ],
+      "sfx_files": []
+    },
+    {
+      "index": 40,
+      "title": "Your Verdict",
+      "line": 317,
+      "keywords": [
+        "D.B Cooper",
+        "tell",
+        "comments",
+        "think",
+        "survived"
+      ],
+      "clips": [],
+      "transition": "fade",
+      "duration_ms": 5417,
+      "lower_thirds": [],
+      "callouts": [
+        "Did D.B. Cooper survive?"
+      ],
+      "chapter": null,
+      "mood": "calm",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [],
+      "sfx_queries": [],
+      "narration": "And tell me in the comments: do you think D.B. Cooper survived?",
+      "entities": [
+        "D.B Cooper"
+      ],
+      "image_queries": [
+        "DB Cooper FBI composite sketch"
+      ],
+      "start_ms": 254930,
+      "end_ms": 260347,
+      "words": [
+        [
+          "and",
+          250
+        ],
+        [
+          "tell",
+          270
+        ],
+        [
+          "me",
+          430
+        ],
+        [
+          "in",
+          570
+        ],
+        [
+          "the",
+          650
+        ],
+        [
+          "comments",
+          730
+        ],
+        [
+          "do",
+          1550
+        ],
+        [
+          "you",
+          1630
+        ],
+        [
+          "think",
+          1810
+        ],
+        [
+          "cooper",
+          2290
+        ],
+        [
+          "survived",
+          2610
+        ]
+      ],
+      "speech_ms": [
+        255180,
+        258000
+      ],
+      "beats_ms": [],
+      "image_files": [
+        {
+          "file": "assets/scene-40/img-01.jpg",
+          "query": "DB Cooper FBI composite sketch",
+          "title": "DB Cooper – A retrospective on the development of the sketches | The ...",
+          "source_page": "https://themountainnewswa.net/2020/06/29/db-cooper-a-retrospective-on-the-development-of-the-sketches/",
+          "image_url": "https://themountainnewswa.net/wp-content/uploads/2020/06/composites-cs-practice-for-b-w-sunglasses.jpg",
+          "width": 1000,
+          "height": 975
+        },
+        {
+          "file": "assets/scene-40/img-02.jpg",
+          "query": "DB Cooper FBI composite sketch",
+          "title": "Bombing Cases In Search of DB Cooper",
+          "source_page": "https://www.eatlife.net/fbi/db-cooper.php",
+          "image_url": "https://www.eatlife.net/fbi/images/dan-cooper-composite-sketch.jpg",
+          "width": 2000,
+          "height": 1500
+        }
+      ],
+      "clip_files": [],
+      "sfx_files": []
+    }
+  ],
+  "voiceover": {
+    "path": "public/audio/v1.mp3",
+    "file": "audio/v1.mp3",
+    "duration_ms": 260347,
+    "speech_ms": [
+      [
+        0,
+        2060
+      ],
+      [
+        3120,
+        5640
+      ],
+      [
+        6320,
+        9720
+      ],
+      [
+        10560,
+        14220
+      ],
+      [
+        14760,
+        15460
+      ],
+      [
+        16280,
+        20220
+      ],
+      [
+        20520,
+        24600
+      ],
+      [
+        25380,
+        26440
+      ],
+      [
+        27020,
+        31060
+      ],
+      [
+        31880,
+        36080
+      ],
+      [
+        36440,
+        38280
+      ],
+      [
+        39140,
+        43540
+      ],
+      [
+        43540,
+        46800
+      ],
+      [
+        47640,
+        50540
+      ],
+      [
+        50540,
+        52860
+      ],
+      [
+        53620,
+        55680
+      ],
+      [
+        56800,
+        59500
+      ],
+      [
+        60340,
+        61680
+      ],
+      [
+        62300,
+        63700
+      ],
+      [
+        64120,
+        67060
+      ],
+      [
+        67060,
+        69340
+      ],
+      [
+        69860,
+        72120
+      ],
+      [
+        72940,
+        74020
+      ],
+      [
+        75020,
+        78660
+      ],
+      [
+        78660,
+        80840
+      ],
+      [
+        81760,
+        85240
+      ],
+      [
+        85920,
+        87160
+      ],
+      [
+        88140,
+        89040
+      ],
+      [
+        89700,
+        91260
+      ],
+      [
+        91940,
+        94240
+      ],
+      [
+        95060,
+        97740
+      ],
+      [
+        98420,
+        100080
+      ],
+      [
+        101060,
+        102460
+      ],
+      [
+        103100,
+        106560
+      ],
+      [
+        106560,
+        108200
+      ],
+      [
+        108840,
+        111440
+      ],
+      [
+        112260,
+        114260
+      ],
+      [
+        114960,
+        116460
+      ],
+      [
+        117560,
+        118520
+      ],
+      [
+        119160,
+        119440
+      ],
+      [
+        120500,
+        120960
+      ],
+      [
+        121660,
+        122840
+      ],
+      [
+        123500,
+        124360
+      ],
+      [
+        125400,
+        126440
+      ],
+      [
+        127120,
+        129000
+      ],
+      [
+        129000,
+        131600
+      ],
+      [
+        132460,
+        133120
+      ],
+      [
+        133460,
+        134080
+      ],
+      [
+        135080,
+        135820
+      ],
+      [
+        136060,
+        137460
+      ],
+      [
+        137980,
+        139480
+      ],
+      [
+        140240,
+        141640
+      ],
+      [
+        142520,
+        143360
+      ],
+      [
+        144240,
+        145520
+      ],
+      [
+        146300,
+        148340
+      ],
+      [
+        149020,
+        152340
+      ],
+      [
+        152780,
+        157300
+      ],
+      [
+        157560,
+        160120
+      ],
+      [
+        160840,
+        162320
+      ],
+      [
+        163000,
+        166320
+      ],
+      [
+        167020,
+        169860
+      ],
+      [
+        170540,
+        171820
+      ],
+      [
+        172680,
+        173420
+      ],
+      [
+        174400,
+        176480
+      ],
+      [
+        177540,
+        179920
+      ],
+      [
+        180400,
+        181140
+      ],
+      [
+        181940,
+        185420
+      ],
+      [
+        185420,
+        188520
+      ],
+      [
+        189040,
+        193820
+      ],
+      [
+        194740,
+        196540
+      ],
+      [
+        197300,
+        199480
+      ],
+      [
+        200360,
+        203520
+      ],
+      [
+        204000,
+        204620
+      ],
+      [
+        205300,
+        207260
+      ],
+      [
+        207800,
+        209300
+      ],
+      [
+        209920,
+        214300
+      ],
+      [
+        214920,
+        217540
+      ],
+      [
+        217540,
+        219100
+      ],
+      [
+        220060,
+        222540
+      ],
+      [
+        223360,
+        225480
+      ],
+      [
+        226140,
+        230220
+      ],
+      [
+        231080,
+        232040
+      ],
+      [
+        232760,
+        232860
+      ],
+      [
+        233760,
+        234120
+      ],
+      [
+        234920,
+        235800
+      ],
+      [
+        236600,
+        238580
+      ],
+      [
+        238960,
+        241260
+      ],
+      [
+        241800,
+        243680
+      ],
+      [
+        244320,
+        244900
+      ],
+      [
+        244900,
+        248920
+      ],
+      [
+        249740,
+        252160
+      ],
+      [
+        252720,
+        254540
+      ],
+      [
+        255180,
+        255920
+      ],
+      [
+        256480,
+        258000
+      ]
+    ]
+  },
+  "audio": {
+    "duration_ms": 260347,
+    "file": null
+  },
+  "sfx": {
+    "sting": [
+      {
+        "file": "assets/sfx/sting-1.mp3",
+        "title": "Sound Design Elements Impact SFX PS 001",
+        "author": "AudioPapkin",
+        "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+        "source_page": "https://freesound.org/people/AudioPapkin/sounds/749465/",
+        "duration_ms": 5080
+      },
+      {
+        "file": "assets/sfx/sting-2.mp3",
+        "title": "Sound Design Elements Impact SFX PS 017",
+        "author": "AudioPapkin",
+        "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+        "source_page": "https://freesound.org/people/AudioPapkin/sounds/755054/",
+        "duration_ms": 1733
+      },
+      {
+        "file": "assets/sfx/sting-3.mp3",
+        "title": "Sound Design Elements Impact SFX PS 100",
+        "author": "AudioPapkin",
+        "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+        "source_page": "https://freesound.org/people/AudioPapkin/sounds/822677/",
+        "duration_ms": 4274
+      }
+    ],
+    "alert": [
+      {
+        "file": "assets/sfx/alert.mp3",
+        "title": "UI_Seatbelt signal similar(Sytrus,Eq,chrs,flngr,xctr,rvrb).wav",
+        "author": "newlocknew",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "source_page": "https://freesound.org/people/newlocknew/sounds/568785/",
+        "duration_ms": 8002
+      }
+    ]
+  },
+  "music": {
+    "file": "audio/Cylinder Five - Chris Zabriskie.mp3",
+    "duration_ms": 173533,
+    "title": "Cylinder Five by Chris Zabriskie is licensed under a Creative Commons Attribution 4.0 licence. https://creativecommons.org/licenses/by/4.0/"
+  }
+}

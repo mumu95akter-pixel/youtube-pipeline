@@ -1,77 +1,67 @@
 export const msToFrames = (ms, fps) => Math.round((ms / 1000) * fps);
 
-const MIN_IMAGE_MS = 1500;
-const MIN_CLIP_MS = 500;
-const SNAP_WINDOW_MS = 400;
+// Every image/clip stays on screen at least this long (avoids flicker)
+export const MIN_SLOT_MS = 3000;
 
-const snapToBeat = (target, beats, low, high) => {
-  let best = target;
-  for (const b of beats) {
-    if (b >= low && b <= high && Math.abs(b - target) <= SNAP_WINDOW_MS
-        && Math.abs(b - target) < Math.abs(best - target)) {
-      best = b;
-    }
-    if (best !== target && b > target) break;
+const tokens = (text) => (text.toLowerCase().replace(/’/g, "'").match(/[a-z0-9]+(?:'[a-z]+)?/g) || []);
+
+// Time (ms, relative to the scene) when a word or phrase is spoken, from the
+// word timings voice_sync.py stores; null if unknown
+export const spokenAt = (scene, phrase) => {
+  const words = scene.words || [];
+  const want = tokens(phrase).slice(0, 2);
+  if (!want.length) return null;
+  for (let i = 0; i + want.length <= words.length; i++) {
+    if (want.every((w, k) => words[i + k][0] === w)) return words[i][1];
   }
-  return best;
+  return null;
 };
 
-// Split a scene into media slots (ms, relative to the scene start).
-// Clips keep their own length; images share the remaining time and switch on
-// beats. Order: first image, then clips, then the remaining images.
+// Split a scene into equal media slots of at least MIN_SLOT_MS, alternating
+// real images and stock/YouTube clips (ms, relative to the scene start)
 export const planMediaSlots = (scene) => {
   const total = scene.duration_ms;
-  const beats = scene.beats_ms || [];
+  const images = (scene.image_files || []).map((i) => ({ type: 'image', file: i.file }));
+  const clips = (scene.clip_files || []).map((c) => ({ type: 'video', file: c.file, clipMs: c.end_ms - c.start_ms }));
 
-  const clips = [];
-  let clipTotal = 0;
-  for (const c of scene.clip_files || []) {
-    const clipMs = c.end_ms - c.start_ms;
-    const length = Math.min(clipMs, total - clipTotal);
-    if (length < MIN_CLIP_MS) break;
-    clips.push({ type: 'video', file: c.file, length, clipMs });
-    clipTotal += length;
+  const items = [];
+  for (let i = 0; i < Math.max(images.length, clips.length); i++) {
+    if (images[i]) items.push(images[i]);
+    if (clips[i]) items.push(clips[i]);
   }
-
-  const room = total - clipTotal;
-  const images = (scene.image_files || [])
-    .slice(0, Math.floor(room / MIN_IMAGE_MS))
-    .map((i) => ({ type: 'image', file: i.file }));
-
-  if (!images.length && clips.length) {
-    clips[clips.length - 1].length += room; // last clip holds its final frame
-  }
-
-  const ordered = images.length ? [images[0], ...clips, ...images.slice(1)] : clips;
-  const imageMs = images.length ? room / images.length : 0;
-
-  let start = 0;
-  return ordered.map((item, i) => {
-    const isLast = i === ordered.length - 1;
-    let end = isLast ? total : start + (item.type === 'video' ? item.length : imageMs);
-    if (!isLast && item.type === 'image') {
-      const itemsLeft = ordered.length - i - 1;
-      end = snapToBeat(end, beats, start + 1000, total - itemsLeft * 800);
-    }
-    const slot = { ...item, start, end, key: `${item.type}-${i}` };
-    start = end;
-    return slot;
-  });
+  const n = Math.min(items.length, Math.max(1, Math.floor(total / MIN_SLOT_MS)));
+  return items.slice(0, n).map((item, i) => ({
+    ...item,
+    start: (total * i) / n,
+    end: (total * (i + 1)) / n,
+    key: `${item.type}-${i}`,
+  }));
 };
 
 const LOWER_THIRD_S = 4.5;
 const CALLOUT_S = 4.5;
 const MIN_OVERLAY_S = 2;
 
-// Schedule chapter labels, lower thirds and call-outs (absolute frames)
-export const planOverlays = (scenes, fps, titleFrames) => {
+// Schedule chapter labels, lower thirds and call-outs (absolute frames).
+// `title` is the title card's {from, frames} so nothing overlaps it.
+export const planOverlays = (scenes, fps, title) => {
   const overlays = [];
+  const chaptered = scenes.some((s) => s.chapter);
+  let chapterNo = 0;
+
   scenes.forEach((s, i) => {
     const sceneEnd = s.from + s.frames - Math.round(0.3 * fps);
-    // Nothing else may start before the title card has gone
-    const earliest = Math.max(s.from, titleFrames ? titleFrames + Math.round(0.4 * fps) : 0);
+    const titleOverlaps = title && title.from < s.from + s.frames && title.from + title.frames > s.from;
+    const earliest = titleOverlaps ? Math.max(s.from, title.from + title.frames + Math.round(0.4 * fps)) : s.from;
+    const add = (type, key, from, seconds, props) => {
+      const frames = Math.min(Math.round(seconds * fps), sceneEnd - from);
+      if (frames < MIN_OVERLAY_S * fps) return null;
+      overlays.push({ type, key, from, frames, props });
+      return from + frames + Math.round(0.3 * fps);
+    };
 
-    if (i > 0 || !titleFrames) {
+    // Unchaptered videos label every scene; chaptered ones get a lower third per chapter
+    if (!chaptered && (i > 0 || !title)) {
       overlays.push({
         type: 'chapter', key: `chapter-${s.index}`, from: s.from + 8,
         frames: Math.min(Math.round(4 * fps), s.frames - 8),
@@ -79,19 +69,27 @@ export const planOverlays = (scenes, fps, titleFrames) => {
       });
     }
 
-    const place = (items, type, startAt, seconds) => {
-      let t = startAt;
-      for (const item of items) {
-        const frames = Math.min(Math.round(seconds * fps), sceneEnd - t);
-        if (frames < MIN_OVERLAY_S * fps) break;
-        overlays.push({ type, key: `${type}-${s.index}-${t}`, from: t, frames, props: item });
-        t += frames + Math.round(0.3 * fps);
-      }
-    };
+    const lowers = [
+      ...(chaptered && s.chapter ? [{ name: s.chapter, role: `Chapter ${++chapterNo}` }] : []),
+      ...(s.lower_thirds || []),
+    ];
+    let t = Math.max(earliest, s.from + Math.round(0.6 * fps));
+    for (const [k, item] of lowers.entries()) {
+      const next = add('lower', `lower-${s.index}-${k}`, t, LOWER_THIRD_S, item);
+      if (next === null) break;
+      t = next;
+    }
 
-    place(s.lower_thirds || [], 'lower', Math.max(earliest, s.from + fps), LOWER_THIRD_S);
-    place((s.callouts || []).map((text) => ({ text })), 'callout',
-      Math.max(earliest, s.from + Math.round(Math.max(1.2 * fps, s.frames * 0.3))), CALLOUT_S);
+    // Call-outs appear when their words are spoken (else ~30% into the scene)
+    let calloutFree = earliest;
+    for (const [k, text] of (s.callouts || []).entries()) {
+      const at = spokenAt(s, text);
+      const start = Math.max(calloutFree, at === null
+        ? s.from + Math.round(Math.max(1.2 * fps, s.frames * 0.3))
+        : s.from + msToFrames(at, fps));
+      const next = add('callout', `callout-${s.index}-${k}`, start, CALLOUT_S, { text });
+      if (next !== null) calloutFree = next;
+    }
   });
   return overlays;
 };

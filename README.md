@@ -21,7 +21,12 @@ motion graphics, rendered with Remotion.
 Narration text for the scene...
 ```
 
-See `scripts/example.txt`.
+Also: `[CHAPTER: name]` (chapter lower third), `[MOOD: calm|tense|dramatic|mystery]`
+(music swells on dramatic), `[FX: shake, alert@word, archive, slowmo]`,
+`[STOCK: pexels query]`, `[SFX: freesound query]`, `[TITLECARD]`, and top-level
+`[GRADE: documentary|noir]`.
+
+See `scripts/example.txt` (music video) and `scripts/db-cooper.txt` (voiceover documentary).
 
 ## Run locally
 
@@ -39,6 +44,23 @@ npm run render                                             # -> out/video.mp4
 
 `npm run studio` previews the composition with sample data.
 `python demo_audio.py public/audio/demo.wav` makes a royalty-free test beat.
+
+## Voiceover documentary
+
+```
+python parse_script.py scripts/db-cooper.txt -o out/cooper.json
+python voice_sync.py out/cooper.json public/audio/voiceover.mp3      # cuts follow the voice
+python image_search.py out/cooper.json --per-scene 2
+python stock_video.py out/cooper.json                                # needs PEXELS_API_KEY
+python sfx.py out/cooper.json                                        # needs FREESOUND_API_KEY
+python music.py out/cooper.json public/audio/music.mp3 --title "Track by Artist"
+# review public/assets/, delete bad files, then:
+python prune_media.py out/cooper.json
+python credits.py out/cooper.json -o out/credits.txt
+npx remotion render src/index.js VideoComposition out/video.mp4 --props=out/cooper.json --crf=18
+```
+
+`stock_video.py --only 3,11` re-fetches specific scenes.
 
 ## Render in the cloud
 

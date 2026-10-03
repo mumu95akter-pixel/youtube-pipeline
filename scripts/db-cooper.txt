@@ -1,0 +1,322 @@
+[TITLE: The Man Who Vanished]
+[CHANNEL: Cold Files]
+[GRADE: noir]
+
+[SCENE: The Note]
+[CHAPTER: The Note]
+[TRANSITION: fade]
+[MOOD: tense]
+[IMAGE: Northwest Orient Boeing 727 1971]
+[STOCK: airplane interior]
+[SFX: airplane cabin ambience]
+November 24th, 1971. A man in a black suit hands a flight attendant a note. She assumes it's a phone number and slips it into her purse, unread.
+
+[SCENE: I Have A Bomb]
+[TRANSITION: zoom]
+[MOOD: dramatic]
+[FX: alert@bomb, shake]
+[IMAGE: DB Cooper FBI composite sketch]
+[TEXT: "Miss, you'd better look at that note. I have a bomb."]
+[SFX: heartbeat]
+He leans in and whispers: "Miss, you'd better look at that note. I have a bomb."
+
+[SCENE: The Plan]
+[TRANSITION: zoom]
+[MOOD: dramatic]
+[STOCK: counting us dollars]
+[STOCK: rain night window]
+[SFX: paper money counting]
+Within a few hours, he'll have two hundred thousand dollars, four parachutes, and a plan to jump out of a Boeing 727, at night, in the rain.
+
+[SCENE: Vanished]
+[TRANSITION: glitch]
+[MOOD: mystery]
+[FX: archive]
+[IMAGE: DB Cooper FBI wanted poster]
+[STOCK: forest fog night]
+And then he vanishes. More than fifty years later, the FBI still can't tell you who he was.
+
+[SCENE: Stay With Me]
+[TITLECARD]
+[TRANSITION: fade]
+[MOOD: mystery]
+[STOCK: dark forest rain night]
+[SFX: forest night ambience]
+Stay with me, because there's one detail in this case that almost nobody talks about, and it changes how you think about what happened.
+
+[SCENE: Flight 305]
+[CHAPTER: Flight 305]
+[TRANSITION: zoom]
+[MOOD: calm]
+[IMAGE: Northwest Orient Airlines Boeing 727]
+[IMAGE: Portland International Airport 1970s]
+[SFX: airport terminal ambience]
+It's the day before Thanksgiving, and Northwest Orient Flight 305 is a short hop from Portland to Seattle. Thirty-six passengers on board.
+
+[SCENE: Dan Cooper]
+[TRANSITION: fade]
+[MOOD: tense]
+[IMAGE: Northwest Orient airline ticket 1970s]
+[STOCK: airport ticket counter]
+[LOWER: "Dan Cooper" | The name on the ticket]
+One man buys a one-way ticket, paying twenty dollars in cash. He gives the name "Dan Cooper."
+
+[SCENE: Forgettable]
+[TRANSITION: zoom]
+[MOOD: tense]
+[IMAGE: DB Cooper sketch FBI]
+[STOCK: whiskey glass pouring]
+Dark suit. Black tie. Sunglasses. He orders a bourbon and soda, and nobody looks at him twice.
+
+[SCENE: The Perfect Crime]
+[TRANSITION: glitch]
+[MOOD: mystery]
+[STOCK: airplane window clouds]
+[TEXT: The perfect crime starts with being forgettable.]
+That's the thing about the perfect crime. It starts with being forgettable.
+
+[SCENE: The Briefcase]
+[CHAPTER: The Demands]
+[TRANSITION: zoom]
+[MOOD: dramatic]
+[FX: alert@wires, shake]
+[STOCK: opening briefcase]
+[STOCK: wires electronics close up]
+[SFX: heartbeat tense]
+Once the plane is in the air, Cooper opens his briefcase just long enough for the flight attendant to see it: wires, red cylinders, a battery.
+
+[SCENE: The Demands]
+[TRANSITION: zoom]
+[MOOD: dramatic]
+[STOCK: hundred dollar bills counting]
+[STOCK: silhouette people on parachutes]
+[TEXT: $200,000 in twenties. Four parachutes.]
+[SFX: paper money counting]
+Then he gives his demands. Two hundred thousand dollars in twenty-dollar bills. And four parachutes. Both waiting on the ground when the plane lands.
+
+[SCENE: The FBI Scrambles]
+[TRANSITION: glitch]
+[MOOD: tense]
+[FX: archive]
+[IMAGE: Seattle-Tacoma International Airport 1970s]
+[STOCK: vintage radio]
+[SFX: radio static]
+The pilot radios Seattle-Tacoma Airport, and the FBI scrambles.
+
+[SCENE: Too Calm]
+[TRANSITION: fade]
+[MOOD: mystery]
+[STOCK: airplane cabin seats empty]
+[SFX: airplane cabin ambience]
+But here's what makes this strange. Cooper isn't panicking. He's calm. Polite, even. He asks about meals for the crew once they're on the ground.
+
+[SCENE: The Math]
+[TRANSITION: zoom]
+[MOOD: mystery]
+[IMAGE: DB Cooper FBI composite sketch]
+[TEXT: A desperate man... or a man who has already done the math?]
+So ask yourself: is that how a desperate man behaves? Or a man who has already done the math?
+
+[SCENE: The Money Arrives]
+[CHAPTER: Sea-Tac]
+[TRANSITION: zoom]
+[MOOD: tense]
+[IMAGE: DB Cooper ransom money serial numbers]
+[STOCK: stack of dollar bills]
+[SFX: paper money counting]
+At Sea-Tac, the money arrives. Ten thousand twenty-dollar bills, and the FBI quietly records every single serial number.
+
+[SCENE: Skeleton Crew]
+[TRANSITION: fade]
+[MOOD: tense]
+[IMAGE: Northwest Orient 727 Seattle Tacoma airport 1971]
+[STOCK: airport runway night]
+[SFX: airliner engine idle]
+Cooper lets the passengers go, along with some of the crew. Now it's just him and a skeleton crew.
+
+[SCENE: Precise Instructions]
+[TRANSITION: zoom]
+[MOOD: tense]
+[STOCK: airplane cockpit night]
+[SFX: airplane cockpit ambience]
+His next instructions are precise. Fly toward Mexico City. Fly slow. Landing gear down. Flaps set to fifteen degrees. Cabin unpressurized.
+
+[SCENE: The Exact Settings]
+[TRANSITION: zoom]
+[MOOD: dramatic]
+[IMAGE: Boeing 727 airstair]
+[STOCK: airplane wing flaps]
+[SFX: tension rise]
+Those aren't random demands. Those are the exact settings that make it possible for a person to survive jumping out of that aircraft.
+
+[SCENE: Hold On]
+[TRANSITION: glitch]
+[MOOD: mystery]
+[STOCK: clock ticking dark]
+Hold on to that. It matters later.
+
+[SCENE: The Warning Light]
+[CHAPTER: The Jump]
+[TRANSITION: zoom]
+[MOOD: dramatic]
+[FX: shake]
+[STOCK: airplane flying night storm]
+[STOCK: red warning light]
+[SFX: rain wind ambience]
+Around eight p.m., somewhere over the Pacific Northwest, a warning light flickers in the cockpit. The rear airstair has been lowered.
+
+[SCENE: Nothing]
+[TRANSITION: fade]
+[MOOD: mystery]
+[FX: slowmo]
+[STOCK: skydiver night]
+[SFX: strong wind]
+Then, nothing.
+
+[SCENE: Reno]
+[TRANSITION: zoom]
+[MOOD: tense]
+[IMAGE: Boeing 727 Reno 1971 DB Cooper]
+[STOCK: empty airplane seat]
+[SFX: airplane cabin ambience]
+The crew lands in Reno, Nevada. The airstair is down. The seat is empty. Cooper is gone, along with the money and two of the parachutes.
+
+[SCENE: The Wilderness]
+[TRANSITION: fade]
+[MOOD: dramatic]
+[FX: slowmo, shake]
+[STOCK: forest rain night]
+[STOCK: mountains clouds aerial]
+[SFX: rain wind ambience]
+Outside: darkness, freezing wind, rain, and below him, a wilderness of forests, rivers, and mountains.
+
+[SCENE: Could Anyone Survive]
+[TRANSITION: zoom]
+[MOOD: mystery]
+[STOCK: dense forest aerial fog]
+[SFX: forest night ambience]
+Could anyone survive that?
+
+[SCENE: The Manhunt]
+[CHAPTER: The Manhunt]
+[TRANSITION: glitch]
+[MOOD: tense]
+[FX: archive]
+[IMAGE: FBI DB Cooper investigation 1971]
+[STOCK: detective evidence board]
+[SFX: radio static]
+The FBI launches one of the largest manhunts in its history. Over the years, agents chase more than a thousand leads. Suspect after suspect. None of them stick.
+
+[SCENE: The Tie]
+[TRANSITION: zoom]
+[MOOD: tense]
+[FX: archive]
+[IMAGE: DB Cooper clip-on tie FBI evidence]
+[STOCK: forensic laboratory microscope]
+Cooper's tie is analyzed for rare elements. Investigators even recover traces of DNA from it. Still no match.
+
+[SCENE: Brian Ingram]
+[CHAPTER: The Money]
+[TRANSITION: fade]
+[MOOD: calm]
+[IMAGE: Columbia River Tena Bar]
+[STOCK: campfire beach river]
+[LOWER: Brian Ingram | Age 8, Columbia River, 1980]
+[SFX: river flowing gentle]
+Then, in 1980, an eight-year-old boy named Brian Ingram is digging a spot for a campfire along the Columbia River.
+
+[SCENE: The Bundle]
+[TRANSITION: zoom]
+[MOOD: dramatic]
+[IMAGE: DB Cooper money found Tena Bar 1980]
+[STOCK: digging sand hands]
+[SFX: digging sand]
+He uncovers a bundle of decayed twenty-dollar bills. About fifty-eight hundred dollars.
+
+[SCENE: It Matches]
+[TRANSITION: zoom]
+[MOOD: dramatic]
+[FX: shake]
+[IMAGE: DB Cooper ransom money]
+[SFX: dramatic hit]
+The serial numbers match the ransom.
+
+[SCENE: Not One Other Bill]
+[TRANSITION: glitch]
+[MOOD: mystery]
+[STOCK: old dollar bills close up]
+[TEXT: Not one other bill has ever turned up.]
+And here's the part that still haunts investigators: not one other bill from that ransom has ever turned up. Not one.
+
+[SCENE: The Detail]
+[CHAPTER: The Detail]
+[TRANSITION: zoom]
+[MOOD: tense]
+[STOCK: map magnifying glass]
+[SFX: tension rise]
+Now, here's the detail I promised you.
+
+[SCENE: The River]
+[TRANSITION: fade]
+[MOOD: mystery]
+[IMAGE: Columbia River aerial Vancouver Washington]
+[STOCK: river aerial forest]
+[SFX: river flowing gentle]
+Look at where that money was found. It was along the river, miles away from where investigators expected Cooper to land.
+
+[SCENE: Theory One]
+[TRANSITION: fade]
+[MOOD: mystery]
+[STOCK: river current dark]
+Some experts say that proves the jump killed him, and the river carried the cash downstream.
+
+[SCENE: Theory Two]
+[TRANSITION: glitch]
+[MOOD: mystery]
+[STOCK: dollar bills dark]
+Others argue the money got there another way entirely.
+
+[SCENE: Unproven]
+[TRANSITION: fade]
+[MOOD: mystery]
+[STOCK: fog forest]
+Nobody has ever proven which one is true.
+
+[SCENE: Case Suspended]
+[CHAPTER: Cold Case]
+[TRANSITION: zoom]
+[MOOD: tense]
+[FX: archive]
+[IMAGE: FBI headquarters building]
+[STOCK: case files archive boxes]
+[TEXT: 45 years. No body. No parachute. No identity.]
+[SFX: typewriter]
+In 2016, the FBI officially suspended its active investigation. Forty-five years. No body. No parachute. No confirmed identity.
+
+[SCENE: One Man]
+[TRANSITION: fade]
+[MOOD: calm]
+[IMAGE: DB Cooper FBI composite sketch]
+[STOCK: airplane flying sunset]
+One man bought a ticket, ordered a drink, and rewrote the rules of what a crime could look like.
+
+[SCENE: Did He Make It]
+[TRANSITION: zoom]
+[MOOD: dramatic]
+[STOCK: airplane flying night clouds]
+[TEXT: Did he make it?]
+[SFX: dramatic hit]
+And the question is still hanging in the air: did he make it?
+
+[SCENE: Next Case]
+[TRANSITION: glitch]
+[MOOD: tense]
+[STOCK: police tape night]
+If this story got under your skin, the next case is even stranger. A heist where the thieves left the police a note. Click the video on your screen to watch it next.
+
+[SCENE: Your Verdict]
+[TRANSITION: fade]
+[MOOD: calm]
+[IMAGE: DB Cooper FBI composite sketch]
+[TEXT: Did D.B. Cooper survive?]
+And tell me in the comments: do you think D.B. Cooper survived?

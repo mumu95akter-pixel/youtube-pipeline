@@ -1,3 +1,4 @@
 librosa
 yt-dlp
 ddgs
+faster-whisper

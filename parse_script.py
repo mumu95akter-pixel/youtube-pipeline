@@ -4,6 +4,7 @@ Script format (tags go on their own line; everything else is narration):
 
     [TITLE: My Video]
     [CHANNEL: My Channel]                   optional, shown as the on-screen channel bug
+    [GRADE: noir]                           optional colour grade: documentary (default), noir
 
     [SCENE: Opening]
     [KEYWORDS: elon musk, tesla factory]    optional, auto-extracted if missing
@@ -13,6 +14,13 @@ Script format (tags go on their own line; everything else is narration):
     [DURATION: 6s]                          optional, otherwise timed from audio
     [LOWER: Elon Musk | CEO, SpaceX]        optional, repeatable lower third (name | role)
     [TEXT: "We will land on Mars by 2030"]  optional, repeatable on-screen text call-out
+    [CHAPTER: The Jump]                     optional, starts a chapter (shown as a lower third)
+    [MOOD: tense]                           optional: calm tense dramatic mystery
+    [FX: shake, alert@bomb]                 optional: shake alert archive slowmo
+                                            (effect@word starts it when that word is spoken)
+    [TITLECARD]                             optional, show the title card at this scene
+    [STOCK: airplane interior]              optional, repeatable Pexels stock video query
+    [SFX: radio static]                     optional, repeatable Freesound effect query
     Narration text for this scene...
 
 Usage:
@@ -33,6 +41,10 @@ PROPER_RE = re.compile(r"[A-Z][\w'’.-]*(?:\s+[A-Z][\w'’.-]*)*")
 
 TRANSITIONS = {"cut", "fade", "slide", "zoom", "wipe", "glitch"}
 DEFAULT_TRANSITION = "cut"
+MOODS = {"calm", "tense", "dramatic", "mystery"}
+GRADES = {"documentary", "noir"}
+FLAG_TAGS = {"TITLECARD"}  # tags that take no value
+EFFECTS = {"shake", "alert", "archive", "slowmo"}
 MAX_KEYWORDS = 8
 
 STOPWORDS = frozenset("""
@@ -129,11 +141,21 @@ def new_scene(index, title, line_no):
         "duration_ms": None,
         "lower_thirds": [],
         "callouts": [],
+        "chapter": None,
+        "mood": "calm",
+        "fx": [],
+        "fx_at": {},
+        "title_card": False,
+        "stock_queries": [],
+        "sfx_queries": [],
     }
 
 
 def apply_tag(scene, name, value, line_no, errors, warnings):
     where = f"line {line_no}"
+    if name == "TITLECARD":
+        scene["title_card"] = True
+        return
     if not value:
         errors.append(f"{where}: [{name}] needs a value")
         return
@@ -167,6 +189,26 @@ def apply_tag(scene, name, value, line_no, errors, warnings):
         scene["lower_thirds"].append({"name": title.strip(), "role": role.strip()})
     elif name == "TEXT":
         scene["callouts"].append(value.strip().strip('"“”'))
+    elif name == "CHAPTER":
+        scene["chapter"] = value
+    elif name == "MOOD":
+        if value.lower() not in MOODS:
+            warnings.append(f"{where}: unknown mood '{value}', using 'calm'")
+        else:
+            scene["mood"] = value.lower()
+    elif name == "FX":
+        for item in (f.strip().lower() for f in value.split(",")):
+            fx, _, word = item.partition("@")
+            if fx in EFFECTS:
+                scene["fx"].append(fx)
+                if word:
+                    scene["fx_at"][fx] = word.strip()
+            else:
+                warnings.append(f"{where}: unknown effect '{fx}' ignored")
+    elif name == "STOCK":
+        scene["stock_queries"].append(value)
+    elif name == "SFX":
+        scene["sfx_queries"].append(value)
     elif name == "DURATION":
         try:
             scene["duration_ms"] = parse_duration(value)
@@ -189,15 +231,18 @@ def finish_scene(scene, warnings):
 
     # Image search queries: explicit [IMAGE] tags win, then named entities,
     # then a fallback built from the top keywords.
-    queries = scene.pop("images") or entities[:3]
-    if not queries and scene["keywords"]:
+    queries = scene.pop("images")
+    has_other_media = scene["stock_queries"] or scene["clips"]
+    if not queries and not has_other_media:
+        queries = entities[:3]
+    if not queries and not has_other_media and scene["keywords"]:
         queries = [" ".join(scene["keywords"][:2])]
     scene["image_queries"] = queries
     return scene
 
 
 def parse_script(text):
-    title, channel, scenes, errors, warnings = None, None, [], [], []
+    title, channel, grade, scenes, errors, warnings = None, None, "documentary", [], [], []
     scene = None
 
     for line_no, raw in enumerate(text.splitlines(), 1):
@@ -216,6 +261,11 @@ def parse_script(text):
             title = value
         elif name == "CHANNEL":
             channel = value
+        elif name == "GRADE":
+            if value.lower() in GRADES:
+                grade = value.lower()
+            else:
+                warnings.append(f"line {line_no}: unknown grade '{value}', using '{grade}'")
         elif name == "SCENE":
             if scene is not None:
                 scenes.append(finish_scene(scene, warnings))
@@ -231,7 +281,7 @@ def parse_script(text):
         errors.append("script has no scenes")
     if errors:
         raise ScriptError("\n".join(errors))
-    return {"title": title, "channel": channel, "scenes": scenes}, warnings
+    return {"title": title, "channel": channel, "grade": grade, "scenes": scenes}, warnings
 
 
 def main():
