@@ -5,3 +5,7 @@ __pycache__/
 # Test files made while building the pipeline
 public/audio/test-*
 public/audio/demo.wav
+
+# Old D.B. Cooper media (kept locally; recoverable from history at 2f71647)
+public/assets/scene-*/
+public/assets/sfx/
