@@ -1,0 +1,6545 @@
+{
+  "title": "WTH: Did the U.S. Military Turn a Civilian Freighter into an Armed Escort?",
+  "channel": null,
+  "grade": "cinematic",
+  "scenes": [
+    {
+      "index": 1,
+      "title": "Why were eight U.S. Marines",
+      "line": 4,
+      "keywords": [
+        "U.S Marines",
+        "Iranian",
+        "eight",
+        "civilian",
+        "ship",
+        "missile",
+        "hit"
+      ],
+      "clips": [],
+      "transition": "fade",
+      "duration_ms": 7970,
+      "lower_thirds": [],
+      "callouts": [
+        "SEPT 14"
+      ],
+      "chapter": "Hook",
+      "mood": "dramatic",
+      "fx": [
+        "shake"
+      ],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "strait of hormuz"
+      ],
+      "sfx_queries": [
+        "missile impact explosion"
+      ],
+      "onscreen": "Map of the Strait of Hormuz. Pin drops with \"SEPT 14\". Then a photo of the RMS St. Helena in her red-and-white Royal Mail livery.",
+      "narration": "Why were eight U.S. Marines on a civilian ship when an Iranian missile hit it? And why didn't you hear about it for two weeks?",
+      "entities": [
+        "U.S Marines",
+        "Iranian"
+      ],
+      "image_queries": [
+        "Strait of Hormuz map satellite",
+        "RMS St Helena ship red white"
+      ],
+      "start_ms": 0,
+      "end_ms": 7970,
+      "words": [
+        [
+          "why",
+          0
+        ],
+        [
+          "were",
+          260
+        ],
+        [
+          "eight",
+          460
+        ],
+        [
+          "u",
+          780
+        ],
+        [
+          "s",
+          1080
+        ],
+        [
+          "marines",
+          1480
+        ],
+        [
+          "on",
+          1560
+        ],
+        [
+          "a",
+          1920
+        ],
+        [
+          "civilian",
+          2000
+        ],
+        [
+          "ship",
+          2320
+        ],
+        [
+          "when",
+          2880
+        ],
+        [
+          "an",
+          3160
+        ],
+        [
+          "iranian",
+          3260
+        ],
+        [
+          "missile",
+          3540
+        ],
+        [
+          "hit",
+          4100
+        ],
+        [
+          "it",
+          4400
+        ],
+        [
+          "and",
+          5100
+        ],
+        [
+          "why",
+          5180
+        ],
+        [
+          "didn't",
+          5600
+        ],
+        [
+          "you",
+          5840
+        ],
+        [
+          "hear",
+          5940
+        ],
+        [
+          "about",
+          6160
+        ],
+        [
+          "it",
+          6480
+        ],
+        [
+          "for",
+          6620
+        ],
+        [
+          "two",
+          6760
+        ],
+        [
+          "weeks",
+          7000
+        ]
+      ],
+      "speech_ms": [
+        0,
+        7360
+      ],
+      "beats_ms": [],
+      "image_files": [
+        {
+          "file": "assets/st-helena/scene-01/img-02.jpg",
+          "query": "Strait of Hormuz map",
+          "title": "How the law of naval warfare applies to the Strait of Hormuz ...",
+          "source_page": "https://telanganatoday.com/how-the-law-of-naval-warfare-applies-to-the-strait-of-hormuz",
+          "image_url": "https://media.telanganatoday.com/wp-content/uploads/2026/03/Strait-of-hormuz.jpg",
+          "width": 1280,
+          "height": 750
+        },
+        {
+          "file": "assets/st-helena/scene-01/img-01.jpg",
+          "query": "Strait of Hormuz map satellite",
+          "title": "Strait of Hormuz Map: History & Cartography Explained",
+          "source_page": "https://www.leonardofrigo.com/blog/strait-of-hormuz-history-maps-cartography",
+          "image_url": "https://cdn.prod.website-files.com/66ad53e23a8063c4af938076/69c05b551c263fda05717cbd_02+-+Strait+of+Hormuz+acquired+by+NASA's+Terra+satellite,+6+December+2018.jpg",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "file": "assets/st-helena/scene-01/img-03.jpg",
+          "query": "RMS St Helena ship red white",
+          "title": "Kreuzfahrtschiffe: Die RMS 'St. Helena'",
+          "source_page": "https://www.esys.org/bigship/Kreuzfahrtschiffe/RMS_St._Helena.html",
+          "image_url": "https://www.esys.org/bigship/Kreuzfahrtschiffe/RMS_St._Helena_Entladen_St._Helena-hq.jpg",
+          "width": 2592,
+          "height": 1299
+        }
+      ],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/st-helena/scene-01/stock-01.mp4",
+          "url": "https://www.pexels.com/video/scenic-bosphorus-view-with-ferry-at-dusk-39633440/",
+          "start_ms": 0,
+          "end_ms": 14000,
+          "title": "Pexels video 39633440 ('strait of hormuz')",
+          "channel": "Sururi Ballıdağ Director",
+          "source_page": "https://www.pexels.com/video/scenic-bosphorus-view-with-ferry-at-dusk-39633440/",
+          "license": "Pexels License"
+        }
+      ],
+      "sfx_files": [
+        {
+          "file": "assets/st-helena/sfx/scene-missile-impact-explosion.mp3",
+          "title": "Missile or bomb, incoming whoosh and explosion",
+          "author": "zapsplat.com",
+          "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+          "source_page": "https://freesound.org/people/zapsplat.com/sounds/719426/",
+          "duration_ms": 7657,
+          "query": "missile impact explosion"
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "title": "The ship that's been named",
+      "line": 17,
+      "keywords": [
+        "British",
+        "U.S",
+        "Let",
+        "ship",
+        "named",
+        "looks",
+        "mail",
+        "boat"
+      ],
+      "clips": [],
+      "transition": "zoom",
+      "duration_ms": 12220,
+      "lower_thirds": [
+        {
+          "name": "RMS St. Helena",
+          "role": "Royal Mail Ship, built 1989"
+        }
+      ],
+      "callouts": [],
+      "chapter": null,
+      "mood": "tense",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [],
+      "sfx_queries": [
+        "ocean waves ship"
+      ],
+      "onscreen": null,
+      "narration": "The ship that's been named looks like this: a 1989 British mail boat. So did the U.S. military turn it into an armed escort? Let's work through what we actually know.",
+      "entities": [
+        "British",
+        "U.S",
+        "Let"
+      ],
+      "image_queries": [
+        "RMS St Helena ship",
+        "RMS St Helena Royal Mail Ship"
+      ],
+      "start_ms": 7970,
+      "end_ms": 20190,
+      "words": [
+        [
+          "the",
+          250
+        ],
+        [
+          "ship",
+          470
+        ],
+        [
+          "that's",
+          690
+        ],
+        [
+          "been",
+          970
+        ],
+        [
+          "named",
+          1110
+        ],
+        [
+          "looks",
+          1430
+        ],
+        [
+          "like",
+          1850
+        ],
+        [
+          "this",
+          2110
+        ],
+        [
+          "a",
+          3050
+        ],
+        [
+          "1989",
+          3130
+        ],
+        [
+          "british",
+          3870
+        ],
+        [
+          "so",
+          5830
+        ],
+        [
+          "did",
+          6450
+        ],
+        [
+          "the",
+          6610
+        ],
+        [
+          "u",
+          6730
+        ],
+        [
+          "s",
+          6910
+        ],
+        [
+          "military",
+          7310
+        ],
+        [
+          "turn",
+          7310
+        ],
+        [
+          "it",
+          7950
+        ],
+        [
+          "into",
+          8030
+        ],
+        [
+          "an",
+          8290
+        ],
+        [
+          "armed",
+          8409
+        ],
+        [
+          "escort",
+          8730
+        ],
+        [
+          "let's",
+          9930
+        ],
+        [
+          "work",
+          10270
+        ],
+        [
+          "through",
+          10430
+        ],
+        [
+          "what",
+          10710
+        ],
+        [
+          "we",
+          10910
+        ],
+        [
+          "actually",
+          11050
+        ],
+        [
+          "know",
+          11370
+        ]
+      ],
+      "speech_ms": [
+        8220,
+        19820
+      ],
+      "beats_ms": [],
+      "image_files": [
+        {
+          "file": "assets/st-helena/scene-02/img-01.jpg",
+          "query": "RMS St Helena ship",
+          "title": "Rms",
+          "source_page": "https://www.fity.club/lists/suggestions/rms/",
+          "image_url": "https://www.cruisemapper.com/images/ships/1314-5ab0aaa7288.jpg",
+          "width": 1000,
+          "height": 550
+        },
+        {
+          "file": "assets/st-helena/scene-02/img-02.jpg",
+          "query": "RMS St Helena Royal Mail Ship",
+          "title": "Royal Mail Ship | RMS St Helena, (Royal Mail Ship) has been … | Flickr",
+          "source_page": "https://www.flickr.com/photos/50780708@N02/27553299226/",
+          "image_url": "https://live.staticflickr.com/7378/27553299226_e0018e9600_b.jpg",
+          "width": 1024,
+          "height": 683
+        },
+        {
+          "file": "assets/st-helena/scene-02/img-03.jpg",
+          "query": "RMS St Helena ship",
+          "title": "Sale of RMS St Helena announced - Ships Monthly",
+          "source_page": "https://shipsmonthly.com/news/sale-of-rms-st-helena-announced/",
+          "image_url": "https://shipsmonthly.com/wp-content/uploads/St-Helena_scans_011-1920x1388.jpg",
+          "width": 1920,
+          "height": 1388
+        }
+      ],
+      "clip_files": [],
+      "sfx_files": [
+        {
+          "file": "assets/st-helena/sfx/scene-ocean-waves-ship.mp3",
+          "title": "Ferry I.wav",
+          "author": "billox30",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "source_page": "https://freesound.org/people/billox30/sounds/353182/",
+          "duration_ms": 54514,
+          "query": "ocean waves ship"
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "title": "I'm going to sort this",
+      "line": 26,
+      "keywords": [
+        "confirmed",
+        "i'm",
+        "going",
+        "sort",
+        "story"
+      ],
+      "clips": [],
+      "transition": "glitch",
+      "duration_ms": 14920,
+      "lower_thirds": [],
+      "callouts": [
+        "WHAT'S CONFIRMED · WHAT'S REPORTED · WHAT'S SPECULATION"
+      ],
+      "chapter": "The Turn",
+      "mood": "tense",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "newspaper printing press"
+      ],
+      "sfx_queries": [
+        "news teletype"
+      ],
+      "onscreen": "Three cards side by side: \"WHAT'S CONFIRMED\", \"WHAT'S REPORTED\", \"WHAT'S SPECULATION\".",
+      "narration": "I'm going to sort this story into three piles: what's confirmed, what's been reported but not confirmed, and what's speculation. By the end you'll know which pile the headline question belongs in, and what would move it to a different one.",
+      "entities": [],
+      "image_queries": [
+        "Pentagon building aerial"
+      ],
+      "start_ms": 20190,
+      "end_ms": 35110,
+      "words": [
+        [
+          "i'm",
+          250
+        ],
+        [
+          "going",
+          470
+        ],
+        [
+          "to",
+          590
+        ],
+        [
+          "sort",
+          750
+        ],
+        [
+          "this",
+          930
+        ],
+        [
+          "story",
+          1170
+        ],
+        [
+          "into",
+          1510
+        ],
+        [
+          "three",
+          1830
+        ],
+        [
+          "piles",
+          2190
+        ],
+        [
+          "what's",
+          3390
+        ],
+        [
+          "confirmed",
+          3650
+        ],
+        [
+          "what's",
+          4710
+        ],
+        [
+          "been",
+          4930
+        ],
+        [
+          "reported",
+          5090
+        ],
+        [
+          "but",
+          5430
+        ],
+        [
+          "not",
+          5870
+        ],
+        [
+          "confirmed",
+          6090
+        ],
+        [
+          "and",
+          7210
+        ],
+        [
+          "what's",
+          7330
+        ],
+        [
+          "speculation",
+          7750
+        ],
+        [
+          "by",
+          9050
+        ],
+        [
+          "the",
+          9230
+        ],
+        [
+          "end",
+          9370
+        ],
+        [
+          "you'll",
+          9890
+        ],
+        [
+          "know",
+          10050
+        ],
+        [
+          "which",
+          10210
+        ],
+        [
+          "pile",
+          10410
+        ],
+        [
+          "the",
+          10750
+        ],
+        [
+          "headline",
+          10970
+        ],
+        [
+          "question",
+          11210
+        ],
+        [
+          "belongs",
+          11730
+        ],
+        [
+          "in",
+          12109
+        ],
+        [
+          "and",
+          12469
+        ],
+        [
+          "what",
+          12910
+        ],
+        [
+          "would",
+          13170
+        ],
+        [
+          "move",
+          13290
+        ],
+        [
+          "it",
+          13550
+        ],
+        [
+          "to",
+          13710
+        ],
+        [
+          "a",
+          13870
+        ],
+        [
+          "different",
+          13970
+        ],
+        [
+          "one",
+          14190
+        ]
+      ],
+      "speech_ms": [
+        20440,
+        34660
+      ],
+      "beats_ms": [],
+      "image_files": [],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/st-helena/scene-03/stock-01.mp4",
+          "url": "https://www.pexels.com/video/industrial-printing-press-operating-in-slow-motion-29906414/",
+          "start_ms": 0,
+          "end_ms": 15000,
+          "title": "Pexels video 29906414 ('newspaper printing press')",
+          "channel": "Everett Bumstead",
+          "source_page": "https://www.pexels.com/video/industrial-printing-press-operating-in-slow-motion-29906414/",
+          "license": "Pexels License"
+        }
+      ],
+      "sfx_files": [
+        {
+          "file": "assets/st-helena/sfx/scene-news-teletype.mp3",
+          "title": "teletype_fast_speed.wav",
+          "author": "stratcat322",
+          "license": "http://creativecommons.org/licenses/by/3.0/",
+          "source_page": "https://freesound.org/people/stratcat322/sounds/169260/",
+          "duration_ms": 52283,
+          "query": "news teletype"
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "title": "Start with what's confirmed",
+      "line": 37,
+      "keywords": [
+        "start",
+        "confirmed"
+      ],
+      "clips": [],
+      "transition": "cut",
+      "duration_ms": 3000,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": null,
+      "mood": "tense",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "radar screen"
+      ],
+      "sfx_queries": [],
+      "onscreen": null,
+      "narration": "Start with what's confirmed.",
+      "entities": [],
+      "image_queries": [],
+      "start_ms": 35110,
+      "end_ms": 38110,
+      "words": [
+        [
+          "start",
+          250
+        ],
+        [
+          "with",
+          470
+        ],
+        [
+          "what's",
+          730
+        ],
+        [
+          "confirmed",
+          1050
+        ]
+      ],
+      "speech_ms": [
+        35360,
+        36520
+      ],
+      "beats_ms": [],
+      "image_files": [],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/st-helena/scene-04/stock-01.mp4",
+          "url": "https://www.pexels.com/video/a-person-operating-a-radar-6442793/",
+          "start_ms": 0,
+          "end_ms": 8000,
+          "title": "Pexels video 6442793 ('radar screen')",
+          "channel": "ArtHouse Studio",
+          "source_page": "https://www.pexels.com/video/a-person-operating-a-radar-6442793/",
+          "license": "Pexels License"
+        }
+      ],
+      "sfx_files": []
+    },
+    {
+      "index": 5,
+      "title": "The UKMTO warning",
+      "line": 43,
+      "keywords": [
+        "September",
+        "UK Maritime Trade Operations",
+        "Strait",
+        "Hormuz",
+        "put",
+        "warning",
+        "vessel",
+        "struck"
+      ],
+      "clips": [],
+      "transition": "zoom",
+      "duration_ms": 15520,
+      "lower_thirds": [
+        {
+          "name": "UKMTO",
+          "role": "UK Maritime Trade Operations, Sept 15"
+        }
+      ],
+      "callouts": [
+        "Vessel struck by unknown projectile"
+      ],
+      "chapter": "The Attack",
+      "mood": "dramatic",
+      "fx": [
+        "shake"
+      ],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "ocean freighter"
+      ],
+      "sfx_queries": [
+        "radar sonar ping"
+      ],
+      "onscreen": "UKMTO warning 135-26, quoted line: \"vessel struck by unknown projectile\". Date stamp Sept 15.",
+      "narration": "On September 15th, UK Maritime Trade Operations put out a warning: a vessel had been \"struck by unknown projectile\" in the Strait of Hormuz the day before. No reported damage. No environmental impact. Just one line in a long war.",
+      "entities": [
+        "September",
+        "UK Maritime Trade Operations",
+        "Strait",
+        "Hormuz"
+      ],
+      "image_queries": [
+        "UKMTO maritime security warning",
+        "Strait of Hormuz tanker"
+      ],
+      "start_ms": 38110,
+      "end_ms": 53630,
+      "words": [
+        [
+          "on",
+          -650
+        ],
+        [
+          "september",
+          -550
+        ],
+        [
+          "uk",
+          830
+        ],
+        [
+          "maritime",
+          990
+        ],
+        [
+          "trade",
+          1510
+        ],
+        [
+          "operations",
+          2070
+        ],
+        [
+          "put",
+          2630
+        ],
+        [
+          "out",
+          3030
+        ],
+        [
+          "a",
+          3230
+        ],
+        [
+          "warning",
+          3330
+        ],
+        [
+          "a",
+          4270
+        ],
+        [
+          "vessel",
+          4330
+        ],
+        [
+          "had",
+          4690
+        ],
+        [
+          "been",
+          4970
+        ],
+        [
+          "struck",
+          5130
+        ],
+        [
+          "by",
+          5470
+        ],
+        [
+          "unknown",
+          5830
+        ],
+        [
+          "projectile",
+          6170
+        ],
+        [
+          "in",
+          6830
+        ],
+        [
+          "the",
+          7490
+        ],
+        [
+          "strait",
+          7590
+        ],
+        [
+          "of",
+          7850
+        ],
+        [
+          "hormuz",
+          8010
+        ],
+        [
+          "the",
+          8450
+        ],
+        [
+          "day",
+          8730
+        ],
+        [
+          "before",
+          8910
+        ],
+        [
+          "no",
+          10110
+        ],
+        [
+          "reported",
+          10150
+        ],
+        [
+          "damage",
+          10450
+        ],
+        [
+          "no",
+          11470
+        ],
+        [
+          "environmental",
+          11610
+        ],
+        [
+          "impact",
+          11830
+        ],
+        [
+          "just",
+          12550
+        ],
+        [
+          "one",
+          12790
+        ],
+        [
+          "line",
+          13610
+        ],
+        [
+          "in",
+          13970
+        ],
+        [
+          "a",
+          14290
+        ],
+        [
+          "long",
+          14390
+        ],
+        [
+          "war",
+          14650
+        ]
+      ],
+      "speech_ms": [
+        37460,
+        53180
+      ],
+      "beats_ms": [],
+      "image_files": [
+        {
+          "file": "assets/st-helena/scene-05/img-02.jpg",
+          "query": "Strait of Hormuz tanker",
+          "title": "Why oil tankers remain hesitant to travel the Strait of Hormuz ...",
+          "source_page": "https://abcnews.com/Business/oil-tankers-remain-hesitant-travel-strait-hormuz-experts/story?id=131034059",
+          "image_url": "https://i.abcnewsfe.com/a/a2ba7c0f-ca21-4cef-948d-3b5e45bb0ee1/iran-3-rt-gmh-260311_1773232975739_hpMain.jpg",
+          "width": 3072,
+          "height": 2056
+        },
+        {
+          "file": "assets/st-helena/scene-05/img-03.jpg",
+          "query": "Strait of Hormuz tanker",
+          "title": "Tankers exit Strait of Hormuz with 6 million barrels of crude oil",
+          "source_page": "https://www.bnnbloomberg.ca/business/2026/05/20/tankers-exit-strait-of-hormuz-with-6-million-barrels-of-crude-oil/",
+          "image_url": "https://www.bnnbloomberg.ca/resizer/v2/WFUY3ZTVWFDOVPVJNA6CWL6EK4.JPG?smart=true&auth=94c1808afe4f5c14acde671984fa0ae78f899ff6578be6cccb5d6e280d5d0a02&width=2000&height=1125",
+          "width": 2000,
+          "height": 1125
+        }
+      ],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/st-helena/scene-05/stock-01.mp4",
+          "url": "https://www.pexels.com/video/a-large-cargo-ship-is-traveling-through-the-water-26893751/",
+          "start_ms": 0,
+          "end_ms": 15000,
+          "title": "Pexels video 26893751 ('ocean freighter')",
+          "channel": "K",
+          "source_page": "https://www.pexels.com/video/a-large-cargo-ship-is-traveling-through-the-water-26893751/",
+          "license": "Pexels License"
+        }
+      ],
+      "sfx_files": [
+        {
+          "file": "assets/st-helena/sfx/scene-radar-sonar-ping.mp3",
+          "title": "Submarine Sonar",
+          "author": "Breviceps",
+          "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+          "source_page": "https://freesound.org/people/Breviceps/sounds/493162/",
+          "duration_ms": 9441,
+          "query": "radar sonar ping"
+        }
+      ]
+    },
+    {
+      "index": 6,
+      "title": "Eight Marines hurt",
+      "line": 57,
+      "keywords": [
+        "September",
+        "NBC News",
+        "U.S",
+        "U.S Marines",
+        "Iranian",
+        "reported",
+        "something",
+        "citing"
+      ],
+      "clips": [],
+      "transition": "glitch",
+      "duration_ms": 16560,
+      "lower_thirds": [
+        {
+          "name": "NBC News",
+          "role": "Sept 27 report citing three U.S. officials"
+        }
+      ],
+      "callouts": [],
+      "chapter": null,
+      "mood": "dramatic",
+      "fx": [
+        "shake",
+        "alert"
+      ],
+      "fx_at": {
+        "alert": "iranian"
+      },
+      "title_card": false,
+      "stock_queries": [
+        "marines"
+      ],
+      "sfx_queries": [
+        "missile impact explosion"
+      ],
+      "onscreen": "NBC News headline, dated Sept 27, byline Courtney Kube.",
+      "narration": "Then on September 27th, NBC News reported something new. Citing three U.S. officials, it said eight U.S. Marines, seven enlisted and one officer, were hurt on September 14th when an Iranian cruise missile hit the ship they were operating on.",
+      "entities": [
+        "September",
+        "NBC News",
+        "U.S",
+        "U.S Marines",
+        "Iranian"
+      ],
+      "image_queries": [
+        "Iranian cruise missile launch",
+        "US Marines"
+      ],
+      "start_ms": 53630,
+      "end_ms": 70190,
+      "words": [
+        [
+          "then",
+          250
+        ],
+        [
+          "on",
+          750
+        ],
+        [
+          "september",
+          830
+        ],
+        [
+          "nbc",
+          2330
+        ],
+        [
+          "news",
+          2610
+        ],
+        [
+          "reported",
+          3230
+        ],
+        [
+          "something",
+          3530
+        ],
+        [
+          "new",
+          4010
+        ],
+        [
+          "citing",
+          4990
+        ],
+        [
+          "three",
+          5330
+        ],
+        [
+          "u",
+          5650
+        ],
+        [
+          "s",
+          5970
+        ],
+        [
+          "officials",
+          6610
+        ],
+        [
+          "it",
+          7030
+        ],
+        [
+          "said",
+          7110
+        ],
+        [
+          "eight",
+          7370
+        ],
+        [
+          "u",
+          7670
+        ],
+        [
+          "s",
+          8010
+        ],
+        [
+          "marines",
+          8550
+        ],
+        [
+          "seven",
+          9070
+        ],
+        [
+          "enlisted",
+          9290
+        ],
+        [
+          "and",
+          9590
+        ],
+        [
+          "one",
+          9990
+        ],
+        [
+          "officer",
+          10190
+        ],
+        [
+          "were",
+          10969
+        ],
+        [
+          "hurt",
+          11130
+        ],
+        [
+          "on",
+          11430
+        ],
+        [
+          "september",
+          11670
+        ],
+        [
+          "when",
+          12450
+        ],
+        [
+          "an",
+          13090
+        ],
+        [
+          "iranian",
+          13210
+        ],
+        [
+          "cruise",
+          13470
+        ],
+        [
+          "missile",
+          13950
+        ],
+        [
+          "hit",
+          14410
+        ],
+        [
+          "the",
+          14710
+        ],
+        [
+          "ship",
+          14890
+        ],
+        [
+          "they",
+          15170
+        ],
+        [
+          "were",
+          15370
+        ],
+        [
+          "operating",
+          15490
+        ],
+        [
+          "on",
+          15910
+        ]
+      ],
+      "speech_ms": [
+        53880,
+        69860
+      ],
+      "beats_ms": [],
+      "image_files": [
+        {
+          "file": "assets/st-helena/scene-06/img-01.jpg",
+          "query": "Iranian cruise missile launch",
+          "title": "Iran launches cruise missile from submarine during drill - Times of India",
+          "source_page": "https://timesofindia.indiatimes.com/world/middle-east/iran-launches-cruise-missile-from-submarine-during-drill/articleshow/68141905.cms",
+          "image_url": "https://static.toiimg.com/thumb/msid-68142039,width-1070,height-580,imgsize-62096,resizemode-75,overlay-toi_sw,pt-32,y_pad-40/photo.jpg",
+          "width": 1069,
+          "height": 580
+        },
+        {
+          "file": "assets/st-helena/scene-06/img-02.jpg",
+          "query": "US Marines",
+          "title": "USA – Bring on the Marines! – Shaykh Dr. Abdalqadir as-Sufi",
+          "source_page": "http://shaykhabdalqadir.com/usa-bring-on-the-marines/",
+          "image_url": "http://www.shaykhabdalqadir.com/wp-content/uploads/2015/05/US-Marines.jpg",
+          "width": 3000,
+          "height": 2000
+        },
+        {
+          "file": "assets/st-helena/scene-06/img-03.png",
+          "query": "Iranian cruise missile launch",
+          "title": "In first, Iran says cruise missile launched from submarine during drill ...",
+          "source_page": "https://www.timesofisrael.com/in-first-iran-launches-cruise-missile-from-submarine-during-drill/",
+          "image_url": "https://static-cdn.toi-media.com/www/uploads/2019/02/Untitled-6-e1550994742223.png",
+          "width": 871,
+          "height": 545
+        }
+      ],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/st-helena/scene-06/stock-01.mp4",
+          "url": "https://www.pexels.com/video/nighttime-fishing-boats-on-calm-water-39598564/",
+          "start_ms": 0,
+          "end_ms": 15000,
+          "title": "Pexels video 39598564 ('marines')",
+          "channel": "Mytho Digital",
+          "source_page": "https://www.pexels.com/video/nighttime-fishing-boats-on-calm-water-39598564/",
+          "license": "Pexels License"
+        }
+      ],
+      "sfx_files": [
+        {
+          "file": "assets/st-helena/sfx/scene-missile-impact-explosion.mp3",
+          "title": "Missile or bomb, incoming whoosh and explosion",
+          "author": "zapsplat.com",
+          "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+          "source_page": "https://freesound.org/people/zapsplat.com/sounds/719426/",
+          "duration_ms": 7657,
+          "query": "missile impact explosion"
+        }
+      ]
+    },
+    {
+      "index": 7,
+      "title": "The injuries",
+      "line": 69,
+      "keywords": [
+        "injuries",
+        "weren't",
+        "serious",
+        "smoke",
+        "inhalation"
+      ],
+      "clips": [],
+      "transition": "cut",
+      "duration_ms": 9880,
+      "lower_thirds": [],
+      "callouts": [
+        "Smoke inhalation · Concussion symptoms · Returned to duty"
+      ],
+      "chapter": null,
+      "mood": "tense",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "smoke"
+      ],
+      "sfx_queries": [],
+      "onscreen": "The injuries listed as text: \"smoke inhalation\", \"concussion symptoms\", \"returned to duty\".",
+      "narration": "The injuries weren't serious: smoke inhalation, and concussion symptoms like headaches, which means possible traumatic brain injury. All eight went back to duty.",
+      "entities": [],
+      "image_queries": [
+        "ship fire smoke at sea"
+      ],
+      "start_ms": 70190,
+      "end_ms": 80070,
+      "words": [
+        [
+          "the",
+          250
+        ],
+        [
+          "injuries",
+          370
+        ],
+        [
+          "weren't",
+          590
+        ],
+        [
+          "serious",
+          1090
+        ],
+        [
+          "smoke",
+          2010
+        ],
+        [
+          "inhalation",
+          2290
+        ],
+        [
+          "and",
+          3230
+        ],
+        [
+          "concussion",
+          3310
+        ],
+        [
+          "symptoms",
+          3650
+        ],
+        [
+          "like",
+          4210
+        ],
+        [
+          "headaches",
+          4550
+        ],
+        [
+          "which",
+          4810
+        ],
+        [
+          "means",
+          5430
+        ],
+        [
+          "possible",
+          5650
+        ],
+        [
+          "traumatic",
+          6070
+        ],
+        [
+          "brain",
+          6530
+        ],
+        [
+          "injury",
+          7030
+        ],
+        [
+          "all",
+          8090
+        ],
+        [
+          "eight",
+          8230
+        ],
+        [
+          "went",
+          8510
+        ],
+        [
+          "back",
+          8790
+        ],
+        [
+          "to",
+          9010
+        ],
+        [
+          "duty",
+          9190
+        ]
+      ],
+      "speech_ms": [
+        70440,
+        79600
+      ],
+      "beats_ms": [],
+      "image_files": [
+        {
+          "file": "assets/st-helena/scene-07/img-02.jpg",
+          "query": "ship fire smoke at sea",
+          "title": "Ship at sea with distant fire emitting plumes of smoke in dramatic ...",
+          "source_page": "https://www.vecteezy.com/photo/70103248-ship-at-sea-with-distant-fire-emitting-plumes-of-smoke-in-dramatic-seascape",
+          "image_url": "https://static.vecteezy.com/system/resources/previews/070/103/248/non_2x/ship-at-sea-with-distant-fire-emitting-plumes-of-smoke-in-dramatic-seascape-free-photo.jpg",
+          "width": 1749,
+          "height": 980
+        }
+      ],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/st-helena/scene-07/stock-01.mp4",
+          "url": "https://www.pexels.com/video/dried-weeds-7684712/",
+          "start_ms": 0,
+          "end_ms": 10000,
+          "title": "Pexels video 7684712 ('smoke')",
+          "channel": "ArtHouse Studio",
+          "source_page": "https://www.pexels.com/video/dried-weeds-7684712/",
+          "license": "Pexels License"
+        }
+      ],
+      "sfx_files": []
+    },
+    {
+      "index": 8,
+      "title": "Not a Navy ship",
+      "line": 78,
+      "keywords": [
+        "Marines",
+        "U.S Navy",
+        "Pentagon",
+        "ship",
+        "line",
+        "matters",
+        "officials",
+        "didn't"
+      ],
+      "clips": [],
+      "transition": "glitch",
+      "duration_ms": 11480,
+      "lower_thirds": [],
+      "callouts": [
+        "NOT on a U.S. Navy ship"
+      ],
+      "chapter": null,
+      "mood": "mystery",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "military ship"
+      ],
+      "sfx_queries": [],
+      "onscreen": null,
+      "narration": "And here's the line that matters. The officials said the Marines were not on a U.S. Navy ship. They didn't say which ship it was. The Pentagon hadn't disclosed the attack at all.",
+      "entities": [
+        "Marines",
+        "U.S Navy",
+        "Pentagon"
+      ],
+      "image_queries": [
+        "Pentagon building",
+        "US Navy destroyer Strait of Hormuz"
+      ],
+      "start_ms": 80070,
+      "end_ms": 91550,
+      "words": [
+        [
+          "and",
+          250
+        ],
+        [
+          "here's",
+          310
+        ],
+        [
+          "the",
+          730
+        ],
+        [
+          "line",
+          830
+        ],
+        [
+          "that",
+          1090
+        ],
+        [
+          "matters",
+          1250
+        ],
+        [
+          "the",
+          2290
+        ],
+        [
+          "officials",
+          2390
+        ],
+        [
+          "said",
+          2750
+        ],
+        [
+          "the",
+          3130
+        ],
+        [
+          "marines",
+          3230
+        ],
+        [
+          "were",
+          3430
+        ],
+        [
+          "not",
+          3810
+        ],
+        [
+          "on",
+          4190
+        ],
+        [
+          "a",
+          4530
+        ],
+        [
+          "u",
+          4650
+        ],
+        [
+          "s",
+          4790
+        ],
+        [
+          "navy",
+          5250
+        ],
+        [
+          "ship",
+          5250
+        ],
+        [
+          "they",
+          6130
+        ],
+        [
+          "didn't",
+          6310
+        ],
+        [
+          "say",
+          6650
+        ],
+        [
+          "which",
+          6870
+        ],
+        [
+          "ship",
+          7150
+        ],
+        [
+          "it",
+          7490
+        ],
+        [
+          "was",
+          7610
+        ],
+        [
+          "the",
+          8510
+        ],
+        [
+          "pentagon",
+          8610
+        ],
+        [
+          "hadn't",
+          8850
+        ],
+        [
+          "disclosed",
+          9570
+        ],
+        [
+          "the",
+          9770
+        ],
+        [
+          "attack",
+          10130
+        ],
+        [
+          "at",
+          10370
+        ],
+        [
+          "all",
+          10710
+        ]
+      ],
+      "speech_ms": [
+        80320,
+        91060
+      ],
+      "beats_ms": [],
+      "image_files": [
+        {
+          "file": "assets/st-helena/scene-08/img-01.jpg",
+          "query": "Pentagon building",
+          "title": "The Pentagon Building Top View",
+          "source_page": "https://ar.inspiredpencil.com/pictures-2023/the-pentagon-building-top-view",
+          "image_url": "https://wamu.org/wp-content/uploads/2023/05/gettyimages-1253571163_wide-f03177663aee4981feffd4cd46c5d4c5d6f43733-scaled.jpg",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "file": "assets/st-helena/scene-08/img-02.jpg",
+          "query": "US Navy destroyer Strait of Hormuz",
+          "title": "US says Navy destroyers working to de-mine Strait of Hormuz",
+          "source_page": "https://www.msn.com/en-us/news/world/us-says-navy-destroyers-working-to-de-mine-strait-of-hormuz/ar-AA20FwV2",
+          "image_url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA20FmNb.img?w=1024&h=640&m=4&q=81",
+          "width": 1024,
+          "height": 640
+        },
+        {
+          "file": "assets/st-helena/scene-08/img-03.jpg",
+          "query": "Pentagon building",
+          "title": "Pentagon ‑ Location, Building Timeline, 9/11",
+          "source_page": "https://www.history.com/topics/us-government-and-politics/pentagon",
+          "image_url": "https://assets.editorial.aetnd.com/uploads/2009/12/pentagon-edited.jpg",
+          "width": 3008,
+          "height": 1692
+        }
+      ],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/st-helena/scene-08/stock-01.mp4",
+          "url": "https://www.pexels.com/video/military-ship-in-harbor-12859922/",
+          "start_ms": 0,
+          "end_ms": 15000,
+          "title": "Pexels video 12859922 ('military ship')",
+          "channel": "JANILSON PEREIRA TRARBACH",
+          "source_page": "https://www.pexels.com/video/military-ship-in-harbor-12859922/",
+          "license": "Pexels License"
+        }
+      ],
+      "sfx_files": []
+    },
+    {
+      "index": 9,
+      "title": "TradeWinds names the ship",
+      "line": 87,
+      "keywords": [
+        "TradeWinds",
+        "September",
+        "St Helena Maritime",
+        "day",
+        "pile",
+        "two",
+        "reported",
+        "confirmed"
+      ],
+      "clips": [],
+      "transition": "zoom",
+      "duration_ms": 16660,
+      "lower_thirds": [
+        {
+          "name": "IMO 8716306",
+          "role": "St. Helena, named by TradeWinds Sept 15"
+        }
+      ],
+      "callouts": [],
+      "chapter": "Which Ship",
+      "mood": "tense",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "ocean freighter"
+      ],
+      "sfx_queries": [
+        "news teletype"
+      ],
+      "onscreen": "TradeWinds headline from Sept 15. Then the IMO number 8716306 on a ship-database card.",
+      "narration": "That's pile two: reported, not confirmed. Shipping press, starting with TradeWinds on September 15th, named the ship hit that day as the St. Helena. Maritime security sources said it was the only vessel known to have been struck in the strait that day.",
+      "entities": [
+        "TradeWinds",
+        "September",
+        "St Helena Maritime"
+      ],
+      "image_queries": [
+        "St Helena ship",
+        "RMS St Helena at sea"
+      ],
+      "start_ms": 91550,
+      "end_ms": 108210,
+      "words": [
+        [
+          "that's",
+          250
+        ],
+        [
+          "pile",
+          590
+        ],
+        [
+          "two",
+          790
+        ],
+        [
+          "reported",
+          1890
+        ],
+        [
+          "not",
+          2830
+        ],
+        [
+          "confirmed",
+          2970
+        ],
+        [
+          "shipping",
+          4170
+        ],
+        [
+          "press",
+          4510
+        ],
+        [
+          "starting",
+          5130
+        ],
+        [
+          "with",
+          5530
+        ],
+        [
+          "on",
+          6250
+        ],
+        [
+          "september",
+          6550
+        ],
+        [
+          "named",
+          7990
+        ],
+        [
+          "the",
+          8110
+        ],
+        [
+          "ship",
+          8350
+        ],
+        [
+          "hit",
+          8610
+        ],
+        [
+          "that",
+          8790
+        ],
+        [
+          "day",
+          9030
+        ],
+        [
+          "as",
+          9310
+        ],
+        [
+          "the",
+          9610
+        ],
+        [
+          "st",
+          9750
+        ],
+        [
+          "helena",
+          10270
+        ],
+        [
+          "maritime",
+          11150
+        ],
+        [
+          "security",
+          11370
+        ],
+        [
+          "sources",
+          11990
+        ],
+        [
+          "said",
+          12530
+        ],
+        [
+          "it",
+          12910
+        ],
+        [
+          "was",
+          13030
+        ],
+        [
+          "the",
+          13150
+        ],
+        [
+          "only",
+          13310
+        ],
+        [
+          "vessel",
+          13690
+        ],
+        [
+          "known",
+          14030
+        ],
+        [
+          "to",
+          14370
+        ],
+        [
+          "have",
+          14710
+        ],
+        [
+          "been",
+          14830
+        ],
+        [
+          "struck",
+          14990
+        ],
+        [
+          "in",
+          15310
+        ],
+        [
+          "the",
+          15550
+        ],
+        [
+          "strait",
+          15630
+        ],
+        [
+          "that",
+          15830
+        ],
+        [
+          "day",
+          16130
+        ]
+      ],
+      "speech_ms": [
+        91800,
+        107920
+      ],
+      "beats_ms": [],
+      "image_files": [
+        {
+          "file": "assets/st-helena/scene-09/img-02.png",
+          "query": "RMS St Helena at sea",
+          "title": "RMS St. Helena - Lets go Polar",
+          "source_page": "https://letsgopolar.com/ship/rms-st-helena/",
+          "image_url": "https://letsgopolar.com/wp-content/uploads/2025/07/StHelena.png",
+          "width": 1536,
+          "height": 1024
+        },
+        {
+          "file": "assets/st-helena/scene-09/img-03.jpg",
+          "query": "RMS St Helena at sea",
+          "title": "The RMS St Helena: 6 delightful days at sea - MaxGlobetrotter",
+          "source_page": "https://maxglobetrotter.com/the-rms-st-helena/",
+          "image_url": "https://maxglobetrotter.com/wp-content/uploads/2014/07/The-RMS-St.-Helena-scaled.jpg",
+          "width": 1600,
+          "height": 830
+        }
+      ],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/st-helena/scene-09/stock-01.mp4",
+          "url": "https://www.pexels.com/video/an-aerial-footage-of-a-ship-on-the-sea-14888819/",
+          "start_ms": 0,
+          "end_ms": 15000,
+          "title": "Pexels video 14888819 ('ocean freighter')",
+          "channel": "Marc Espejo",
+          "source_page": "https://www.pexels.com/video/an-aerial-footage-of-a-ship-on-the-sea-14888819/",
+          "license": "Pexels License"
+        }
+      ],
+      "sfx_files": [
+        {
+          "file": "assets/st-helena/sfx/scene-news-teletype.mp3",
+          "title": "teletype_fast_speed.wav",
+          "author": "stratcat322",
+          "license": "http://creativecommons.org/licenses/by/3.0/",
+          "source_page": "https://freesound.org/people/stratcat322/sounds/169260/",
+          "duration_ms": 52283,
+          "query": "news teletype"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "title": "Nobody official",
+      "line": 99,
+      "keywords": [
+        "Marines",
+        "St Helena CENTCOM",
+        "Ambrey",
+        "War Zone",
+        "declined",
+        "comment",
+        "careful",
+        "nobody"
+      ],
+      "clips": [],
+      "transition": "glitch",
+      "duration_ms": 19520,
+      "lower_thirds": [],
+      "callouts": [
+        "TWZ cannot independently confirm that Marines were on board the St. Helena."
+      ],
+      "chapter": null,
+      "mood": "mystery",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [],
+      "sfx_queries": [],
+      "onscreen": "Quote card: \"TWZ cannot independently confirm that Marines were on board the St. Helena.\"",
+      "narration": "Be careful here. Nobody official has put the Marines on the St. Helena. CENTCOM declined to comment. The company operating the ship, the maritime security firm Ambrey, declined to comment. The War Zone, which has dug into this more than anyone, says plainly that it can't confirm the Marines were on board.",
+      "entities": [
+        "Marines",
+        "St Helena CENTCOM",
+        "Ambrey",
+        "War Zone"
+      ],
+      "image_queries": [
+        "CENTCOM headquarters",
+        "US Marines"
+      ],
+      "start_ms": 108210,
+      "end_ms": 127730,
+      "words": [
+        [
+          "be",
+          250
+        ],
+        [
+          "careful",
+          390
+        ],
+        [
+          "here",
+          670
+        ],
+        [
+          "nobody",
+          1610
+        ],
+        [
+          "official",
+          1810
+        ],
+        [
+          "has",
+          2350
+        ],
+        [
+          "put",
+          2850
+        ],
+        [
+          "the",
+          3110
+        ],
+        [
+          "marines",
+          3270
+        ],
+        [
+          "on",
+          3510
+        ],
+        [
+          "the",
+          3890
+        ],
+        [
+          "st",
+          4010
+        ],
+        [
+          "helena",
+          4390
+        ],
+        [
+          "declined",
+          5710
+        ],
+        [
+          "to",
+          5970
+        ],
+        [
+          "comment",
+          6370
+        ],
+        [
+          "the",
+          7330
+        ],
+        [
+          "company",
+          7410
+        ],
+        [
+          "operating",
+          7690
+        ],
+        [
+          "the",
+          8230
+        ],
+        [
+          "ship",
+          8510
+        ],
+        [
+          "the",
+          9130
+        ],
+        [
+          "maritime",
+          9190
+        ],
+        [
+          "security",
+          9370
+        ],
+        [
+          "firm",
+          9970
+        ],
+        [
+          "declined",
+          11330
+        ],
+        [
+          "to",
+          11470
+        ],
+        [
+          "comment",
+          11850
+        ],
+        [
+          "the",
+          12830
+        ],
+        [
+          "war",
+          12930
+        ],
+        [
+          "zone",
+          13130
+        ],
+        [
+          "which",
+          13450
+        ],
+        [
+          "has",
+          13890
+        ],
+        [
+          "dug",
+          14030
+        ],
+        [
+          "into",
+          14210
+        ],
+        [
+          "this",
+          14490
+        ],
+        [
+          "more",
+          14710
+        ],
+        [
+          "than",
+          14910
+        ],
+        [
+          "anyone",
+          15070
+        ],
+        [
+          "says",
+          15850
+        ],
+        [
+          "plainly",
+          16110
+        ],
+        [
+          "that",
+          16530
+        ],
+        [
+          "it",
+          16930
+        ],
+        [
+          "can't",
+          17030
+        ],
+        [
+          "confirm",
+          17810
+        ],
+        [
+          "the",
+          17850
+        ],
+        [
+          "marines",
+          18110
+        ],
+        [
+          "were",
+          18370
+        ],
+        [
+          "on",
+          18650
+        ],
+        [
+          "board",
+          18810
+        ]
+      ],
+      "speech_ms": [
+        108460,
+        127240
+      ],
+      "beats_ms": [],
+      "image_files": [
+        {
+          "file": "assets/st-helena/scene-10/img-01.jpg",
+          "query": "CENTCOM headquarters",
+          "title": "CENTCOM to continue supporting Middle East operations as Hurricane ...",
+          "source_page": "https://www.foxnews.com/us/centcom-continue-supporting-middle-east-operations-hurricane-milton-barrels-toward-florida-headquarters",
+          "image_url": "https://static.foxnews.com/foxnews.com/content/uploads/2024/01/GettyImages-634121802-1-e1705768131385.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "file": "assets/st-helena/scene-10/img-02.jpg",
+          "query": "CENTCOM headquarters",
+          "title": "CENTCOM to continue supporting Middle East operations as Hurricane ...",
+          "source_page": "https://www.foxnews.com/us/centcom-continue-supporting-middle-east-operations-hurricane-milton-barrels-toward-florida-headquarters",
+          "image_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2024/10/1200/675/macdill-map-tampa-florida.jpg?ve=1&tl=1",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "file": "assets/st-helena/scene-10/img-03.jpg",
+          "query": "US Marines",
+          "title": "Today in History: November 10, U.S. Marines first organized",
+          "source_page": "https://www.marinecorpstimes.com/home/middle-column/2022/11/10/today-in-history-november-10-us-marines-first-organized/",
+          "image_url": "https://www.marinecorpstimes.com/resizer/b4byUsy2yq7ZjI3vSGC6HrogMns=/1024x0/filters:format(jpg):quality(70)/cloudfront-us-east-1.images.arcpublishing.com/archetype/PLOABGKEIRB2BC6YDXP6HKZNEM.jpg",
+          "width": 1024,
+          "height": 654
+        }
+      ],
+      "clip_files": [],
+      "sfx_files": []
+    },
+    {
+      "index": 11,
+      "title": "The link",
+      "line": 108,
+      "keywords": [
+        "Marines",
+        "Navy That",
+        "ship",
+        "link",
+        "known",
+        "strike",
+        "day"
+      ],
+      "clips": [],
+      "transition": "cut",
+      "duration_ms": 12380,
+      "lower_thirds": [],
+      "callouts": [
+        "Strong reasoning. Not proof."
+      ],
+      "chapter": null,
+      "mood": "mystery",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "persian gulf"
+      ],
+      "sfx_queries": [],
+      "onscreen": null,
+      "narration": "So the link is: one known strike that day, one ship named as the target, and officials saying the Marines were on a ship that wasn't Navy. That's a strong line of reasoning. It isn't proof.",
+      "entities": [
+        "Marines",
+        "Navy That"
+      ],
+      "image_queries": [
+        "Strait of Hormuz satellite"
+      ],
+      "start_ms": 127730,
+      "end_ms": 140110,
+      "words": [
+        [
+          "so",
+          250
+        ],
+        [
+          "the",
+          390
+        ],
+        [
+          "link",
+          510
+        ],
+        [
+          "is",
+          730
+        ],
+        [
+          "one",
+          1270
+        ],
+        [
+          "known",
+          1650
+        ],
+        [
+          "strike",
+          1930
+        ],
+        [
+          "that",
+          2249
+        ],
+        [
+          "day",
+          2550
+        ],
+        [
+          "one",
+          2850
+        ],
+        [
+          "ship",
+          3450
+        ],
+        [
+          "named",
+          3850
+        ],
+        [
+          "as",
+          4090
+        ],
+        [
+          "the",
+          4370
+        ],
+        [
+          "target",
+          4470
+        ],
+        [
+          "and",
+          5190
+        ],
+        [
+          "officials",
+          5370
+        ],
+        [
+          "saying",
+          5710
+        ],
+        [
+          "the",
+          6150
+        ],
+        [
+          "marines",
+          6330
+        ],
+        [
+          "were",
+          6510
+        ],
+        [
+          "on",
+          6890
+        ],
+        [
+          "a",
+          7010
+        ],
+        [
+          "ship",
+          7110
+        ],
+        [
+          "that",
+          7390
+        ],
+        [
+          "wasn't",
+          7630
+        ],
+        [
+          "navy",
+          8190
+        ],
+        [
+          "that's",
+          8970
+        ],
+        [
+          "a",
+          9270
+        ],
+        [
+          "strong",
+          9330
+        ],
+        [
+          "line",
+          9550
+        ],
+        [
+          "of",
+          9970
+        ],
+        [
+          "reasoning",
+          10110
+        ],
+        [
+          "it",
+          11030
+        ],
+        [
+          "isn't",
+          11150
+        ],
+        [
+          "proof",
+          11590
+        ]
+      ],
+      "speech_ms": [
+        127980,
+        139540
+      ],
+      "beats_ms": [],
+      "image_files": [
+        {
+          "file": "assets/st-helena/scene-11/img-01.jpg",
+          "query": "Strait of Hormuz satellite",
+          "title": "Why closing the Strait of Hormuz would hurt Iran the most | Middle East Eye",
+          "source_page": "https://www.middleeasteye.net/news/why-closing-strait-hormuz-hurt-iran-most",
+          "image_url": "https://www.middleeasteye.net/sites/default/files/styles/max_2600x2600/public/images-story/strait-of-hormuz-iran-oman-satellite-afp.jpg.jpg?itok=7f8jOUnj",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "file": "assets/st-helena/scene-11/img-02.jpg",
+          "query": "Strait of Hormuz satellite",
+          "title": "Could Iran Carry Out Its Threat To Shut Down The Strait Of Hormuz?",
+          "source_page": "https://www.twz.com/news-features/could-iran-carry-out-its-threat-to-shut-the-strait-of-hormuz",
+          "image_url": "https://www.twz.com/wp-content/uploads/2025/06/Hormuz-map.jpg?strip=all&quality=85&w=1024",
+          "width": 1024,
+          "height": 555
+        },
+        {
+          "file": "assets/st-helena/scene-11/img-03.jpg",
+          "query": "Strait of Hormuz satellite",
+          "title": "‘Pay us’: Iran signals intentions to control Strait of Hormuz even ...",
+          "source_page": "https://www.geelongadvertiser.com.au/news/world/pay-us-iran-signals-intentions-to-keep-tight-control-over-strait-of-hormuz-even-after-war-with-the-us-and-israel-ends/news-story/dbe92bd51ff6973b782800539c0079bf",
+          "image_url": "https://content.api.news/v3/images/bin/e299411f382323537c94a99e8624af88",
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/st-helena/scene-11/stock-01.mp4",
+          "url": "https://www.pexels.com/video/jeddah-corniche-seaside-skyline-view-34747278/",
+          "start_ms": 0,
+          "end_ms": 15000,
+          "title": "Pexels video 34747278 ('persian gulf')",
+          "channel": "Md Amir Umar",
+          "source_page": "https://www.pexels.com/video/jeddah-corniche-seaside-skyline-view-34747278/",
+          "license": "Pexels License"
+        }
+      ],
+      "sfx_files": []
+    },
+    {
+      "index": 12,
+      "title": "Her history",
+      "line": 116,
+      "keywords": [
+        "St Helena",
+        "makes",
+        "interesting",
+        "history"
+      ],
+      "clips": [],
+      "transition": "zoom",
+      "duration_ms": 3340,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": "Why This Ship Is Strange",
+      "mood": "calm",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [],
+      "sfx_queries": [],
+      "onscreen": "Timeline graphic of the St. Helena's career, one stop per line.",
+      "narration": "What makes the St. Helena interesting is her history.",
+      "entities": [
+        "St Helena"
+      ],
+      "image_queries": [
+        "RMS St Helena Jamestown"
+      ],
+      "start_ms": 140110,
+      "end_ms": 143450,
+      "words": [
+        [
+          "what",
+          250
+        ],
+        [
+          "makes",
+          350
+        ],
+        [
+          "the",
+          570
+        ],
+        [
+          "st",
+          770
+        ],
+        [
+          "helena",
+          1150
+        ],
+        [
+          "interesting",
+          1310
+        ],
+        [
+          "is",
+          1770
+        ],
+        [
+          "her",
+          2350
+        ],
+        [
+          "history",
+          2510
+        ]
+      ],
+      "speech_ms": [
+        140360,
+        142900
+      ],
+      "beats_ms": [],
+      "image_files": [
+        {
+          "file": "assets/st-helena/scene-12/img-01.jpg",
+          "query": "RMS St Helena Jamestown",
+          "title": "Last voyage on the RMS St Helena - What The Saints Did Next",
+          "source_page": "https://whatthesaintsdidnext.com/going-home-say-goodbye-last-voyage-on-the-rms-st-helena/last-voyage-on-the-rms-st-helena-what-the-saints-did-next-3/",
+          "image_url": "https://whatthesaintsdidnext.com/wp-content/uploads/2017/11/171108-Last-voyage-on-the-RMS-St-Helena-05-anchored-in-Jamestown.jpg",
+          "width": 800,
+          "height": 533
+        },
+        {
+          "file": "assets/st-helena/scene-12/img-02.jpg",
+          "query": "RMS St Helena Jamestown",
+          "title": "RMS St Helena Itinerary, Current Position, Ship Review | CruiseMapper",
+          "source_page": "https://www.cruisemapper.com/ships/RMS-St-Helena-1314",
+          "image_url": "https://www.cruisemapper.com/images/ships/1314-5ab0aaa7288.jpg",
+          "width": 1000,
+          "height": 550
+        }
+      ],
+      "clip_files": [],
+      "sfx_files": []
+    },
+    {
+      "index": 13,
+      "title": "Royal Mail Ship",
+      "line": 124,
+      "keywords": [
+        "Royal Mail",
+        "Cape Town",
+        "Saint Helena",
+        "Ascension",
+        "South Atlantic",
+        "built",
+        "ship",
+        "gross"
+      ],
+      "clips": [],
+      "transition": "cut",
+      "duration_ms": 17960,
+      "lower_thirds": [
+        {
+          "name": "1990–2018",
+          "role": "Cape Town · St. Helena · Ascension"
+        }
+      ],
+      "callouts": [],
+      "chapter": null,
+      "mood": "calm",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [],
+      "sfx_queries": [
+        "ocean waves ship"
+      ],
+      "onscreen": null,
+      "narration": "She was built in 1989 as a Royal Mail ship, about 6,800 gross tons. From 1990 to 2018 she was the lifeline between Cape Town and the islands of Saint Helena and Ascension in the South Atlantic, carrying passengers, cargo and mail.",
+      "entities": [
+        "Royal Mail",
+        "Cape Town",
+        "Saint Helena",
+        "Ascension",
+        "South Atlantic"
+      ],
+      "image_queries": [
+        "RMS St Helena Cape Town",
+        "Saint Helena island Jamestown",
+        "Ascension Island"
+      ],
+      "start_ms": 143450,
+      "end_ms": 161410,
+      "words": [
+        [
+          "she",
+          250
+        ],
+        [
+          "was",
+          390
+        ],
+        [
+          "built",
+          530
+        ],
+        [
+          "in",
+          830
+        ],
+        [
+          "1989",
+          1010
+        ],
+        [
+          "as",
+          1790
+        ],
+        [
+          "a",
+          2390
+        ],
+        [
+          "royal",
+          2490
+        ],
+        [
+          "ship",
+          3090
+        ],
+        [
+          "about",
+          3870
+        ],
+        [
+          "six",
+          4030
+        ],
+        [
+          "800",
+          4410
+        ],
+        [
+          "gross",
+          5130
+        ],
+        [
+          "tons",
+          5770
+        ],
+        [
+          "from",
+          6750
+        ],
+        [
+          "1990",
+          6870
+        ],
+        [
+          "to",
+          7270
+        ],
+        [
+          "2018",
+          7930
+        ],
+        [
+          "she",
+          8510
+        ],
+        [
+          "was",
+          9270
+        ],
+        [
+          "the",
+          9430
+        ],
+        [
+          "lifeline",
+          9590
+        ],
+        [
+          "between",
+          10130
+        ],
+        [
+          "cape",
+          10510
+        ],
+        [
+          "town",
+          10790
+        ],
+        [
+          "and",
+          11090
+        ],
+        [
+          "the",
+          11450
+        ],
+        [
+          "islands",
+          11550
+        ],
+        [
+          "of",
+          11830
+        ],
+        [
+          "helena",
+          12490
+        ],
+        [
+          "and",
+          12710
+        ],
+        [
+          "ascension",
+          13050
+        ],
+        [
+          "in",
+          13450
+        ],
+        [
+          "the",
+          13850
+        ],
+        [
+          "south",
+          13930
+        ],
+        [
+          "atlantic",
+          14150
+        ],
+        [
+          "carrying",
+          15110
+        ],
+        [
+          "passengers",
+          15470
+        ],
+        [
+          "cargo",
+          16450
+        ],
+        [
+          "and",
+          17130
+        ],
+        [
+          "mail",
+          17210
+        ]
+      ],
+      "speech_ms": [
+        143700,
+        160840
+      ],
+      "beats_ms": [],
+      "image_files": [
+        {
+          "file": "assets/st-helena/scene-13/img-01.webp",
+          "query": "Saint Helena island Jamestown",
+          "title": "Jamestown • Saint Helena Travel Guide • Attractions",
+          "source_page": "https://jenmansafaris.com/attraction/jamestown/",
+          "image_url": "https://jenmansafaris.com/wp-content/uploads/2025/10/Jamestown-Saint-Helena-Island.webp",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "file": "assets/st-helena/scene-13/img-02.jpg",
+          "query": "RMS St Helena Cape Town",
+          "title": "Royal Mail Ship St Helena",
+          "source_page": "https://quirkycruise.com/royal-mail-ship-st-helena-line/",
+          "image_url": "https://quirkycruise.com/wp-content/uploads/2015/10/RMS-ST-HELENA-CAPE-TOWN-e1444072831437.jpg",
+          "width": 1024,
+          "height": 651
+        },
+        {
+          "file": "assets/st-helena/scene-13/img-03.jpg",
+          "query": "Ascension Island",
+          "title": "Where is Ascension Island and why is UK considering sending asylum ...",
+          "source_page": "https://uk.news.yahoo.com/ascension-island-explainer-uk-asylum-seekers-081243384.html",
+          "image_url": "https://s.yimg.com/ny/api/res/1.2/7o84nH5bVG2H999uCQuHuw--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyNDI7aD04MzE-/https://s.yimg.com/os/creatr-uploaded-images/2023-07/3112c250-35c0-11ee-befb-5b9e30136037",
+          "width": 1241,
+          "height": 831
+        }
+      ],
+      "clip_files": [],
+      "sfx_files": [
+        {
+          "file": "assets/st-helena/sfx/scene-ocean-waves-ship.mp3",
+          "title": "Ferry I.wav",
+          "author": "billox30",
+          "license": "https://creativecommons.org/licenses/by/4.0/",
+          "source_page": "https://freesound.org/people/billox30/sounds/353182/",
+          "duration_ms": 54514,
+          "query": "ocean waves ship"
+        }
+      ]
+    },
+    {
+      "index": 14,
+      "title": "Floating armory",
+      "line": 134,
+      "keywords": [
+        "Gulf",
+        "Extreme E",
+        "September",
+        "Antarctic",
+        "island",
+        "airport",
+        "retired",
+        "buyer"
+      ],
+      "clips": [],
+      "transition": "glitch",
+      "duration_ms": 22520,
+      "lower_thirds": [],
+      "callouts": [
+        "2018 — Planned conversion: floating armory"
+      ],
+      "chapter": null,
+      "mood": "tense",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [],
+      "sfx_queries": [],
+      "onscreen": "Highlight the 2018 entry on the timeline: \"Planned conversion: floating armory\".",
+      "narration": "When the island got an airport and she was retired, a buyer planned to turn her into a floating armory in the Gulf, a ship that stores weapons for private security teams guarding merchant vessels. After that she supported the Extreme E electric racing series. She went up for sale in September 2024. Her last reported charter was Antarctic cruises.",
+      "entities": [
+        "Gulf",
+        "Extreme E",
+        "September",
+        "Antarctic"
+      ],
+      "image_queries": [
+        "Saint Helena airport",
+        "St Helena ship Extreme E",
+        "Antarctica cruise ship"
+      ],
+      "start_ms": 161410,
+      "end_ms": 183930,
+      "words": [
+        [
+          "when",
+          250
+        ],
+        [
+          "the",
+          330
+        ],
+        [
+          "island",
+          430
+        ],
+        [
+          "got",
+          670
+        ],
+        [
+          "an",
+          950
+        ],
+        [
+          "airport",
+          1090
+        ],
+        [
+          "and",
+          1410
+        ],
+        [
+          "she",
+          1830
+        ],
+        [
+          "was",
+          2010
+        ],
+        [
+          "retired",
+          2150
+        ],
+        [
+          "a",
+          3150
+        ],
+        [
+          "buyer",
+          3210
+        ],
+        [
+          "planned",
+          3530
+        ],
+        [
+          "to",
+          3910
+        ],
+        [
+          "turn",
+          4070
+        ],
+        [
+          "her",
+          4330
+        ],
+        [
+          "into",
+          4490
+        ],
+        [
+          "a",
+          4750
+        ],
+        [
+          "floating",
+          4890
+        ],
+        [
+          "armory",
+          5170
+        ],
+        [
+          "in",
+          5930
+        ],
+        [
+          "the",
+          6050
+        ],
+        [
+          "gulf",
+          6150
+        ],
+        [
+          "a",
+          6990
+        ],
+        [
+          "ship",
+          7090
+        ],
+        [
+          "that",
+          7330
+        ],
+        [
+          "stores",
+          7510
+        ],
+        [
+          "weapons",
+          7790
+        ],
+        [
+          "for",
+          8170
+        ],
+        [
+          "private",
+          8570
+        ],
+        [
+          "security",
+          8870
+        ],
+        [
+          "teams",
+          9310
+        ],
+        [
+          "guarding",
+          9930
+        ],
+        [
+          "merchant",
+          10150
+        ],
+        [
+          "vessels",
+          10490
+        ],
+        [
+          "after",
+          11690
+        ],
+        [
+          "that",
+          12030
+        ],
+        [
+          "she",
+          12570
+        ],
+        [
+          "supported",
+          12750
+        ],
+        [
+          "the",
+          13190
+        ],
+        [
+          "extreme",
+          13390
+        ],
+        [
+          "e",
+          13770
+        ],
+        [
+          "electric",
+          14170
+        ],
+        [
+          "racing",
+          14690
+        ],
+        [
+          "series",
+          15010
+        ],
+        [
+          "she",
+          16210
+        ],
+        [
+          "went",
+          16490
+        ],
+        [
+          "up",
+          16630
+        ],
+        [
+          "for",
+          16750
+        ],
+        [
+          "sale",
+          16910
+        ],
+        [
+          "in",
+          17150
+        ],
+        [
+          "september",
+          17450
+        ],
+        [
+          "2024",
+          17770
+        ],
+        [
+          "her",
+          19430
+        ],
+        [
+          "last",
+          19670
+        ],
+        [
+          "reported",
+          19890
+        ],
+        [
+          "charter",
+          20270
+        ],
+        [
+          "was",
+          20610
+        ],
+        [
+          "antarctic",
+          21010
+        ],
+        [
+          "cruises",
+          21430
+        ]
+      ],
+      "speech_ms": [
+        161660,
+        183560
+      ],
+      "beats_ms": [],
+      "image_files": [
+        {
+          "file": "assets/st-helena/scene-14/img-01.jpg",
+          "query": "Saint Helena airport",
+          "title": "flights - St Helena Tourism",
+          "source_page": "http://www.sthelenatourism.com/flights/",
+          "image_url": "http://www.sthelenatourism.com/wp-content/uploads/2020/06/St-Helena-Airport.jpg",
+          "width": 1936,
+          "height": 1089
+        },
+        {
+          "file": "assets/st-helena/scene-14/img-02.jpg",
+          "query": "St Helena ship Extreme E",
+          "title": "Extreme E's ship St. Helena gets a fresh new look - TotallyEV",
+          "source_page": "https://totallyev.net/extreme-e-ship-st-helena/",
+          "image_url": "https://totallyev.net/wp-content/uploads/2020/09/Extreme-E-St-Helena.jpg",
+          "width": 1919,
+          "height": 1080
+        },
+        {
+          "file": "assets/st-helena/scene-14/img-03.jpg",
+          "query": "Antarctica cruise ship",
+          "title": "Antarctica Ships - Polar Cruises",
+          "source_page": "https://polarcruises.com/antarctica-ships/",
+          "image_url": "https://polarcruises.com/wp-content/uploads/2024/05/LEX-Antarctica-Marguerite-Bay-AA951-2-scaled.jpg",
+          "width": 2560,
+          "height": 1706
+        }
+      ],
+      "clip_files": [],
+      "sfx_files": []
+    },
+    {
+      "index": 15,
+      "title": "Stuck in the Gulf",
+      "line": 144,
+      "keywords": [
+        "August",
+        "Persian Gulf",
+        "Antarctic",
+        "reported",
+        "stuck",
+        "unable",
+        "season",
+        "strike"
+      ],
+      "clips": [],
+      "transition": "zoom",
+      "duration_ms": 11380,
+      "lower_thirds": [],
+      "callouts": [
+        "Persian Gulf · Aug 2026"
+      ],
+      "chapter": null,
+      "mood": "tense",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "persian gulf"
+      ],
+      "sfx_queries": [],
+      "onscreen": "Map with the ship icon inside the Persian Gulf, labeled \"Aug 2026\".",
+      "narration": "By August of this year she was reported stuck in the Persian Gulf, unable to make the Antarctic season. And at the time of the strike she was operated by a maritime security company.",
+      "entities": [
+        "August",
+        "Persian Gulf",
+        "Antarctic"
+      ],
+      "image_queries": [
+        "Persian Gulf map"
+      ],
+      "start_ms": 183930,
+      "end_ms": 195310,
+      "words": [
+        [
+          "by",
+          250
+        ],
+        [
+          "august",
+          510
+        ],
+        [
+          "of",
+          870
+        ],
+        [
+          "this",
+          1130
+        ],
+        [
+          "year",
+          1290
+        ],
+        [
+          "she",
+          1890
+        ],
+        [
+          "was",
+          1990
+        ],
+        [
+          "reported",
+          2110
+        ],
+        [
+          "stuck",
+          2450
+        ],
+        [
+          "in",
+          2890
+        ],
+        [
+          "the",
+          3190
+        ],
+        [
+          "persian",
+          3270
+        ],
+        [
+          "gulf",
+          3510
+        ],
+        [
+          "unable",
+          4390
+        ],
+        [
+          "to",
+          4630
+        ],
+        [
+          "make",
+          4950
+        ],
+        [
+          "the",
+          5130
+        ],
+        [
+          "antarctic",
+          5310
+        ],
+        [
+          "season",
+          5610
+        ],
+        [
+          "and",
+          6890
+        ],
+        [
+          "at",
+          6990
+        ],
+        [
+          "the",
+          7070
+        ],
+        [
+          "time",
+          7170
+        ],
+        [
+          "of",
+          7430
+        ],
+        [
+          "the",
+          7550
+        ],
+        [
+          "strike",
+          7670
+        ],
+        [
+          "she",
+          8450
+        ],
+        [
+          "was",
+          8550
+        ],
+        [
+          "operated",
+          8670
+        ],
+        [
+          "by",
+          8990
+        ],
+        [
+          "a",
+          9430
+        ],
+        [
+          "maritime",
+          9530
+        ],
+        [
+          "security",
+          9770
+        ],
+        [
+          "company",
+          10390
+        ]
+      ],
+      "speech_ms": [
+        184180,
+        194900
+      ],
+      "beats_ms": [],
+      "image_files": [
+        {
+          "file": "assets/st-helena/scene-15/img-01.jpg",
+          "query": "Persian Gulf map",
+          "title": "Persian Gulf",
+          "source_page": "https://fity.club/lists/suggestions/Persian-Gulf/",
+          "image_url": "http://ontheworldmap.com/oceans-and-seas/persian-gulf/large-detailed-map-of-persian-gulf-with-cities-and-towns.jpg",
+          "width": 1959,
+          "height": 1742
+        },
+        {
+          "file": "assets/st-helena/scene-15/img-02.gif",
+          "query": "Persian Gulf map",
+          "title": "Political Map Of Persian Gulf Nations Online Project",
+          "source_page": "https://narodnatribuna.info/lists/m/political-map-of-persian-gulf-nations-online-project/",
+          "image_url": "https://ian.macky.net/pat/map/pers/persblu.gif",
+          "width": 2200,
+          "height": 1800
+        },
+        {
+          "file": "assets/st-helena/scene-15/img-03.gif",
+          "query": "Persian Gulf map",
+          "title": "Persian Gulf States Map , Persian Gulf Maps – MTTVU",
+          "source_page": "https://wcdish.com/persian-gulf-states-map-persian-gulf-maps/",
+          "image_url": "https://cdn.britannica.com/45/1645-050-36D63645/Persian-Gulf.jpg",
+          "width": 1600,
+          "height": 1415
+        }
+      ],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/st-helena/scene-15/stock-01.mp4",
+          "url": "https://www.pexels.com/video/scenic-view-of-izmir-gulf-waterfront-32586732/",
+          "start_ms": 0,
+          "end_ms": 5000,
+          "title": "Pexels video 32586732 ('persian gulf')",
+          "channel": "Doğan Alpaslan  Demir",
+          "source_page": "https://www.pexels.com/video/scenic-view-of-izmir-gulf-waterfront-32586732/",
+          "license": "Pexels License"
+        }
+      ],
+      "sfx_files": []
+    },
+    {
+      "index": 16,
+      "title": "What you'd describe",
+      "line": 153,
+      "keywords": [
+        "Gulf If",
+        "Marines",
+        "ship",
+        "mid-sized",
+        "passenger",
+        "cabins",
+        "cargo"
+      ],
+      "clips": [],
+      "transition": "cut",
+      "duration_ms": 15700,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": null,
+      "mood": "tense",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "ocean freighter"
+      ],
+      "sfx_queries": [],
+      "onscreen": null,
+      "narration": "So: a mid-sized ship with passenger cabins and cargo space, with a background in armed security work, already inside the Gulf. If you wanted a ship to put Marines on without using a warship, that's close to what you'd describe.",
+      "entities": [
+        "Gulf If",
+        "Marines"
+      ],
+      "image_queries": [
+        "RMS St Helena ship",
+        "armed maritime security team ship"
+      ],
+      "start_ms": 195310,
+      "end_ms": 211010,
+      "words": [
+        [
+          "so",
+          250
+        ],
+        [
+          "a",
+          1370
+        ],
+        [
+          "ship",
+          1990
+        ],
+        [
+          "with",
+          2390
+        ],
+        [
+          "passenger",
+          2590
+        ],
+        [
+          "cabins",
+          2990
+        ],
+        [
+          "and",
+          3590
+        ],
+        [
+          "cargo",
+          3770
+        ],
+        [
+          "space",
+          4030
+        ],
+        [
+          "with",
+          4890
+        ],
+        [
+          "a",
+          5050
+        ],
+        [
+          "background",
+          5130
+        ],
+        [
+          "in",
+          5550
+        ],
+        [
+          "armed",
+          5810
+        ],
+        [
+          "security",
+          6050
+        ],
+        [
+          "work",
+          6510
+        ],
+        [
+          "already",
+          6950
+        ],
+        [
+          "inside",
+          7710
+        ],
+        [
+          "the",
+          8230
+        ],
+        [
+          "gulf",
+          8570
+        ],
+        [
+          "if",
+          9510
+        ],
+        [
+          "you",
+          9730
+        ],
+        [
+          "wanted",
+          9850
+        ],
+        [
+          "a",
+          10070
+        ],
+        [
+          "ship",
+          10210
+        ],
+        [
+          "to",
+          10470
+        ],
+        [
+          "put",
+          10630
+        ],
+        [
+          "marines",
+          10850
+        ],
+        [
+          "on",
+          11010
+        ],
+        [
+          "without",
+          11490
+        ],
+        [
+          "using",
+          11710
+        ],
+        [
+          "a",
+          12210
+        ],
+        [
+          "warship",
+          12350
+        ],
+        [
+          "that's",
+          12810
+        ],
+        [
+          "close",
+          13650
+        ],
+        [
+          "to",
+          13870
+        ],
+        [
+          "what",
+          14170
+        ],
+        [
+          "you'd",
+          14330
+        ],
+        [
+          "describe",
+          14550
+        ]
+      ],
+      "speech_ms": [
+        195560,
+        210120
+      ],
+      "beats_ms": [],
+      "image_files": [
+        {
+          "file": "assets/st-helena/scene-16/img-01.jpg",
+          "query": "armed maritime security team ship",
+          "title": "Coast Guard Maritime Security Response Teams board and fight on ships ...",
+          "source_page": "http://static7.businessinsider.com/coast-guard-maritime-security-response-teams-board-and-fight-on-ships-2019-4",
+          "image_url": "https://static2.businessinsider.com/image/5ca7581916c958695d6284c8-1400/2246256.jpg",
+          "width": 1400,
+          "height": 934
+        }
+      ],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/st-helena/scene-16/stock-01.mp4",
+          "url": "https://www.pexels.com/video/aerial-view-of-cargo-ship-sailing-at-sea-37287417/",
+          "start_ms": 0,
+          "end_ms": 15000,
+          "title": "Pexels video 37287417 ('ocean freighter')",
+          "channel": "Burnard Media",
+          "source_page": "https://www.pexels.com/video/aerial-view-of-cargo-ship-sailing-at-sea-37287417/",
+          "license": "Pexels License"
+        }
+      ],
+      "sfx_files": []
+    },
+    {
+      "index": 17,
+      "title": "History",
+      "line": 161,
+      "keywords": [
+        "part",
+        "belongs",
+        "confirmed",
+        "pile",
+        "history"
+      ],
+      "clips": [],
+      "transition": "zoom",
+      "duration_ms": 4900,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": "Has the U.S. Done This Before?",
+      "mood": "calm",
+      "fx": [
+        "archive"
+      ],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [],
+      "sfx_queries": [
+        "old film projector"
+      ],
+      "onscreen": "Black-and-white WWII photo of a Navy Armed Guard gun crew on a merchant ship.",
+      "narration": "This next part belongs in the confirmed pile, because it's history.",
+      "entities": [],
+      "image_queries": [
+        "Navy Armed Guard WWII gun crew Liberty ship black and white"
+      ],
+      "start_ms": 211010,
+      "end_ms": 215910,
+      "words": [
+        [
+          "this",
+          250
+        ],
+        [
+          "next",
+          450
+        ],
+        [
+          "part",
+          670
+        ],
+        [
+          "belongs",
+          1050
+        ],
+        [
+          "in",
+          1370
+        ],
+        [
+          "the",
+          1770
+        ],
+        [
+          "confirmed",
+          1870
+        ],
+        [
+          "pile",
+          2210
+        ],
+        [
+          "because",
+          3170
+        ],
+        [
+          "it's",
+          3410
+        ],
+        [
+          "history",
+          3930
+        ]
+      ],
+      "speech_ms": [
+        211260,
+        215340
+      ],
+      "beats_ms": [],
+      "image_files": [
+        {
+          "file": "assets/st-helena/scene-17/img-01.jpg",
+          "query": "Navy Armed Guard WWII gun crew Liberty ship black and white",
+          "title": "David Gibbins — A Merchant Navy gun crew in action, Part 1: the gun and ...",
+          "source_page": "https://davidgibbins.com/journal/2015/3/21/a-merchant-navy-gun-crew-in-action-february-1941",
+          "image_url": "https://images.squarespace-cdn.com/content/v1/5179a19ee4b06ea9dd760b54/1586761674640-ESC1WXV7J7CB2SYD4KPS/Gibbins+LW+gun+crew+VERY+FINAL+VERSION+8420+compressed+BW.jpg",
+          "width": 2500,
+          "height": 1716
+        }
+      ],
+      "clip_files": [],
+      "sfx_files": [
+        {
+          "file": "assets/st-helena/sfx/scene-old-film-projector.mp3",
+          "title": "Digital Projector",
+          "author": "IENBA",
+          "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+          "source_page": "https://freesound.org/people/IENBA/sounds/748057/",
+          "duration_ms": 20000,
+          "query": "old film projector"
+        }
+      ]
+    },
+    {
+      "index": 18,
+      "title": "Navy Armed Guard",
+      "line": 171,
+      "keywords": [
+        "World Wars",
+        "Second World War",
+        "U.S Navy Armed Guard",
+        "ships",
+        "merchant",
+        "carried",
+        "small",
+        "military"
+      ],
+      "clips": [],
+      "transition": "cut",
+      "duration_ms": 11260,
+      "lower_thirds": [
+        {
+          "name": "U.S. Navy Armed Guard",
+          "role": "Gun crews on merchant ships, WWII"
+        }
+      ],
+      "callouts": [],
+      "chapter": null,
+      "mood": "calm",
+      "fx": [
+        "archive"
+      ],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [],
+      "sfx_queries": [
+        "old film projector"
+      ],
+      "onscreen": null,
+      "narration": "In both World Wars, merchant ships carried small military gun crews. In the Second World War the U.S. Navy Armed Guard put sailors and guns on civilian cargo ships.",
+      "entities": [
+        "World Wars",
+        "Second World War",
+        "U.S Navy Armed Guard"
+      ],
+      "image_queries": [
+        "US Navy Armed Guard WWII",
+        "Liberty ship convoy WWII"
+      ],
+      "start_ms": 215910,
+      "end_ms": 227170,
+      "words": [
+        [
+          "in",
+          250
+        ],
+        [
+          "both",
+          350
+        ],
+        [
+          "world",
+          570
+        ],
+        [
+          "wars",
+          870
+        ],
+        [
+          "merchant",
+          1650
+        ],
+        [
+          "ships",
+          1850
+        ],
+        [
+          "carried",
+          2290
+        ],
+        [
+          "small",
+          2670
+        ],
+        [
+          "military",
+          3010
+        ],
+        [
+          "gun",
+          3530
+        ],
+        [
+          "crews",
+          3950
+        ],
+        [
+          "in",
+          4930
+        ],
+        [
+          "the",
+          5110
+        ],
+        [
+          "second",
+          5190
+        ],
+        [
+          "world",
+          5470
+        ],
+        [
+          "war",
+          5690
+        ],
+        [
+          "the",
+          6370
+        ],
+        [
+          "u",
+          6450
+        ],
+        [
+          "s",
+          6630
+        ],
+        [
+          "navy",
+          7110
+        ],
+        [
+          "armed",
+          7110
+        ],
+        [
+          "guard",
+          7470
+        ],
+        [
+          "put",
+          7850
+        ],
+        [
+          "sailors",
+          8210
+        ],
+        [
+          "and",
+          8470
+        ],
+        [
+          "guns",
+          8950
+        ],
+        [
+          "on",
+          9210
+        ],
+        [
+          "civilian",
+          9570
+        ],
+        [
+          "cargo",
+          9890
+        ],
+        [
+          "ships",
+          10310
+        ]
+      ],
+      "speech_ms": [
+        216160,
+        226640
+      ],
+      "beats_ms": [],
+      "image_files": [
+        {
+          "file": "assets/st-helena/scene-18/img-01.jpg",
+          "query": "US Navy Armed Guard WWII",
+          "title": "World War II U.S. Navy Armed Guard and World War II U.S. M… | Flickr",
+          "source_page": "https://www.flickr.com/photos/sheenachi/2815353943",
+          "image_url": "https://live.staticflickr.com/3211/2815353943_59d0681f35_b.jpg",
+          "width": 1024,
+          "height": 768
+        },
+        {
+          "file": "assets/st-helena/scene-18/img-02.jpg",
+          "query": "Liberty ship convoy WWII",
+          "title": "Wwii Liberty Ships",
+          "source_page": "https://ar.inspiredpencil.com/pictures-2023/wwii-liberty-ships",
+          "image_url": "https://49fe30bb3aa7406c16dc-5c968119d095dc32d807923c59347cc2.ssl.cf1.rackcdn.com/2014.346.177_1.jpg",
+          "width": 3600,
+          "height": 2471
+        },
+        {
+          "file": "assets/st-helena/scene-18/img-03.jpg",
+          "query": "US Navy Armed Guard WWII",
+          "title": "WW2 WWII Photo US Navy Guards on IJN Battleship Nagato World War Two ...",
+          "source_page": "https://www.ebay.com/itm/266150185751",
+          "image_url": "https://i.ebayimg.com/images/g/YtAAAOSwXoJcfMMo/s-l1600.jpg",
+          "width": 960,
+          "height": 960
+        }
+      ],
+      "clip_files": [],
+      "sfx_files": [
+        {
+          "file": "assets/st-helena/sfx/scene-old-film-projector.mp3",
+          "title": "Digital Projector",
+          "author": "IENBA",
+          "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+          "source_page": "https://freesound.org/people/IENBA/sounds/748057/",
+          "duration_ms": 20000,
+          "query": "old film projector"
+        }
+      ]
+    },
+    {
+      "index": 19,
+      "title": "Tanker War",
+      "line": 181,
+      "keywords": [
+        "Tanker War",
+        "U.S",
+        "waters",
+        "used",
+        "leased",
+        "commercial",
+        "barges"
+      ],
+      "clips": [],
+      "transition": "glitch",
+      "duration_ms": 11500,
+      "lower_thirds": [],
+      "callouts": [
+        "Mobile sea bases, Persian Gulf, 1987–89"
+      ],
+      "chapter": null,
+      "mood": "tense",
+      "fx": [
+        "archive"
+      ],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [],
+      "sfx_queries": [],
+      "onscreen": "1980s Tanker War footage. Caption: \"Mobile sea bases, Persian Gulf, 1987–89\".",
+      "narration": "In the Tanker War of the 1980s, in these same waters, the U.S. used leased commercial barges as floating bases for patrol boats and helicopters, instead of tying up warships.",
+      "entities": [
+        "Tanker War",
+        "U.S"
+      ],
+      "image_queries": [
+        "Operation Earnest Will tanker war 1987 Persian Gulf barge"
+      ],
+      "start_ms": 227170,
+      "end_ms": 238670,
+      "words": [
+        [
+          "in",
+          250
+        ],
+        [
+          "the",
+          350
+        ],
+        [
+          "tanker",
+          430
+        ],
+        [
+          "war",
+          710
+        ],
+        [
+          "of",
+          1050
+        ],
+        [
+          "the",
+          1250
+        ],
+        [
+          "1980s",
+          1350
+        ],
+        [
+          "in",
+          2350
+        ],
+        [
+          "these",
+          2550
+        ],
+        [
+          "same",
+          2690
+        ],
+        [
+          "waters",
+          3050
+        ],
+        [
+          "the",
+          3950
+        ],
+        [
+          "u",
+          4050
+        ],
+        [
+          "s",
+          4270
+        ],
+        [
+          "used",
+          4650
+        ],
+        [
+          "leased",
+          4790
+        ],
+        [
+          "commercial",
+          5130
+        ],
+        [
+          "barges",
+          5470
+        ],
+        [
+          "as",
+          6310
+        ],
+        [
+          "floating",
+          6490
+        ],
+        [
+          "bases",
+          6770
+        ],
+        [
+          "for",
+          7150
+        ],
+        [
+          "patrol",
+          7610
+        ],
+        [
+          "boats",
+          7870
+        ],
+        [
+          "and",
+          8190
+        ],
+        [
+          "helicopters",
+          8470
+        ],
+        [
+          "instead",
+          9570
+        ],
+        [
+          "of",
+          9810
+        ],
+        [
+          "tying",
+          10010
+        ],
+        [
+          "up",
+          10250
+        ],
+        [
+          "warships",
+          10470
+        ]
+      ],
+      "speech_ms": [
+        227420,
+        237840
+      ],
+      "beats_ms": [],
+      "image_files": [
+        {
+          "file": "assets/st-helena/scene-19/img-02.jpg",
+          "query": "Operation Earnest Will tanker war 1987 Persian Gulf barge",
+          "title": "The Tanker War - The Naval Review",
+          "source_page": "https://www.naval-review.com/news-views/the-tanker-war/",
+          "image_url": "https://www.naval-review.com/app/uploads/2026/04/02-1024x624.jpg",
+          "width": 1024,
+          "height": 624
+        },
+        {
+          "file": "assets/st-helena/scene-19/img-03.jpg",
+          "query": "Operation Earnest Will tanker war 1987 Persian Gulf barge",
+          "title": "A deadly fight 33 years ago shows just how destructive a war between ...",
+          "source_page": "https://www.yahoo.com/news/deadly-fight-33-years-ago-121000262.html",
+          "image_url": "https://s.yimg.com/ny/api/res/1.2/hORCt735Ok2PX_wjev8GBQ--/YXBwaWQ9aGlnaGxhbmRlcjt3PTk2MDtoPTY0MA--/https://media.zenfs.com/en/business_insider_articles_888/616f87e31cbf9d0bd308fe60879c84a5",
+          "width": 960,
+          "height": 640
+        }
+      ],
+      "clip_files": [],
+      "sfx_files": []
+    },
+    {
+      "index": 20,
+      "title": "26th MEU",
+      "line": 192,
+      "keywords": [
+        "USNI News",
+        "Marines",
+        "Marine Expeditionary Unit",
+        "Strait",
+        "Hormuz",
+        "reported",
+        "trained",
+        "provide"
+      ],
+      "clips": [],
+      "transition": "zoom",
+      "duration_ms": 13400,
+      "lower_thirds": [
+        {
+          "name": "USNI News, 2023",
+          "role": "~100 Marines, 26th MEU"
+        }
+      ],
+      "callouts": [],
+      "chapter": null,
+      "mood": "tense",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "marines"
+      ],
+      "sfx_queries": [],
+      "onscreen": "USNI News headline, 2023. Caption: \"100 Marines, 26th MEU\".",
+      "narration": "And in 2023, USNI News reported that about 100 Marines from the 26th Marine Expeditionary Unit had been trained to provide armed security aboard foreign commercial ships going through the Strait of Hormuz.",
+      "entities": [
+        "USNI News",
+        "Marines",
+        "Marine Expeditionary Unit",
+        "Strait",
+        "Hormuz"
+      ],
+      "image_queries": [
+        "26th Marine Expeditionary Unit",
+        "Marines Strait of Hormuz 2023"
+      ],
+      "start_ms": 238670,
+      "end_ms": 252070,
+      "words": [
+        [
+          "and",
+          250
+        ],
+        [
+          "in",
+          350
+        ],
+        [
+          "2023",
+          470
+        ],
+        [
+          "usni",
+          1790
+        ],
+        [
+          "news",
+          2330
+        ],
+        [
+          "reported",
+          2710
+        ],
+        [
+          "that",
+          3170
+        ],
+        [
+          "about",
+          3510
+        ],
+        [
+          "100",
+          3690
+        ],
+        [
+          "marines",
+          4170
+        ],
+        [
+          "from",
+          4670
+        ],
+        [
+          "the",
+          5190
+        ],
+        [
+          "26th",
+          5330
+        ],
+        [
+          "marine",
+          6330
+        ],
+        [
+          "expeditionary",
+          6330
+        ],
+        [
+          "unit",
+          7230
+        ],
+        [
+          "had",
+          7570
+        ],
+        [
+          "been",
+          7970
+        ],
+        [
+          "trained",
+          8090
+        ],
+        [
+          "to",
+          8350
+        ],
+        [
+          "provide",
+          8630
+        ],
+        [
+          "armed",
+          8870
+        ],
+        [
+          "security",
+          9290
+        ],
+        [
+          "aboard",
+          9790
+        ],
+        [
+          "foreign",
+          10270
+        ],
+        [
+          "commercial",
+          10770
+        ],
+        [
+          "ships",
+          11010
+        ],
+        [
+          "going",
+          11670
+        ],
+        [
+          "through",
+          11890
+        ],
+        [
+          "the",
+          12210
+        ],
+        [
+          "strait",
+          12310
+        ],
+        [
+          "of",
+          12530
+        ],
+        [
+          "hormuz",
+          12730
+        ]
+      ],
+      "speech_ms": [
+        238920,
+        251740
+      ],
+      "beats_ms": [],
+      "image_files": [
+        {
+          "file": "assets/st-helena/scene-20/img-01.jpg",
+          "query": "Marines Strait of Hormuz 2023",
+          "title": "US Military May Put Armed Troops on Commercial Ships in Strait of ...",
+          "source_page": "https://www.thenationalherald.com/us-military-may-put-armed-troops-on-commercial-ships-in-strait-of-hormuz-to-stop-iran-seizures/",
+          "image_url": "https://www.thenationalherald.com/wp-content/uploads/2023/08/AP23215607070697.jpg",
+          "width": 1000,
+          "height": 563
+        },
+        {
+          "file": "assets/st-helena/scene-20/img-02.jpg",
+          "query": "26th Marine Expeditionary Unit",
+          "title": "DVIDS - News - 26th Marine Expeditionary Unit conducts NEO training ...",
+          "source_page": "https://www.dvidshub.net/news/443576/26th-marine-expeditionary-unit-conducts-neo-training-amidst-sudan-evacuation",
+          "image_url": "https://d1ldvf68ux039x.cloudfront.net/thumbs/photos/2304/7761065/1000w_q95.jpg",
+          "width": 1000,
+          "height": 667
+        },
+        {
+          "file": "assets/st-helena/scene-20/img-03.png",
+          "query": "Marines Strait of Hormuz 2023",
+          "title": "US Forces Arrive To Support Deterrence Efforts At Strait Of Hormuz ...",
+          "source_page": "https://www.eurasiareview.com/08082023-us-forces-arrive-to-support-deterrence-efforts-at-strait-of-hormuz/",
+          "image_url": "https://www.eurasiareview.com/wp-content/uploads/2023/08/a-121.png",
+          "width": 800,
+          "height": 450
+        }
+      ],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/st-helena/scene-20/stock-01.mp4",
+          "url": "https://www.pexels.com/video/drone-footage-of-yachts-and-a-ship-at-sea-11329381/",
+          "start_ms": 0,
+          "end_ms": 15000,
+          "title": "Pexels video 11329381 ('marines')",
+          "channel": "Giorgi Chkhaidze",
+          "source_page": "https://www.pexels.com/video/drone-footage-of-yachts-and-a-ship-at-sea-11329381/",
+          "license": "Pexels License"
+        }
+      ],
+      "sfx_files": []
+    },
+    {
+      "index": 21,
+      "title": "Not new",
+      "line": 202,
+      "keywords": [
+        "Marines",
+        "Navy",
+        "Hormuz",
+        "working",
+        "non-navy",
+        "ship",
+        "wouldn't",
+        "idea"
+      ],
+      "clips": [],
+      "transition": "cut",
+      "duration_ms": 8139,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": null,
+      "mood": "tense",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "military ship"
+      ],
+      "sfx_queries": [],
+      "onscreen": null,
+      "narration": "So Marines working from a non-Navy ship in Hormuz wouldn't be new. The idea has been planned for before.",
+      "entities": [
+        "Marines",
+        "Navy",
+        "Hormuz"
+      ],
+      "image_queries": [
+        "Strait of Hormuz"
+      ],
+      "start_ms": 252070,
+      "end_ms": 260209,
+      "words": [
+        [
+          "so",
+          250
+        ],
+        [
+          "marines",
+          1090
+        ],
+        [
+          "working",
+          1430
+        ],
+        [
+          "from",
+          1830
+        ],
+        [
+          "a",
+          2190
+        ],
+        [
+          "non",
+          2290
+        ],
+        [
+          "navy",
+          2530
+        ],
+        [
+          "ship",
+          2870
+        ],
+        [
+          "in",
+          3230
+        ],
+        [
+          "hormuz",
+          3410
+        ],
+        [
+          "wouldn't",
+          3850
+        ],
+        [
+          "be",
+          4490
+        ],
+        [
+          "new",
+          4610
+        ],
+        [
+          "the",
+          4850
+        ],
+        [
+          "idea",
+          5570
+        ],
+        [
+          "has",
+          5750
+        ],
+        [
+          "been",
+          6209
+        ],
+        [
+          "planned",
+          6350
+        ],
+        [
+          "for",
+          6590
+        ],
+        [
+          "before",
+          6930
+        ]
+      ],
+      "speech_ms": [
+        252320,
+        259320
+      ],
+      "beats_ms": [],
+      "image_files": [
+        {
+          "file": "assets/st-helena/scene-21/img-01.png",
+          "query": "Strait of Hormuz",
+          "title": "US asks China to stop Iran from closing Strait of Hormuz - BBC News",
+          "source_page": "https://www.bbc.co.uk/news/articles/c056pyv723vo",
+          "image_url": "https://ichef.bbci.co.uk/ace/standard/1280/cpsprodpb/3f9f/live/ccbdbb80-501f-11f0-86d5-3b52b53af158.png",
+          "width": 1280,
+          "height": 1104
+        },
+        {
+          "file": "assets/st-helena/scene-21/img-02.png",
+          "query": "Strait of Hormuz",
+          "title": "Iran Explores Massive Undersea Gas Fields Beneath Strait of Hormuz in ...",
+          "source_page": "https://www.ibtimes.com.au/iran-gas-exploration-strait-hormuz-1869016",
+          "image_url": "https://d.ibtimes.com.au/en/full/1893577/strait-hormuz-traffic-near-standstill-despite-us-iran-ceasefire-only.png",
+          "width": 1536,
+          "height": 1024
+        },
+        {
+          "file": "assets/st-helena/scene-21/img-03.jpg",
+          "query": "Strait of Hormuz",
+          "title": "List of Important Straits | Map, Strategic, & Economic Significance ...",
+          "source_page": "https://www.britannica.com/topic/List-of-Important-Straits",
+          "image_url": "https://cdn.britannica.com/36/286736-050-76529665/strait-of-hormuz-persian-gulf-oman-iran-uae.jpg",
+          "width": 2000,
+          "height": 1600
+        }
+      ],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/st-helena/scene-21/stock-01.mp4",
+          "url": "https://www.pexels.com/video/people-in-queue-to-military-ship-12859923/",
+          "start_ms": 0,
+          "end_ms": 15000,
+          "title": "Pexels video 12859923 ('military ship')",
+          "channel": "JANILSON PEREIRA TRARBACH",
+          "source_page": "https://www.pexels.com/video/people-in-queue-to-military-ship-12859923/",
+          "license": "Pexels License"
+        }
+      ],
+      "sfx_files": []
+    },
+    {
+      "index": 22,
+      "title": "Project Freedom",
+      "line": 209,
+      "keywords": [
+        "U.S",
+        "Operation Project Freedom",
+        "Defense Secretary Hegseth",
+        "pile",
+        "three",
+        "speculation",
+        "run",
+        "escort"
+      ],
+      "clips": [],
+      "transition": "zoom",
+      "duration_ms": 19261,
+      "lower_thirds": [
+        {
+          "name": "Operation Project Freedom",
+          "role": "Launched May 4, 2026: escort merchant shipping"
+        }
+      ],
+      "callouts": [],
+      "chapter": "Escort, or Something Else?",
+      "mood": "tense",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "military ship"
+      ],
+      "sfx_queries": [
+        "radar sonar ping"
+      ],
+      "onscreen": "Operation Project Freedom card: \"Launched May 4, 2026: escort merchant shipping\".",
+      "narration": "Now pile three: speculation. Since May, the U.S. has run Operation Project Freedom to escort merchant ships through the strait, mostly with guided-missile destroyers. Defense Secretary Hegseth called it \"defensive in nature, focused in scope and temporary in duration.\"",
+      "entities": [
+        "U.S",
+        "Operation Project Freedom",
+        "Defense Secretary Hegseth"
+      ],
+      "image_queries": [
+        "guided missile destroyer escort tanker",
+        "Pete Hegseth"
+      ],
+      "start_ms": 260209,
+      "end_ms": 279470,
+      "words": [
+        [
+          "now",
+          250
+        ],
+        [
+          "pile",
+          771
+        ],
+        [
+          "three",
+          951
+        ],
+        [
+          "speculation",
+          1991
+        ],
+        [
+          "since",
+          3591
+        ],
+        [
+          "may",
+          3771
+        ],
+        [
+          "the",
+          4511
+        ],
+        [
+          "u",
+          4591
+        ],
+        [
+          "s",
+          4811
+        ],
+        [
+          "has",
+          5011
+        ],
+        [
+          "run",
+          5231
+        ],
+        [
+          "operation",
+          5411
+        ],
+        [
+          "project",
+          5731
+        ],
+        [
+          "freedom",
+          6571
+        ],
+        [
+          "to",
+          7051
+        ],
+        [
+          "escort",
+          7471
+        ],
+        [
+          "merchant",
+          7731
+        ],
+        [
+          "ships",
+          8111
+        ],
+        [
+          "through",
+          8551
+        ],
+        [
+          "the",
+          8851
+        ],
+        [
+          "strait",
+          8971
+        ],
+        [
+          "mostly",
+          9651
+        ],
+        [
+          "with",
+          9971
+        ],
+        [
+          "guided",
+          10291
+        ],
+        [
+          "missile",
+          10551
+        ],
+        [
+          "destroyers",
+          10851
+        ],
+        [
+          "defense",
+          12131
+        ],
+        [
+          "secretary",
+          12471
+        ],
+        [
+          "hegseth",
+          13051
+        ],
+        [
+          "called",
+          13751
+        ],
+        [
+          "it",
+          13931
+        ],
+        [
+          "defensive",
+          14151
+        ],
+        [
+          "in",
+          14671
+        ],
+        [
+          "nature",
+          15091
+        ],
+        [
+          "focused",
+          15911
+        ],
+        [
+          "in",
+          16071
+        ],
+        [
+          "scope",
+          16351
+        ],
+        [
+          "and",
+          17091
+        ],
+        [
+          "temporary",
+          17151
+        ],
+        [
+          "in",
+          17571
+        ],
+        [
+          "duration",
+          18011
+        ]
+      ],
+      "speech_ms": [
+        260459,
+        278360
+      ],
+      "beats_ms": [],
+      "image_files": [
+        {
+          "file": "assets/st-helena/scene-22/img-01.jpg",
+          "query": "guided missile destroyer escort tanker",
+          "title": "Navy guided-missile destroyer chases down a tanker trying to sail to a ...",
+          "source_page": "https://www.thesun.ie/news/16874388/navy-guided-missile-destroyer-tanker-iran/",
+          "image_url": "https://www.thesun.ie/wp-content/uploads/sites/3/2026/04/newspress-collage-42orwwo6h-1777162277033.jpg?quality=90&strip=all&1777167672&w=1920&h=1080&crop=1",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "file": "assets/st-helena/scene-22/img-02.jpg",
+          "query": "Pete Hegseth",
+          "title": "Pete Hegseth Issues New Pentagon Order Ahead of the Midterms - Reality Tea",
+          "source_page": "https://www.realitytea.com/2026/09/29/pete-hegseth-midterm-election-cyber-attack-security-memo/",
+          "image_url": "https://www.realitytea.com/wp-content/uploads/sites/6/2026/09/Pete-Hegseth-2.jpg",
+          "width": 1200,
+          "height": 675
+        }
+      ],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/st-helena/scene-22/stock-01.mp4",
+          "url": "https://www.pexels.com/video/aerial-view-of-abandoned-cargo-ships-in-harbor-33256979/",
+          "start_ms": 0,
+          "end_ms": 15000,
+          "title": "Pexels video 33256979 ('military ship')",
+          "channel": "Waddle Aero",
+          "source_page": "https://www.pexels.com/video/aerial-view-of-abandoned-cargo-ships-in-harbor-33256979/",
+          "license": "Pexels License"
+        }
+      ],
+      "sfx_files": [
+        {
+          "file": "assets/st-helena/sfx/scene-radar-sonar-ping.mp3",
+          "title": "Submarine Sonar",
+          "author": "Breviceps",
+          "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+          "source_page": "https://freesound.org/people/Breviceps/sounds/493162/",
+          "duration_ms": 9441,
+          "query": "radar sonar ping"
+        }
+      ]
+    },
+    {
+      "index": 23,
+      "title": "Armed merchant cruiser",
+      "line": 221,
+      "keywords": [
+        "Sal Mercogliano",
+        "St Helena",
+        "shipping",
+        "analyst",
+        "asked",
+        "whether",
+        "turned"
+      ],
+      "clips": [],
+      "transition": "glitch",
+      "duration_ms": 12940,
+      "lower_thirds": [],
+      "callouts": [
+        "CONCEPT — NOT THIS SHIP"
+      ],
+      "chapter": null,
+      "mood": "mystery",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "container ship"
+      ],
+      "sfx_queries": [],
+      "onscreen": "Concept art of a container ship carrying containerized missile launchers. Label: \"CONCEPT — NOT THIS SHIP\".",
+      "narration": "Shipping analyst Sal Mercogliano has asked whether the St. Helena was turned into a kind of armed merchant cruiser, using weapons that come packed in shipping containers. Naval writers have argued for that idea for decades.",
+      "entities": [
+        "Sal Mercogliano",
+        "St Helena"
+      ],
+      "image_queries": [
+        "containerized missile launcher ship",
+        "Sal Mercogliano"
+      ],
+      "start_ms": 279470,
+      "end_ms": 292410,
+      "words": [
+        [
+          "shipping",
+          250
+        ],
+        [
+          "analyst",
+          250
+        ],
+        [
+          "sal",
+          570
+        ],
+        [
+          "has",
+          1750
+        ],
+        [
+          "asked",
+          2150
+        ],
+        [
+          "whether",
+          2390
+        ],
+        [
+          "the",
+          2790
+        ],
+        [
+          "st",
+          2970
+        ],
+        [
+          "helena",
+          3330
+        ],
+        [
+          "was",
+          3590
+        ],
+        [
+          "turned",
+          3890
+        ],
+        [
+          "into",
+          4170
+        ],
+        [
+          "a",
+          4490
+        ],
+        [
+          "kind",
+          4610
+        ],
+        [
+          "of",
+          4890
+        ],
+        [
+          "armed",
+          5030
+        ],
+        [
+          "merchant",
+          5350
+        ],
+        [
+          "cruiser",
+          5790
+        ],
+        [
+          "using",
+          6730
+        ],
+        [
+          "weapons",
+          6950
+        ],
+        [
+          "that",
+          7270
+        ],
+        [
+          "come",
+          7590
+        ],
+        [
+          "packed",
+          7750
+        ],
+        [
+          "in",
+          8090
+        ],
+        [
+          "shipping",
+          8310
+        ],
+        [
+          "containers",
+          8510
+        ],
+        [
+          "naval",
+          9750
+        ],
+        [
+          "writers",
+          9990
+        ],
+        [
+          "have",
+          10310
+        ],
+        [
+          "argued",
+          10610
+        ],
+        [
+          "for",
+          10950
+        ],
+        [
+          "that",
+          11170
+        ],
+        [
+          "idea",
+          11330
+        ],
+        [
+          "for",
+          11650
+        ],
+        [
+          "decades",
+          11910
+        ]
+      ],
+      "speech_ms": [
+        279720,
+        291680
+      ],
+      "beats_ms": [],
+      "image_files": [
+        {
+          "file": "assets/st-helena/scene-23/img-01.jpg",
+          "query": "containerized missile launcher ship",
+          "title": "This Containerized Missile Launcher Could Give Almost Any Ship Short ...",
+          "source_page": "https://www.twz.com/26599/this-containerized-missile-launcher-could-give-almost-any-ship-short-range-air-defenses",
+          "image_url": "https://www.twz.com/wp-content/uploads/images-by-url-twz/content/2019/02/spimm-1.jpg?quality=85",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "file": "assets/st-helena/scene-23/img-02.jpg",
+          "query": "Sal Mercogliano",
+          "title": "Il Capitano | Dr. Sal Mercogliano - Campbell University",
+          "source_page": "https://www.campbell.edu/accolades/articles/il-capitano-dr-sal-mercogliano/",
+          "image_url": "https://assets.campbell.edu/wp-content/uploads/2021/08/w_5270171-2_51220056039_o.jpg",
+          "width": 1538,
+          "height": 1296
+        },
+        {
+          "file": "assets/st-helena/scene-23/img-03.jpg",
+          "query": "Sal Mercogliano",
+          "title": "Over The Hump | Sal Mercogliano - Camel Call - Sports Podcast | Listen ...",
+          "source_page": "https://www.listennotes.com/podcasts/camel-call-sports/over-the-hump-sal-mercogliano-Di0rv-2FhMT/",
+          "image_url": "https://cdn-images-3.listennotes.com/podcasts/camel-call-sports/over-the-hump-sal-mercogliano-BKsERx_UTzv-Di0rv-2FhMT.1400x1400.jpg",
+          "width": 1400,
+          "height": 1400
+        }
+      ],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/st-helena/scene-23/stock-01.mp4",
+          "url": "https://www.pexels.com/video/containers-on-a-cargo-ship-at-port-15187012/",
+          "start_ms": 0,
+          "end_ms": 10000,
+          "title": "Pexels video 15187012 ('container ship')",
+          "channel": "Cyriac von Czapiewski",
+          "source_page": "https://www.pexels.com/video/containers-on-a-cargo-ship-at-port-15187012/",
+          "license": "Pexels License"
+        }
+      ],
+      "sfx_files": []
+    },
+    {
+      "index": 24,
+      "title": "Three readings",
+      "line": 231,
+      "keywords": [
+        "Tanker War",
+        "Marines",
+        "ways",
+        "read",
+        "facts",
+        "ship",
+        "floating"
+      ],
+      "clips": [],
+      "transition": "cut",
+      "duration_ms": 18380,
+      "lower_thirds": [],
+      "callouts": [
+        "Floating base? · Security team transport? · Armed escort?"
+      ],
+      "chapter": null,
+      "mood": "mystery",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "ocean freighter"
+      ],
+      "sfx_queries": [],
+      "onscreen": "Three possibilities listed, each with a \"?\".",
+      "narration": "But there are other ways to read the same facts. The ship could be a floating base, like the Tanker War barges. It could be a transport for a security team that boards and guards other ships, which is what those 2023 Marines trained for. Or it could be an escort carrying its own weapons.",
+      "entities": [
+        "Tanker War",
+        "Marines"
+      ],
+      "image_queries": [
+        "offshore barge base",
+        "Marines boarding ship"
+      ],
+      "start_ms": 292410,
+      "end_ms": 310790,
+      "words": [
+        [
+          "but",
+          250
+        ],
+        [
+          "there",
+          490
+        ],
+        [
+          "are",
+          770
+        ],
+        [
+          "other",
+          910
+        ],
+        [
+          "ways",
+          1230
+        ],
+        [
+          "to",
+          1510
+        ],
+        [
+          "read",
+          1710
+        ],
+        [
+          "the",
+          1910
+        ],
+        [
+          "same",
+          2090
+        ],
+        [
+          "facts",
+          2350
+        ],
+        [
+          "the",
+          3470
+        ],
+        [
+          "ship",
+          3590
+        ],
+        [
+          "could",
+          3810
+        ],
+        [
+          "be",
+          4090
+        ],
+        [
+          "a",
+          4330
+        ],
+        [
+          "floating",
+          4430
+        ],
+        [
+          "base",
+          4630
+        ],
+        [
+          "like",
+          5390
+        ],
+        [
+          "the",
+          5630
+        ],
+        [
+          "tanker",
+          5770
+        ],
+        [
+          "war",
+          5990
+        ],
+        [
+          "barges",
+          6290
+        ],
+        [
+          "it",
+          7350
+        ],
+        [
+          "could",
+          7490
+        ],
+        [
+          "be",
+          7730
+        ],
+        [
+          "a",
+          7910
+        ],
+        [
+          "transport",
+          8010
+        ],
+        [
+          "for",
+          8370
+        ],
+        [
+          "a",
+          8810
+        ],
+        [
+          "security",
+          8910
+        ],
+        [
+          "team",
+          9190
+        ],
+        [
+          "that",
+          9790
+        ],
+        [
+          "boards",
+          9930
+        ],
+        [
+          "and",
+          10210
+        ],
+        [
+          "guards",
+          10570
+        ],
+        [
+          "other",
+          10850
+        ],
+        [
+          "ships",
+          11230
+        ],
+        [
+          "which",
+          11930
+        ],
+        [
+          "is",
+          12210
+        ],
+        [
+          "what",
+          12330
+        ],
+        [
+          "those",
+          12490
+        ],
+        [
+          "2023",
+          12690
+        ],
+        [
+          "marines",
+          13490
+        ],
+        [
+          "trained",
+          13850
+        ],
+        [
+          "for",
+          14230
+        ],
+        [
+          "or",
+          14810
+        ],
+        [
+          "it",
+          15190
+        ],
+        [
+          "could",
+          15610
+        ],
+        [
+          "be",
+          15850
+        ],
+        [
+          "an",
+          16030
+        ],
+        [
+          "escort",
+          16130
+        ],
+        [
+          "carrying",
+          16470
+        ],
+        [
+          "its",
+          16950
+        ],
+        [
+          "own",
+          17350
+        ],
+        [
+          "weapons",
+          17590
+        ]
+      ],
+      "speech_ms": [
+        292660,
+        310300
+      ],
+      "beats_ms": [],
+      "image_files": [
+        {
+          "file": "assets/st-helena/scene-24/img-01.jpg",
+          "query": "offshore barge base",
+          "title": "Jack-Up Barge Solutions Target Offshore Efficiency",
+          "source_page": "https://www.marinelink.com/news/jackup-barge-solutions-target-offshore-482207",
+          "image_url": "https://images.marinelink.com/images/maritime/photo-jackup-barge-116976.jpg",
+          "width": 4000,
+          "height": 4000
+        },
+        {
+          "file": "assets/st-helena/scene-24/img-02.jpg",
+          "query": "offshore barge base",
+          "title": "Offshore Barge",
+          "source_page": "https://ar.inspiredpencil.com/pictures-2023/offshore-barge",
+          "image_url": "https://www.dsboffshore.com/core-assets/uploads/2024/12/Emirates-Provider-1.jpg",
+          "width": 1040,
+          "height": 780
+        },
+        {
+          "file": "assets/st-helena/scene-24/img-03.jpg",
+          "query": "Marines boarding ship",
+          "title": "Best Travel Job: Join the Marines Travel the World - C Boarding Group ...",
+          "source_page": "https://cboardinggroup.com/best-travel-job-join-the-marines-travel-the-world/",
+          "image_url": "https://cboardinggroup.com/wp-content/uploads/2018/11/US_Navy_100526-N-3265K-057_Marines_aboard_the_amphibious_assault_ship_USS_Iwo_Jima_LHD_7_man_the_rails_in_the_Parade_of_Ships_during_Fleet_Week_New_York_2010.jpg",
+          "width": 1025,
+          "height": 732
+        }
+      ],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/st-helena/scene-24/stock-01.mp4",
+          "url": "https://www.pexels.com/video/large-cargo-ship-with-colorful-containers-at-sea-36233044/",
+          "start_ms": 0,
+          "end_ms": 15000,
+          "title": "Pexels video 36233044 ('ocean freighter')",
+          "channel": "Phạm Công Thành",
+          "source_page": "https://www.pexels.com/video/large-cargo-ship-with-colorful-containers-at-sea-36233044/",
+          "license": "Pexels License"
+        }
+      ],
+      "sfx_files": []
+    },
+    {
+      "index": 25,
+      "title": "No way to tell",
+      "line": 241,
+      "keywords": [
+        "evidence",
+        "public",
+        "right",
+        "tell",
+        "three"
+      ],
+      "clips": [],
+      "transition": "glitch",
+      "duration_ms": 5000,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": null,
+      "mood": "mystery",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "ocean night"
+      ],
+      "sfx_queries": [],
+      "onscreen": null,
+      "narration": "On the evidence that's public right now, there's no way to tell those three apart.",
+      "entities": [],
+      "image_queries": [],
+      "start_ms": 310790,
+      "end_ms": 315790,
+      "words": [
+        [
+          "on",
+          250
+        ],
+        [
+          "the",
+          530
+        ],
+        [
+          "evidence",
+          670
+        ],
+        [
+          "that's",
+          890
+        ],
+        [
+          "public",
+          1270
+        ],
+        [
+          "right",
+          1510
+        ],
+        [
+          "now",
+          1830
+        ],
+        [
+          "there's",
+          2690
+        ],
+        [
+          "no",
+          2930
+        ],
+        [
+          "way",
+          3190
+        ],
+        [
+          "to",
+          3410
+        ],
+        [
+          "tell",
+          3530
+        ],
+        [
+          "those",
+          3730
+        ],
+        [
+          "three",
+          3990
+        ],
+        [
+          "apart",
+          4170
+        ]
+      ],
+      "speech_ms": [
+        311040,
+        315240
+      ],
+      "beats_ms": [],
+      "image_files": [],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/st-helena/scene-25/stock-01.mp4",
+          "url": "https://www.pexels.com/video/lonely-lighthouse-amidst-stormy-sea-waves-32844046/",
+          "start_ms": 0,
+          "end_ms": 10000,
+          "title": "Pexels video 32844046 ('ocean night')",
+          "channel": "Bisan Subba",
+          "source_page": "https://www.pexels.com/video/lonely-lighthouse-amidst-stormy-sea-waves-32844046/",
+          "license": "Pexels License"
+        }
+      ],
+      "sfx_files": []
+    },
+    {
+      "index": 26,
+      "title": "The answer",
+      "line": 247,
+      "keywords": [
+        "answer",
+        "question",
+        "title"
+      ],
+      "clips": [],
+      "transition": "zoom",
+      "duration_ms": 3180,
+      "lower_thirds": [],
+      "callouts": [
+        "Armed escort? → SPECULATION"
+      ],
+      "chapter": "Payoff",
+      "mood": "tense",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "ship at sea storm"
+      ],
+      "sfx_queries": [],
+      "onscreen": "The three piles again. \"Armed escort?\" moves into \"SPECULATION\".",
+      "narration": "So here's the answer to the question in the title.",
+      "entities": [],
+      "image_queries": [],
+      "start_ms": 315790,
+      "end_ms": 318970,
+      "words": [
+        [
+          "so",
+          250
+        ],
+        [
+          "here's",
+          690
+        ],
+        [
+          "the",
+          1050
+        ],
+        [
+          "answer",
+          1130
+        ],
+        [
+          "to",
+          1430
+        ],
+        [
+          "the",
+          1630
+        ],
+        [
+          "question",
+          1710
+        ],
+        [
+          "in",
+          2030
+        ],
+        [
+          "the",
+          2270
+        ],
+        [
+          "title",
+          2350
+        ]
+      ],
+      "speech_ms": [
+        316040,
+        318460
+      ],
+      "beats_ms": [],
+      "image_files": [],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/st-helena/scene-26/stock-01.mp4",
+          "url": "https://www.pexels.com/video/a-boat-is-in-the-water-near-a-ship-16223922/",
+          "start_ms": 0,
+          "end_ms": 14000,
+          "title": "Pexels video 16223922 ('ship at sea storm')",
+          "channel": "Sururi Ballıdağ Director",
+          "source_page": "https://www.pexels.com/video/a-boat-is-in-the-water-near-a-ship-16223922/",
+          "license": "Pexels License"
+        }
+      ],
+      "sfx_files": []
+    },
+    {
+      "index": 27,
+      "title": "Confirmed, reported, speculation",
+      "line": 256,
+      "keywords": [
+        "U.S",
+        "Iranian",
+        "Marines",
+        "Navy",
+        "Pentagon",
+        "St Helena Whether",
+        "ship",
+        "confirmed"
+      ],
+      "clips": [],
+      "transition": "cut",
+      "duration_ms": 25200,
+      "lower_thirds": [],
+      "callouts": [
+        "Confirmed · Reported · Speculation"
+      ],
+      "chapter": null,
+      "mood": "dramatic",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "strait of hormuz"
+      ],
+      "sfx_queries": [],
+      "onscreen": null,
+      "narration": "Did the U.S. military turn a civilian freighter into an armed escort? That isn't confirmed. What is confirmed: an Iranian missile hit Marines on a ship that wasn't a Navy ship, and the Pentagon kept quiet about it for two weeks. What's reported: that ship was the St. Helena. Whether she was escorting anything, or carrying any weapons, is still speculation.",
+      "entities": [
+        "U.S",
+        "Iranian",
+        "Marines",
+        "Navy",
+        "Pentagon",
+        "St Helena Whether"
+      ],
+      "image_queries": [
+        "RMS St Helena ship",
+        "Iranian missile"
+      ],
+      "start_ms": 318970,
+      "end_ms": 344170,
+      "words": [
+        [
+          "did",
+          250
+        ],
+        [
+          "the",
+          310
+        ],
+        [
+          "u",
+          410
+        ],
+        [
+          "s",
+          630
+        ],
+        [
+          "military",
+          1150
+        ],
+        [
+          "turn",
+          1150
+        ],
+        [
+          "a",
+          1690
+        ],
+        [
+          "civilian",
+          1790
+        ],
+        [
+          "freighter",
+          2110
+        ],
+        [
+          "into",
+          2770
+        ],
+        [
+          "an",
+          3130
+        ],
+        [
+          "armed",
+          3290
+        ],
+        [
+          "escort",
+          3590
+        ],
+        [
+          "that",
+          4830
+        ],
+        [
+          "isn't",
+          5110
+        ],
+        [
+          "confirmed",
+          5650
+        ],
+        [
+          "what",
+          6930
+        ],
+        [
+          "is",
+          7030
+        ],
+        [
+          "confirmed",
+          7330
+        ],
+        [
+          "an",
+          8590
+        ],
+        [
+          "iranian",
+          8590
+        ],
+        [
+          "missile",
+          8810
+        ],
+        [
+          "hit",
+          9430
+        ],
+        [
+          "marines",
+          9790
+        ],
+        [
+          "on",
+          9990
+        ],
+        [
+          "a",
+          10430
+        ],
+        [
+          "ship",
+          10550
+        ],
+        [
+          "that",
+          10850
+        ],
+        [
+          "wasn't",
+          11130
+        ],
+        [
+          "a",
+          11690
+        ],
+        [
+          "navy",
+          11810
+        ],
+        [
+          "ship",
+          11970
+        ],
+        [
+          "and",
+          12930
+        ],
+        [
+          "the",
+          12990
+        ],
+        [
+          "pentagon",
+          13090
+        ],
+        [
+          "kept",
+          13370
+        ],
+        [
+          "quiet",
+          13830
+        ],
+        [
+          "about",
+          14250
+        ],
+        [
+          "it",
+          14630
+        ],
+        [
+          "for",
+          14770
+        ],
+        [
+          "two",
+          14930
+        ],
+        [
+          "weeks",
+          15190
+        ],
+        [
+          "what's",
+          16370
+        ],
+        [
+          "reported",
+          16650
+        ],
+        [
+          "that",
+          17630
+        ],
+        [
+          "ship",
+          17890
+        ],
+        [
+          "was",
+          18190
+        ],
+        [
+          "the",
+          18610
+        ],
+        [
+          "st",
+          18750
+        ],
+        [
+          "helena",
+          19190
+        ],
+        [
+          "whether",
+          20130
+        ],
+        [
+          "she",
+          20330
+        ],
+        [
+          "was",
+          20590
+        ],
+        [
+          "escorting",
+          20730
+        ],
+        [
+          "anything",
+          21290
+        ],
+        [
+          "or",
+          22130
+        ],
+        [
+          "carrying",
+          22210
+        ],
+        [
+          "any",
+          22650
+        ],
+        [
+          "weapons",
+          22910
+        ],
+        [
+          "is",
+          23710
+        ],
+        [
+          "still",
+          23790
+        ],
+        [
+          "speculation",
+          24050
+        ]
+      ],
+      "speech_ms": [
+        319220,
+        343400
+      ],
+      "beats_ms": [],
+      "image_files": [
+        {
+          "file": "assets/st-helena/scene-27/img-01.jpg",
+          "query": "Iranian missile",
+          "title": "Israel faces Iranian missiles: range, types, and remaining capabilities",
+          "source_page": "https://warwingsdaily.com/israel-faces-iranian-missiles-range-types-and-remaining-capabilities/",
+          "image_url": "https://warwingsdaily.com/wp-content/uploads/2025/06/missiles-Iran-3.jpg",
+          "width": 1232,
+          "height": 928
+        },
+        {
+          "file": "assets/st-helena/scene-27/img-02.webp",
+          "query": "Iranian missile",
+          "title": "An Overview of 16 Iranian Ballistic Missiles + Photos",
+          "source_page": "https://www.rokna.net/Section-political-23/1145243-an-overview-of-iranian-ballistic-missiles-photos",
+          "image_url": "https://cdn.rokna.net/thumbnail/cqPnXodAIzoi/JxbH6O0-CsApv-r9kUOthsywLCCX9LPoCm9Kp2bgkI_jz8IapPirZmbRjjplUgpKqMf4P6gR3Mc,/Shahab3.jpg",
+          "width": 800,
+          "height": 502
+        }
+      ],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/st-helena/scene-27/stock-01.mp4",
+          "url": "https://www.pexels.com/video/aerial-view-of-boats-in-istanbul-waters-34432930/",
+          "start_ms": 0,
+          "end_ms": 15000,
+          "title": "Pexels video 34432930 ('strait of hormuz')",
+          "channel": "K",
+          "source_page": "https://www.pexels.com/video/aerial-view-of-boats-in-istanbul-waters-34432930/",
+          "license": "Pexels License"
+        }
+      ],
+      "sfx_files": []
+    },
+    {
+      "index": 28,
+      "title": "Three things to watch",
+      "line": 265,
+      "keywords": [
+        "August",
+        "Marines",
+        "three",
+        "settle",
+        "photo",
+        "ship",
+        "deck"
+      ],
+      "clips": [],
+      "transition": "glitch",
+      "duration_ms": 15080,
+      "lower_thirds": [],
+      "callouts": [
+        "Deck photo · Official statement · Casualty or award record"
+      ],
+      "chapter": null,
+      "mood": "tense",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "documents desk"
+      ],
+      "sfx_queries": [],
+      "onscreen": "Checklist of three things to watch.",
+      "narration": "Three things would settle it: a photo of the ship's deck after August, an official statement on what the Marines were doing on board, or a casualty or award record that names the vessel. If any of those turn up, the answer changes.",
+      "entities": [
+        "August",
+        "Marines"
+      ],
+      "image_queries": [
+        "ship deck aerial"
+      ],
+      "start_ms": 344170,
+      "end_ms": 359250,
+      "words": [
+        [
+          "three",
+          250
+        ],
+        [
+          "things",
+          550
+        ],
+        [
+          "would",
+          930
+        ],
+        [
+          "settle",
+          1130
+        ],
+        [
+          "it",
+          1350
+        ],
+        [
+          "a",
+          2210
+        ],
+        [
+          "photo",
+          2270
+        ],
+        [
+          "of",
+          2530
+        ],
+        [
+          "the",
+          2770
+        ],
+        [
+          "ship's",
+          2890
+        ],
+        [
+          "deck",
+          3230
+        ],
+        [
+          "after",
+          3490
+        ],
+        [
+          "august",
+          3790
+        ],
+        [
+          "an",
+          4850
+        ],
+        [
+          "official",
+          4910
+        ],
+        [
+          "statement",
+          5150
+        ],
+        [
+          "on",
+          5690
+        ],
+        [
+          "what",
+          6030
+        ],
+        [
+          "the",
+          6230
+        ],
+        [
+          "marines",
+          6370
+        ],
+        [
+          "were",
+          6550
+        ],
+        [
+          "doing",
+          6910
+        ],
+        [
+          "on",
+          7170
+        ],
+        [
+          "board",
+          7390
+        ],
+        [
+          "or",
+          8250
+        ],
+        [
+          "a",
+          8510
+        ],
+        [
+          "casualty",
+          8850
+        ],
+        [
+          "or",
+          9270
+        ],
+        [
+          "award",
+          9670
+        ],
+        [
+          "record",
+          9930
+        ],
+        [
+          "that",
+          10370
+        ],
+        [
+          "names",
+          10590
+        ],
+        [
+          "the",
+          10790
+        ],
+        [
+          "vessel",
+          11130
+        ],
+        [
+          "if",
+          12130
+        ],
+        [
+          "any",
+          12210
+        ],
+        [
+          "of",
+          12450
+        ],
+        [
+          "those",
+          12630
+        ],
+        [
+          "turn",
+          12790
+        ],
+        [
+          "up",
+          13070
+        ],
+        [
+          "the",
+          13710
+        ],
+        [
+          "answer",
+          13830
+        ],
+        [
+          "changes",
+          14070
+        ]
+      ],
+      "speech_ms": [
+        344420,
+        358600
+      ],
+      "beats_ms": [],
+      "image_files": [
+        {
+          "file": "assets/st-helena/scene-28/img-03.jpg",
+          "query": "ship deck aerial",
+          "title": "View from deck of cargo ship to sea. Created with 22132011 Stock Photo ...",
+          "source_page": "https://www.vecteezy.com/photo/22132011-view-from-deck-of-cargo-ship-to-sea-created-with-generative-ai",
+          "image_url": "https://static.vecteezy.com/system/resources/previews/022/132/011/large_2x/view-from-deck-of-cargo-ship-to-sea-created-with-generative-ai-photo.jpg",
+          "width": 2940,
+          "height": 1960
+        }
+      ],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/st-helena/scene-28/stock-01.mp4",
+          "url": "https://www.pexels.com/video/a-person-writing-on-a-paper-6101309/",
+          "start_ms": 0,
+          "end_ms": 15000,
+          "title": "Pexels video 6101309 ('documents desk')",
+          "channel": "KATRIN  BOLOVTSOVA",
+          "source_page": "https://www.pexels.com/video/a-person-writing-on-a-paper-6101309/",
+          "license": "Pexels License"
+        }
+      ],
+      "sfx_files": []
+    },
+    {
+      "index": 29,
+      "title": "Your call",
+      "line": 274,
+      "keywords": [
+        "think",
+        "escort",
+        "floating",
+        "base",
+        "ride"
+      ],
+      "clips": [],
+      "transition": "zoom",
+      "duration_ms": 9728,
+      "lower_thirds": [],
+      "callouts": [
+        "Escort, floating base, or security team transport?"
+      ],
+      "chapter": "Close",
+      "mood": "calm",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "ship at sunset"
+      ],
+      "sfx_queries": [],
+      "onscreen": "Comment prompt: \"Escort, floating base, or security team transport?\"",
+      "narration": "Which do you think she was: an escort, a floating base, or a ride for a security team? Tell me in the comments.",
+      "entities": [],
+      "image_queries": [],
+      "start_ms": 359250,
+      "end_ms": 368978,
+      "words": [
+        [
+          "which",
+          250
+        ],
+        [
+          "do",
+          450
+        ],
+        [
+          "you",
+          630
+        ],
+        [
+          "think",
+          810
+        ],
+        [
+          "she",
+          1070
+        ],
+        [
+          "was",
+          1230
+        ],
+        [
+          "an",
+          1450
+        ],
+        [
+          "escort",
+          2170
+        ],
+        [
+          "a",
+          3050
+        ],
+        [
+          "floating",
+          3130
+        ],
+        [
+          "base",
+          3370
+        ],
+        [
+          "or",
+          4430
+        ],
+        [
+          "a",
+          4510
+        ],
+        [
+          "ride",
+          4610
+        ],
+        [
+          "for",
+          4910
+        ],
+        [
+          "a",
+          5130
+        ],
+        [
+          "security",
+          5230
+        ],
+        [
+          "team",
+          5530
+        ],
+        [
+          "tell",
+          6550
+        ],
+        [
+          "me",
+          6690
+        ],
+        [
+          "in",
+          6830
+        ],
+        [
+          "the",
+          6930
+        ],
+        [
+          "comments",
+          7010
+        ]
+      ],
+      "speech_ms": [
+        359500,
+        366540
+      ],
+      "beats_ms": [],
+      "image_files": [],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/st-helena/scene-29/stock-01.mp4",
+          "url": "https://www.pexels.com/video/majestic-cargo-ship-at-sunset-on-tranquil-sea-28575665/",
+          "start_ms": 0,
+          "end_ms": 15000,
+          "title": "Pexels video 28575665 ('ship at sunset')",
+          "channel": "Ricardo Usher Malcolm",
+          "source_page": "https://www.pexels.com/video/majestic-cargo-ship-at-sunset-on-tranquil-sea-28575665/",
+          "license": "Pexels License"
+        }
+      ],
+      "sfx_files": []
+    }
+  ],
+  "voiceover": {
+    "path": "public/audio/v1.mp3",
+    "file": "audio/v1.mp3",
+    "duration_ms": 368978,
+    "speech_ms": [
+      [
+        0,
+        5940
+      ],
+      [
+        5940,
+        13280
+      ],
+      [
+        13800,
+        19820
+      ],
+      [
+        20440,
+        26280
+      ],
+      [
+        26280,
+        32659
+      ],
+      [
+        32659,
+        38460
+      ],
+      [
+        38940,
+        44940
+      ],
+      [
+        44940,
+        50660
+      ],
+      [
+        50660,
+        57940
+      ],
+      [
+        58620,
+        64180
+      ],
+      [
+        64599,
+        69860
+      ],
+      [
+        70440,
+        75000
+      ],
+      [
+        75000,
+        79600
+      ],
+      [
+        80320,
+        85680
+      ],
+      [
+        86200,
+        91060
+      ],
+      [
+        91800,
+        98880
+      ],
+      [
+        99540,
+        104860
+      ],
+      [
+        104860,
+        107920
+      ],
+      [
+        108460,
+        112800
+      ],
+      [
+        113500,
+        118660
+      ],
+      [
+        118660,
+        124740
+      ],
+      [
+        124740,
+        130580
+      ],
+      [
+        130580,
+        135920
+      ],
+      [
+        135920,
+        141880
+      ],
+      [
+        141880,
+        149500
+      ],
+      [
+        150200,
+        156500
+      ],
+      [
+        156500,
+        160840
+      ],
+      [
+        161660,
+        166580
+      ],
+      [
+        166580,
+        172240
+      ],
+      [
+        173100,
+        177000
+      ],
+      [
+        177620,
+        183560
+      ],
+      [
+        184180,
+        189540
+      ],
+      [
+        189540,
+        194900
+      ],
+      [
+        195560,
+        201820
+      ],
+      [
+        201820,
+        208120
+      ],
+      [
+        208120,
+        213780
+      ],
+      [
+        214180,
+        220160
+      ],
+      [
+        220840,
+        226640
+      ],
+      [
+        227420,
+        233480
+      ],
+      [
+        233480,
+        237840
+      ],
+      [
+        238920,
+        245900
+      ],
+      [
+        245900,
+        250880
+      ],
+      [
+        250880,
+        256920
+      ],
+      [
+        256920,
+        262720
+      ],
+      [
+        263800,
+        269180
+      ],
+      [
+        269180,
+        274880
+      ],
+      [
+        274880,
+        281620
+      ],
+      [
+        281620,
+        285640
+      ],
+      [
+        286200,
+        291120
+      ],
+      [
+        291120,
+        297440
+      ],
+      [
+        297800,
+        303640
+      ],
+      [
+        303640,
+        310300
+      ],
+      [
+        311040,
+        315240
+      ],
+      [
+        316040,
+        321740
+      ],
+      [
+        321740,
+        329520
+      ],
+      [
+        329520,
+        335900
+      ],
+      [
+        336600,
+        342200
+      ],
+      [
+        342680,
+        348340
+      ],
+      [
+        349020,
+        354760
+      ],
+      [
+        354760,
+        360700
+      ],
+      [
+        360700,
+        366540
+      ]
+    ]
+  },
+  "audio": {
+    "duration_ms": 368978,
+    "file": null
+  },
+  "sfx": {
+    "sting": [
+      {
+        "file": "assets/st-helena/sfx/sting-1.mp3",
+        "title": "Sound Design Elements Impact SFX PS 017",
+        "author": "AudioPapkin",
+        "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+        "source_page": "https://freesound.org/people/AudioPapkin/sounds/755054/",
+        "duration_ms": 1733
+      },
+      {
+        "file": "assets/st-helena/sfx/sting-2.mp3",
+        "title": "Sound Design Elements Impact SFX PS 001",
+        "author": "AudioPapkin",
+        "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+        "source_page": "https://freesound.org/people/AudioPapkin/sounds/749465/",
+        "duration_ms": 5080
+      },
+      {
+        "file": "assets/st-helena/sfx/sting-3.mp3",
+        "title": "Sound Design Elements Impact SFX PS 100",
+        "author": "AudioPapkin",
+        "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+        "source_page": "https://freesound.org/people/AudioPapkin/sounds/822677/",
+        "duration_ms": 4274
+      }
+    ],
+    "alert": [
+      {
+        "file": "assets/st-helena/sfx/alert.mp3",
+        "title": "UI_Seatbelt signal similar(Sytrus,Eq,chrs,flngr,xctr,rvrb).wav",
+        "author": "newlocknew",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "source_page": "https://freesound.org/people/newlocknew/sounds/568785/",
+        "duration_ms": 8002
+      }
+    ]
+  },
+  "music": {
+    "file": "audio/Cylinder Five - Chris Zabriskie.mp3",
+    "duration_ms": 173533,
+    "title": "Cylinder Five by Chris Zabriskie (CC BY 4.0)"
+  }
+}

@@ -6,7 +6,7 @@ public/assets/scene-NN/stock-NN.mp4 and added to each scene's "clip_files".
 Pexels videos are free to use commercially; credit is appreciated.
 
 Usage:
-    python stock_video.py scenes.json [-o out.json] [--only 3,18]
+    python stock_video.py scenes.json [-o out.json] [--only 3,18] [--assets-dir assets]
 """
 import argparse
 import json
@@ -57,6 +57,8 @@ def main():
     parser.add_argument("scenes", help="scenes.json from parse_script.py")
     parser.add_argument("-o", "--output", help="Output path (default: overwrite scenes file)")
     parser.add_argument("--only", help="Comma-separated scene numbers to (re)fetch")
+    parser.add_argument("--assets-dir", default="assets",
+                        help="Media folder inside public/ (default: assets)")
     args = parser.parse_args()
     sys.stdout.reconfigure(encoding="utf-8")
     only = {int(n) for n in args.only.split(",")} if args.only else None
@@ -93,7 +95,7 @@ def main():
                 continue
 
             used.add(pick["id"])
-            rel = f"assets/scene-{scene['index']:02d}/stock-{n:02d}.mp4"
+            rel = f"{args.assets_dir.strip('/')}/scene-{scene['index']:02d}/stock-{n:02d}.mp4"
             path = os.path.join("public", rel)
             os.makedirs(os.path.dirname(path), exist_ok=True)
             rendition = best_file(pick)

@@ -1,0 +1,279 @@
+[TITLE: WTH: Did the U.S. Military Turn a Civilian Freighter into an Armed Escort?]
+[GRADE: cinematic]
+
+[SCENE: Why were eight U.S. Marines]
+[CHAPTER: Hook]
+[TRANSITION: fade]
+[MOOD: dramatic]
+[FX: shake]
+[ONSCREEN: Map of the Strait of Hormuz. Pin drops with "SEPT 14". Then a photo of the RMS St. Helena in her red-and-white Royal Mail livery.]
+[IMAGE: Strait of Hormuz map satellite]
+[IMAGE: RMS St Helena ship red white]
+[STOCK: strait of hormuz]
+[SFX: missile impact explosion]
+[TEXT: SEPT 14]
+Why were eight U.S. Marines on a civilian ship when an Iranian missile hit it? And why didn't you hear about it for two weeks?
+
+[SCENE: The ship that's been named]
+[TRANSITION: zoom]
+[MOOD: tense]
+[IMAGE: RMS St Helena ship]
+[IMAGE: RMS St Helena Royal Mail Ship]
+[LOWER: RMS St. Helena | Royal Mail Ship, built 1989]
+[SFX: ocean waves ship]
+The ship that's been named looks like this: a 1989 British mail boat. So did the U.S. military turn it into an armed escort? Let's work through what we actually know.
+
+[SCENE: I'm going to sort this]
+[CHAPTER: The Turn]
+[TRANSITION: glitch]
+[MOOD: tense]
+[ONSCREEN: Three cards side by side: "WHAT'S CONFIRMED", "WHAT'S REPORTED", "WHAT'S SPECULATION".]
+[IMAGE: Pentagon building aerial]
+[STOCK: newspaper printing press]
+[SFX: news teletype]
+[TEXT: WHAT'S CONFIRMED · WHAT'S REPORTED · WHAT'S SPECULATION]
+I'm going to sort this story into three piles: what's confirmed, what's been reported but not confirmed, and what's speculation. By the end you'll know which pile the headline question belongs in, and what would move it to a different one.
+
+[SCENE: Start with what's confirmed]
+[TRANSITION: cut]
+[MOOD: tense]
+[STOCK: radar screen]
+Start with what's confirmed.
+
+[SCENE: The UKMTO warning]
+[CHAPTER: The Attack]
+[TRANSITION: zoom]
+[MOOD: dramatic]
+[FX: shake]
+[ONSCREEN: UKMTO warning 135-26, quoted line: "vessel struck by unknown projectile". Date stamp Sept 15.]
+[IMAGE: UKMTO maritime security warning]
+[IMAGE: Strait of Hormuz tanker]
+[STOCK: ocean freighter]
+[LOWER: UKMTO | UK Maritime Trade Operations, Sept 15]
+[SFX: radar sonar ping]
+[TEXT: "Vessel struck by unknown projectile"]
+On September 15th, UK Maritime Trade Operations put out a warning: a vessel had been "struck by unknown projectile" in the Strait of Hormuz the day before. No reported damage. No environmental impact. Just one line in a long war.
+
+[SCENE: Eight Marines hurt]
+[TRANSITION: glitch]
+[MOOD: dramatic]
+[FX: shake, alert@iranian]
+[ONSCREEN: NBC News headline, dated Sept 27, byline Courtney Kube.]
+[IMAGE: Iranian cruise missile launch]
+[IMAGE: US Marines]
+[STOCK: marines]
+[LOWER: NBC News | Sept 27 report citing three U.S. officials]
+[SFX: missile impact explosion]
+Then on September 27th, NBC News reported something new. Citing three U.S. officials, it said eight U.S. Marines, seven enlisted and one officer, were hurt on September 14th when an Iranian cruise missile hit the ship they were operating on.
+
+[SCENE: The injuries]
+[TRANSITION: cut]
+[MOOD: tense]
+[ONSCREEN: The injuries listed as text: "smoke inhalation", "concussion symptoms", "returned to duty".]
+[IMAGE: ship fire smoke at sea]
+[STOCK: smoke]
+[TEXT: Smoke inhalation · Concussion symptoms · Returned to duty]
+The injuries weren't serious: smoke inhalation, and concussion symptoms like headaches, which means possible traumatic brain injury. All eight went back to duty.
+
+[SCENE: Not a Navy ship]
+[TRANSITION: glitch]
+[MOOD: mystery]
+[IMAGE: Pentagon building]
+[IMAGE: US Navy destroyer Strait of Hormuz]
+[STOCK: military ship]
+[TEXT: NOT on a U.S. Navy ship]
+And here's the line that matters. The officials said the Marines were not on a U.S. Navy ship. They didn't say which ship it was. The Pentagon hadn't disclosed the attack at all.
+
+[SCENE: TradeWinds names the ship]
+[CHAPTER: Which Ship]
+[TRANSITION: zoom]
+[MOOD: tense]
+[ONSCREEN: TradeWinds headline from Sept 15. Then the IMO number 8716306 on a ship-database card.]
+[IMAGE: St Helena ship]
+[IMAGE: RMS St Helena at sea]
+[STOCK: ocean freighter]
+[LOWER: IMO 8716306 | St. Helena, named by TradeWinds Sept 15]
+[SFX: news teletype]
+That's pile two: reported, not confirmed. Shipping press, starting with TradeWinds on September 15th, named the ship hit that day as the St. Helena. Maritime security sources said it was the only vessel known to have been struck in the strait that day.
+
+[SCENE: Nobody official]
+[TRANSITION: glitch]
+[MOOD: mystery]
+[ONSCREEN: Quote card: "TWZ cannot independently confirm that Marines were on board the St. Helena."]
+[IMAGE: CENTCOM headquarters]
+[IMAGE: US Marines]
+[TEXT: "TWZ cannot independently confirm that Marines were on board the St. Helena."]
+Be careful here. Nobody official has put the Marines on the St. Helena. CENTCOM declined to comment. The company operating the ship, the maritime security firm Ambrey, declined to comment. The War Zone, which has dug into this more than anyone, says plainly that it can't confirm the Marines were on board.
+
+[SCENE: The link]
+[TRANSITION: cut]
+[MOOD: mystery]
+[IMAGE: Strait of Hormuz satellite]
+[STOCK: persian gulf]
+[TEXT: Strong reasoning. Not proof.]
+So the link is: one known strike that day, one ship named as the target, and officials saying the Marines were on a ship that wasn't Navy. That's a strong line of reasoning. It isn't proof.
+
+[SCENE: Her history]
+[CHAPTER: Why This Ship Is Strange]
+[TRANSITION: zoom]
+[MOOD: calm]
+[ONSCREEN: Timeline graphic of the St. Helena's career, one stop per line.]
+[IMAGE: RMS St Helena Jamestown]
+What makes the St. Helena interesting is her history.
+
+[SCENE: Royal Mail Ship]
+[TRANSITION: cut]
+[MOOD: calm]
+[IMAGE: RMS St Helena Cape Town]
+[IMAGE: Saint Helena island Jamestown]
+[IMAGE: Ascension Island]
+[LOWER: 1990–2018 | Cape Town · St. Helena · Ascension]
+[SFX: ocean waves ship]
+She was built in 1989 as a Royal Mail ship, about 6,800 gross tons. From 1990 to 2018 she was the lifeline between Cape Town and the islands of Saint Helena and Ascension in the South Atlantic, carrying passengers, cargo and mail.
+
+[SCENE: Floating armory]
+[TRANSITION: glitch]
+[MOOD: tense]
+[ONSCREEN: Highlight the 2018 entry on the timeline: "Planned conversion: floating armory".]
+[IMAGE: Saint Helena airport]
+[IMAGE: St Helena ship Extreme E]
+[IMAGE: Antarctica cruise ship]
+[TEXT: 2018 — Planned conversion: floating armory]
+When the island got an airport and she was retired, a buyer planned to turn her into a floating armory in the Gulf, a ship that stores weapons for private security teams guarding merchant vessels. After that she supported the Extreme E electric racing series. She went up for sale in September 2024. Her last reported charter was Antarctic cruises.
+
+[SCENE: Stuck in the Gulf]
+[TRANSITION: zoom]
+[MOOD: tense]
+[ONSCREEN: Map with the ship icon inside the Persian Gulf, labeled "Aug 2026".]
+[IMAGE: Persian Gulf map]
+[STOCK: persian gulf]
+[TEXT: Persian Gulf · Aug 2026]
+By August of this year she was reported stuck in the Persian Gulf, unable to make the Antarctic season. And at the time of the strike she was operated by a maritime security company.
+
+[SCENE: What you'd describe]
+[TRANSITION: cut]
+[MOOD: tense]
+[IMAGE: RMS St Helena ship]
+[IMAGE: armed maritime security team ship]
+[STOCK: ocean freighter]
+So: a mid-sized ship with passenger cabins and cargo space, with a background in armed security work, already inside the Gulf. If you wanted a ship to put Marines on without using a warship, that's close to what you'd describe.
+
+[SCENE: History]
+[CHAPTER: Has the U.S. Done This Before?]
+[TRANSITION: zoom]
+[MOOD: calm]
+[FX: archive]
+[ONSCREEN: Black-and-white WWII photo of a Navy Armed Guard gun crew on a merchant ship.]
+[IMAGE: Navy Armed Guard WWII gun crew Liberty ship black and white]
+[SFX: old film projector]
+This next part belongs in the confirmed pile, because it's history.
+
+[SCENE: Navy Armed Guard]
+[TRANSITION: cut]
+[MOOD: calm]
+[FX: archive]
+[IMAGE: US Navy Armed Guard WWII]
+[IMAGE: Liberty ship convoy WWII]
+[LOWER: U.S. Navy Armed Guard | Gun crews on merchant ships, WWII]
+[SFX: old film projector]
+In both World Wars, merchant ships carried small military gun crews. In the Second World War the U.S. Navy Armed Guard put sailors and guns on civilian cargo ships.
+
+[SCENE: Tanker War]
+[TRANSITION: glitch]
+[MOOD: tense]
+[FX: archive]
+[ONSCREEN: 1980s Tanker War footage. Caption: "Mobile sea bases, Persian Gulf, 1987–89".]
+[IMAGE: Operation Earnest Will tanker war 1987 Persian Gulf barge]
+[TEXT: Mobile sea bases, Persian Gulf, 1987–89]
+In the Tanker War of the 1980s, in these same waters, the U.S. used leased commercial barges as floating bases for patrol boats and helicopters, instead of tying up warships.
+
+[SCENE: 26th MEU]
+[TRANSITION: zoom]
+[MOOD: tense]
+[ONSCREEN: USNI News headline, 2023. Caption: "100 Marines, 26th MEU".]
+[IMAGE: 26th Marine Expeditionary Unit]
+[IMAGE: Marines Strait of Hormuz 2023]
+[STOCK: marines]
+[LOWER: USNI News, 2023 | ~100 Marines, 26th MEU]
+And in 2023, USNI News reported that about 100 Marines from the 26th Marine Expeditionary Unit had been trained to provide armed security aboard foreign commercial ships going through the Strait of Hormuz.
+
+[SCENE: Not new]
+[TRANSITION: cut]
+[MOOD: tense]
+[IMAGE: Strait of Hormuz]
+[STOCK: military ship]
+So Marines working from a non-Navy ship in Hormuz wouldn't be new. The idea has been planned for before.
+
+[SCENE: Project Freedom]
+[CHAPTER: Escort, or Something Else?]
+[TRANSITION: zoom]
+[MOOD: tense]
+[ONSCREEN: Operation Project Freedom card: "Launched May 4, 2026: escort merchant shipping".]
+[IMAGE: guided missile destroyer escort tanker]
+[IMAGE: Pete Hegseth]
+[STOCK: military ship]
+[LOWER: Operation Project Freedom | Launched May 4, 2026: escort merchant shipping]
+[SFX: radar sonar ping]
+Now pile three: speculation. Since May, the U.S. has run Operation Project Freedom to escort merchant ships through the strait, mostly with guided-missile destroyers. Defense Secretary Hegseth called it "defensive in nature, focused in scope and temporary in duration."
+
+[SCENE: Armed merchant cruiser]
+[TRANSITION: glitch]
+[MOOD: mystery]
+[ONSCREEN: Concept art of a container ship carrying containerized missile launchers. Label: "CONCEPT — NOT THIS SHIP".]
+[IMAGE: containerized missile launcher ship]
+[IMAGE: Sal Mercogliano]
+[STOCK: container ship]
+[TEXT: CONCEPT — NOT THIS SHIP]
+Shipping analyst Sal Mercogliano has asked whether the St. Helena was turned into a kind of armed merchant cruiser, using weapons that come packed in shipping containers. Naval writers have argued for that idea for decades.
+
+[SCENE: Three readings]
+[TRANSITION: cut]
+[MOOD: mystery]
+[ONSCREEN: Three possibilities listed, each with a "?".]
+[IMAGE: offshore barge base]
+[IMAGE: Marines boarding ship]
+[STOCK: ocean freighter]
+[TEXT: Floating base? · Security team transport? · Armed escort?]
+But there are other ways to read the same facts. The ship could be a floating base, like the Tanker War barges. It could be a transport for a security team that boards and guards other ships, which is what those 2023 Marines trained for. Or it could be an escort carrying its own weapons.
+
+[SCENE: No way to tell]
+[TRANSITION: glitch]
+[MOOD: mystery]
+[STOCK: ocean night]
+On the evidence that's public right now, there's no way to tell those three apart.
+
+[SCENE: The answer]
+[CHAPTER: Payoff]
+[TRANSITION: zoom]
+[MOOD: tense]
+[ONSCREEN: The three piles again. "Armed escort?" moves into "SPECULATION".]
+[STOCK: ship at sea storm]
+[TEXT: Armed escort? → SPECULATION]
+So here's the answer to the question in the title.
+
+[SCENE: Confirmed, reported, speculation]
+[TRANSITION: cut]
+[MOOD: dramatic]
+[IMAGE: RMS St Helena ship]
+[IMAGE: Iranian missile]
+[STOCK: strait of hormuz]
+[TEXT: Confirmed · Reported · Speculation]
+Did the U.S. military turn a civilian freighter into an armed escort? That isn't confirmed. What is confirmed: an Iranian missile hit Marines on a ship that wasn't a Navy ship, and the Pentagon kept quiet about it for two weeks. What's reported: that ship was the St. Helena. Whether she was escorting anything, or carrying any weapons, is still speculation.
+
+[SCENE: Three things to watch]
+[TRANSITION: glitch]
+[MOOD: tense]
+[ONSCREEN: Checklist of three things to watch.]
+[IMAGE: ship deck aerial]
+[STOCK: documents desk]
+[TEXT: Deck photo · Official statement · Casualty or award record]
+Three things would settle it: a photo of the ship's deck after August, an official statement on what the Marines were doing on board, or a casualty or award record that names the vessel. If any of those turn up, the answer changes.
+
+[SCENE: Your call]
+[CHAPTER: Close]
+[TRANSITION: zoom]
+[MOOD: calm]
+[ONSCREEN: Comment prompt: "Escort, floating base, or security team transport?"]
+[STOCK: ship at sunset]
+[TEXT: Escort, floating base, or security team transport?]
+Which do you think she was: an escort, a floating base, or a ride for a security team? Tell me in the comments.

@@ -4,7 +4,8 @@ Script format (tags go on their own line; everything else is narration):
 
     [TITLE: My Video]
     [CHANNEL: My Channel]                   optional, shown as the on-screen channel bug
-    [GRADE: noir]                           optional colour grade: documentary (default), noir
+    [GRADE: noir]                           optional colour grade: documentary (default), noir,
+                                            cinematic
 
     [SCENE: Opening]
     [KEYWORDS: elon musk, tesla factory]    optional, auto-extracted if missing
@@ -21,6 +22,7 @@ Script format (tags go on their own line; everything else is narration):
     [TITLECARD]                             optional, show the title card at this scene
     [STOCK: airplane interior]              optional, repeatable Pexels stock video query
     [SFX: radio static]                     optional, repeatable Freesound effect query
+    [ONSCREEN: Map of the strait]           optional note of the intended visual (from onscreen.py)
     Narration text for this scene...
 
 Usage:
@@ -42,7 +44,7 @@ PROPER_RE = re.compile(r"[A-Z][\w'’.-]*(?:\s+[A-Z][\w'’.-]*)*")
 TRANSITIONS = {"cut", "fade", "slide", "zoom", "wipe", "glitch"}
 DEFAULT_TRANSITION = "cut"
 MOODS = {"calm", "tense", "dramatic", "mystery"}
-GRADES = {"documentary", "noir"}
+GRADES = {"documentary", "noir", "cinematic"}
 FLAG_TAGS = {"TITLECARD"}  # tags that take no value
 EFFECTS = {"shake", "alert", "archive", "slowmo"}
 MAX_KEYWORDS = 8
@@ -148,6 +150,7 @@ def new_scene(index, title, line_no):
         "title_card": False,
         "stock_queries": [],
         "sfx_queries": [],
+        "onscreen": None,
     }
 
 
@@ -209,6 +212,8 @@ def apply_tag(scene, name, value, line_no, errors, warnings):
         scene["stock_queries"].append(value)
     elif name == "SFX":
         scene["sfx_queries"].append(value)
+    elif name == "ONSCREEN":
+        scene["onscreen"] = value
     elif name == "DURATION":
         try:
             scene["duration_ms"] = parse_duration(value)
@@ -289,6 +294,7 @@ def main():
     parser.add_argument("script", help="Path to script text file")
     parser.add_argument("-o", "--output", help="Optional path to write JSON output")
     args = parser.parse_args()
+    sys.stdout.reconfigure(encoding="utf-8")  # Windows consoles default to cp1252
 
     try:
         with open(args.script, encoding="utf-8") as f:

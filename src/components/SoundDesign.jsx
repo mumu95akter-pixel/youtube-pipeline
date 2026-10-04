@@ -8,7 +8,7 @@ const SWELL = { dramatic: 1, mystery: 0.4, tense: 0.25, calm: 0 };
 const STING_VOLUME = 0.5;
 const ALERT_VOLUME = 0.35;
 // Ambience loops under the scene; anything else is a one-shot effect
-const LOOPING = /ambien|rain|wind|static|engine|forest|river|cockpit|cabin|heartbeat|storm|terminal/;
+const LOOPING = /ambien|rain|wind|static|engine|forest|river|cockpit|cabin|heartbeat|storm|terminal|ocean|waves|projector|teletype/;
 
 const movingAverage = (values, radius) => {
   const n = values.length;

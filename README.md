@@ -62,6 +62,24 @@ npx remotion render src/index.js VideoComposition out/video.mp4 --props=out/coop
 
 `stock_video.py --only 3,11` re-fetches specific scenes.
 
+## Scripts with ON SCREEN directions
+
+```
+python onscreen.py scripts/st-helena.txt -o scripts/st-helena.tagged.txt   # then tidy the tags
+python parse_script.py scripts/st-helena.tagged.txt -o out/st-helena.json
+python voice_sync.py out/st-helena.json public/audio/v1.mp3
+python image_search.py out/st-helena.json --per-scene 3 --assets-dir assets/st-helena
+python stock_video.py out/st-helena.json --assets-dir assets/st-helena
+python sfx.py out/st-helena.json --assets-dir assets/st-helena
+python contact_sheet.py out/st-helena.json -o out/st-helena-contact   # review, delete rejects
+python prune_media.py out/st-helena.json
+python image_search.py out/st-helena.json --only 1,17 --loose          # refill scenes
+```
+
+Section headers like `BEAT 1: The attack (0:45-1:45)` become chapters, each
+paragraph becomes a scene, and `[GRADE: cinematic]` gives the dark blue/grey
+news look. `--assets-dir` keeps each video's media in its own folder.
+
 ## Render in the cloud
 
 Actions tab -> **Render Video** -> **Run workflow**. Choose the script and audio

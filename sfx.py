@@ -9,7 +9,7 @@ Needs a free API key from https://freesound.org/apiv2/apply in the
 FREESOUND_API_KEY environment variable.
 
 Usage:
-    python sfx.py scenes.json [-o out.json]
+    python sfx.py scenes.json [-o out.json] [--assets-dir assets]
 """
 import argparse
 import json
@@ -20,7 +20,7 @@ import urllib.parse
 import urllib.request
 
 API = "https://freesound.org/apiv2/search/text/"
-SFX_DIR = os.path.join("public", "assets", "sfx")
+SFX_DIR = "assets/sfx"  # inside public/; --assets-dir changes it
 LICENSE_FILTER = 'license:("Creative Commons 0" OR "Attribution")'
 FIELDS = "id,name,username,license,previews,duration,url"
 
@@ -47,14 +47,14 @@ def search(query, duration, key, count):
 
 
 def download(sound, name):
-    os.makedirs(SFX_DIR, exist_ok=True)
-    path = os.path.join(SFX_DIR, f"{name}.mp3")
+    os.makedirs(os.path.join("public", SFX_DIR), exist_ok=True)
+    path = os.path.join("public", SFX_DIR, f"{name}.mp3")
     url = sound["previews"]["preview-hq-mp3"]  # previews need no OAuth
     req = urllib.request.Request(url, headers={"User-Agent": "youtube-pipeline"})
     with urllib.request.urlopen(req, timeout=30) as resp, open(path, "wb") as f:
         f.write(resp.read())
     return {
-        "file": f"assets/sfx/{name}.mp3",  # relative to public/
+        "file": f"{SFX_DIR}/{name}.mp3",  # relative to public/
         "title": sound["name"],
         "author": sound["username"],
         "license": sound["license"],
@@ -86,8 +86,12 @@ def main():
     parser = argparse.ArgumentParser(description="Download Freesound effects per scene.")
     parser.add_argument("scenes", help="scenes.json from parse_script.py")
     parser.add_argument("-o", "--output", help="Output path (default: overwrite scenes file)")
+    parser.add_argument("--assets-dir", default="assets",
+                        help="Media folder inside public/ (default: assets)")
     args = parser.parse_args()
     sys.stdout.reconfigure(encoding="utf-8")
+    global SFX_DIR
+    SFX_DIR = f"{args.assets_dir.strip('/')}/sfx"
 
     key = os.environ.get("FREESOUND_API_KEY")
     if not key:

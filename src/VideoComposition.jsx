@@ -48,7 +48,7 @@ export const VideoComposition = ({ title, channel, grade = 'documentary', scenes
         );
       })}
 
-      <FilmLook vignette={look.vignette} grain={look.grain} />
+      <FilmLook vignette={look.vignette} grain={look.grain} scanlines={look.scanlines} />
 
       {overlays.map(({ type, key, from, frames, props }) => {
         const Overlay = OVERLAYS[type];

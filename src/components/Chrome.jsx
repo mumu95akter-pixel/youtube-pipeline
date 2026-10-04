@@ -63,9 +63,9 @@ export const ChannelBug = ({ channel }) => {
   );
 };
 
-// Vignette + film grain. The grain is a small tiled noise texture shifted to
+// Vignette + film grain (+ optional faint scanlines). The grain is a small tiled noise texture shifted to
 // a random offset each frame - far cheaper to render than an SVG noise filter.
-export const FilmLook = ({ vignette = 0.55, grain = 0.08 }) => {
+export const FilmLook = ({ vignette = 0.55, grain = 0.08, scanlines = 0 }) => {
   const frame = useCurrentFrame();
   const x = Math.floor(random(`grain-x-${frame}`) * 256);
   const y = Math.floor(random(`grain-y-${frame}`) * 256);
@@ -80,6 +80,14 @@ export const FilmLook = ({ vignette = 0.55, grain = 0.08 }) => {
           mixBlendMode: 'overlay',
         }}
       />
+      {scanlines > 0 && (
+        <AbsoluteFill
+          style={{
+            backgroundImage: 'repeating-linear-gradient(0deg, rgba(0,0,0,1) 0px, rgba(0,0,0,1) 1px, rgba(0,0,0,0) 2px, rgba(0,0,0,0) 4px)',
+            opacity: scanlines,
+          }}
+        />
+      )}
     </AbsoluteFill>
   );
 };

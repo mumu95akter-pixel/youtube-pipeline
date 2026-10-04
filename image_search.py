@@ -5,7 +5,8 @@ staticFile) and every scene gets an "image_files" list recording the file,
 search query, and original source page - check sources before publishing.
 
 Usage:
-    python image_search.py scenes.json [-o out.json] [--per-scene 3]
+    python image_search.py scenes.json [-o out.json] [--per-scene 3] [--assets-dir assets]
+                           [--only 3,18]
                            [--license any|public|share|modify|commercial]
 """
 import argparse
@@ -24,7 +25,7 @@ from ddgs.exceptions import DDGSException
 
 from parse_script import STOPWORDS
 
-ASSETS_DIR = os.path.join("public", "assets")
+ASSETS = "assets"  # media folder inside public/; --assets-dir changes it
 MIN_WIDTH = 800
 MAX_BYTES = 15 * 1024 * 1024
 RESULTS_PER_QUERY = 15
@@ -61,6 +62,9 @@ def search(ddgs, query, license_image):
     return []
 
 
+LOOSE = False  # --loose: long, descriptive queries only need 1/3 of their words
+
+
 def is_relevant(result, query):
     """Search engines pad results with junk; require the query words to appear
     in the result's title or URLs (all words for short queries, 2/3 for long)."""
@@ -70,7 +74,8 @@ def is_relevant(result, query):
     haystack = " ".join(
         result.get(k) or "" for k in ("title", "url", "image")).lower()
     hits = sum(w in haystack for w in words)
-    return hits >= (len(words) if len(words) <= 2 else math.ceil(len(words) * 2 / 3))
+    share = 1 / 3 if LOOSE else 2 / 3
+    return hits >= (len(words) if len(words) <= 2 else max(2, math.ceil(len(words) * share)))
 
 
 def is_usable(result, query):
@@ -108,7 +113,7 @@ def download(url, referer=None):
 
 
 def fetch_scene_images(ddgs, scene, per_scene, license_image, seen_hashes):
-    folder = os.path.join(ASSETS_DIR, f"scene-{scene['index']:02d}")
+    folder = os.path.join("public", ASSETS, f"scene-{scene['index']:02d}")
     saved = []
     # Scenes using stock video or clips only get images they asked for
     queries = scene["image_queries"]
@@ -143,11 +148,11 @@ def fetch_scene_images(ddgs, scene, per_scene, license_image, seen_hashes):
     for query, result, (data, ext) in picked:
         seen_hashes.add(hashlib.sha1(data).hexdigest())
         os.makedirs(folder, exist_ok=True)
-        name = f"img-{len(saved) + 1:02d}{ext}"
+        name = next_name(folder, ext)
         with open(os.path.join(folder, name), "wb") as f:
             f.write(data)
         saved.append({
-            "file": f"assets/scene-{scene['index']:02d}/{name}",  # relative to public/
+            "file": f"{ASSETS}/scene-{scene['index']:02d}/{name}",  # relative to public/
             "query": query,
             "title": result.get("title"),
             "source_page": result.get("url"),
@@ -156,6 +161,20 @@ def fetch_scene_images(ddgs, scene, per_scene, license_image, seen_hashes):
             "height": int(result["height"]),
         })
     return saved
+
+
+def next_name(folder, ext):
+    """First free img-NN name, so re-fetching never overwrites kept images."""
+    taken = {os.path.splitext(f)[0] for f in os.listdir(folder)}
+    n = 1
+    while f"img-{n:02d}" in taken:
+        n += 1
+    return f"img-{n:02d}{ext}"
+
+
+def file_hash(path):
+    with open(path, "rb") as f:
+        return hashlib.sha1(f.read()).hexdigest()
 
 
 def zip_longest_flat(pools):
@@ -171,8 +190,17 @@ def main():
     parser.add_argument("--per-scene", type=int, default=3, help="Images per scene (default 3)")
     parser.add_argument("--license", choices=LICENSES, default="any",
                         help="Only images with this license (default: any)")
+    parser.add_argument("--assets-dir", default="assets",
+                        help="Media folder inside public/ (default: assets)")
+    parser.add_argument("--loose", action="store_true",
+                        help="Accept results matching 1/3 of the query words (for long queries)")
+    parser.add_argument("--only", help="Comma-separated scene numbers: add up to --per-scene "
+                                       "new images to these, keeping their existing ones")
     args = parser.parse_args()
     sys.stdout.reconfigure(encoding="utf-8")  # Windows consoles default to cp1252
+    global ASSETS, LOOSE
+    ASSETS = args.assets_dir.strip("/")
+    LOOSE = args.loose
 
     try:
         with open(args.scenes, encoding="utf-8") as f:
@@ -181,20 +209,26 @@ def main():
         print(f"Error: {e}", file=sys.stderr)
         sys.exit(1)
 
+    only = {int(n) for n in args.only.split(",")} if args.only else None
     ddgs, seen, total = DDGS(), set(), 0
+    if only:  # don't pick images other scenes (or the kept ones) already show
+        seen = {file_hash(os.path.join("public", i["file"])) for s in data["scenes"]
+                for i in s.get("image_files", []) if os.path.exists(os.path.join("public", i["file"]))}
     for scene in data["scenes"]:
+        if only and scene["index"] not in only:
+            continue
         print(f"  #{scene['index']} {scene['title']}")
-        scene["image_files"] = fetch_scene_images(
-            ddgs, scene, args.per_scene, LICENSES[args.license], seen)
-        total += len(scene["image_files"])
-        if len(scene["image_files"]) < args.per_scene:
-            print(f"    only got {len(scene['image_files'])}/{args.per_scene} images "
+        found = fetch_scene_images(ddgs, scene, args.per_scene, LICENSES[args.license], seen)
+        scene["image_files"] = (scene.get("image_files", []) if only else []) + found
+        total += len(found)
+        if len(found) < args.per_scene:
+            print(f"    only got {len(found)}/{args.per_scene} images "
                   f"- try adding [IMAGE: ...] tags")
 
     output = args.output or args.scenes
     with open(output, "w", encoding="utf-8") as f:
         json.dump(data, f, indent=2, ensure_ascii=False)
-    print(f"Downloaded {total} images to {ASSETS_DIR}/, wrote {output}")
+    print(f"Downloaded {total} images to public/{ASSETS}/, wrote {output}")
 
 
 if __name__ == "__main__":
