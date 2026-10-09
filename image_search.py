@@ -27,6 +27,7 @@ from parse_script import STOPWORDS
 
 ASSETS = "assets"  # media folder inside public/; --assets-dir changes it
 MIN_WIDTH = 800
+MIN_HEIGHT = 600
 MAX_BYTES = 15 * 1024 * 1024
 RESULTS_PER_QUERY = 15
 USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36"
@@ -42,6 +43,7 @@ REJECT_WORDS = (
     "logo", "icon", "clipart", "clip-art", "vector", "infographic", "cartoon",
     "ai-generated", "ai generated", "ai_generated", "midjourney", "dall-e", "dalle",
     "stable-diffusion", "gemini_generated", "generated_image",
+    "youtube.com", "ytimg", "thumbnail", "maxresdefault",  # YouTube thumbnail layouts
 )
 LICENSES = {"any": None, "public": "Public", "share": "Share",
             "modify": "Modify", "commercial": "ModifyCommercially"}
@@ -90,7 +92,7 @@ def is_usable(result, query):
     except ValueError:
         return False
     # Landscape images big enough for 1080p fit 16:9 video best
-    return width >= MIN_WIDTH and width >= height and is_relevant(result, query)
+    return width >= MIN_WIDTH and height >= MIN_HEIGHT and width >= height and is_relevant(result, query)
 
 
 def download(url, referer=None):

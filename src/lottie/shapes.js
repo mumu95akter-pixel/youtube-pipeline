@@ -97,3 +97,5 @@ export const calloutFrame = ({ w, h }) => {
       [group([rect(w, h, 0, 0), fill(LOTTIE.panel, 82)])], op),
   ]);
 };
+
+export { still, keys, transform, group, rect, ellipse, polyline, fill, stroke, trimEnd, layer, comp };

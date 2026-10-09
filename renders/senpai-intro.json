@@ -1,0 +1,1283 @@
+{
+  "title": "Senpai Channel Intro",
+  "channel": "SENPAI",
+  "grade": "documentary",
+  "scenes": [
+    {
+      "index": 1,
+      "title": "Hook",
+      "line": 4,
+      "keywords": [
+        "Yeah",
+        "know",
+        "celebrity",
+        "think",
+        "everything",
+        "probably"
+      ],
+      "clips": [],
+      "transition": "cut",
+      "duration_ms": 5090,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": null,
+      "mood": "calm",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "paparazzi"
+      ],
+      "sfx_queries": [],
+      "onscreen": null,
+      "narration": "You know that celebrity you think you know everything about? Yeah... you probably don't.",
+      "entities": [
+        "Yeah"
+      ],
+      "image_queries": [
+        "Beyonce",
+        "Kim Kardashian",
+        "Rihanna red carpet",
+        "Ariana Grande",
+        "Taylor Swift fans",
+        "Zendaya",
+        "Kanye West",
+        "Jennifer Lopez",
+        "Justin Bieber",
+        "Selena Gomez"
+      ],
+      "image_files": [
+        {
+          "file": "assets/senpai/scene-01/img-01.jpg",
+          "query": "Taylor Swift paparazzi",
+          "title": "Taylor Swift's Dad, Scott Swift, Accused of 'Attacking' Paparazzi",
+          "source_page": "https://www.thehollywoodgossip.com/2024/02/taylor-swift-dad-scott-accused-attacking-paparazzo/",
+          "image_url": "https://cdn.thehollywoodgossip.com/uploads/2024/02/0227_taylorswift_02-scaled.jpg",
+          "width": 2560,
+          "height": 1707
+        },
+        {
+          "file": "assets/senpai/scene-01/img-03.jpg",
+          "query": "Kim Kardashian paparazzi",
+          "title": "[100+] Kim Kardashian Wallpapers | Wallpapers.com",
+          "source_page": "https://wallpapers.com/kim-kardashian",
+          "image_url": "https://wallpapers.com/images/hd/paparazzi-3000-x-1688-zg8z8mv3hsbpnc1w.jpg",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "file": "assets/senpai/scene-01/img-05.jpg",
+          "query": "Brad Pitt paparazzi",
+          "title": "Les paparazzis ont aperçu Brad Pitt dans une tenue à la mode - Loveanimal",
+          "source_page": "https://loveanimal.fun/les-paparazzis-ont-apercu-brad-pitt-dans-une-tenue-a-la-mode/",
+          "image_url": "https://loveanimal.fun/wp-content/uploads/2022/11/1912.jpg",
+          "width": 1200,
+          "height": 630
+        },
+        {
+          "file": "assets/senpai/scene-01/img-06.webp",
+          "query": "Elon Musk paparazzi",
+          "title": "Elon Musk: Paparazzi-Fotos als Abnehm-Motivation",
+          "source_page": "https://www.rtl.de/cms/elon-musk-paparazzi-fotos-als-abnehm-motivation-5019335.html",
+          "image_url": "https://www.rtl.de/img/76944/1670052637/c16_9/1920/elon-musk-paparazzi-fotos-als-abnehm-motivation.webp",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "file": "assets/senpai/scene-01/img-07.jpg",
+          "query": "Zendaya paparazzi",
+          "title": "Daily Celebrities Paparazzi, Candid and Photoshoot Pictures: Zendaya ...",
+          "source_page": "https://celebcandidpaparazzi.blogspot.com/2015/10/zendaya-coleman-at-lax-airport-in-los.html",
+          "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgBuMw-m7Mff0Ewad1wxyWOKJ2ls0FVsUIwk0wPdgp6KBSyTuMnb5gPkLYNs0KBeMjiEB9XWuntkKRUVRM30xQ4aRDTSKD0h2VK0nNo_KuF-QPbOcWYC0T2NSEeaLTmRDmxeNTl_09ni8zN/w1200-h630-p-k-no-nu/0e67eeed6c57ea8714822363815a2a49.jpg",
+          "width": 1200,
+          "height": 630
+        },
+        {
+          "file": "assets/senpai/scene-01/img-10.jpg",
+          "query": "Taylor Swift paparazzi",
+          "title": "Fans Are Praising Taylor Swift For Paparazzi Shut Down",
+          "source_page": "https://www.buzzfeed.com/mychalthompson/taylor-swift-paparazzi-reactions",
+          "image_url": "https://img.buzzfeed.com/buzzfeed-static/static/2023-09/16/20/asset/15b136ed5245/sub-buzz-1827-1694897774-1.jpg",
+          "width": 1024,
+          "height": 683
+        },
+        {
+          "file": "assets/senpai/scene-01/img-11.webp",
+          "query": "Kim Kardashian paparazzi",
+          "title": "Exclu Vidéo : Kim Kardashian : une future maman qui fait chuter les ...",
+          "source_page": "https://www.public.fr/videos/exclu-video-kim-kardashian-une-future-maman-qui-fait-chuter-les-paparazzi",
+          "image_url": "https://static.public.fr/wp-content/uploads/2024/03/Exclu-Video-Kim-Kardashian-une-future-maman-qui-fait-chuter-les-paparazzi-1024x760.webp",
+          "width": 1024,
+          "height": 760
+        },
+        {
+          "file": "assets/senpai/scene-01/img-02.jpg",
+          "query": "Beyonce",
+          "title": "Beyonce Wallpaper 4K, 8K, Brown background",
+          "source_page": "https://4kwallpapers.com/people/beyonce-8k-brown-20448.html",
+          "image_url": "https://4kwallpapers.com/images/wallpapers/beyonce-8k-brown-1920x1200-20448.jpg",
+          "width": 1920,
+          "height": 1200
+        },
+        {
+          "file": "assets/senpai/scene-01/img-04.jpg",
+          "query": "Kim Kardashian",
+          "title": "32 Facts about Kim Kardashian - Facts.net",
+          "source_page": "https://facts.net/celebrity/32-facts-about-kim-kardashian/",
+          "image_url": "https://facts.net/wp-content/uploads/2023/06/32-facts-about-kim-kardashian-1688007552.jpg",
+          "width": 2560,
+          "height": 1707
+        },
+        {
+          "file": "assets/senpai/scene-01/img-08.jpg",
+          "query": "Rihanna red carpet",
+          "title": "Rihanna Is Pregnant! See Her 2025 Met Gala Baby-Bump Debut | Vogue",
+          "source_page": "https://www.vogue.com/article/rihanna-2025-met-gala-red-carpet-fashion",
+          "image_url": "https://assets.vogue.com/photos/68196e7c147c2bbe9865d51f/master/w_2560,c_limit/GettyImages-2213631440.jpg",
+          "width": 2560,
+          "height": 1707
+        },
+        {
+          "file": "assets/senpai/scene-01/img-09.jpg",
+          "query": "Ariana Grande",
+          "title": "Selena Gomez Says Ariana Grande's Music Makes Her Feel 'So Empowered'",
+          "source_page": "https://people.com/selena-gomez-feels-empowered-listening-to-ariana-grande-8425977",
+          "image_url": "https://people.com/thmb/x4lzgy5E1sB2WecJxUje0FTGiWs=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc():focal(975x333:977x335)/ariana-grande-divorce-allegations-071823-tout-230550e499194da2b254c21d35d94f2f.jpg",
+          "width": 1500,
+          "height": 1000
+        }
+      ],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/senpai/scene-01/stock-01.mp4",
+          "url": "https://www.pexels.com/video/famous-with-a-prize-7005914/",
+          "start_ms": 0,
+          "end_ms": 8000,
+          "title": "Pexels video 7005914 ('paparazzi')",
+          "channel": "RDNE Stock project",
+          "source_page": "https://www.pexels.com/video/famous-with-a-prize-7005914/",
+          "license": "Pexels License"
+        }
+      ],
+      "start_ms": 0,
+      "end_ms": 5090,
+      "cuts": [
+        {
+          "type": "image",
+          "file": "assets/senpai/scene-01/img-01.jpg",
+          "query": "Taylor Swift paparazzi",
+          "label": "Taylor Swift",
+          "old": false,
+          "pixelated": "assets/senpai/scene-01/px/img-01.jpg",
+          "start_ms": 0,
+          "end_ms": 440
+        },
+        {
+          "type": "image",
+          "file": "assets/senpai/scene-01/img-03.jpg",
+          "query": "Kim Kardashian paparazzi",
+          "label": "Kim Kardashian",
+          "old": false,
+          "pixelated": "assets/senpai/scene-01/px/img-03.jpg",
+          "start_ms": 440,
+          "end_ms": 1000
+        },
+        {
+          "type": "image",
+          "file": "assets/senpai/scene-01/img-05.jpg",
+          "query": "Brad Pitt paparazzi",
+          "label": "Brad Pitt",
+          "old": false,
+          "pixelated": "assets/senpai/scene-01/px/img-05.jpg",
+          "start_ms": 1000,
+          "end_ms": 1480
+        },
+        {
+          "type": "image",
+          "file": "assets/senpai/scene-01/img-06.webp",
+          "query": "Elon Musk paparazzi",
+          "label": "Elon Musk",
+          "old": false,
+          "pixelated": "assets/senpai/scene-01/px/img-06.jpg",
+          "start_ms": 1480,
+          "end_ms": 2060
+        },
+        {
+          "type": "image",
+          "file": "assets/senpai/scene-01/img-07.jpg",
+          "query": "Zendaya paparazzi",
+          "label": "Zendaya",
+          "old": false,
+          "pixelated": "assets/senpai/scene-01/px/img-07.jpg",
+          "start_ms": 2060,
+          "end_ms": 2500
+        },
+        {
+          "type": "image",
+          "file": "assets/senpai/scene-01/img-10.jpg",
+          "query": "Taylor Swift paparazzi",
+          "label": "Taylor Swift",
+          "old": false,
+          "pixelated": "assets/senpai/scene-01/px/img-10.jpg",
+          "start_ms": 2500,
+          "end_ms": 3000
+        },
+        {
+          "type": "image",
+          "file": "assets/senpai/scene-01/img-11.webp",
+          "query": "Kim Kardashian paparazzi",
+          "label": "Kim Kardashian",
+          "old": false,
+          "pixelated": "assets/senpai/scene-01/px/img-11.jpg",
+          "start_ms": 3000,
+          "end_ms": 3500
+        },
+        {
+          "type": "image",
+          "file": "assets/senpai/scene-01/img-02.jpg",
+          "query": "Beyonce",
+          "label": "Beyonce",
+          "old": false,
+          "pixelated": "assets/senpai/scene-01/px/img-02.jpg",
+          "start_ms": 3500,
+          "end_ms": 3940
+        },
+        {
+          "type": "video",
+          "file": "assets/senpai/scene-01/stock-01.mp4",
+          "start_ms": 3940,
+          "end_ms": 4500
+        },
+        {
+          "type": "image",
+          "file": "assets/senpai/scene-01/img-04.jpg",
+          "query": "Kim Kardashian",
+          "label": "Kim Kardashian",
+          "old": false,
+          "pixelated": "assets/senpai/scene-01/px/img-04.jpg",
+          "start_ms": 4500,
+          "end_ms": 5090
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "title": "Channel Reveal",
+      "line": 18,
+      "keywords": [
+        "I'm Amuse",
+        "Senpai"
+      ],
+      "clips": [],
+      "transition": "cut",
+      "duration_ms": 2890,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": null,
+      "mood": "calm",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "gold glitter particles dark"
+      ],
+      "sfx_queries": [],
+      "onscreen": null,
+      "narration": "I'm Amuse, and this is Senpai.",
+      "entities": [
+        "I'm Amuse",
+        "Senpai"
+      ],
+      "image_queries": [],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/senpai/scene-02/stock-01.mp4",
+          "url": "https://www.pexels.com/video/digital-abstract-art-5561376/",
+          "start_ms": 0,
+          "end_ms": 8000,
+          "title": "Pexels video 5561376 ('gold glitter particles dark')",
+          "channel": "Dan Cristian Pădureț",
+          "source_page": "https://www.pexels.com/video/digital-abstract-art-5561376/",
+          "license": "Pexels License"
+        }
+      ],
+      "start_ms": 5090,
+      "end_ms": 7980,
+      "image_files": []
+    },
+    {
+      "index": 3,
+      "title": "What We Cover",
+      "line": 22,
+      "keywords": [
+        "cover",
+        "latest",
+        "celeb",
+        "news",
+        "real"
+      ],
+      "clips": [],
+      "transition": "cut",
+      "duration_ms": 7670,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": null,
+      "mood": "calm",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "red carpet"
+      ],
+      "sfx_queries": [],
+      "onscreen": null,
+      "narration": "Here I cover the latest celeb news, the real stories behind how they got famous, and those weird little facts nobody ever talks about.",
+      "entities": [],
+      "image_queries": [
+        "Zendaya",
+        "Billie Eilish",
+        "Timothee Chalamet",
+        "Taylor Swift Grammys",
+        "Beyonce concert",
+        "Harry Styles",
+        "Justin Bieber young",
+        "Ryan Gosling premiere",
+        "Emma Watson premiere"
+      ],
+      "image_files": [
+        {
+          "file": "assets/senpai/scene-03/img-01.jpg",
+          "query": "Justin Bieber childhood photo",
+          "title": "Photos : जस्टिन बीबर की अब तक कुछ ऐसी रही है जर्नी, देखिए उनकी बचपन से ...",
+          "source_page": "https://www.tv9hindi.com/photo-gallery/entertainment-photos/journey-of-justin-bieber-has-been-like-this-till-now-see-his-childhood-photos-au119-1281388.html",
+          "image_url": "https://images.tv9hindi.com/wp-content/uploads/2022/06/Justin-Bieber-Child.jpg",
+          "width": 900,
+          "height": 900
+        },
+        {
+          "file": "assets/senpai/scene-03/img-02.jpg",
+          "query": "Selena Gomez red carpet",
+          "title": "Selena Gomez Red Carpet Hairstyles",
+          "source_page": "https://ar.inspiredpencil.com/pictures-2023/selena-gomez-red-carpet-hairstyles",
+          "image_url": "https://people.com/thmb/4vsNAtOpFTgP14v-Togt6wbECtU=/4000x0/filters:no_upscale():max_bytes(150000):strip_icc():focal(749x0:751x2)/selena-gomez-windswept-tout-10824-76ee000bed5042d79c6e829491a4022e.jpg",
+          "width": 1500,
+          "height": 1249
+        },
+        {
+          "file": "assets/senpai/scene-03/img-03.jpg",
+          "query": "Lady Gaga childhood photo",
+          "title": "18 lovely rare lady gaga childhood photos – Artofit",
+          "source_page": "https://www.artofit.org/image-gallery/395331673545079333/18-lovely-rare-lady-gaga-childhood-photos/",
+          "image_url": "https://i.pinimg.com/originals/79/64/f6/7964f6e337e62e225dda742971cba3ba.jpg",
+          "width": 1080,
+          "height": 864
+        },
+        {
+          "file": "assets/senpai/scene-03/img-04.jpg",
+          "query": "Margot Robbie premiere",
+          "title": "Margot Robbie stuns in sheer beaded gown at 'A Big Bold Beautiful ...",
+          "source_page": "https://abcnews.com/GMA/Style/margot-robbie-stuns-sheer-beaded-gown-big-bold/story?id=125510642",
+          "image_url": "https://i.abcnewsfe.com/a/926e3df7-13ff-4f87-8b1a-ff34c9d5edf4/Margot-Robbie-1-rt-gmh-250912_1757684946211_hpMain.jpg",
+          "width": 3072,
+          "height": 2048
+        },
+        {
+          "file": "assets/senpai/scene-03/img-05.jpg",
+          "query": "Justin Bieber childhood photo",
+          "title": "Justin Bieber: 10 Facts You Might Not Know About The Singer's Life ...",
+          "source_page": "https://www.narcity.com/justin-bieber-childhood-ontario-facts",
+          "image_url": "https://www.narcity.com/media-library/justin-bieber-as-a-young-kid-sitting-on-a-floor-and-smiling-at-the-camera-right-justin-bieber-performing-on-stage.jpg?id=51197443&width=1245&height=700&quality=85&coordinates=0,0,6,0",
+          "width": 1245,
+          "height": 701
+        },
+        {
+          "file": "assets/senpai/scene-03/img-07.jpg",
+          "query": "Margot Robbie premiere",
+          "title": "Margot Robbie shines as Barbie at London premiere of 'Barbie' movie ...",
+          "source_page": "https://www.hindustantimes.com/entertainment/hollywood/margot-robbie-shines-as-barbie-at-london-premiere-of-barbie-movie-101689200948355.html",
+          "image_url": "https://www.hindustantimes.com/ht-img/img/2023/07/12/1600x900/Britain-Barbie-Premiere-25_1689203089768_1689203279981.jpg",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "file": "assets/senpai/scene-03/img-08.webp",
+          "query": "Zendaya",
+          "title": "Zendaya’s Fans Are Going Crazy As She Debuts New ‘Refresh’ Ha...",
+          "source_page": "https://www.shefinds.com/collections/zendaya-debuts-new-refresh-haircut/",
+          "image_url": "https://www.shefinds.com/files/2023/09/Zendaya-54th-Annual-NAACP-Image-Awards.jpg",
+          "width": 1200,
+          "height": 1200
+        },
+        {
+          "file": "assets/senpai/scene-03/img-09.jpg",
+          "query": "Billie Eilish",
+          "title": "Billie Eilish Lebensbeichten | Billie Eilish Eltern – KTTJKE",
+          "source_page": "https://chat.antikwerte.de/billie-eilish-lebensbeichten-billie-eilish-eltern/",
+          "image_url": "https://www.nme.com/wp-content/uploads/2024/04/Billie-Eilish-2024.jpg",
+          "width": 2000,
+          "height": 1270
+        },
+        {
+          "file": "assets/senpai/scene-03/img-10.jpg",
+          "query": "Timothee Chalamet",
+          "title": "Timothée Chalamet scores two Best Picture noms at Oscars 2025",
+          "source_page": "https://www.nme.com/news/film/timothee-chalamet-scores-two-best-picture-nominations-at-oscars-2025-3831528",
+          "image_url": "https://www.nme.com/wp-content/uploads/2025/01/timothee-chalamet-header-1392x783.jpg",
+          "width": 1392,
+          "height": 783
+        },
+        {
+          "file": "assets/senpai/scene-03/img-11.jpg",
+          "query": "Taylor Swift Grammys",
+          "title": "Taylor Swift Tapete Vermelho Do Grammy 2024 Taylor Swift Revive",
+          "source_page": "https://fity.club/lists/suggestions/taylor-swift-tapete-vermelho-do-grammy-2024/",
+          "image_url": "https://i8.amplience.net/i/naras/taylor-swift-2024-grammys",
+          "width": 3778,
+          "height": 2518
+        },
+        {
+          "file": "assets/senpai/scene-03/img-12.jpg",
+          "query": "Beyonce concert",
+          "title": "Beyonce Concert Concert Review: Beyoncé & Jay Z – The OTR II Tour",
+          "source_page": "https://fity.club/lists/suggestions/Beyonce-Concert/",
+          "image_url": "https://people.com/thmb/qs7pgxszwLbK-sm1ZBaZh5Hhhrw=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc():focal(749x0:751x2)/beyonce-concert-london-060523-1-ad8199577e1642d2a76fcd75e30dcedb.jpg",
+          "width": 1500,
+          "height": 1000
+        }
+      ],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/senpai/scene-03/stock-01.mp4",
+          "url": "https://www.pexels.com/video/entrance-to-historic-mosque-courtyard-34815632/",
+          "start_ms": 0,
+          "end_ms": 14000,
+          "title": "Pexels video 34815632 ('red carpet')",
+          "channel": "Sururi Ballıdağ Director",
+          "source_page": "https://www.pexels.com/video/entrance-to-historic-mosque-courtyard-34815632/",
+          "license": "Pexels License"
+        }
+      ],
+      "start_ms": 7980,
+      "end_ms": 15650,
+      "cuts": [
+        {
+          "type": "image",
+          "file": "assets/senpai/scene-03/img-01.jpg",
+          "query": "Justin Bieber childhood photo",
+          "label": "Justin Bieber",
+          "old": true,
+          "start_ms": 7980,
+          "end_ms": 9120
+        },
+        {
+          "type": "image",
+          "file": "assets/senpai/scene-03/img-02.jpg",
+          "query": "Selena Gomez red carpet",
+          "label": "Selena Gomez",
+          "old": false,
+          "start_ms": 9120,
+          "end_ms": 10080
+        },
+        {
+          "type": "image",
+          "file": "assets/senpai/scene-03/img-03.jpg",
+          "query": "Lady Gaga childhood photo",
+          "label": null,
+          "old": true,
+          "start_ms": 10080,
+          "end_ms": 10880
+        },
+        {
+          "type": "image",
+          "file": "assets/senpai/scene-03/img-04.jpg",
+          "query": "Margot Robbie premiere",
+          "label": null,
+          "old": false,
+          "start_ms": 10880,
+          "end_ms": 11780
+        },
+        {
+          "type": "video",
+          "file": "assets/senpai/scene-03/stock-01.mp4",
+          "start_ms": 11780,
+          "end_ms": 12840
+        },
+        {
+          "type": "image",
+          "file": "assets/senpai/scene-03/img-05.jpg",
+          "query": "Justin Bieber childhood photo",
+          "label": "Justin Bieber",
+          "old": true,
+          "start_ms": 12840,
+          "end_ms": 14200
+        },
+        {
+          "type": "image",
+          "file": "assets/senpai/scene-03/img-07.jpg",
+          "query": "Margot Robbie premiere",
+          "label": "Margot Robbie",
+          "old": false,
+          "start_ms": 14200,
+          "end_ms": 14920
+        },
+        {
+          "type": "image",
+          "file": "assets/senpai/scene-03/img-08.webp",
+          "query": "Zendaya",
+          "label": "Zendaya",
+          "old": false,
+          "start_ms": 14920,
+          "end_ms": 15650
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "title": "Anonymous Host",
+      "line": 35,
+      "keywords": [
+        "won't",
+        "see",
+        "face",
+        "i'm",
+        "bit"
+      ],
+      "clips": [],
+      "transition": "cut",
+      "duration_ms": 5540,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": null,
+      "mood": "calm",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "silhouette"
+      ],
+      "sfx_queries": [],
+      "onscreen": null,
+      "narration": "And no, you won't see my face. I'm a bit shy. I'd rather let the stories do the talking.",
+      "entities": [],
+      "image_queries": [
+        "silhouette woman backlit",
+        "person standing in shadow dark",
+        "anonymous man hoodie dark",
+        "venetian masquerade mask",
+        "silhouette of man sunset"
+      ],
+      "image_files": [
+        {
+          "file": "assets/senpai/scene-04/img-03.webp",
+          "query": "hooded figure",
+          "title": "A dark, mysterious hooded figure with a shadowed face, standing in a ...",
+          "source_page": "https://www.craiyon.com/fr/image/Las2tPdVSSmD_IGHrbM4Lg",
+          "image_url": "https://media.craiyon.com/2025-08-08/zJ1xHMJhQeyBrj6K-uqoLw.webp",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "file": "assets/senpai/scene-04/img-01.jpg",
+          "query": "silhouette woman backlit",
+          "title": "Silhouette of women dancing in backlit spotlight generated by AI ...",
+          "source_page": "https://www.vecteezy.com/photo/25484122-silhouette-of-women-dancing-in-backlit-spotlight-generated-by-ai",
+          "image_url": "https://static.vecteezy.com/system/resources/previews/025/484/122/large_2x/silhouette-of-women-dancing-in-backlit-spotlight-generated-by-ai-free-photo.jpg",
+          "width": 3430,
+          "height": 1960
+        },
+        {
+          "file": "assets/senpai/scene-04/img-05.jpg",
+          "query": "venetian masquerade mask",
+          "title": "Venetian Mask, Cosplay Mask, Halloween Mask, Masquerade Mask, Mardi ...",
+          "source_page": "https://business.walmart.com/ip/Venetian-Mask-Cosplay-Mask-Halloween-Mask-Masquerade-Mask-Mardi-Gras-Mask-Masquerade-Mask-Men-Half-Face-Roman-Greek-Phantom-Opera-Mask-Halloween-Vene/20788158498",
+          "image_url": "https://i5.walmartimages.com/seo/Venetian-Mask-Cosplay-Mask-Halloween-Mask-Masquerade-Mask-Mardi-Gras-Mask-Masquerade-Mask-Men-Half-Face-Roman-Greek-Phantom-Opera-Mask-Halloween-Vene_f04bca86-9a99-4dfa-b65f-d490b25cc78c.1da625ad7b1a16a2ad5655149b74a76b.jpeg",
+          "width": 1600,
+          "height": 1600
+        },
+        {
+          "file": "assets/senpai/scene-04/img-06.jpg",
+          "query": "silhouette of man sunset",
+          "title": "Man looking on sunset stock image. Image of beach, atmosphere - 2294535 ...",
+          "source_page": "https://www.pinterest.com/pin/man-looking-on-sunset-man-silhouette-on-the-sunset-on-sea-pier-affiliate-sunset-man-silhouette-pier-sea-ad--666603182327576126/",
+          "image_url": "https://i.pinimg.com/originals/72/e7/41/72e741dd0d152ae55cb5e046b1eba9d5.jpg",
+          "width": 800,
+          "height": 649
+        }
+      ],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/senpai/scene-04/stock-01.mp4",
+          "url": "https://www.pexels.com/video/silhouettes-fishing-at-sunset-on-a-bridge-38644823/",
+          "start_ms": 0,
+          "end_ms": 13000,
+          "title": "Pexels video 38644823 ('silhouette')",
+          "channel": "Flaneur",
+          "source_page": "https://www.pexels.com/video/silhouettes-fishing-at-sunset-on-a-bridge-38644823/",
+          "license": "Pexels License"
+        }
+      ],
+      "start_ms": 15650,
+      "end_ms": 21190,
+      "cuts": [
+        {
+          "type": "image",
+          "file": "assets/senpai/scene-04/img-03.webp",
+          "query": "hooded figure",
+          "label": null,
+          "old": false,
+          "start_ms": 15650,
+          "end_ms": 16720
+        },
+        {
+          "type": "image",
+          "file": "assets/senpai/scene-04/img-01.jpg",
+          "query": "silhouette woman backlit",
+          "label": null,
+          "old": false,
+          "start_ms": 16720,
+          "end_ms": 18060
+        },
+        {
+          "type": "image",
+          "file": "assets/senpai/scene-04/img-05.jpg",
+          "query": "venetian masquerade mask",
+          "label": null,
+          "old": false,
+          "start_ms": 18060,
+          "end_ms": 19220
+        },
+        {
+          "type": "video",
+          "file": "assets/senpai/scene-04/stock-01.mp4",
+          "start_ms": 19220,
+          "end_ms": 20120
+        },
+        {
+          "type": "image",
+          "file": "assets/senpai/scene-04/img-06.jpg",
+          "query": "silhouette of man sunset",
+          "label": null,
+          "old": false,
+          "start_ms": 20120,
+          "end_ms": 21190
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "title": "Call To Action",
+      "line": 43,
+      "keywords": [
+        "gossip",
+        "little",
+        "substance",
+        "hit",
+        "subscribe"
+      ],
+      "clips": [],
+      "transition": "cut",
+      "duration_ms": 14810,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": null,
+      "mood": "calm",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "confetti",
+        "celebration crowd",
+        "fireworks"
+      ],
+      "sfx_queries": [],
+      "onscreen": null,
+      "narration": "So if you like gossip with a little substance, hit subscribe. Trust me, the next one's a good one.",
+      "entities": [],
+      "image_queries": [],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/senpai/scene-05/stock-01.mp4",
+          "url": "https://www.pexels.com/video/people-having-a-gender-reveal-celebration-6463159/",
+          "start_ms": 0,
+          "end_ms": 15000,
+          "title": "Pexels video 6463159 ('confetti')",
+          "channel": "Tima Miroshnichenko",
+          "source_page": "https://www.pexels.com/video/people-having-a-gender-reveal-celebration-6463159/",
+          "license": "Pexels License"
+        },
+        {
+          "source": "pexels",
+          "file": "assets/senpai/scene-05/stock-02.mp4",
+          "url": "https://www.pexels.com/video/people-dancing-and-cheering-at-a-rave-party-14670415/",
+          "start_ms": 0,
+          "end_ms": 5000,
+          "title": "Pexels video 14670415 ('celebration crowd')",
+          "channel": "Daniel Duarte",
+          "source_page": "https://www.pexels.com/video/people-dancing-and-cheering-at-a-rave-party-14670415/",
+          "license": "Pexels License"
+        },
+        {
+          "source": "pexels",
+          "file": "assets/senpai/scene-05/stock-03.mp4",
+          "url": "https://www.pexels.com/video/fireworks-in-the-dark-with-some-sparkles-18686281/",
+          "start_ms": 0,
+          "end_ms": 15000,
+          "title": "Pexels video 18686281 ('fireworks')",
+          "channel": "정규송 Nui MALAMA",
+          "source_page": "https://www.pexels.com/video/fireworks-in-the-dark-with-some-sparkles-18686281/",
+          "license": "Pexels License"
+        }
+      ],
+      "start_ms": 21190,
+      "end_ms": 36000,
+      "image_files": []
+    }
+  ],
+  "sfx": {
+    "shutter": [
+      {
+        "file": "assets/senpai/sfx/shutter.mp3",
+        "title": "Four Camera Clicks.wav",
+        "author": "theplax",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "source_page": "https://freesound.org/people/theplax/sounds/624930/",
+        "duration_ms": 1653
+      }
+    ],
+    "whoosh": [
+      {
+        "file": "assets/senpai/sfx/whoosh.mp3",
+        "title": "swoosh_v2",
+        "author": "migoreng1",
+        "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+        "source_page": "https://freesound.org/people/migoreng1/sounds/786514/",
+        "duration_ms": 300
+      }
+    ],
+    "crowd": [
+      {
+        "file": "assets/senpai/sfx/crowd.mp3",
+        "title": "Murmur.wav",
+        "author": "stewadosan",
+        "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+        "source_page": "https://freesound.org/people/stewadosan/sounds/466767/",
+        "duration_ms": 5575
+      }
+    ],
+    "bass": [
+      {
+        "file": "assets/senpai/sfx/bass.mp3",
+        "title": "Riser Hit sfx 097",
+        "author": "AudioPapkin",
+        "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+        "source_page": "https://freesound.org/people/AudioPapkin/sounds/754771/",
+        "duration_ms": 2522
+      }
+    ],
+    "sparkle": [
+      {
+        "file": "assets/senpai/sfx/sparkle.mp3",
+        "title": "Mysterious Sparkle Flourish",
+        "author": "SkySpeira",
+        "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+        "source_page": "https://freesound.org/people/SkySpeira/sounds/844398/",
+        "duration_ms": 3947
+      }
+    ],
+    "cheer": [
+      {
+        "file": "assets/senpai/sfx/cheer.mp3",
+        "title": "Cheer 1 short.wav",
+        "author": "jayfrosting",
+        "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+        "source_page": "https://freesound.org/people/jayfrosting/sounds/333405/",
+        "duration_ms": 5016
+      }
+    ],
+    "pageflip": [
+      {
+        "file": "assets/senpai/sfx/pageflip.mp3",
+        "title": "paper and hand",
+        "author": "pauliperez1999",
+        "license": "http://creativecommons.org/licenses/by/3.0/",
+        "source_page": "https://freesound.org/people/pauliperez1999/sounds/428740/",
+        "duration_ms": 1224
+      }
+    ],
+    "ping": [
+      {
+        "file": "assets/senpai/sfx/ping.mp3",
+        "title": "Quiz Gameshow Correct Ding 03.mp3",
+        "author": "craigscottuk",
+        "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+        "source_page": "https://freesound.org/people/craigscottuk/sounds/644943/",
+        "duration_ms": 2000
+      }
+    ],
+    "mystery": [
+      {
+        "file": "assets/senpai/sfx/mystery.mp3",
+        "title": "Mystery Chime",
+        "author": "Awesopossumm",
+        "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+        "source_page": "https://freesound.org/people/Awesopossumm/sounds/786063/",
+        "duration_ms": 4379
+      }
+    ],
+    "drop": [
+      {
+        "file": "assets/senpai/sfx/drop.mp3",
+        "title": "SYNDRM-PSY-BASS-D#-20230918_145819.wav",
+        "author": "SYNDRM",
+        "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+        "source_page": "https://freesound.org/people/SYNDRM/sounds/706089/",
+        "duration_ms": 1389
+      }
+    ],
+    "celebrate": [
+      {
+        "file": "assets/senpai/sfx/celebrate.mp3",
+        "title": "Party Horn Room 06",
+        "author": "Lucas_Schacht",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "source_page": "https://freesound.org/people/Lucas_Schacht/sounds/713677/",
+        "duration_ms": 2107
+      }
+    ],
+    "bell": [
+      {
+        "file": "assets/senpai/sfx/bell.mp3",
+        "title": "Bubble Ding",
+        "author": "SkyernAklea",
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "source_page": "https://freesound.org/people/SkyernAklea/sounds/699704/",
+        "duration_ms": 3190
+      }
+    ]
+  },
+  "moments": {
+    "senpai": 7000,
+    "amuse": 5660,
+    "latest": 8780,
+    "real": 10280,
+    "facts": 13440,
+    "face": 17180,
+    "shy": 18360,
+    "subscribe": 24060,
+    "trust": 25080,
+    "voice_end": 28447,
+    "cta_words": [
+      [
+        "next",
+        25820
+      ],
+      [
+        "one's",
+        26020
+      ],
+      [
+        "a",
+        26420
+      ],
+      [
+        "good",
+        26560
+      ],
+      [
+        "one",
+        26800
+      ]
+    ]
+  },
+  "music": {
+    "file": "audio/music.mp3",
+    "duration_ms": 53890,
+    "start_offset_ms": 7837,
+    "title": "music.mp3 - YouTube Audio Library (track title/artist not provided)"
+  },
+  "voiceover": {
+    "file": "audio/v1.mp3",
+    "duration_ms": 28447,
+    "speech_ms": [
+      [
+        0,
+        2380
+      ],
+      [
+        3000,
+        4860
+      ],
+      [
+        5340,
+        7400
+      ],
+      [
+        8080,
+        12140
+      ],
+      [
+        12620,
+        15300
+      ],
+      [
+        15900,
+        17460
+      ],
+      [
+        18060,
+        18580
+      ],
+      [
+        19220,
+        20740
+      ],
+      [
+        21440,
+        24320
+      ],
+      [
+        25080,
+        27020
+      ]
+    ]
+  },
+  "audio": {
+    "file": null,
+    "duration_ms": 36000
+  },
+  "words": [
+    [
+      "you",
+      0
+    ],
+    [
+      "know",
+      160
+    ],
+    [
+      "that",
+      260
+    ],
+    [
+      "celebrity",
+      440
+    ],
+    [
+      "you",
+      800
+    ],
+    [
+      "think",
+      1180
+    ],
+    [
+      "you",
+      1480
+    ],
+    [
+      "know",
+      1660
+    ],
+    [
+      "everything",
+      1800
+    ],
+    [
+      "about",
+      2060
+    ],
+    [
+      "yeah",
+      3000
+    ],
+    [
+      "you",
+      3640
+    ],
+    [
+      "probably",
+      3940
+    ],
+    [
+      "don't",
+      4260
+    ],
+    [
+      "i'm",
+      5340
+    ],
+    [
+      "amuse",
+      5660
+    ],
+    [
+      "and",
+      6360
+    ],
+    [
+      "this",
+      6420
+    ],
+    [
+      "is",
+      6680
+    ],
+    [
+      "senpai",
+      7000
+    ],
+    [
+      "here",
+      8080
+    ],
+    [
+      "i",
+      8220
+    ],
+    [
+      "cover",
+      8420
+    ],
+    [
+      "the",
+      8600
+    ],
+    [
+      "latest",
+      8780
+    ],
+    [
+      "celeb",
+      9120
+    ],
+    [
+      "news",
+      9360
+    ],
+    [
+      "the",
+      10080
+    ],
+    [
+      "real",
+      10280
+    ],
+    [
+      "stories",
+      10480
+    ],
+    [
+      "behind",
+      10880
+    ],
+    [
+      "how",
+      11220
+    ],
+    [
+      "they",
+      11500
+    ],
+    [
+      "got",
+      11640
+    ],
+    [
+      "famous",
+      11780
+    ],
+    [
+      "and",
+      12620
+    ],
+    [
+      "those",
+      12680
+    ],
+    [
+      "weird",
+      12840
+    ],
+    [
+      "little",
+      13220
+    ],
+    [
+      "facts",
+      13440
+    ],
+    [
+      "nobody",
+      13740
+    ],
+    [
+      "ever",
+      14200
+    ],
+    [
+      "talks",
+      14680
+    ],
+    [
+      "about",
+      14920
+    ],
+    [
+      "and",
+      15900
+    ],
+    [
+      "no",
+      16000
+    ],
+    [
+      "you",
+      16580
+    ],
+    [
+      "won't",
+      16720
+    ],
+    [
+      "see",
+      16920
+    ],
+    [
+      "my",
+      17060
+    ],
+    [
+      "face",
+      17180
+    ],
+    [
+      "i'm",
+      18060
+    ],
+    [
+      "a",
+      18140
+    ],
+    [
+      "bit",
+      18240
+    ],
+    [
+      "shy",
+      18360
+    ],
+    [
+      "i'd",
+      19220
+    ],
+    [
+      "rather",
+      19340
+    ],
+    [
+      "let",
+      19460
+    ],
+    [
+      "the",
+      19680
+    ],
+    [
+      "stories",
+      19800
+    ],
+    [
+      "do",
+      20120
+    ],
+    [
+      "the",
+      20360
+    ],
+    [
+      "talking",
+      20480
+    ],
+    [
+      "so",
+      21440
+    ],
+    [
+      "if",
+      21560
+    ],
+    [
+      "you",
+      21820
+    ],
+    [
+      "like",
+      21920
+    ],
+    [
+      "gossip",
+      22060
+    ],
+    [
+      "with",
+      22480
+    ],
+    [
+      "a",
+      22700
+    ],
+    [
+      "little",
+      22820
+    ],
+    [
+      "substance",
+      23020
+    ],
+    [
+      "hit",
+      23860
+    ],
+    [
+      "subscribe",
+      24060
+    ],
+    [
+      "trust",
+      25080
+    ],
+    [
+      "me",
+      25220
+    ],
+    [
+      "the",
+      25660
+    ],
+    [
+      "next",
+      25820
+    ],
+    [
+      "one's",
+      26020
+    ],
+    [
+      "a",
+      26420
+    ],
+    [
+      "good",
+      26560
+    ],
+    [
+      "one",
+      26800
+    ]
+  ]
+}

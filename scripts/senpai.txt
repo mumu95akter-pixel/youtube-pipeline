@@ -1,0 +1,47 @@
+[TITLE: Senpai Channel Intro]
+[CHANNEL: SENPAI]
+
+[SCENE: Hook]
+[IMAGE: Taylor Swift paparazzi]
+[IMAGE: Beyonce paparazzi]
+[IMAGE: Kim Kardashian paparazzi]
+[IMAGE: Rihanna paparazzi]
+[IMAGE: Brad Pitt paparazzi]
+[IMAGE: Elon Musk paparazzi]
+[IMAGE: Zendaya paparazzi]
+[IMAGE: Leonardo DiCaprio paparazzi]
+[IMAGE: Ariana Grande paparazzi]
+[IMAGE: Dwayne Johnson paparazzi]
+[STOCK: paparazzi]
+You know that celebrity you think you know everything about? Yeah... you probably don't.
+
+[SCENE: Channel Reveal]
+[STOCK: gold glitter particles dark]
+I'm Amuse, and this is Senpai.
+
+[SCENE: What We Cover]
+[IMAGE: Zendaya red carpet]
+[IMAGE: Harry Styles red carpet]
+[IMAGE: Billie Eilish red carpet]
+[IMAGE: celebrity magazine cover]
+[IMAGE: Justin Bieber childhood photo]
+[IMAGE: Selena Gomez red carpet]
+[IMAGE: Lady Gaga childhood photo]
+[IMAGE: Margot Robbie premiere]
+[IMAGE: Tom Holland premiere]
+[STOCK: red carpet]
+Here I cover the latest celeb news, the real stories behind how they got famous, and those weird little facts nobody ever talks about.
+
+[SCENE: Anonymous Host]
+[IMAGE: silhouette person pink light]
+[IMAGE: shadow person mystery]
+[IMAGE: anonymous mask figure]
+[IMAGE: hooded mystery person silhouette]
+[STOCK: silhouette]
+And no, you won't see my face. I'm a bit shy. I'd rather let the stories do the talking.
+
+[SCENE: Call To Action]
+[STOCK: confetti]
+[STOCK: celebration crowd]
+[STOCK: fireworks]
+So if you like gossip with a little substance, hit subscribe. Trust me, the next one's a good one.

@@ -2,6 +2,8 @@ import React from 'react';
 import { Composition } from 'remotion';
 import { VideoComposition } from './VideoComposition.jsx';
 import { FPS, HEIGHT, WIDTH } from './theme.js';
+import { SenpaiIntro } from './senpai/SenpaiIntro.jsx';
+import senpaiProps from '../renders/senpai-intro.json';
 
 // Preview data for Remotion Studio (no media needed). Real renders pass
 // out/scenes.json with --props.
@@ -32,6 +34,7 @@ const calculateMetadata = ({ props }) => {
 };
 
 export const RemotionRoot = () => (
+  <>
   <Composition
     id="VideoComposition"
     component={VideoComposition}
@@ -42,4 +45,14 @@ export const RemotionRoot = () => (
     defaultProps={sample}
     calculateMetadata={calculateMetadata}
   />
+  <Composition
+    id="SenpaiIntro"
+    component={SenpaiIntro}
+    durationInFrames={36 * FPS}
+    fps={FPS}
+    width={WIDTH}
+    height={HEIGHT}
+    defaultProps={senpaiProps}
+  />
+  </>
 );
