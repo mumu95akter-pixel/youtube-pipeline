@@ -1,0 +1,3025 @@
+{
+ "title": "She Beat Mariah Carey's Record — The Ella Langley Story",
+ "channel": "Senpai",
+ "fps": 30,
+ "total_ms": 381328,
+ "voice": {
+  "file": "audio/langley-voice.mp3",
+  "segments": [
+   {
+    "src_start": 0,
+    "src_end": 30240,
+    "out_start": 0
+   },
+   {
+    "src_start": 30240,
+    "src_end": 68500,
+    "out_start": 32740
+   },
+   {
+    "src_start": 68500,
+    "src_end": 92820,
+    "out_start": 72900
+   },
+   {
+    "src_start": 92820,
+    "src_end": 97510,
+    "out_start": 99120
+   },
+   {
+    "src_start": 97510,
+    "src_end": 123530,
+    "out_start": 105810
+   },
+   {
+    "src_start": 123530,
+    "src_end": 152960,
+    "out_start": 136730
+   },
+   {
+    "src_start": 152960,
+    "src_end": 157720,
+    "out_start": 168060
+   },
+   {
+    "src_start": 157720,
+    "src_end": 190670,
+    "out_start": 173820
+   },
+   {
+    "src_start": 190670,
+    "src_end": 257439,
+    "out_start": 209670
+   },
+   {
+    "src_start": 257439,
+    "src_end": 296260,
+    "out_start": 278339
+   },
+   {
+    "src_start": 296260,
+    "src_end": 342850,
+    "out_start": 319060
+   },
+   {
+    "src_start": 342850,
+    "src_end": 353228,
+    "out_start": 367350
+   }
+  ],
+  "speech": [
+   [
+    0,
+    5160
+   ],
+   [
+    5160,
+    11780
+   ],
+   [
+    11780,
+    16860
+   ],
+   [
+    17340,
+    20920
+   ],
+   [
+    21480,
+    25500
+   ],
+   [
+    25500,
+    29940
+   ],
+   [
+    33040,
+    38860
+   ],
+   [
+    39540,
+    45780
+   ],
+   [
+    45780,
+    50980
+   ],
+   [
+    51560,
+    56440
+   ],
+   [
+    56440,
+    62320
+   ],
+   [
+    62760,
+    69440
+   ],
+   [
+    69660,
+    76960
+   ],
+   [
+    77660,
+    81620
+   ],
+   [
+    81620,
+    85880
+   ],
+   [
+    85880,
+    91520
+   ],
+   [
+    91520,
+    96680
+   ],
+   [
+    96680,
+    103200
+   ],
+   [
+    103200,
+    110020
+   ],
+   [
+    110380,
+    115560
+   ],
+   [
+    115560,
+    120880
+   ],
+   [
+    121300,
+    127000
+   ],
+   [
+    127700,
+    137200
+   ],
+   [
+    137200,
+    142239
+   ],
+   [
+    142660,
+    147260
+   ],
+   [
+    147260,
+    151500
+   ],
+   [
+    151500,
+    156440
+   ],
+   [
+    156440,
+    160660
+   ],
+   [
+    160980,
+    165920
+   ],
+   [
+    168300,
+    173920
+   ],
+   [
+    173920,
+    179960
+   ],
+   [
+    179960,
+    186800
+   ],
+   [
+    187100,
+    193200
+   ],
+   [
+    193200,
+    198100
+   ],
+   [
+    198620,
+    202960
+   ],
+   [
+    202960,
+    211680
+   ],
+   [
+    212000,
+    215960
+   ],
+   [
+    216320,
+    222660
+   ],
+   [
+    223160,
+    230240
+   ],
+   [
+    230640,
+    234940
+   ],
+   [
+    234940,
+    240680
+   ],
+   [
+    240680,
+    245780
+   ],
+   [
+    246260,
+    251920
+   ],
+   [
+    251920,
+    256960
+   ],
+   [
+    256960,
+    262220
+   ],
+   [
+    262220,
+    267680
+   ],
+   [
+    268180,
+    273400
+   ],
+   [
+    273400,
+    281419
+   ],
+   [
+    281419,
+    287180
+   ],
+   [
+    287700,
+    290700
+   ],
+   [
+    290700,
+    296720
+   ],
+   [
+    297420,
+    301200
+   ],
+   [
+    301440,
+    305220
+   ],
+   [
+    305660,
+    310620
+   ],
+   [
+    310980,
+    315340
+   ],
+   [
+    315880,
+    321700
+   ],
+   [
+    321700,
+    327840
+   ],
+   [
+    328180,
+    332640
+   ],
+   [
+    333180,
+    337880
+   ],
+   [
+    337880,
+    341880
+   ],
+   [
+    342460,
+    346360
+   ],
+   [
+    346360,
+    350280
+   ],
+   [
+    350280,
+    354680
+   ],
+   [
+    355320,
+    359280
+   ],
+   [
+    359660,
+    363540
+   ],
+   [
+    364120,
+    370460
+   ],
+   [
+    370780,
+    375420
+   ],
+   [
+    375420,
+    377480
+   ]
+  ]
+ },
+ "chapters": [
+  {
+   "ch": 0,
+   "start": 0,
+   "end": 30840,
+   "cut": 2.0,
+   "min": 1.6,
+   "trans": "zoom",
+   "vignette": 0.62,
+   "grain": 0.11,
+   "fade": 6
+  },
+  {
+   "ch": 1,
+   "start": 30840,
+   "end": 71000,
+   "cut": 3.0,
+   "min": 2.4,
+   "trans": "slide",
+   "vignette": 0.5,
+   "grain": 0.09,
+   "fade": 7
+  },
+  {
+   "ch": 2,
+   "start": 71000,
+   "end": 97220,
+   "cut": 4.5,
+   "min": 3.2,
+   "trans": "fade",
+   "vignette": 0.5,
+   "grain": 0.08,
+   "fade": 12
+  },
+  {
+   "ch": 3,
+   "start": 97220,
+   "end": 134830,
+   "cut": 3.0,
+   "min": 2.4,
+   "trans": "wipe",
+   "vignette": 0.55,
+   "grain": 0.1,
+   "fade": 9
+  },
+  {
+   "ch": 4,
+   "start": 134830,
+   "end": 166160,
+   "cut": 4.5,
+   "min": 3.2,
+   "trans": "blur",
+   "vignette": 0.52,
+   "grain": 0.09,
+   "fade": 12
+  },
+  {
+   "ch": 5,
+   "start": 166160,
+   "end": 206770,
+   "cut": 3.5,
+   "min": 2.8,
+   "trans": "push",
+   "vignette": 0.5,
+   "grain": 0.08,
+   "fade": 9
+  },
+  {
+   "ch": 6,
+   "start": 207770,
+   "end": 276439,
+   "cut": 2.0,
+   "min": 1.6,
+   "trans": "flash",
+   "vignette": 0.48,
+   "grain": 0.1,
+   "fade": 5
+  },
+  {
+   "ch": 7,
+   "start": 276439,
+   "end": 317160,
+   "cut": 3.5,
+   "min": 2.8,
+   "trans": "iris",
+   "vignette": 0.52,
+   "grain": 0.09,
+   "fade": 10
+  },
+  {
+   "ch": 8,
+   "start": 317160,
+   "end": 346160,
+   "cut": 5.5,
+   "min": 3.6,
+   "trans": "fade",
+   "vignette": 0.55,
+   "grain": 0.08,
+   "fade": 16
+  },
+  {
+   "ch": 9,
+   "start": 346160,
+   "end": 381328,
+   "cut": 3.5,
+   "min": 2.8,
+   "trans": "zoom",
+   "vignette": 0.6,
+   "grain": 0.1,
+   "fade": 9
+  }
+ ],
+ "blocks": [
+  {
+   "ch": 0,
+   "start": 0,
+   "end": 30840,
+   "slots": [
+    {
+     "type": "video",
+     "file": "assets/langley/scene-01/stock-01.mp4",
+     "clipMs": 13000,
+     "query": null,
+     "start": 0,
+     "end": 2815
+    },
+    {
+     "type": "image",
+     "file": "assets/langley/scene-01/img-04.png",
+     "w": 1215,
+     "h": 607,
+     "query": "Billboard Hot 100 chart history",
+     "source": "https://wwadh.blogspot.com/2010/09/history-of-billboard-hot-100-design.html",
+     "start": 2815,
+     "end": 7784
+    },
+    {
+     "type": "video",
+     "file": "assets/langley/scene-02/stock-01.mp4",
+     "clipMs": 12000,
+     "query": null,
+     "start": 7784,
+     "end": 9578
+    },
+    {
+     "type": "video",
+     "file": "assets/langley/scene-03/stock-01.mp4",
+     "clipMs": 15000,
+     "query": null,
+     "start": 9578,
+     "end": 14344
+    },
+    {
+     "type": "image",
+     "file": "assets/langley/scene-03/img-02.jpg",
+     "w": 1920,
+     "h": 1080,
+     "query": "Ella Langley country singer",
+     "source": "https://entertainmentnow.com/country-music/ella-langley-cma-fest/",
+     "start": 14344,
+     "end": 16248
+    },
+    {
+     "type": "video",
+     "file": "assets/langley/scene-04/stock-01.mp4",
+     "clipMs": 15000,
+     "query": null,
+     "start": 16248,
+     "end": 19638
+    },
+    {
+     "type": "image",
+     "file": "assets/langley/scene-04/img-01.jpg",
+     "w": 1200,
+     "h": 803,
+     "query": "Nashville skyline",
+     "source": "https://www.wkrn.com/news/local-news/nashville/batman-building/look-at-how-nashvilles-skyline-has-evolved/",
+     "start": 19638,
+     "end": 21269
+    },
+    {
+     "type": "image",
+     "file": "assets/langley/scene-05/img-02.jpg",
+     "w": 1024,
+     "h": 1024,
+     "query": "Ella Langley Dandelion",
+     "source": "https://countrynow.com/ella-langley-announces-sophomore-album-dandelion-reflects-on-the-heart-and-stories-behind-the-songs/",
+     "start": 21269,
+     "end": 24793
+    },
+    {
+     "type": "image",
+     "file": "assets/langley/scene-05/img-01.jpg",
+     "w": 1536,
+     "h": 864,
+     "query": "Ella Langley Choosin' Texas song",
+     "source": "https://blusherme.com/uncategorized/ella-langleys-choosin-texas-has-spent-24-weeks-at-no-1-but-lots-of-people-say-they-have-never-heard-it/",
+     "start": 24793,
+     "end": 27266
+    },
+    {
+     "type": "image",
+     "file": "assets/langley/scene-05/img-02.jpg",
+     "w": 1024,
+     "h": 1024,
+     "query": "Ella Langley Dandelion",
+     "source": "https://countrynow.com/ella-langley-announces-sophomore-album-dandelion-reflects-on-the-heart-and-stories-behind-the-songs/",
+     "start": 27266,
+     "end": 29117
+    },
+    {
+     "type": "image",
+     "file": "assets/langley/scene-05/img-01.jpg",
+     "w": 1536,
+     "h": 864,
+     "query": "Ella Langley Choosin' Texas song",
+     "source": "https://blusherme.com/uncategorized/ella-langleys-choosin-texas-has-spent-24-weeks-at-no-1-but-lots-of-people-say-they-have-never-heard-it/",
+     "start": 29117,
+     "end": 30840
+    }
+   ]
+  },
+  {
+   "ch": 1,
+   "start": 30840,
+   "end": 71000,
+   "slots": [
+    {
+     "type": "video",
+     "file": "assets/langley/scene-06/stock-01.mp4",
+     "clipMs": 7000,
+     "query": null,
+     "start": 30840,
+     "end": 36383
+    },
+    {
+     "type": "image",
+     "file": "assets/langley/scene-06/img-01.jpg",
+     "w": 1200,
+     "h": 675,
+     "query": "Ella Langley Choosin Texas Billboard",
+     "source": "https://themusicuniverse.com/ella-langley-makes-history-as-choosin-texas-tops-the-billboard-hot-100-for-23-weeks/",
+     "start": 36383,
+     "end": 39402
+    },
+    {
+     "type": "image",
+     "file": "assets/langley/scene-06/img-02.png",
+     "w": 1200,
+     "h": 800,
+     "query": "Ella Langley performing",
+     "source": "https://elvis.sateccons.com/ella-langley-werent-for-the-wind-cma-fest-2025",
+     "start": 39402,
+     "end": 42989
+    },
+    {
+     "type": "image",
+     "file": "assets/langley/scene-07/img-01.jpg",
+     "w": 1500,
+     "h": 845,
+     "query": "Mariah Carey Christmas concert",
+     "source": "https://ar.inspiredpencil.com/pictures-2023/merry-christmas-mariah-carey",
+     "start": 42989,
+     "end": 48179
+    },
+    {
+     "type": "image",
+     "file": "assets/langley/scene-07/img-02.jpg",
+     "w": 1000,
+     "h": 1000,
+     "query": "Mariah Carey All I Want for Christmas",
+     "source": "https://genius.com/Mariah-carey-all-i-want-for-christmas-is-you-lyrics",
+     "start": 48179,
+     "end": 53543
+    },
+    {
+     "type": "image",
+     "file": "assets/langley/scene-08/img-01.jpg",
+     "w": 1920,
+     "h": 1080,
+     "query": "Ella Langley live",
+     "source": "https://www.countrythangdaily.com/ella-langleys-live-version-of-choosin-texas-in-houston-is-even-better-than-the-studio-cut/",
+     "start": 53543,
+     "end": 56718
+    },
+    {
+     "type": "image",
+     "file": "assets/langley/scene-09/img-01.webp",
+     "w": 980,
+     "h": 653,
+     "query": "Lil Nas X Old Town Road",
+     "source": "https://975now.com/lil-nas-x-old-town-road-video/",
+     "start": 56718,
+     "end": 62575
+    },
+    {
+     "type": "image",
+     "file": "assets/langley/scene-09/img-02.jpg",
+     "w": 1216,
+     "h": 684,
+     "query": "Lil Nas X Old Town Road",
+     "source": "https://consequence.net/2019/07/lil-nas-x-old-town-road-no-1-record/",
+     "start": 62575,
+     "end": 66349
+    },
+    {
+     "type": "image",
+     "file": "assets/langley/scene-09/img-03.jpg",
+     "w": 1280,
+     "h": 720,
+     "query": "Lil Nas X Old Town Road",
+     "source": "https://www.cesarfullhdmusic.com/lil-nas-x-old-town-road-ft-billy-raycyrus/",
+     "start": 66349,
+     "end": 71000
+    }
+   ]
+  },
+  {
+   "ch": 2,
+   "start": 71000,
+   "end": 97220,
+   "slots": [
+    {
+     "type": "video",
+     "file": "assets/langley/scene-11/stock-01.mp4",
+     "clipMs": 15000,
+     "query": null,
+     "start": 71000,
+     "end": 80410
+    },
+    {
+     "type": "video",
+     "file": "assets/langley/scene-12/stock-01.mp4",
+     "clipMs": 9000,
+     "query": null,
+     "start": 80410,
+     "end": 85489
+    },
+    {
+     "type": "image",
+     "file": "assets/langley/scene-13/img-01.jpg",
+     "w": 936,
+     "h": 936,
+     "query": "Ella Langley Dandelion album",
+     "source": "https://www.wnypapers.com/news/article/current/2026/04/10/165807/welcome-to-dandelion-land-ella-langley-unveils-sophomore-album",
+     "start": 85489,
+     "end": 89617
+    },
+    {
+     "type": "image",
+     "file": "assets/langley/scene-13/img-03.jpg",
+     "w": 2500,
+     "h": 1407,
+     "query": "Ella Langley Dandelion album",
+     "source": "https://albumism.com/storefront-new-releases/ella-langley-dandelion",
+     "start": 89617,
+     "end": 97220
+    }
+   ]
+  },
+  {
+   "ch": 3,
+   "start": 97220,
+   "end": 134830,
+   "slots": [
+    {
+     "type": "video",
+     "file": "assets/langley/scene-15/stock-01.mp4",
+     "clipMs": 15000,
+     "query": null,
+     "start": 97220,
+     "end": 102755
+    },
+    {
+     "type": "image",
+     "file": "assets/langley/scene-15/img-01.webp",
+     "w": 980,
+     "h": 653,
+     "query": "Ella Langley Choosin Texas live",
+     "source": "https://tasteofcountry.com/ella-langley-fans-boo-choosin-texas-knoxville/",
+     "start": 102755,
+     "end": 105835
+    },
+    {
+     "type": "video",
+     "file": "assets/langley/scene-16/stock-01.mp4",
+     "clipMs": 8000,
+     "query": null,
+     "start": 105835,
+     "end": 108557
+    },
+    {
+     "type": "image",
+     "file": "assets/langley/scene-16/img-01.jpg",
+     "w": 1324,
+     "h": 778,
+     "query": "country bar two-step dancing",
+     "source": "https://www.pinterest.com/pin/531213718540248960/",
+     "start": 108557,
+     "end": 112406
+    },
+    {
+     "type": "video",
+     "file": "assets/langley/scene-16/stock-02.mp4",
+     "clipMs": 13000,
+     "query": null,
+     "start": 112406,
+     "end": 115436
+    },
+    {
+     "type": "video",
+     "file": "assets/langley/scene-17/stock-01.mp4",
+     "clipMs": 8000,
+     "query": null,
+     "start": 115436,
+     "end": 118496
+    },
+    {
+     "type": "image",
+     "file": "assets/langley/scene-17/img-01.jpg",
+     "w": 1600,
+     "h": 1600,
+     "query": "Tennessee state flag",
+     "source": "https://ar.inspiredpencil.com/pictures-2023/tennessee-state-flag-in-animal-house",
+     "start": 118496,
+     "end": 121108
+    },
+    {
+     "type": "image",
+     "file": "assets/langley/scene-17/img-02.jpg",
+     "w": 1050,
+     "h": 700,
+     "query": "Tennessee state flag",
+     "source": "https://www.worldatlas.com/articles/tennessee-state-flag.html",
+     "start": 121108,
+     "end": 124777
+    },
+    {
+     "type": "image",
+     "file": "assets/langley/scene-17/img-03.jpg",
+     "w": 1181,
+     "h": 693,
+     "query": "Tennessee state flag",
+     "source": "https://old.sermitsiaq.ag/en/tennessee-state-flag-printable.html",
+     "start": 124777,
+     "end": 127522
+    },
+    {
+     "type": "video",
+     "file": "assets/langley/scene-18/stock-01.mp4",
+     "clipMs": 10000,
+     "query": null,
+     "start": 127522,
+     "end": 131777
+    },
+    {
+     "type": "video",
+     "file": "assets/langley/scene-18/stock-01.mp4",
+     "clipMs": 10000,
+     "query": null,
+     "start": 131777,
+     "end": 134830
+    }
+   ]
+  },
+  {
+   "ch": 4,
+   "start": 134830,
+   "end": 166160,
+   "slots": [
+    {
+     "type": "image",
+     "file": "assets/langley/scene-19/img-01.jpg",
+     "w": 2500,
+     "h": 2500,
+     "query": "Miranda Lambert country singer",
+     "source": "https://fity.club/lists/suggestions/Miranda-Lambert-Country-Singer/",
+     "start": 134830,
+     "end": 139638
+    },
+    {
+     "type": "image",
+     "file": "assets/langley/scene-19/img-02.png",
+     "w": 1600,
+     "h": 838,
+     "query": "Ella Langley Miranda Lambert",
+     "source": "https://countryrebel.com/miranda-lambert-releases-crisco-ella-langley-duet/",
+     "start": 139638,
+     "end": 144787
+    },
+    {
+     "type": "video",
+     "file": "assets/langley/scene-20/stock-01.mp4",
+     "clipMs": 5000,
+     "query": null,
+     "start": 144787,
+     "end": 149605
+    },
+    {
+     "type": "image",
+     "file": "assets/langley/scene-20/img-01.jpg",
+     "w": 2400,
+     "h": 1601,
+     "query": "Miranda Lambert performing",
+     "source": "https://news.amomama.com/432280-we-left-as-did-lots-of-the-crowd-fans.html",
+     "start": 149605,
+     "end": 154638
+    },
+    {
+     "type": "video",
+     "file": "assets/langley/scene-21/stock-01.mp4",
+     "clipMs": 9000,
+     "query": null,
+     "start": 154638,
+     "end": 158080
+    },
+    {
+     "type": "image",
+     "file": "assets/langley/scene-21/img-01.webp",
+     "w": 1200,
+     "h": 800,
+     "query": "Luke Dick Miranda Lambert",
+     "source": "https://tasteofcountry.com/luke-dick-miranda-lambert-polyester/",
+     "start": 158080,
+     "end": 166160
+    }
+   ]
+  },
+  {
+   "ch": 5,
+   "start": 166160,
+   "end": 206770,
+   "slots": [
+    {
+     "type": "image",
+     "file": "assets/langley/scene-22/img-01.png",
+     "w": 1215,
+     "h": 607,
+     "query": "Billboard Hot 100 chart history",
+     "source": "https://wwadh.blogspot.com/2010/09/history-of-billboard-hot-100-design.html",
+     "start": 166160,
+     "end": 169657
+    },
+    {
+     "type": "video",
+     "file": "assets/langley/scene-23/stock-01.mp4",
+     "clipMs": 15000,
+     "query": null,
+     "start": 169657,
+     "end": 176195
+    },
+    {
+     "type": "image",
+     "file": "assets/langley/scene-23/img-01.jpg",
+     "w": 1024,
+     "h": 677,
+     "query": "Mariah Carey Christmas tree",
+     "source": "https://www.billboard.com/music/chart-beat/mariah-carey-all-i-want-for-christmas-is-you-streaming-songs-chart-record-number-1-1235864766/",
+     "start": 176195,
+     "end": 179202
+    },
+    {
+     "type": "image",
+     "file": "assets/langley/scene-23/img-02.jpg",
+     "w": 1920,
+     "h": 1080,
+     "query": "Mariah Carey Christmas tree",
+     "source": "https://www.nbcnewyork.com/news/business/money-report/how-much-money-does-mariah-carey-make-from-all-i-want-for-christmas-is-you-its-a-lot-music-expert-says/6083223/",
+     "start": 179202,
+     "end": 182801
+    },
+    {
+     "type": "video",
+     "file": "assets/langley/scene-24/stock-01.mp4",
+     "clipMs": 15000,
+     "query": null,
+     "start": 182801,
+     "end": 186459
+    },
+    {
+     "type": "image",
+     "file": "assets/langley/scene-24/img-01.jpg",
+     "w": 1242,
+     "h": 828,
+     "query": "Ella Langley performing Choosin Texas",
+     "source": "https://www.yahoo.com/entertainment/music/articles/ella-langley-releases-choosin-texas-175144432.html",
+     "start": 186459,
+     "end": 191056
+    },
+    {
+     "type": "image",
+     "file": "assets/langley/scene-24/img-02.jpg",
+     "w": 1200,
+     "h": 800,
+     "query": "Ella Langley performing Choosin Texas",
+     "source": "https://countrynow.com/ella-langley-delivers-show-stopping-performance-of-choosin-texas-at-cma-awards/",
+     "start": 191056,
+     "end": 194324
+    },
+    {
+     "type": "image",
+     "file": "assets/langley/scene-24/img-03.jpg",
+     "w": 1200,
+     "h": 800,
+     "query": "Ella Langley performing Choosin Texas",
+     "source": "https://countrynow.com/ella-langley-delivers-show-stopping-performance-of-choosin-texas-at-cma-awards/",
+     "start": 194324,
+     "end": 198463
+    },
+    {
+     "type": "image",
+     "file": "assets/langley/scene-25/img-01.jpg",
+     "w": 1068,
+     "h": 617,
+     "query": "Ella Langley concert",
+     "source": "https://legalunitedstates.com/ella-langley-tour-2/",
+     "start": 198463,
+     "end": 202405
+    },
+    {
+     "type": "image",
+     "file": "assets/langley/scene-25/img-03.jpg",
+     "w": 1920,
+     "h": 1080,
+     "query": "Ella Langley tour concert",
+     "source": "https://www.myfirstevent.com/ella-langley/",
+     "start": 202405,
+     "end": 206770
+    }
+   ]
+  },
+  {
+   "ch": 6,
+   "start": 207770,
+   "end": 276439,
+   "slots": [
+    {
+     "type": "video",
+     "file": "assets/langley/scene-26/stock-01.mp4",
+     "clipMs": 15000,
+     "query": null,
+     "start": 207770,
+     "end": 209699,
+     "hard": true
+    },
+    {
+     "type": "image",
+     "file": "assets/langley/scene-26/img-01.jpg",
+     "w": 1200,
+     "h": 800,
+     "query": "Ella Langley CMA",
+     "source": "https://musicmayhemmagazine.com/ella-langley-reveals-choosin-texas-performance-details-ahead-of-2025-cma-awards/",
+     "start": 209699,
+     "end": 211853
+    },
+    {
+     "type": "video",
+     "file": "assets/langley/scene-27/stock-01.mp4",
+     "clipMs": 11000,
+     "query": null,
+     "start": 211853,
+     "end": 213560
+    },
+    {
+     "type": "image",
+     "file": "assets/langley/scene-27/img-01.jpg",
+     "w": 942,
+     "h": 623,
+     "query": "Ella Langley Country Airplay",
+     "source": "https://www.billboard.com/music/chart-beat/ella-langley-riley-green-you-look-like-you-love-me-country-airplay-chart-top-10-1235805372/",
+     "start": 213560,
+     "end": 216392
+    },
+    {
+     "type": "image",
+     "file": "assets/langley/scene-27/img-02.jpg",
+     "w": 1000,
+     "h": 667,
+     "query": "Ella Langley Country Airplay",
+     "source": "https://www.allcountrynews.com/post/ella-langley-tops-billboard-country-airplay-chart-with-smash-hit-you-look-like-you-love-me-featuri",
+     "start": 216392,
+     "end": 220171
+    },
+    {
+     "type": "image",
+     "file": "assets/langley/scene-27/img-03.jpg",
+     "w": 942,
+     "h": 623,
+     "query": "Ella Langley Country Airplay",
+     "source": "https://www.billboard.com/music/chart-beat/ella-langley-riley-green-you-look-like-you-love-me-number-one-country-airplay-chart-1235846775/",
+     "start": 220171,
+     "end": 224165
+    },
+    {
+     "type": "video",
+     "file": "assets/langley/scene-27/stock-01.mp4",
+     "clipMs": 11000,
+     "query": null,
+     "start": 224165,
+     "end": 226737
+    },
+    {
+     "type": "video",
+     "file": "assets/langley/scene-28/stock-01.mp4",
+     "clipMs": 15000,
+     "query": null,
+     "start": 226737,
+     "end": 230615
+    },
+    {
+     "type": "video",
+     "file": "assets/langley/scene-28/stock-01.mp4",
+     "clipMs": 15000,
+     "query": null,
+     "start": 230615,
+     "end": 235212
+    },
+    {
+     "type": "video",
+     "file": "assets/langley/scene-29/stock-01.mp4",
+     "clipMs": 8000,
+     "query": null,
+     "start": 235212,
+     "end": 236930
+    },
+    {
+     "type": "video",
+     "file": "assets/langley/scene-29/stock-02.mp4",
+     "clipMs": 15000,
+     "query": null,
+     "start": 236930,
+     "end": 239897
+    },
+    {
+     "type": "video",
+     "file": "assets/langley/scene-29/stock-01.mp4",
+     "clipMs": 8000,
+     "query": null,
+     "start": 239897,
+     "end": 241818
+    },
+    {
+     "type": "video",
+     "file": "assets/langley/scene-29/stock-02.mp4",
+     "clipMs": 15000,
+     "query": null,
+     "start": 241818,
+     "end": 243507
+    },
+    {
+     "type": "video",
+     "file": "assets/langley/scene-29/stock-01.mp4",
+     "clipMs": 8000,
+     "query": null,
+     "start": 243507,
+     "end": 245382
+    },
+    {
+     "type": "video",
+     "file": "assets/langley/scene-29/stock-02.mp4",
+     "clipMs": 15000,
+     "query": null,
+     "start": 245382,
+     "end": 248720
+    },
+    {
+     "type": "video",
+     "file": "assets/langley/scene-30/stock-01.mp4",
+     "clipMs": 15000,
+     "query": null,
+     "start": 248720,
+     "end": 252999
+    },
+    {
+     "type": "image",
+     "file": "assets/langley/scene-30/img-01.jpg",
+     "w": 1200,
+     "h": 675,
+     "query": "Ella Langley ACM Awards 2026",
+     "source": "https://www.foxnews.com/entertainment/country-music-star-ella-langley-faces-her-fears-following-record-breaking-week",
+     "start": 252999,
+     "end": 258229
+    },
+    {
+     "type": "image",
+     "file": "assets/langley/scene-30/img-02.jpg",
+     "w": 1200,
+     "h": 857,
+     "query": "Ella Langley American Music Awards",
+     "source": "https://www.rollingstone.com/music/music-country/ella-langley-performs-choosin-texas-2025-cma-awards-1235466006/",
+     "start": 258229,
+     "end": 260475
+    },
+    {
+     "type": "image",
+     "file": "assets/langley/scene-30/img-03.jpg",
+     "w": 1296,
+     "h": 730,
+     "query": "Ella Langley ACM Awards 2026",
+     "source": "https://www.hollywoodreporter.com/music/music-news/ella-langley-performs-be-her-2026-acm-awards-1236598184/",
+     "start": 260475,
+     "end": 263088
+    },
+    {
+     "type": "image",
+     "file": "assets/langley/scene-30/img-04.jpg",
+     "w": 1024,
+     "h": 683,
+     "query": "Ella Langley ACM Awards trophy",
+     "source": "https://countrynow.com/ella-langley-sweeps-2026-acm-awards-with-seven-trophies/",
+     "start": 263088,
+     "end": 266536
+    },
+    {
+     "type": "video",
+     "file": "assets/langley/scene-31/stock-01.mp4",
+     "clipMs": 8000,
+     "query": null,
+     "start": 266536,
+     "end": 270245
+    },
+    {
+     "type": "image",
+     "file": "assets/langley/scene-31/img-03.jpg",
+     "w": 4896,
+     "h": 3672,
+     "query": "CMA Awards Nashville",
+     "source": "https://www.pinterest.com/pin/cma-award-show-at-the-bridgestone-arena-in-nashville-tn--393783561142067904/",
+     "start": 270245,
+     "end": 272561
+    },
+    {
+     "type": "video",
+     "file": "assets/langley/scene-31/stock-01.mp4",
+     "clipMs": 8000,
+     "query": null,
+     "start": 272561,
+     "end": 274291
+    },
+    {
+     "type": "image",
+     "file": "assets/langley/scene-31/img-03.jpg",
+     "w": 4896,
+     "h": 3672,
+     "query": "CMA Awards Nashville",
+     "source": "https://www.pinterest.com/pin/cma-award-show-at-the-bridgestone-arena-in-nashville-tn--393783561142067904/",
+     "start": 274291,
+     "end": 276439
+    }
+   ]
+  },
+  {
+   "ch": 7,
+   "start": 276439,
+   "end": 317160,
+   "slots": [
+    {
+     "type": "video",
+     "file": "assets/langley/scene-32/stock-01.mp4",
+     "clipMs": 15000,
+     "query": null,
+     "start": 276439,
+     "end": 280522
+    },
+    {
+     "type": "video",
+     "file": "assets/langley/scene-32/stock-01.mp4",
+     "clipMs": 15000,
+     "query": null,
+     "start": 280522,
+     "end": 287563
+    },
+    {
+     "type": "video",
+     "file": "assets/langley/scene-34/stock-01.mp4",
+     "clipMs": 15000,
+     "query": null,
+     "start": 287563,
+     "end": 293635
+    },
+    {
+     "type": "image",
+     "file": "assets/langley/scene-34/img-01.jpg",
+     "w": 2048,
+     "h": 1365,
+     "query": "Texas Tennessee rivalry",
+     "source": "https://www.statesman.com/sports/college/longhorns/baseball/article/texas-tennessee-game-score-sunday-22252239.php",
+     "start": 293635,
+     "end": 297815
+    },
+    {
+     "type": "image",
+     "file": "assets/langley/scene-34/img-02.jpg",
+     "w": 1280,
+     "h": 1018,
+     "query": "Texas Tennessee rivalry",
+     "source": "https://www.msn.com/en-us/sports/other/texas-vs-tennessee-basketball-live-updates-tv-info-as-riveting-rivalry-resumes/ar-AA1Wpqh5",
+     "start": 297815,
+     "end": 301321
+    },
+    {
+     "type": "video",
+     "file": "assets/langley/scene-35/stock-01.mp4",
+     "clipMs": 6000,
+     "query": null,
+     "start": 301321,
+     "end": 305501
+    },
+    {
+     "type": "image",
+     "file": "assets/langley/scene-35/img-02.jpg",
+     "w": 1200,
+     "h": 794,
+     "query": "Shaboozey",
+     "source": "https://www.yahoo.com/entertainment/shaboozey-bar-song-tipsy-climbs-092419388.html",
+     "start": 305501,
+     "end": 309947
+    },
+    {
+     "type": "image",
+     "file": "assets/langley/scene-35/img-03.jpg",
+     "w": 1200,
+     "h": 1200,
+     "query": "Shaboozey",
+     "source": "https://shaboozey.bandcamp.com/track/a-bar-song-tipsy?action=download",
+     "start": 309947,
+     "end": 313488
+    },
+    {
+     "type": "video",
+     "file": "assets/langley/scene-36/stock-01.mp4",
+     "clipMs": 15000,
+     "query": null,
+     "start": 313488,
+     "end": 317160
+    }
+   ]
+  },
+  {
+   "ch": 8,
+   "start": 317160,
+   "end": 346160,
+   "slots": [
+    {
+     "type": "video",
+     "file": "assets/langley/scene-37/stock-01.mp4",
+     "clipMs": 15000,
+     "query": null,
+     "start": 317160,
+     "end": 322081
+    },
+    {
+     "type": "video",
+     "file": "assets/langley/scene-38/stock-01.mp4",
+     "clipMs": 7000,
+     "query": null,
+     "start": 322081,
+     "end": 326099
+    },
+    {
+     "type": "video",
+     "file": "assets/langley/scene-38/stock-01.mp4",
+     "clipMs": 7000,
+     "query": null,
+     "start": 326099,
+     "end": 330841
+    },
+    {
+     "type": "image",
+     "file": "assets/langley/scene-39/img-01.jpg",
+     "w": 1200,
+     "h": 633,
+     "query": "Ella Langley headlining tour",
+     "source": "https://musicmayhemmagazine.com/ella-langley-proves-superstar-status-with-biggest-sold-out-headlining-show-of-her-career-on-the-dandelion-tour/",
+     "start": 330841,
+     "end": 336228
+    },
+    {
+     "type": "image",
+     "file": "assets/langley/scene-39/img-02.jpg",
+     "w": 1800,
+     "h": 1080,
+     "query": "Grammy Awards ceremony stage",
+     "source": "https://www.inkl.com/news/first-look-this-year-s-grammy-awards-stage-captures-one-of-the-biggest-color-trends-right-now-a-sunset-like-ode-to-the-gramophone",
+     "start": 336228,
+     "end": 341697
+    },
+    {
+     "type": "image",
+     "file": "assets/langley/scene-39/img-03.jpg",
+     "w": 1140,
+     "h": 855,
+     "query": "Grammy trophy",
+     "source": "https://hiphophero.com/grammys-2026-hip-hop-winners/",
+     "start": 341697,
+     "end": 346160
+    }
+   ]
+  },
+  {
+   "ch": 9,
+   "start": 346160,
+   "end": 381328,
+   "slots": [
+    {
+     "type": "video",
+     "file": "assets/langley/scene-01/stock-01.mp4",
+     "clipMs": 13000,
+     "query": null,
+     "start": 346160,
+     "end": 355158
+    },
+    {
+     "type": "image",
+     "file": "assets/langley/scene-40/img-02.jpg",
+     "w": 1024,
+     "h": 790,
+     "query": "Ella Langley Miranda Lambert",
+     "source": "https://www.whiskeyriff.com/2026/10/02/miranda-lambert-and-ella-langley-go-full-disco-country-on-highly-anticipated-new-duet-snakeskin-boots/",
+     "start": 355158,
+     "end": 359483
+    },
+    {
+     "type": "video",
+     "file": "assets/langley/scene-41/stock-01.mp4",
+     "clipMs": 15000,
+     "query": null,
+     "start": 359483,
+     "end": 363668
+    },
+    {
+     "type": "video",
+     "file": "assets/langley/scene-41/stock-01.mp4",
+     "clipMs": 15000,
+     "query": null,
+     "start": 363668,
+     "end": 367435
+    },
+    {
+     "type": "video",
+     "file": "assets/langley/scene-42/stock-01.mp4",
+     "clipMs": 15000,
+     "query": null,
+     "start": 367435,
+     "end": 371597
+    },
+    {
+     "type": "video",
+     "file": "assets/langley/scene-42/stock-01.mp4",
+     "clipMs": 15000,
+     "query": null,
+     "start": 371597,
+     "end": 375347
+    },
+    {
+     "type": "image",
+     "file": "assets/langley/scene-43/img-01.jpg",
+     "w": 1200,
+     "h": 778,
+     "query": "Ella Langley",
+     "source": "https://www.musictimes.com/articles/112980/20261013/ella-langley-defends-tulsa-cancellation-police-say-they-found-no-credible-threat.htm",
+     "start": 375347,
+     "end": 381328
+    }
+   ]
+  }
+ ],
+ "overlays": [
+  {
+   "kind": "slam",
+   "start": 10,
+   "dur": 2800,
+   "text": "7 YEARS",
+   "scrim": 0.55
+  },
+  {
+   "kind": "goldnum",
+   "start": 3960,
+   "dur": 2400,
+   "text": "No. 1",
+   "y": -40
+  },
+  {
+   "kind": "name",
+   "start": 6480,
+   "dur": 3300,
+   "name": "Mariah Carey",
+   "role": "All I Want for Christmas Is You"
+  },
+  {
+   "kind": "slam",
+   "start": 7760,
+   "dur": 2400,
+   "text": "22 WEEKS",
+   "size": 260,
+   "scrim": 0.6
+  },
+  {
+   "kind": "leak",
+   "start": 9450,
+   "dur": 1000,
+   "strength": 0.95
+  },
+  {
+   "kind": "slam",
+   "start": 9850,
+   "dur": 2900,
+   "text": "27 YEARS OLD",
+   "size": 210,
+   "color": "gold",
+   "scrim": 0.5,
+   "sub": "Ella Langley"
+  },
+  {
+   "kind": "name",
+   "start": 11500,
+   "dur": 3300,
+   "name": "Ella Langley",
+   "role": "country artist"
+  },
+  {
+   "kind": "retention",
+   "start": 28800,
+   "dur": 1500,
+   "text": "but here's the part nobody talks about"
+  },
+  {
+   "kind": "flash",
+   "start": 30240,
+   "dur": 500,
+   "text": "23"
+  },
+  {
+   "kind": "chapter",
+   "start": 30840,
+   "dur": 1900,
+   "text": "The record, in one breath."
+  },
+  {
+   "kind": "count",
+   "start": 33320,
+   "dur": 7740,
+   "steps": [
+    {
+     "at": 0,
+     "v": 19
+    },
+    {
+     "at": 650,
+     "v": 20
+    },
+    {
+     "at": 1250,
+     "v": 21
+    },
+    {
+     "at": 1800,
+     "v": 22
+    },
+    {
+     "at": 2900,
+     "v": 23
+    }
+   ],
+   "label": "WEEKS"
+  },
+  {
+   "kind": "stat",
+   "start": 41160,
+   "dur": 3400,
+   "text": "68-YEAR",
+   "sub": "history of the chart",
+   "big": 150
+  },
+  {
+   "kind": "split",
+   "start": 43200,
+   "dur": 5440,
+   "left": {
+    "label": "Mariah Carey",
+    "num": "22",
+    "unit": "weeks"
+   },
+   "right": {
+    "label": "Ella Langley",
+    "num": "23",
+    "unit": "weeks",
+    "gold": true
+   },
+   "rightAt": 1700,
+   "push": true
+  },
+  {
+   "kind": "count",
+   "start": 51460,
+   "dur": 5080,
+   "steps": [
+    {
+     "at": 0,
+     "v": 23
+    }
+   ],
+   "label": "WEEKS",
+   "second": {
+    "v": 24,
+    "at": 3200
+   }
+  },
+  {
+   "kind": "timeline",
+   "start": 56340,
+   "dur": 12620,
+   "items": [
+    {
+     "top": "19 WKS",
+     "label": "Old Town Road",
+     "at": 7200
+    },
+    {
+     "top": "19 WKS",
+     "label": "A Bar Song (Tipsy)",
+     "at": 9240
+    },
+    {
+     "top": "23 WKS",
+     "label": "Choosin' Texas",
+     "at": 10899,
+     "hero": true
+    }
+   ]
+  },
+  {
+   "kind": "retention",
+   "start": 60000,
+   "dur": 1500,
+   "text": "this is where it gets interesting"
+  },
+  {
+   "kind": "name",
+   "start": 62760,
+   "dur": 3200,
+   "name": "Lil Nas X",
+   "pos": "top"
+  },
+  {
+   "kind": "name",
+   "start": 65100,
+   "dur": 3200,
+   "name": "Shaboozey",
+   "pos": "top"
+  },
+  {
+   "kind": "chapter",
+   "start": 71000,
+   "dur": 1900,
+   "text": "Where she's from."
+  },
+  {
+   "kind": "location",
+   "start": 73720,
+   "dur": 3300,
+   "text": "Alabama"
+  },
+  {
+   "kind": "location",
+   "start": 76680,
+   "dur": 3600,
+   "text": "Nashville, Tennessee"
+  },
+  {
+   "kind": "name",
+   "start": 81780,
+   "dur": 3400,
+   "name": "Riley Green",
+   "role": "country artist"
+  },
+  {
+   "kind": "album",
+   "start": 85030,
+   "dur": 3600,
+   "title": "Hungover",
+   "caption": "THE EARLIER ALBUM",
+   "rot": -3
+  },
+  {
+   "kind": "album",
+   "start": 88840,
+   "dur": 4600,
+   "title": "Dandelion",
+   "caption": "THE SECOND ALBUM",
+   "rot": 2.5
+  },
+  {
+   "kind": "chapter",
+   "start": 97220,
+   "dur": 1900,
+   "text": "The song."
+  },
+  {
+   "kind": "guess",
+   "start": 103810,
+   "dur": 2000,
+   "text": "Which two states?"
+  },
+  {
+   "kind": "usmap",
+   "start": 106540,
+   "dur": 8820,
+   "tnAt": 400,
+   "txAt": 5080
+  },
+  {
+   "kind": "location",
+   "start": 106940,
+   "dur": 8120,
+   "text": "Tennessee"
+  },
+  {
+   "kind": "location",
+   "start": 111620,
+   "dur": 3440,
+   "text": "Texas",
+   "row": 1,
+   "red": true
+  },
+  {
+   "kind": "retention",
+   "start": 120000,
+   "dur": 1500,
+   "text": "wait for the Miranda Lambert detail"
+  },
+  {
+   "kind": "quote",
+   "start": 121150,
+   "dur": 4390,
+   "text": "The triangle isn't two women and a man.\nIt's two places and a man.",
+   "size": 74,
+   "wordAt": [
+    150,
+    230,
+    490,
+    1030,
+    1230,
+    1490,
+    1650,
+    1730,
+    2510,
+    2630,
+    2850,
+    3290,
+    3710,
+    3810
+   ],
+   "revealMs": 3810,
+   "swell": true
+  },
+  {
+   "kind": "leak",
+   "start": 125190,
+   "dur": 1000,
+   "strength": 0.8
+  },
+  {
+   "kind": "statesplit",
+   "start": 125440,
+   "dur": 2060
+  },
+  {
+   "kind": "chapter",
+   "start": 134830,
+   "dur": 1900,
+   "text": "Miranda Lambert."
+  },
+  {
+   "kind": "scan",
+   "start": 136730,
+   "dur": 2400
+  },
+  {
+   "kind": "name",
+   "start": 138260,
+   "dur": 4300,
+   "name": "Miranda Lambert",
+   "role": "country artist + co-writer",
+   "row": 0
+  },
+  {
+   "kind": "name",
+   "start": 139440,
+   "dur": 3600,
+   "name": "Luke Dick",
+   "role": "songwriter",
+   "row": 1
+  },
+  {
+   "kind": "name",
+   "start": 140350,
+   "dur": 3300,
+   "name": "Joybeth Taylor",
+   "role": "songwriter",
+   "row": 2
+  },
+  {
+   "kind": "name",
+   "start": 143320,
+   "dur": 3300,
+   "name": "Ben West",
+   "role": "producer",
+   "row": 0
+  },
+  {
+   "kind": "quote",
+   "start": 155770,
+   "dur": 3990,
+   "text": "Songs like this don't happen by luck.",
+   "size": 88,
+   "wordAt": [
+    150,
+    410,
+    670,
+    870,
+    1270,
+    1570,
+    1790
+   ],
+   "revealMs": 1790
+  },
+  {
+   "kind": "chapter",
+   "start": 166160,
+   "dur": 1900,
+   "text": "Why the record is harder than it looks."
+  },
+  {
+   "kind": "guess",
+   "start": 172820,
+   "dur": 1000,
+   "text": "Here's why this record might never be broken",
+   "noq": true
+  },
+  {
+   "kind": "weeksplit",
+   "start": 173720,
+   "dur": 24600,
+   "runAt": 11280,
+   "runS": 8832.0,
+   "hiAt": 18640
+  },
+  {
+   "kind": "stat",
+   "start": 192210,
+   "dur": 3600,
+   "text": "20 STRAIGHT WEEKS",
+   "sub": "no December to lean on",
+   "big": 110,
+   "highlight": true
+  },
+  {
+   "kind": "quote",
+   "start": 200370,
+   "dur": 6350,
+   "text": "Mariah's is a song people pull out every winter.\nElla's is a song people wouldn't put down for half a year.",
+   "size": 64,
+   "wordAt": [
+    150,
+    690,
+    790,
+    910,
+    1130,
+    1370,
+    1690,
+    1910,
+    2230,
+    2590,
+    3610,
+    3710,
+    3810,
+    4050,
+    4310,
+    4730,
+    4890,
+    5150,
+    5410,
+    5690,
+    5850
+   ],
+   "revealMs": 5850,
+   "swell": true
+  },
+  {
+   "kind": "black",
+   "start": 206770,
+   "dur": 1000
+  },
+  {
+   "kind": "chapter",
+   "start": 207770,
+   "dur": 1900,
+   "text": "Everything else it did."
+  },
+  {
+   "kind": "retention",
+   "start": 210000,
+   "dur": 1500,
+   "text": "the record comparison most people get wrong"
+  },
+  {
+   "kind": "rapid",
+   "start": 213230,
+   "dur": 2250,
+   "to": 41,
+   "suffix": " WEEKS",
+   "label": "Hot Country Songs"
+  },
+  {
+   "kind": "rapid",
+   "start": 216170,
+   "dur": 2250,
+   "to": 34,
+   "suffix": " WEEKS",
+   "label": "Country Streaming"
+  },
+  {
+   "kind": "rapid",
+   "start": 219510,
+   "dur": 2250,
+   "to": 23,
+   "suffix": " WEEKS",
+   "label": "Streaming Songs"
+  },
+  {
+   "kind": "rapid",
+   "start": 223590,
+   "dur": 2250,
+   "to": 18,
+   "suffix": " WEEKS",
+   "label": "Country Airplay"
+  },
+  {
+   "kind": "rapid",
+   "start": 227960,
+   "dur": 3000,
+   "to": 712,
+   "roll": true,
+   "suffix": "MILLION",
+   "label": "Spotify plays",
+   "size": 330,
+   "countS": 1.0
+  },
+  {
+   "kind": "rapid",
+   "start": 240590,
+   "dur": 2400,
+   "text": "No. 1",
+   "label": "UK Singles Chart",
+   "size": 340,
+   "countS": 0.6
+  },
+  {
+   "kind": "worldmap",
+   "start": 243400,
+   "dur": 4120,
+   "order": [
+    {
+     "key": "UK",
+     "at": 200,
+     "label": "UK",
+     "dx": -24,
+     "anchor": "end"
+    },
+    {
+     "key": "Canada",
+     "at": 1300
+    },
+    {
+     "key": "Australia",
+     "at": 2040,
+     "dx": -26,
+     "anchor": "end"
+    },
+    {
+     "key": "Netherlands",
+     "at": 3060,
+     "label": "Netherlands",
+     "dx": 26
+    }
+   ]
+  },
+  {
+   "kind": "rapid",
+   "start": 248990,
+   "dur": 2400,
+   "to": 7,
+   "suffix": " TROPHIES",
+   "label": "ACM Awards 2026",
+   "size": 340,
+   "countS": 0.8
+  },
+  {
+   "kind": "trophy",
+   "start": 253280,
+   "dur": 3300,
+   "num": "7",
+   "caption": "MOST EVER IN A SINGLE YEAR"
+  },
+  {
+   "kind": "name",
+   "start": 256460,
+   "dur": 3400,
+   "name": "ACM Female Artist of the Year"
+  },
+  {
+   "kind": "push",
+   "start": 256460,
+   "dur": 1200,
+   "strength": 0.9
+  },
+  {
+   "kind": "name",
+   "start": 261740,
+   "dur": 3200,
+   "name": "2 American Music Awards",
+   "role": "best female country artist · best country song",
+   "row": 0
+  },
+  {
+   "kind": "chapter",
+   "start": 276439,
+   "dur": 1900,
+   "text": "Why did this one hit?"
+  },
+  {
+   "kind": "leak",
+   "start": 284570,
+   "dur": 900,
+   "strength": 0.7
+  },
+  {
+   "kind": "points",
+   "start": 284820,
+   "dur": 28570,
+   "points": [
+    {
+     "text": "Easy to explain in one sentence",
+     "at": 200
+    },
+    {
+     "text": "Tennessee vs Texas — pick a side",
+     "at": 5880
+    },
+    {
+     "text": "Country crossover door already open",
+     "at": 16620
+    }
+   ]
+  },
+  {
+   "kind": "leak",
+   "start": 290250,
+   "dur": 900,
+   "strength": 0.7
+  },
+  {
+   "kind": "leak",
+   "start": 300990,
+   "dur": 900,
+   "strength": 0.7
+  },
+  {
+   "kind": "name",
+   "start": 305420,
+   "dur": 3000,
+   "name": "Shaboozey",
+   "pos": "top"
+  },
+  {
+   "kind": "chapter",
+   "start": 317160,
+   "dur": 1900,
+   "text": "Is she done?"
+  },
+  {
+   "kind": "timeline",
+   "start": 333480,
+   "dur": 7080,
+   "items": [
+    {
+     "top": "CMAs",
+     "label": "coming up",
+     "at": 350
+    },
+    {
+     "top": "Grammys",
+     "label": "on the horizon",
+     "at": 1380
+    },
+    {
+     "top": "Tour",
+     "label": "still running",
+     "at": 4080,
+     "hero": true
+    }
+   ]
+  },
+  {
+   "kind": "quote",
+   "start": 342310,
+   "dur": 4100,
+   "text": "She's an artist who got a song big enough\nto match the work she'd already done.",
+   "size": 70,
+   "wordAt": [
+    150,
+    370,
+    450,
+    730,
+    970,
+    1110,
+    1190,
+    1470,
+    1790,
+    2050,
+    2330,
+    2570,
+    2850,
+    3050,
+    3370,
+    3710
+   ],
+   "revealMs": 3710,
+   "swell": true
+  },
+  {
+   "kind": "slam",
+   "start": 346310,
+   "dur": 2900,
+   "text": "24 WEEKS",
+   "color": "gold",
+   "scrim": 0.5
+  },
+  {
+   "kind": "quote",
+   "start": 359510,
+   "dur": 7350,
+   "text": "It beat Mariah Carey.\nIt beat a record that stood for seven years.\nAnd it did it in a row.",
+   "size": 80,
+   "revealMs": 4000,
+   "swell": true,
+   "dim": 0.78
+  },
+  {
+   "kind": "nextcard",
+   "start": 370840,
+   "dur": 4880,
+   "text": "The songs that held No. 1 the longest, ranked"
+  },
+  {
+   "kind": "finale",
+   "start": 375120,
+   "dur": 6208,
+   "channel": "SENPAI"
+  }
+ ],
+ "music": [
+  {
+   "file": "audio/langley-music2.mp3",
+   "gain": 1.0,
+   "duration_ms": 122727,
+   "keys": [
+    [
+     0,
+     0.0
+    ],
+    [
+     1200,
+     0.25
+    ],
+    [
+     30540,
+     0.25
+    ],
+    [
+     31540,
+     0.0
+    ]
+   ]
+  },
+  {
+   "file": "audio/langley-music.mp3",
+   "gain": 1.0,
+   "duration_ms": 161791,
+   "keys": [
+    [
+     30540,
+     0.0
+    ],
+    [
+     32540,
+     0.15
+    ],
+    [
+     34420,
+     0.15
+    ],
+    [
+     36220,
+     0.5
+    ],
+    [
+     37920,
+     0.5
+    ],
+    [
+     40120,
+     0.15
+    ],
+    [
+     120350,
+     0.15
+    ],
+    [
+     121750,
+     0.4
+    ],
+    [
+     124150,
+     0.4
+    ],
+    [
+     126350,
+     0.15
+    ],
+    [
+     131130,
+     0.15
+    ],
+    [
+     132130,
+     0.02
+    ],
+    [
+     134630,
+     0.02
+    ],
+    [
+     136730,
+     0.15
+    ],
+    [
+     199270,
+     0.15
+    ],
+    [
+     201070,
+     0.45
+    ],
+    [
+     204470,
+     0.45
+    ],
+    [
+     206170,
+     0.15
+    ],
+    [
+     206870,
+     0.15
+    ],
+    [
+     207970,
+     0.0
+    ],
+    [
+     210170,
+     0.6
+    ],
+    [
+     275539,
+     0.6
+    ],
+    [
+     277639,
+     0.15
+    ],
+    [
+     341510,
+     0.15
+    ],
+    [
+     342910,
+     0.4
+    ],
+    [
+     345310,
+     0.4
+    ],
+    [
+     347510,
+     0.15
+    ],
+    [
+     358210,
+     0.15
+    ],
+    [
+     360010,
+     0.7
+    ],
+    [
+     365210,
+     0.7
+    ],
+    [
+     367610,
+     0.42
+    ],
+    [
+     377128,
+     0.45
+    ],
+    [
+     378328,
+     0.7
+    ],
+    [
+     380328,
+     0.7
+    ],
+    [
+     381328,
+     0.0
+    ]
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "file": "assets/langley/sfx/whoosh.mp3",
+   "start": 30760,
+   "dur": 1600,
+   "volume": 0.3,
+   "loop": false,
+   "fade": 500
+  },
+  {
+   "file": "assets/langley/sfx/whoosh.mp3",
+   "start": 70920,
+   "dur": 1600,
+   "volume": 0.3,
+   "loop": false,
+   "fade": 500
+  },
+  {
+   "file": "assets/langley/sfx/whoosh.mp3",
+   "start": 97140,
+   "dur": 1600,
+   "volume": 0.3,
+   "loop": false,
+   "fade": 500
+  },
+  {
+   "file": "assets/langley/sfx/whoosh.mp3",
+   "start": 134750,
+   "dur": 1600,
+   "volume": 0.3,
+   "loop": false,
+   "fade": 500
+  },
+  {
+   "file": "assets/langley/sfx/whoosh.mp3",
+   "start": 166080,
+   "dur": 1600,
+   "volume": 0.3,
+   "loop": false,
+   "fade": 500
+  },
+  {
+   "file": "assets/langley/sfx/whoosh.mp3",
+   "start": 207690,
+   "dur": 1600,
+   "volume": 0.3,
+   "loop": false,
+   "fade": 500
+  },
+  {
+   "file": "assets/langley/sfx/whoosh.mp3",
+   "start": 276359,
+   "dur": 1600,
+   "volume": 0.3,
+   "loop": false,
+   "fade": 500
+  },
+  {
+   "file": "assets/langley/sfx/whoosh.mp3",
+   "start": 317080,
+   "dur": 1600,
+   "volume": 0.3,
+   "loop": false,
+   "fade": 500
+  },
+  {
+   "file": "assets/langley/sfx/drone.wav",
+   "start": 0,
+   "dur": 9700,
+   "volume": 0.3,
+   "loop": false,
+   "fade": 900
+  },
+  {
+   "file": "assets/langley/sfx/bass-hit.wav",
+   "start": 9820,
+   "dur": 2200,
+   "volume": 0.62,
+   "loop": false,
+   "fade": 500
+  },
+  {
+   "file": "assets/langley/sfx/whoosh.mp3",
+   "start": 9450,
+   "dur": 1300,
+   "volume": 0.25,
+   "loop": false,
+   "fade": 400
+  },
+  {
+   "file": "assets/langley/sfx/bass-hit.wav",
+   "start": 60,
+   "dur": 1800,
+   "volume": 0.3,
+   "loop": false,
+   "fade": 400
+  },
+  {
+   "file": "assets/langley/sfx/ding.mp3",
+   "start": 3960,
+   "dur": 1800,
+   "volume": 0.22,
+   "loop": false,
+   "fade": 250
+  },
+  {
+   "file": "assets/langley/sfx/room-tone.wav",
+   "start": 0,
+   "dur": 30840,
+   "volume": 0.05,
+   "loop": true,
+   "fade": 1000
+  },
+  {
+   "file": "assets/langley/sfx/ding.mp3",
+   "start": 33820,
+   "dur": 900,
+   "volume": 0.12,
+   "loop": false,
+   "fade": 200
+  },
+  {
+   "file": "assets/langley/sfx/ding.mp3",
+   "start": 34370,
+   "dur": 900,
+   "volume": 0.12,
+   "loop": false,
+   "fade": 200
+  },
+  {
+   "file": "assets/langley/sfx/ding.mp3",
+   "start": 34920,
+   "dur": 900,
+   "volume": 0.12,
+   "loop": false,
+   "fade": 200
+  },
+  {
+   "file": "assets/langley/sfx/cash.mp3",
+   "start": 36220,
+   "dur": 3000,
+   "volume": 0.26,
+   "loop": false,
+   "fade": 500
+  },
+  {
+   "file": "assets/langley/sfx/cheer.mp3",
+   "start": 36370,
+   "dur": 3200,
+   "volume": 0.2,
+   "loop": false,
+   "fade": 900
+  },
+  {
+   "file": "assets/langley/sfx/cash.mp3",
+   "start": 41160,
+   "dur": 2500,
+   "volume": 0.2,
+   "loop": false,
+   "fade": 250
+  },
+  {
+   "file": "assets/langley/sfx/cash.mp3",
+   "start": 44900,
+   "dur": 3000,
+   "volume": 0.22,
+   "loop": false,
+   "fade": 250
+  },
+  {
+   "file": "assets/langley/sfx/cash.mp3",
+   "start": 54660,
+   "dur": 3000,
+   "volume": 0.24,
+   "loop": false,
+   "fade": 250
+  },
+  {
+   "file": "assets/langley/sfx/ding.mp3",
+   "start": 63540,
+   "dur": 1500,
+   "volume": 0.14,
+   "loop": false,
+   "fade": 250
+  },
+  {
+   "file": "assets/langley/sfx/ding.mp3",
+   "start": 65580,
+   "dur": 1500,
+   "volume": 0.14,
+   "loop": false,
+   "fade": 250
+  },
+  {
+   "file": "assets/langley/sfx/ding.mp3",
+   "start": 67239,
+   "dur": 1500,
+   "volume": 0.14,
+   "loop": false,
+   "fade": 250
+  },
+  {
+   "file": "assets/langley/sfx/guitar-amb.mp3",
+   "start": 71000,
+   "dur": 26220,
+   "volume": 0.11,
+   "loop": true,
+   "fade": 1200
+  },
+  {
+   "file": "assets/langley/sfx/city-hum.mp3",
+   "start": 71000,
+   "dur": 26220,
+   "volume": 0.07,
+   "loop": true,
+   "fade": 1200
+  },
+  {
+   "file": "assets/langley/sfx/bar-amb.mp3",
+   "start": 97220,
+   "dur": 37610,
+   "volume": 0.1,
+   "loop": true,
+   "fade": 1200
+  },
+  {
+   "file": "assets/langley/sfx/boots-b.mp3",
+   "start": 113380,
+   "dur": 3000,
+   "volume": 0.22,
+   "loop": false,
+   "fade": 500
+  },
+  {
+   "file": "assets/langley/sfx/pop.mp3",
+   "start": 106940,
+   "dur": 700,
+   "volume": 0.35,
+   "loop": false,
+   "fade": 60
+  },
+  {
+   "file": "assets/langley/sfx/pop.mp3",
+   "start": 111620,
+   "dur": 700,
+   "volume": 0.35,
+   "loop": false,
+   "fade": 60
+  },
+  {
+   "file": "assets/langley/sfx/whoosh.mp3",
+   "start": 125190,
+   "dur": 1300,
+   "volume": 0.22,
+   "loop": false,
+   "fade": 400
+  },
+  {
+   "file": "assets/langley/sfx/room-tone.wav",
+   "start": 134830,
+   "dur": 31330,
+   "volume": 0.08,
+   "loop": true,
+   "fade": 1200
+  },
+  {
+   "file": "assets/langley/sfx/guitar-soft.mp3",
+   "start": 134830,
+   "dur": 31330,
+   "volume": 0.09,
+   "loop": true,
+   "fade": 1500
+  },
+  {
+   "file": "assets/langley/sfx/page-b.mp3",
+   "start": 178260,
+   "dur": 1400,
+   "volume": 0.28,
+   "loop": false,
+   "fade": 100
+  },
+  {
+   "file": "assets/langley/sfx/page-b.mp3",
+   "start": 180560,
+   "dur": 1400,
+   "volume": 0.24,
+   "loop": false,
+   "fade": 100
+  },
+  {
+   "file": "assets/langley/sfx/clock.mp3",
+   "start": 185000,
+   "dur": 6000,
+   "volume": 0.16,
+   "loop": false,
+   "fade": 500
+  },
+  {
+   "file": "assets/langley/sfx/ding.mp3",
+   "start": 192360,
+   "dur": 1800,
+   "volume": 0.18,
+   "loop": false,
+   "fade": 250
+  },
+  {
+   "file": "assets/langley/sfx/sting-b.mp3",
+   "start": 209470,
+   "dur": 3800,
+   "volume": 0.22,
+   "loop": false,
+   "fade": 600
+  },
+  {
+   "file": "assets/langley/sfx/cash.mp3",
+   "start": 213280,
+   "dur": 2300,
+   "volume": 0.17,
+   "loop": false,
+   "fade": 400
+  },
+  {
+   "file": "assets/langley/sfx/cash.mp3",
+   "start": 216220,
+   "dur": 2300,
+   "volume": 0.17,
+   "loop": false,
+   "fade": 400
+  },
+  {
+   "file": "assets/langley/sfx/cash.mp3",
+   "start": 219560,
+   "dur": 2300,
+   "volume": 0.17,
+   "loop": false,
+   "fade": 400
+  },
+  {
+   "file": "assets/langley/sfx/cash.mp3",
+   "start": 223640,
+   "dur": 2300,
+   "volume": 0.17,
+   "loop": false,
+   "fade": 400
+  },
+  {
+   "file": "assets/langley/sfx/cash.mp3",
+   "start": 228760,
+   "dur": 2500,
+   "volume": 0.2,
+   "loop": false,
+   "fade": 250
+  },
+  {
+   "file": "assets/langley/sfx/cash.mp3",
+   "start": 240740,
+   "dur": 2300,
+   "volume": 0.2,
+   "loop": false,
+   "fade": 250
+  },
+  {
+   "file": "assets/langley/sfx/pop.mp3",
+   "start": 243700,
+   "dur": 700,
+   "volume": 0.35,
+   "loop": false,
+   "fade": 60
+  },
+  {
+   "file": "assets/langley/sfx/pop.mp3",
+   "start": 244700,
+   "dur": 700,
+   "volume": 0.35,
+   "loop": false,
+   "fade": 60
+  },
+  {
+   "file": "assets/langley/sfx/pop.mp3",
+   "start": 245440,
+   "dur": 700,
+   "volume": 0.35,
+   "loop": false,
+   "fade": 60
+  },
+  {
+   "file": "assets/langley/sfx/pop.mp3",
+   "start": 246460,
+   "dur": 700,
+   "volume": 0.35,
+   "loop": false,
+   "fade": 60
+  },
+  {
+   "file": "assets/langley/sfx/cash.mp3",
+   "start": 249140,
+   "dur": 2300,
+   "volume": 0.2,
+   "loop": false,
+   "fade": 250
+  },
+  {
+   "file": "assets/langley/sfx/applause.mp3",
+   "start": 249740,
+   "dur": 3800,
+   "volume": 0.24,
+   "loop": false,
+   "fade": 800
+  },
+  {
+   "file": "assets/langley/sfx/cheer.mp3",
+   "start": 256460,
+   "dur": 3500,
+   "volume": 0.22,
+   "loop": false,
+   "fade": 800
+  },
+  {
+   "file": "assets/langley/sfx/applause.mp3",
+   "start": 261740,
+   "dur": 3600,
+   "volume": 0.2,
+   "loop": false,
+   "fade": 800
+  },
+  {
+   "file": "assets/langley/sfx/debate.mp3",
+   "start": 276439,
+   "dur": 40721,
+   "volume": 0.08,
+   "loop": true,
+   "fade": 1200
+  },
+  {
+   "file": "assets/langley/sfx/notif.mp3",
+   "start": 285020,
+   "dur": 1800,
+   "volume": 0.2,
+   "loop": false,
+   "fade": 200
+  },
+  {
+   "file": "assets/langley/sfx/notif.mp3",
+   "start": 290700,
+   "dur": 1800,
+   "volume": 0.2,
+   "loop": false,
+   "fade": 200
+  },
+  {
+   "file": "assets/langley/sfx/notif.mp3",
+   "start": 301440,
+   "dur": 1800,
+   "volume": 0.2,
+   "loop": false,
+   "fade": 200
+  },
+  {
+   "file": "assets/langley/sfx/concert.mp3",
+   "start": 317160,
+   "dur": 29000,
+   "volume": 0.08,
+   "loop": true,
+   "fade": 1500
+  },
+  {
+   "file": "assets/langley/sfx/cheer.mp3",
+   "start": 361010,
+   "dur": 4500,
+   "volume": 0.2,
+   "loop": false,
+   "fade": 900
+  },
+  {
+   "file": "assets/langley/sfx/sting-b.mp3",
+   "start": 346260,
+   "dur": 3800,
+   "volume": 0.2,
+   "loop": false,
+   "fade": 600
+  },
+  {
+   "file": "assets/langley/sfx/confetti-b.mp3",
+   "start": 380228,
+   "dur": 2400,
+   "volume": 0.3,
+   "loop": false,
+   "fade": 300
+  },
+  {
+   "file": "assets/langley/sfx/cheer.mp3",
+   "start": 380128,
+   "dur": 2400,
+   "volume": 0.18,
+   "loop": false,
+   "fade": 500
+  },
+  {
+   "file": "assets/langley/sfx/whoosh.mp3",
+   "start": 36323,
+   "dur": 1000,
+   "volume": 0.11,
+   "loop": false,
+   "fade": 250
+  },
+  {
+   "file": "assets/langley/sfx/whoosh.mp3",
+   "start": 39342,
+   "dur": 1000,
+   "volume": 0.11,
+   "loop": false,
+   "fade": 250
+  },
+  {
+   "file": "assets/langley/sfx/whoosh.mp3",
+   "start": 42929,
+   "dur": 1000,
+   "volume": 0.11,
+   "loop": false,
+   "fade": 250
+  },
+  {
+   "file": "assets/langley/sfx/whoosh.mp3",
+   "start": 48119,
+   "dur": 1000,
+   "volume": 0.11,
+   "loop": false,
+   "fade": 250
+  },
+  {
+   "file": "assets/langley/sfx/whoosh.mp3",
+   "start": 53483,
+   "dur": 1000,
+   "volume": 0.11,
+   "loop": false,
+   "fade": 250
+  },
+  {
+   "file": "assets/langley/sfx/whoosh.mp3",
+   "start": 56658,
+   "dur": 1000,
+   "volume": 0.11,
+   "loop": false,
+   "fade": 250
+  },
+  {
+   "file": "assets/langley/sfx/whoosh.mp3",
+   "start": 62515,
+   "dur": 1000,
+   "volume": 0.11,
+   "loop": false,
+   "fade": 250
+  },
+  {
+   "file": "assets/langley/sfx/whoosh.mp3",
+   "start": 66289,
+   "dur": 1000,
+   "volume": 0.11,
+   "loop": false,
+   "fade": 250
+  },
+  {
+   "file": "assets/langley/sfx/whoosh.mp3",
+   "start": 209639,
+   "dur": 1000,
+   "volume": 0.11,
+   "loop": false,
+   "fade": 250
+  },
+  {
+   "file": "assets/langley/sfx/whoosh.mp3",
+   "start": 211793,
+   "dur": 1000,
+   "volume": 0.11,
+   "loop": false,
+   "fade": 250
+  },
+  {
+   "file": "assets/langley/sfx/whoosh.mp3",
+   "start": 213500,
+   "dur": 1000,
+   "volume": 0.11,
+   "loop": false,
+   "fade": 250
+  },
+  {
+   "file": "assets/langley/sfx/whoosh.mp3",
+   "start": 216332,
+   "dur": 1000,
+   "volume": 0.11,
+   "loop": false,
+   "fade": 250
+  },
+  {
+   "file": "assets/langley/sfx/whoosh.mp3",
+   "start": 220111,
+   "dur": 1000,
+   "volume": 0.11,
+   "loop": false,
+   "fade": 250
+  },
+  {
+   "file": "assets/langley/sfx/whoosh.mp3",
+   "start": 224105,
+   "dur": 1000,
+   "volume": 0.11,
+   "loop": false,
+   "fade": 250
+  },
+  {
+   "file": "assets/langley/sfx/whoosh.mp3",
+   "start": 226677,
+   "dur": 1000,
+   "volume": 0.11,
+   "loop": false,
+   "fade": 250
+  },
+  {
+   "file": "assets/langley/sfx/whoosh.mp3",
+   "start": 230555,
+   "dur": 1000,
+   "volume": 0.11,
+   "loop": false,
+   "fade": 250
+  },
+  {
+   "file": "assets/langley/sfx/whoosh.mp3",
+   "start": 235152,
+   "dur": 1000,
+   "volume": 0.11,
+   "loop": false,
+   "fade": 250
+  },
+  {
+   "file": "assets/langley/sfx/whoosh.mp3",
+   "start": 236870,
+   "dur": 1000,
+   "volume": 0.11,
+   "loop": false,
+   "fade": 250
+  },
+  {
+   "file": "assets/langley/sfx/whoosh.mp3",
+   "start": 239837,
+   "dur": 1000,
+   "volume": 0.11,
+   "loop": false,
+   "fade": 250
+  },
+  {
+   "file": "assets/langley/sfx/whoosh.mp3",
+   "start": 241758,
+   "dur": 1000,
+   "volume": 0.11,
+   "loop": false,
+   "fade": 250
+  },
+  {
+   "file": "assets/langley/sfx/whoosh.mp3",
+   "start": 243447,
+   "dur": 1000,
+   "volume": 0.11,
+   "loop": false,
+   "fade": 250
+  },
+  {
+   "file": "assets/langley/sfx/whoosh.mp3",
+   "start": 245322,
+   "dur": 1000,
+   "volume": 0.11,
+   "loop": false,
+   "fade": 250
+  },
+  {
+   "file": "assets/langley/sfx/whoosh.mp3",
+   "start": 248660,
+   "dur": 1000,
+   "volume": 0.11,
+   "loop": false,
+   "fade": 250
+  },
+  {
+   "file": "assets/langley/sfx/whoosh.mp3",
+   "start": 252939,
+   "dur": 1000,
+   "volume": 0.11,
+   "loop": false,
+   "fade": 250
+  },
+  {
+   "file": "assets/langley/sfx/whoosh.mp3",
+   "start": 258169,
+   "dur": 1000,
+   "volume": 0.11,
+   "loop": false,
+   "fade": 250
+  },
+  {
+   "file": "assets/langley/sfx/whoosh.mp3",
+   "start": 260415,
+   "dur": 1000,
+   "volume": 0.11,
+   "loop": false,
+   "fade": 250
+  },
+  {
+   "file": "assets/langley/sfx/whoosh.mp3",
+   "start": 263028,
+   "dur": 1000,
+   "volume": 0.11,
+   "loop": false,
+   "fade": 250
+  },
+  {
+   "file": "assets/langley/sfx/whoosh.mp3",
+   "start": 266476,
+   "dur": 1000,
+   "volume": 0.11,
+   "loop": false,
+   "fade": 250
+  },
+  {
+   "file": "assets/langley/sfx/whoosh.mp3",
+   "start": 270185,
+   "dur": 1000,
+   "volume": 0.11,
+   "loop": false,
+   "fade": 250
+  },
+  {
+   "file": "assets/langley/sfx/whoosh.mp3",
+   "start": 272501,
+   "dur": 1000,
+   "volume": 0.11,
+   "loop": false,
+   "fade": 250
+  },
+  {
+   "file": "assets/langley/sfx/whoosh.mp3",
+   "start": 274231,
+   "dur": 1000,
+   "volume": 0.11,
+   "loop": false,
+   "fade": 250
+  }
+ ]
+}

@@ -1,0 +1,7745 @@
+{
+ "title": "She Beat Mariah Carey's Record — The Ella Langley Story",
+ "channel": "Senpai",
+ "grade": "documentary",
+ "scenes": [
+  {
+   "index": 1,
+   "title": "Hook 1",
+   "line": 5,
+   "keywords": [
+    "Billboard Hot",
+    "seven",
+    "song",
+    "owned",
+    "record",
+    "longest"
+   ],
+   "clips": [],
+   "transition": "cut",
+   "duration_ms": 6380,
+   "lower_thirds": [],
+   "callouts": [],
+   "chapter": null,
+   "mood": "calm",
+   "fx": [],
+   "fx_at": {},
+   "title_card": false,
+   "stock_queries": [
+    "vinyl records collection"
+   ],
+   "sfx_queries": [],
+   "onscreen": null,
+   "narration": "For seven years, one song owned the record for the longest run at No. 1 on the Billboard Hot 100.",
+   "entities": [
+    "Billboard Hot"
+   ],
+   "image_queries": [
+    "Billboard Hot 100 number one",
+    "Billboard Hot 100 chart"
+   ],
+   "image_files": [
+    {
+     "file": "assets/langley/scene-01/img-04.png",
+     "query": "Billboard Hot 100 chart history",
+     "title": "Today's Music from ww_adh: History of Billboard Hot 100 Design",
+     "source_page": "https://wwadh.blogspot.com/2010/09/history-of-billboard-hot-100-design.html",
+     "image_url": "https://4.bp.blogspot.com/_cCL3Taq_MoE/TJgN8AqF5sI/AAAAAAAACIQ/LSL4UB3AxYU/s1600/Screen+shot+2010-09-20+at+9.42.59+PM.png",
+     "width": 1215,
+     "height": 607
+    }
+   ],
+   "clip_files": [
+    {
+     "source": "pexels",
+     "file": "assets/langley/scene-01/stock-01.mp4",
+     "url": "https://www.pexels.com/video/a-person-browsing-vinyl-records-9153769/",
+     "start_ms": 0,
+     "end_ms": 13000,
+     "title": "Pexels video 9153769 ('vinyl records collection')",
+     "channel": "Helena Echeverri",
+     "source_page": "https://www.pexels.com/video/a-person-browsing-vinyl-records-9153769/",
+     "license": "Pexels License"
+    }
+   ],
+   "start_ms": 0,
+   "end_ms": 6380,
+   "words": [
+    [
+     "for",
+     0
+    ],
+    [
+     "seven",
+     160
+    ],
+    [
+     "years",
+     480
+    ],
+    [
+     "one",
+     1260
+    ],
+    [
+     "song",
+     1500
+    ],
+    [
+     "owned",
+     1880
+    ],
+    [
+     "the",
+     2200
+    ],
+    [
+     "record",
+     2360
+    ],
+    [
+     "for",
+     2580
+    ],
+    [
+     "the",
+     2860
+    ],
+    [
+     "longest",
+     3000
+    ],
+    [
+     "run",
+     3380
+    ],
+    [
+     "at",
+     3760
+    ],
+    [
+     "one",
+     4160
+    ],
+    [
+     "on",
+     4620
+    ],
+    [
+     "the",
+     4820
+    ],
+    [
+     "billboard",
+     4920
+    ],
+    [
+     "hot",
+     5160
+    ],
+    [
+     "100",
+     5600
+    ]
+   ],
+   "speech_ms": [
+    0,
+    6040
+   ]
+  },
+  {
+   "index": 2,
+   "title": "Hook 2",
+   "line": 11,
+   "keywords": [
+    "Christmas",
+    "song",
+    "nobody",
+    "getting",
+    "near"
+   ],
+   "clips": [],
+   "transition": "cut",
+   "duration_ms": 3240,
+   "lower_thirds": [],
+   "callouts": [],
+   "chapter": null,
+   "mood": "calm",
+   "fx": [],
+   "fx_at": {},
+   "title_card": false,
+   "stock_queries": [
+    "christmas lights"
+   ],
+   "sfx_queries": [],
+   "onscreen": null,
+   "narration": "It was a Christmas song. Nobody was getting near it.",
+   "entities": [
+    "Christmas"
+   ],
+   "image_queries": [
+    "Mariah Carey Christmas",
+    "Mariah Carey All I Want for Christmas Is You"
+   ],
+   "image_files": [
+    {
+     "file": "assets/langley/scene-02/img-01.jpg",
+     "query": "Mariah Carey Christmas",
+     "title": "Mariah Carey Unwraps New 'All I Want For Christmas Is You' 30th ...",
+     "source_page": "https://thatgrapejuice.net/2024/10/mariah-carey-unwraps-new-i-want-for-christmas-is-you-30th-anniversary-single-covers/",
+     "image_url": "https://thatgrapejuice.net/wp-content/uploads/2024/10/mariah-carey-30th-anniversary-cover-1-tgj.jpeg",
+     "width": 2048,
+     "height": 2048
+    },
+    {
+     "file": "assets/langley/scene-02/img-02.jpg",
+     "query": "Mariah Carey All I Want for Christmas Is You",
+     "title": "Mariah Carey Reveals Two New 'All I Want For Christmas Is You' 30th ...",
+     "source_page": "https://thatgrapejuice.net/2024/10/mariah-carey-reveals-two-new-i-want-for-christmas-is-you-30th-anniversary-single-covers/",
+     "image_url": "https://thatgrapejuice.net/wp-content/uploads/2024/10/mariah-carey-xmas-cover-3-tgj.jpeg",
+     "width": 2048,
+     "height": 2048
+    },
+    {
+     "file": "assets/langley/scene-02/img-03.jpg",
+     "query": "Mariah Carey Christmas",
+     "title": "'All I Want for Christmas Is You' Mariah Carey No. 1 listas globales",
+     "source_page": "https://www.billboard.com/espanol/noticias/mariah-carey-all-i-want-for-christmas-is-you-no-1-listas-globales-1235574601/",
+     "image_url": "https://www.billboard.com/wp-content/uploads/2023/10/MARIAH-CAREY-CHRISTMAS-2023-PR-billboard-1548.jpg?w=1024",
+     "width": 1024,
+     "height": 677
+    }
+   ],
+   "clip_files": [
+    {
+     "source": "pexels",
+     "file": "assets/langley/scene-02/stock-01.mp4",
+     "url": "https://www.pexels.com/video/festive-night-with-illuminated-christmas-tree-35090387/",
+     "start_ms": 0,
+     "end_ms": 12000,
+     "title": "Pexels video 35090387 ('christmas lights')",
+     "channel": "Mariano Quintero",
+     "source_page": "https://www.pexels.com/video/festive-night-with-illuminated-christmas-tree-35090387/",
+     "license": "Pexels License"
+    }
+   ],
+   "start_ms": 6380,
+   "end_ms": 9620,
+   "words": [
+    [
+     "it",
+     200
+    ],
+    [
+     "was",
+     300
+    ],
+    [
+     "a",
+     400
+    ],
+    [
+     "christmas",
+     500
+    ],
+    [
+     "song",
+     720
+    ],
+    [
+     "nobody",
+     1580
+    ],
+    [
+     "was",
+     1900
+    ],
+    [
+     "getting",
+     2240
+    ],
+    [
+     "near",
+     2440
+    ],
+    [
+     "it",
+     2780
+    ]
+   ],
+   "speech_ms": [
+    6580,
+    9380
+   ]
+  },
+  {
+   "index": 3,
+   "title": "Hook 3",
+   "line": 17,
+   "keywords": [
+    "Alabama",
+    "year-old",
+    "country",
+    "song",
+    "breakup",
+    "happens"
+   ],
+   "clips": [],
+   "transition": "cut",
+   "duration_ms": 6600,
+   "lower_thirds": [],
+   "callouts": [],
+   "chapter": null,
+   "mood": "calm",
+   "fx": [],
+   "fx_at": {},
+   "title_card": false,
+   "stock_queries": [
+    "Alabama country road"
+   ],
+   "sfx_queries": [],
+   "onscreen": null,
+   "narration": "Then a 27-year-old from Alabama did it with a country song about a breakup that happens between two states.",
+   "entities": [
+    "Alabama"
+   ],
+   "image_queries": [
+    "Ella Langley country singer Alabama",
+    "Ella Langley Choosin Texas"
+   ],
+   "image_files": [
+    {
+     "file": "assets/langley/scene-03/img-02.jpg",
+     "query": "Ella Langley country singer",
+     "title": "Ella Langley Performs Hit Song 'Weren’t For The Wind' at CMA Fest 2025",
+     "source_page": "https://entertainmentnow.com/country-music/ella-langley-cma-fest/",
+     "image_url": "https://entertainmentnow.com/wp-content/uploads/2025/06/Heavy-FI-32-2.jpg",
+     "width": 1920,
+     "height": 1080
+    }
+   ],
+   "clip_files": [
+    {
+     "source": "pexels",
+     "file": "assets/langley/scene-03/stock-01.mp4",
+     "url": "https://www.pexels.com/video/aerial-drone-view-of-birmingham-alabama-landscape-33941546/",
+     "start_ms": 0,
+     "end_ms": 15000,
+     "title": "Pexels video 33941546 ('Alabama country road')",
+     "channel": "K",
+     "source_page": "https://www.pexels.com/video/aerial-drone-view-of-birmingham-alabama-landscape-33941546/",
+     "license": "Pexels License"
+    }
+   ],
+   "start_ms": 9620,
+   "end_ms": 16220,
+   "words": [
+    [
+     "then",
+     200
+    ],
+    [
+     "a",
+     640
+    ],
+    [
+     "27",
+     700
+    ],
+    [
+     "year",
+     1040
+    ],
+    [
+     "old",
+     1520
+    ],
+    [
+     "from",
+     1680
+    ],
+    [
+     "alabama",
+     1880
+    ],
+    [
+     "did",
+     2160
+    ],
+    [
+     "it",
+     2720
+    ],
+    [
+     "with",
+     2840
+    ],
+    [
+     "a",
+     2940
+    ],
+    [
+     "country",
+     3060
+    ],
+    [
+     "song",
+     3300
+    ],
+    [
+     "about",
+     3740
+    ],
+    [
+     "a",
+     4040
+    ],
+    [
+     "breakup",
+     4140
+    ],
+    [
+     "that",
+     4520
+    ],
+    [
+     "happens",
+     4820
+    ],
+    [
+     "between",
+     5100
+    ],
+    [
+     "two",
+     5500
+    ],
+    [
+     "states",
+     5820
+    ]
+   ],
+   "speech_ms": [
+    9820,
+    15720
+   ]
+  },
+  {
+   "index": 4,
+   "title": "Hook 4",
+   "line": 23,
+   "keywords": [
+    "I'm Amuse",
+    "Senpai",
+    "Nashville",
+    "we're",
+    "based",
+    "close",
+    "home"
+   ],
+   "clips": [],
+   "transition": "cut",
+   "duration_ms": 5060,
+   "lower_thirds": [],
+   "callouts": [],
+   "chapter": null,
+   "mood": "calm",
+   "fx": [],
+   "fx_at": {},
+   "title_card": false,
+   "stock_queries": [
+    "Nashville Tennessee city"
+   ],
+   "sfx_queries": [],
+   "onscreen": null,
+   "narration": "I'm Amuse, this is Senpai, and we're based in Nashville, so this one's close to home.",
+   "entities": [
+    "I'm Amuse",
+    "Senpai",
+    "Nashville"
+   ],
+   "image_queries": [
+    "Nashville skyline"
+   ],
+   "image_files": [
+    {
+     "file": "assets/langley/scene-04/img-01.jpg",
+     "query": "Nashville skyline",
+     "title": "Nashville's changing skyline through the years | PHOTOS",
+     "source_page": "https://www.wkrn.com/news/local-news/nashville/batman-building/look-at-how-nashvilles-skyline-has-evolved/",
+     "image_url": "https://www.wkrn.com/wp-content/uploads/sites/73/2022/12/sl-0410-07-skyline-from-bridge.jpg",
+     "width": 1200,
+     "height": 803
+    },
+    {
+     "file": "assets/langley/scene-04/img-02.jpg",
+     "query": "Nashville skyline",
+     "title": "Nashville Skyline – Fred Bergman Photography",
+     "source_page": "https://www.fredbergman.com/nashville-skyline/",
+     "image_url": "https://www.fredbergman.com/wp-content/uploads/2016/12/nashville-skyline.jpg",
+     "width": 2400,
+     "height": 1350
+    },
+    {
+     "file": "assets/langley/scene-04/img-03.png",
+     "query": "Nashville skyline",
+     "title": "Nashville Skyline 2025 – 5 Must-See Additions to the Nashville Skyline ...",
+     "source_page": "https://catw.glimpsetrio.com/nashville-skyline-2025-5-mustsee-additions-to-the-nashville-skyline-in-2025/",
+     "image_url": "https://wpln.org/wp-content/uploads/sites/7/2019/05/screen_shot_2016-05-26_at_6.32.33_pm.png",
+     "width": 1453,
+     "height": 811
+    }
+   ],
+   "clip_files": [
+    {
+     "source": "pexels",
+     "file": "assets/langley/scene-04/stock-01.mp4",
+     "url": "https://www.pexels.com/video/nashville-aerial-skyline-with-modern-skyscrapers-37165389/",
+     "start_ms": 0,
+     "end_ms": 15000,
+     "title": "Pexels video 37165389 ('Nashville Tennessee city')",
+     "channel": "K",
+     "source_page": "https://www.pexels.com/video/nashville-aerial-skyline-with-modern-skyscrapers-37165389/",
+     "license": "Pexels License"
+    }
+   ],
+   "start_ms": 16220,
+   "end_ms": 21280,
+   "words": [
+    [
+     "i'm",
+     200
+    ],
+    [
+     "amuse",
+     380
+    ],
+    [
+     "this",
+     1120
+    ],
+    [
+     "is",
+     1220
+    ],
+    [
+     "senpai",
+     1340
+    ],
+    [
+     "and",
+     2160
+    ],
+    [
+     "we're",
+     2200
+    ],
+    [
+     "based",
+     2360
+    ],
+    [
+     "in",
+     2480
+    ],
+    [
+     "nashville",
+     2720
+    ],
+    [
+     "so",
+     3480
+    ],
+    [
+     "this",
+     3600
+    ],
+    [
+     "one's",
+     3920
+    ],
+    [
+     "close",
+     4140
+    ],
+    [
+     "to",
+     4320
+    ],
+    [
+     "home",
+     4520
+    ]
+   ],
+   "speech_ms": [
+    16420,
+    20920
+   ]
+  },
+  {
+   "index": 5,
+   "title": "Hook 5",
+   "line": 28,
+   "keywords": [
+    "Ella Langley",
+    "Mariah Carey",
+    "i'll",
+    "tell",
+    "helped",
+    "write",
+    "song"
+   ],
+   "clips": [],
+   "transition": "cut",
+   "duration_ms": 9060,
+   "lower_thirds": [],
+   "callouts": [],
+   "chapter": null,
+   "mood": "calm",
+   "fx": [],
+   "fx_at": {},
+   "title_card": false,
+   "stock_queries": [],
+   "sfx_queries": [],
+   "onscreen": null,
+   "narration": "I'll tell you how Ella Langley did it, who helped her write the song, and why the way she broke the record might make it harder to beat than anything Mariah Carey ever did.",
+   "entities": [
+    "Ella Langley",
+    "Mariah Carey"
+   ],
+   "image_queries": [
+    "Ella Langley Choosin' Texas song",
+    "Ella Langley Dandelion"
+   ],
+   "image_files": [
+    {
+     "file": "assets/langley/scene-05/img-02.jpg",
+     "query": "Ella Langley Dandelion",
+     "title": "Ella Langley Announces Sophomore Album, 'Dandelion,' Reflects On the ...",
+     "source_page": "https://countrynow.com/ella-langley-announces-sophomore-album-dandelion-reflects-on-the-heart-and-stories-behind-the-songs/",
+     "image_url": "https://countrynow.com/wp-content/uploads/2026/01/Ella-Langley-Dandelion-1024x1024.jpg",
+     "width": 1024,
+     "height": 1024
+    },
+    {
+     "file": "assets/langley/scene-05/img-01.jpg",
+     "query": "Ella Langley Choosin' Texas song",
+     "title": "Ella Langley's \"Choosin' Texas\" Has Spent 24 Weeks at No. 1, but Lots ...",
+     "source_page": "https://blusherme.com/uncategorized/ella-langleys-choosin-texas-has-spent-24-weeks-at-no-1-but-lots-of-people-say-they-have-never-heard-it/",
+     "image_url": "https://blusherme.com/wp-content/uploads/2026/10/Source-YouTube-Ella-Langley-1536x864.jpg",
+     "width": 1536,
+     "height": 864
+    }
+   ],
+   "clip_files": [],
+   "start_ms": 21280,
+   "end_ms": 30340,
+   "words": [
+    [
+     "i'll",
+     200
+    ],
+    [
+     "tell",
+     320
+    ],
+    [
+     "you",
+     460
+    ],
+    [
+     "how",
+     620
+    ],
+    [
+     "ella",
+     800
+    ],
+    [
+     "langley",
+     1140
+    ],
+    [
+     "did",
+     1440
+    ],
+    [
+     "it",
+     1660
+    ],
+    [
+     "who",
+     2100
+    ],
+    [
+     "helped",
+     2220
+    ],
+    [
+     "her",
+     2400
+    ],
+    [
+     "write",
+     2580
+    ],
+    [
+     "the",
+     2780
+    ],
+    [
+     "song",
+     2980
+    ],
+    [
+     "and",
+     3560
+    ],
+    [
+     "why",
+     3660
+    ],
+    [
+     "the",
+     3880
+    ],
+    [
+     "way",
+     4060
+    ],
+    [
+     "she",
+     4220
+    ],
+    [
+     "broke",
+     4420
+    ],
+    [
+     "the",
+     4700
+    ],
+    [
+     "record",
+     4900
+    ],
+    [
+     "might",
+     5160
+    ],
+    [
+     "make",
+     5480
+    ],
+    [
+     "it",
+     5720
+    ],
+    [
+     "harder",
+     5860
+    ],
+    [
+     "to",
+     6080
+    ],
+    [
+     "beat",
+     6320
+    ],
+    [
+     "than",
+     6540
+    ],
+    [
+     "anything",
+     6780
+    ],
+    [
+     "mariah",
+     7140
+    ],
+    [
+     "carey",
+     7640
+    ],
+    [
+     "ever",
+     7920
+    ],
+    [
+     "did",
+     8400
+    ]
+   ],
+   "speech_ms": [
+    21480,
+    29940
+   ]
+  },
+  {
+   "index": 6,
+   "title": "Record 1",
+   "line": 33,
+   "keywords": [
+    "Ella Langley",
+    "Choosin' Texas",
+    "Hot",
+    "headline",
+    "choosin",
+    "spent",
+    "weeks",
+    "longest"
+   ],
+   "clips": [],
+   "transition": "cut",
+   "duration_ms": 10160,
+   "lower_thirds": [],
+   "callouts": [],
+   "chapter": "The record, in one breath.",
+   "mood": "calm",
+   "fx": [],
+   "fx_at": {},
+   "title_card": false,
+   "stock_queries": [
+    "radio studio microphone"
+   ],
+   "sfx_queries": [],
+   "onscreen": null,
+   "narration": "Here's the headline. Ella Langley's \"Choosin' Texas\" spent 23 weeks at No. 1 on the Hot 100. That's the longest run in the chart's 68-year history.",
+   "entities": [
+    "Ella Langley",
+    "Choosin' Texas",
+    "Hot"
+   ],
+   "image_queries": [
+    "Ella Langley Choosin Texas Billboard",
+    "Ella Langley performing"
+   ],
+   "image_files": [
+    {
+     "file": "assets/langley/scene-06/img-01.jpg",
+     "query": "Ella Langley Choosin Texas Billboard",
+     "title": "Ella Langley makes history as 'Choosin' Texas' tops the Billboard Hot ...",
+     "source_page": "https://themusicuniverse.com/ella-langley-makes-history-as-choosin-texas-tops-the-billboard-hot-100-for-23-weeks/",
+     "image_url": "https://themusicuniverse.com/wp-content/uploads/2026/07/ellalangleydandelion.jpg",
+     "width": 1200,
+     "height": 675
+    },
+    {
+     "file": "assets/langley/scene-06/img-02.png",
+     "query": "Ella Langley performing",
+     "title": "Ella Langley – “weren’t for the wind” | CMA Fest 2025 - mai",
+     "source_page": "https://elvis.sateccons.com/ella-langley-werent-for-the-wind-cma-fest-2025",
+     "image_url": "https://countrynow.com/wp-content/uploads/2025/06/7-1.png",
+     "width": 1200,
+     "height": 800
+    },
+    {
+     "file": "assets/langley/scene-06/img-03.jpg",
+     "query": "Ella Langley Choosin Texas Billboard",
+     "title": "Ella Langley Toasts ‘Choosin’ Texas’ Setting All-Time Hot 100 High ...",
+     "source_page": "https://ca.billboard.com/music/country/ella-langley-reacts-hot-100-record-choosin-texas-23-weeks-1236344461/",
+     "image_url": "https://ca.billboard.com/media-library/ella-langley.jpg?id=65486884&width=1200&height=800&quality=50&coordinates=0,386,0,330",
+     "width": 1200,
+     "height": 800
+    }
+   ],
+   "clip_files": [
+    {
+     "source": "pexels",
+     "file": "assets/langley/scene-06/stock-01.mp4",
+     "url": "https://www.pexels.com/video/sound-equipment-at-a-radio-station-12315775/",
+     "start_ms": 0,
+     "end_ms": 7000,
+     "title": "Pexels video 12315775 ('radio studio microphone')",
+     "channel": "utopia 36",
+     "source_page": "https://www.pexels.com/video/sound-equipment-at-a-radio-station-12315775/",
+     "license": "Pexels License"
+    }
+   ],
+   "start_ms": 30340,
+   "end_ms": 40500,
+   "words": [
+    [
+     "here's",
+     200
+    ],
+    [
+     "the",
+     420
+    ],
+    [
+     "headline",
+     500
+    ],
+    [
+     "ella",
+     1400
+    ],
+    [
+     "langley's",
+     1620
+    ],
+    [
+     "texas",
+     2560
+    ],
+    [
+     "spent",
+     2880
+    ],
+    [
+     "23",
+     3380
+    ],
+    [
+     "weeks",
+     3900
+    ],
+    [
+     "at",
+     4440
+    ],
+    [
+     "one",
+     4860
+    ],
+    [
+     "on",
+     5340
+    ],
+    [
+     "the",
+     5500
+    ],
+    [
+     "hot",
+     5600
+    ],
+    [
+     "100",
+     5780
+    ],
+    [
+     "that's",
+     6700
+    ],
+    [
+     "the",
+     6920
+    ],
+    [
+     "longest",
+     7020
+    ],
+    [
+     "run",
+     7360
+    ],
+    [
+     "in",
+     7780
+    ],
+    [
+     "the",
+     7960
+    ],
+    [
+     "chart's",
+     8040
+    ],
+    [
+     "68",
+     8420
+    ],
+    [
+     "year",
+     8780
+    ],
+    [
+     "history",
+     9360
+    ]
+   ],
+   "speech_ms": [
+    30540,
+    40200
+   ]
+  },
+  {
+   "index": 7,
+   "title": "Record 2",
+   "line": 40,
+   "keywords": [
+    "Mariah Carey",
+    "Want",
+    "Christmas Is You",
+    "Mariah",
+    "held",
+    "old",
+    "record",
+    "weeks"
+   ],
+   "clips": [],
+   "transition": "cut",
+   "duration_ms": 8360,
+   "lower_thirds": [],
+   "callouts": [],
+   "chapter": null,
+   "mood": "calm",
+   "fx": [],
+   "fx_at": {},
+   "title_card": false,
+   "stock_queries": [],
+   "sfx_queries": [],
+   "onscreen": null,
+   "narration": "The old record was 22 weeks, held by Mariah Carey's \"All I Want for Christmas Is You.\" One report says Mariah had held it for seven years.",
+   "entities": [
+    "Mariah Carey",
+    "Want",
+    "Christmas Is You",
+    "Mariah"
+   ],
+   "image_queries": [
+    "Mariah Carey All I Want for Christmas",
+    "Mariah Carey Christmas concert"
+   ],
+   "image_files": [
+    {
+     "file": "assets/langley/scene-07/img-01.jpg",
+     "query": "Mariah Carey Christmas concert",
+     "title": "Merry Christmas Mariah Carey",
+     "source_page": "https://ar.inspiredpencil.com/pictures-2023/merry-christmas-mariah-carey",
+     "image_url": "https://deadline.com/wp-content/uploads/2023/10/mariah-carey-all-i-want-for-christmas-tour.jpg",
+     "width": 1500,
+     "height": 845
+    },
+    {
+     "file": "assets/langley/scene-07/img-02.jpg",
+     "query": "Mariah Carey All I Want for Christmas",
+     "title": "Mariah Carey – All I Want for Christmas Is You Lyrics | Genius Lyrics",
+     "source_page": "https://genius.com/Mariah-carey-all-i-want-for-christmas-is-you-lyrics",
+     "image_url": "https://images.genius.com/3be352ad37c3194ced44325001553c67.1000x1000x1.jpg",
+     "width": 1000,
+     "height": 1000
+    },
+    {
+     "file": "assets/langley/scene-07/img-03.jpg",
+     "query": "Mariah Carey Christmas concert",
+     "title": "Inside Mariah Carey's 2022 Christmas Concert Special",
+     "source_page": "https://people.com/music/mariah-carey-christmas-concert-special-highlights-2022/",
+     "image_url": "https://people.com/thmb/l5zoVPLFjcnIsGN1aDMZ--Eo5no=/4000x0/filters:no_upscale():max_bytes(150000):strip_icc():focal(749x519:751x521)/MARIAH-CAREY-MERRY-CHRISTMAS-TO-ALL-CBS-03-121622-0febec37770d4a6d85edd6ed45a2f193.jpg",
+     "width": 1500,
+     "height": 1000
+    }
+   ],
+   "clip_files": [],
+   "start_ms": 40500,
+   "end_ms": 48860,
+   "words": [
+    [
+     "the",
+     200
+    ],
+    [
+     "old",
+     300
+    ],
+    [
+     "record",
+     440
+    ],
+    [
+     "was",
+     680
+    ],
+    [
+     "22",
+     980
+    ],
+    [
+     "weeks",
+     1360
+    ],
+    [
+     "held",
+     2140
+    ],
+    [
+     "by",
+     2240
+    ],
+    [
+     "mariah",
+     2460
+    ],
+    [
+     "carey's",
+     2780
+    ],
+    [
+     "all",
+     3340
+    ],
+    [
+     "i",
+     3540
+    ],
+    [
+     "want",
+     3720
+    ],
+    [
+     "for",
+     3900
+    ],
+    [
+     "christmas",
+     4060
+    ],
+    [
+     "is",
+     4320
+    ],
+    [
+     "you",
+     4660
+    ],
+    [
+     "one",
+     5340
+    ],
+    [
+     "report",
+     5480
+    ],
+    [
+     "says",
+     5720
+    ],
+    [
+     "mariah",
+     6060
+    ],
+    [
+     "had",
+     6540
+    ],
+    [
+     "held",
+     6760
+    ],
+    [
+     "it",
+     6940
+    ],
+    [
+     "for",
+     7060
+    ],
+    [
+     "seven",
+     7200
+    ],
+    [
+     "years",
+     7560
+    ]
+   ],
+   "speech_ms": [
+    40700,
+    48480
+   ]
+  },
+  {
+   "index": 8,
+   "title": "Record 3",
+   "line": 45,
+   "keywords": [
+    "Ella",
+    "didn't",
+    "stop",
+    "song",
+    "went",
+    "week"
+   ],
+   "clips": [],
+   "transition": "cut",
+   "duration_ms": 4880,
+   "lower_thirds": [],
+   "callouts": [],
+   "chapter": null,
+   "mood": "calm",
+   "fx": [],
+   "fx_at": {},
+   "title_card": false,
+   "stock_queries": [],
+   "sfx_queries": [],
+   "onscreen": null,
+   "narration": "And Ella didn't stop at 23. The song went on to a 24th week at No. 1.",
+   "entities": [
+    "Ella"
+   ],
+   "image_queries": [
+    "Ella Langley live"
+   ],
+   "image_files": [
+    {
+     "file": "assets/langley/scene-08/img-01.jpg",
+     "query": "Ella Langley live",
+     "title": "Ella Langley's Live Version of \"Choosin' Texas\" in Houston Is Even ...",
+     "source_page": "https://www.countrythangdaily.com/ella-langleys-live-version-of-choosin-texas-in-houston-is-even-better-than-the-studio-cut/",
+     "image_url": "https://www.countrythangdaily.com/wp-content/uploads/2025/10/Ella-Langley-Live-Version-of-Choosin-Texas-in-Houston-Is-Even-Better-Than-the-Studio-Cut.jpg",
+     "width": 1920,
+     "height": 1080
+    },
+    {
+     "file": "assets/langley/scene-08/img-02.png",
+     "query": "Ella Langley live",
+     "title": "Country music’s dream girl: Ella Langley closes out her tour at Ryman ...",
+     "source_page": "https://vanderbilthustler.com/2025/11/14/country-musics-dream-girl-ella-langley-closes-out-her-tour-at-ryman-auditorium/",
+     "image_url": "https://vanderbilthustler.com/wp-content/uploads/2025/11/Screenshot-2025-11-14-at-12.00.05-PM.png",
+     "width": 1148,
+     "height": 770
+    },
+    {
+     "file": "assets/langley/scene-08/img-03.png",
+     "query": "Ella Langley live",
+     "title": "Ella Langley Vows To Never Use Autotune While Performing Live",
+     "source_page": "https://countrymusicnation.com/ella-langley-vows-to-never-use-autotune-while-performing-live",
+     "image_url": "https://countrymusicnation.com/wp-content/uploads/2025/08/Ella-Langley-live-performance-no-autotune-featured.png",
+     "width": 1200,
+     "height": 620
+    }
+   ],
+   "clip_files": [],
+   "start_ms": 48860,
+   "end_ms": 53740,
+   "words": [
+    [
+     "and",
+     200
+    ],
+    [
+     "ella",
+     320
+    ],
+    [
+     "didn't",
+     640
+    ],
+    [
+     "stop",
+     900
+    ],
+    [
+     "at",
+     1100
+    ],
+    [
+     "23",
+     1320
+    ],
+    [
+     "the",
+     2260
+    ],
+    [
+     "song",
+     2440
+    ],
+    [
+     "went",
+     2640
+    ],
+    [
+     "on",
+     2860
+    ],
+    [
+     "to",
+     3020
+    ],
+    [
+     "a",
+     3200
+    ],
+    [
+     "24th",
+     3300
+    ],
+    [
+     "week",
+     4140
+    ],
+    [
+     "at",
+     4320
+    ],
+    [
+     "one",
+     4640
+    ]
+   ],
+   "speech_ms": [
+    49060,
+    53940
+   ]
+  },
+  {
+   "index": 9,
+   "title": "Record 4",
+   "line": 49,
+   "keywords": [
+    "Lil Nas X",
+    "Old Town Road",
+    "Shaboozey",
+    "Bar Song",
+    "Tipsy",
+    "longest",
+    "non-holiday",
+    "runs"
+   ],
+   "clips": [],
+   "transition": "cut",
+   "duration_ms": 12820,
+   "lower_thirds": [],
+   "callouts": [],
+   "chapter": null,
+   "mood": "calm",
+   "fx": [],
+   "fx_at": {},
+   "title_card": false,
+   "stock_queries": [],
+   "sfx_queries": [],
+   "onscreen": null,
+   "narration": "Before this song, the longest non-holiday runs were 19 weeks. Two songs shared that mark: Lil Nas X's \"Old Town Road\" and Shaboozey's \"A Bar Song (Tipsy).\" Ella blew past both.",
+   "entities": [
+    "Lil Nas X",
+    "Old Town Road",
+    "Shaboozey",
+    "Bar Song",
+    "Tipsy"
+   ],
+   "image_queries": [
+    "Lil Nas X Old Town Road",
+    "Shaboozey A Bar Song"
+   ],
+   "image_files": [
+    {
+     "file": "assets/langley/scene-09/img-01.webp",
+     "query": "Lil Nas X Old Town Road",
+     "title": "Lil Nas X Drops \"Old Town Road\" Video Featuring Billy Ray Cyrus",
+     "source_page": "https://975now.com/lil-nas-x-old-town-road-video/",
+     "image_url": "https://townsquare.media/site/812/files/2019/05/Lil-Nas-X-Old-Town-Road.jpg?w=980&q=75",
+     "width": 980,
+     "height": 653
+    },
+    {
+     "file": "assets/langley/scene-09/img-02.jpg",
+     "query": "Lil Nas X Old Town Road",
+     "title": "Lil Nas X's \"Old Town Road\" Sets Record For Most Weeks at No. 1",
+     "source_page": "https://consequence.net/2019/07/lil-nas-x-old-town-road-no-1-record/",
+     "image_url": "https://consequence.net/wp-content/uploads/2019/07/Lil-Nas-X-Old-Town-Road.jpg?quality=80",
+     "width": 1216,
+     "height": 684
+    },
+    {
+     "file": "assets/langley/scene-09/img-03.jpg",
+     "query": "Lil Nas X Old Town Road",
+     "title": "Lil Nas X - Old Town Road ft. Billy Ray Cyrus | Piano Tutorial",
+     "source_page": "https://www.cesarfullhdmusic.com/lil-nas-x-old-town-road-ft-billy-raycyrus/",
+     "image_url": "https://www.cesarfullhdmusic.com/wp-content/uploads/2020/10/OLD-TOWN-ROAD.jpg",
+     "width": 1280,
+     "height": 720
+    }
+   ],
+   "clip_files": [],
+   "start_ms": 53740,
+   "end_ms": 66560,
+   "words": [
+    [
+     "before",
+     200
+    ],
+    [
+     "this",
+     800
+    ],
+    [
+     "song",
+     1180
+    ],
+    [
+     "the",
+     1760
+    ],
+    [
+     "longest",
+     1800
+    ],
+    [
+     "non",
+     2160
+    ],
+    [
+     "holiday",
+     2440
+    ],
+    [
+     "runs",
+     2880
+    ],
+    [
+     "were",
+     3260
+    ],
+    [
+     "19",
+     3520
+    ],
+    [
+     "weeks",
+     3840
+    ],
+    [
+     "two",
+     4940
+    ],
+    [
+     "songs",
+     5080
+    ],
+    [
+     "shared",
+     5280
+    ],
+    [
+     "that",
+     5660
+    ],
+    [
+     "mark",
+     5860
+    ],
+    [
+     "lil",
+     6520
+    ],
+    [
+     "nas",
+     6620
+    ],
+    [
+     "x's",
+     6860
+    ],
+    [
+     "old",
+     7300
+    ],
+    [
+     "town",
+     7540
+    ],
+    [
+     "road",
+     7800
+    ],
+    [
+     "and",
+     8520
+    ],
+    [
+     "a",
+     9200
+    ],
+    [
+     "bar",
+     9340
+    ],
+    [
+     "song",
+     9520
+    ],
+    [
+     "tipsy",
+     10240
+    ],
+    [
+     "ella",
+     10999
+    ],
+    [
+     "blew",
+     11240
+    ],
+    [
+     "past",
+     11560
+    ],
+    [
+     "both",
+     11980
+    ]
+   ],
+   "speech_ms": [
+    53940,
+    66080
+   ]
+  },
+  {
+   "index": 10,
+   "title": "Record 5",
+   "line": 54,
+   "keywords": [
+    "song"
+   ],
+   "clips": [],
+   "transition": "cut",
+   "duration_ms": 1960,
+   "lower_thirds": [],
+   "callouts": [],
+   "chapter": null,
+   "mood": "calm",
+   "fx": [],
+   "fx_at": {},
+   "title_card": false,
+   "stock_queries": [
+    "music chart number one"
+   ],
+   "sfx_queries": [],
+   "onscreen": null,
+   "narration": "So how does a song get here?",
+   "entities": [],
+   "image_queries": [
+    "Ella Langley stage"
+   ],
+   "image_files": [
+    {
+     "file": "assets/langley/scene-10/img-01.jpg",
+     "query": "Ella Langley stage",
+     "title": "Ella Langley apologizes for on-stage name blunder: ‘I made an oopsie ...",
+     "source_page": "https://www.syracuse.com/entertainment/2025/06/country-singer-apologizes-for-on-stage-name-blunder-i-made-an-oopsie.html",
+     "image_url": "https://www.syracuse.com/resizer/v2/MLG5GHDRCFEPDCPPNPOMDQW4II.jpg?auth=70da4aa06f1126ef3aadc6eaa8ec9ed239622fd430de9adab6b1459191d27b39&width=1280&quality=90",
+     "width": 1280,
+     "height": 914
+    },
+    {
+     "file": "assets/langley/scene-10/img-02.jpg",
+     "query": "Ella Langley stage",
+     "title": "Ella Langley Crushed Her First Late Night TV Performance",
+     "source_page": "https://brobible.com/culture/article/ella-langley-you-look-like-you-love-me-performance/",
+     "image_url": "https://brobible.com/wp-content/uploads/2024/11/ella-langley.jpg",
+     "width": 1600,
+     "height": 900
+    },
+    {
+     "file": "assets/langley/scene-10/img-03.jpg",
+     "query": "Ella Langley stage",
+     "title": "Ella Langley Proves She’s A Superstar in the Making With \"Weren't For ...",
+     "source_page": "https://musicmayhemmagazine.com/ella-langley-proves-shes-a-superstar-in-the-making-with-werent-for-the-wind-performance-at-cma-fest/",
+     "image_url": "https://musicmayhemmagazine.com/wp-content/uploads/2025/06/Ella-Langley-Photo-by-Andrew-Wendowski-3.jpg",
+     "width": 1200,
+     "height": 800
+    }
+   ],
+   "clip_files": [
+    {
+     "source": "pexels",
+     "file": "assets/langley/scene-10/stock-01.mp4",
+     "url": "https://www.pexels.com/video/a-red-light-moving-on-number-stations-8319645/",
+     "start_ms": 0,
+     "end_ms": 10000,
+     "title": "Pexels video 8319645 ('music chart number one')",
+     "channel": "Axinte Films",
+     "source_page": "https://www.pexels.com/video/a-red-light-moving-on-number-stations-8319645/",
+     "license": "Pexels License"
+    }
+   ],
+   "start_ms": 66560,
+   "end_ms": 68520,
+   "words": [
+    [
+     "so",
+     200
+    ],
+    [
+     "how",
+     600
+    ],
+    [
+     "does",
+     760
+    ],
+    [
+     "a",
+     860
+    ],
+    [
+     "song",
+     980
+    ],
+    [
+     "get",
+     1220
+    ],
+    [
+     "here",
+     1500
+    ]
+   ],
+   "speech_ms": [
+    66760,
+    68280
+   ]
+  },
+  {
+   "index": 11,
+   "title": "Where 1",
+   "line": 59,
+   "keywords": [
+    "Alabama She",
+    "Nashville",
+    "ella",
+    "built",
+    "name"
+   ],
+   "clips": [],
+   "transition": "cut",
+   "duration_ms": 4540,
+   "lower_thirds": [],
+   "callouts": [],
+   "chapter": "Where she's from.",
+   "mood": "calm",
+   "fx": [],
+   "fx_at": {},
+   "title_card": false,
+   "stock_queries": [
+    "Alabama state landscape"
+   ],
+   "sfx_queries": [],
+   "onscreen": null,
+   "narration": "Ella is from Alabama. She's 27 now, and she built her name in Nashville.",
+   "entities": [
+    "Alabama She",
+    "Nashville"
+   ],
+   "image_queries": [
+    "Ella Langley country singer Alabama"
+   ],
+   "image_files": [
+    {
+     "file": "assets/langley/scene-11/img-01.jpg",
+     "query": "Ella Langley country singer Alabama",
+     "title": "Big week for Alabama’s rising singer Ella Langley: 'Jimmy Fallon Show ...",
+     "source_page": "https://1819news.com/news/item/big-week-for-alabamas-rising-singer-ella-langley-jimmy-fallon-show-top-hit-dramatic-fall-while-performing-video",
+     "image_url": "https://al-news.transforms.svdcdn.com/production/images/alabama-news-ella-langley.jpg?w=2500&auto=compress,format&fit=crop&dm=1731434027&s=360f04a32e846c3da9e3039e26f971e0",
+     "width": 2500,
+     "height": 1666
+    },
+    {
+     "file": "assets/langley/scene-11/img-02.jpg",
+     "query": "Ella Langley country singer Alabama",
+     "title": "Alabama Native Ella Langley Is Some 'Country Boy's Dream Girl' — but ...",
+     "source_page": "https://www.yahoo.com/entertainment/alabama-native-ella-langley-country-011007527.html",
+     "image_url": "https://s.yimg.com/ny/api/res/1.2/mIo_De1qZmNIamrJQj5Geg--/YXBwaWQ9aGlnaGxhbmRlcjt3PTk2MDtoPTk2MA--/https://media.zenfs.com/en/people_218/9d0fa489e879b82959e5661fbd6eb8dd",
+     "width": 960,
+     "height": 960
+    },
+    {
+     "file": "assets/langley/scene-11/img-03.jpg",
+     "query": "Ella Langley country singer Alabama",
+     "title": "Breakout Alabama country star Ella Langley cancels festival date, but ...",
+     "source_page": "https://www.al.com/life/2025/06/breakout-alabama-country-star-cancels-festival-date-but-has-new-music-coming-friday.html",
+     "image_url": "https://www.al.com/resizer/v2/JLDTTKKXGZEQBM3YZPI2IRNCHE.JPG?auth=a3165b8910c07aa927c42e44ac4a0fd5df9a43fbcab5eb949a1465d26925bfcf&width=1280&quality=90",
+     "width": 1280,
+     "height": 720
+    }
+   ],
+   "clip_files": [
+    {
+     "source": "pexels",
+     "file": "assets/langley/scene-11/stock-01.mp4",
+     "url": "https://www.pexels.com/video/aerial-view-of-wooded-landscape-and-lake-33941529/",
+     "start_ms": 0,
+     "end_ms": 15000,
+     "title": "Pexels video 33941529 ('Alabama state landscape')",
+     "channel": "K",
+     "source_page": "https://www.pexels.com/video/aerial-view-of-wooded-landscape-and-lake-33941529/",
+     "license": "Pexels License"
+    }
+   ],
+   "start_ms": 68520,
+   "end_ms": 73060,
+   "words": [
+    [
+     "ella",
+     200
+    ],
+    [
+     "is",
+     520
+    ],
+    [
+     "from",
+     640
+    ],
+    [
+     "alabama",
+     800
+    ],
+    [
+     "she's",
+     1720
+    ],
+    [
+     "27",
+     1860
+    ],
+    [
+     "now",
+     2080
+    ],
+    [
+     "and",
+     2900
+    ],
+    [
+     "she",
+     2960
+    ],
+    [
+     "built",
+     3080
+    ],
+    [
+     "her",
+     3240
+    ],
+    [
+     "name",
+     3440
+    ],
+    [
+     "in",
+     3640
+    ],
+    [
+     "nashville",
+     3760
+    ]
+   ],
+   "speech_ms": [
+    68720,
+    72560
+   ]
+  },
+  {
+   "index": 12,
+   "title": "Where 2",
+   "line": 65,
+   "keywords": [
+    "Riley Green",
+    "Look Like You Love Me",
+    "Hungover",
+    "you've",
+    "followed",
+    "country",
+    "radio",
+    "couple"
+   ],
+   "clips": [],
+   "transition": "cut",
+   "duration_ms": 8220,
+   "lower_thirds": [],
+   "callouts": [],
+   "chapter": null,
+   "mood": "calm",
+   "fx": [],
+   "fx_at": {},
+   "title_card": false,
+   "stock_queries": [
+    "country music Nashville studio"
+   ],
+   "sfx_queries": [],
+   "onscreen": null,
+   "narration": "If you've followed country radio over the last couple of years, you may know her from a duet with Riley Green, \"You Look Like You Love Me,\" and from her earlier album, Hungover.",
+   "entities": [
+    "Riley Green",
+    "Look Like You Love Me",
+    "Hungover"
+   ],
+   "image_queries": [
+    "Riley Green country singer",
+    "Ella Langley Riley Green"
+   ],
+   "image_files": [
+    {
+     "file": "assets/langley/scene-12/img-01.jpg",
+     "query": "Riley Green country singer",
+     "title": "Riley Green announces Damn Country Music Tour with a throwback twist ...",
+     "source_page": "https://abcnews.go.com/GMA/Culture/riley-green-announces-damn-country-music-tour-throwback/story?id=114077555",
+     "image_url": "https://i.abcnewsfe.com/a/10cd8df7-6bac-4c68-8543-85967e6e748a/riley-2-gty-er-240925_1727277658003_hpEmbed_7x5.jpg",
+     "width": 3072,
+     "height": 2195
+    },
+    {
+     "file": "assets/langley/scene-12/img-02.jpg",
+     "query": "Riley Green country singer",
+     "title": "Country star Riley Green headlining Legends Day Concert | wthr.com",
+     "source_page": "https://www.wthr.com/article/sports/motor/indianapolis-500/country-singer-riley-green-headline-legends-day-concert-downtown-indianapolis-indy-500-may-25-everwise-amphitheater/531-d5456127-6c18-4290-8e6e-adfb5054b681",
+     "image_url": "https://media.tegna-media.com/assets/WTHR/images/d6ac4715-2686-4771-9eee-a363ef478e2c/d6ac4715-2686-4771-9eee-a363ef478e2c_1920x1080.jpg",
+     "width": 1920,
+     "height": 1080
+    },
+    {
+     "file": "assets/langley/scene-12/img-03.png",
+     "query": "Ella Langley Riley Green",
+     "title": "Ella Langley and Riley Green Team Up For New Song \"you look like you ...",
+     "source_page": "https://countrychord.com/ella-langley-and-riley-green-team-up-for-new-song-you-look-like-you-love-me-and-its-an-instant-classic/",
+     "image_url": "https://countrychord.com/wp-content/uploads/2024/06/Ella-Langley-and-Riley-Green.png",
+     "width": 1200,
+     "height": 675
+    }
+   ],
+   "clip_files": [
+    {
+     "source": "pexels",
+     "file": "assets/langley/scene-12/stock-01.mp4",
+     "url": "https://www.pexels.com/video/close-up-of-acoustic-guitars-in-a-music-store-30911654/",
+     "start_ms": 0,
+     "end_ms": 9000,
+     "title": "Pexels video 30911654 ('country music Nashville studio')",
+     "channel": "K",
+     "source_page": "https://www.pexels.com/video/close-up-of-acoustic-guitars-in-a-music-store-30911654/",
+     "license": "Pexels License"
+    }
+   ],
+   "start_ms": 73060,
+   "end_ms": 81280,
+   "words": [
+    [
+     "if",
+     200
+    ],
+    [
+     "you've",
+     280
+    ],
+    [
+     "followed",
+     440
+    ],
+    [
+     "country",
+     680
+    ],
+    [
+     "radio",
+     900
+    ],
+    [
+     "over",
+     1420
+    ],
+    [
+     "the",
+     1680
+    ],
+    [
+     "last",
+     1800
+    ],
+    [
+     "couple",
+     1960
+    ],
+    [
+     "of",
+     2260
+    ],
+    [
+     "years",
+     2400
+    ],
+    [
+     "you",
+     3020
+    ],
+    [
+     "may",
+     3080
+    ],
+    [
+     "know",
+     3220
+    ],
+    [
+     "her",
+     3440
+    ],
+    [
+     "from",
+     3580
+    ],
+    [
+     "a",
+     3800
+    ],
+    [
+     "duet",
+     3860
+    ],
+    [
+     "with",
+     4160
+    ],
+    [
+     "riley",
+     4320
+    ],
+    [
+     "green",
+     4540
+    ],
+    [
+     "you",
+     5400
+    ],
+    [
+     "look",
+     5460
+    ],
+    [
+     "like",
+     5600
+    ],
+    [
+     "you",
+     5800
+    ],
+    [
+     "love",
+     5920
+    ],
+    [
+     "me",
+     6120
+    ],
+    [
+     "and",
+     6660
+    ],
+    [
+     "from",
+     6780
+    ],
+    [
+     "her",
+     6980
+    ],
+    [
+     "earlier",
+     7120
+    ],
+    [
+     "album",
+     7420
+    ]
+   ],
+   "speech_ms": [
+    73260,
+    80900
+   ]
+  },
+  {
+   "index": 13,
+   "title": "Where 3",
+   "line": 71,
+   "keywords": [
+    "Choosin' Texas",
+    "Dandelion That",
+    "country",
+    "choosin",
+    "second",
+    "album",
+    "record"
+   ],
+   "clips": [],
+   "transition": "cut",
+   "duration_ms": 9800,
+   "lower_thirds": [],
+   "callouts": [],
+   "chapter": null,
+   "mood": "calm",
+   "fx": [],
+   "fx_at": {},
+   "title_card": false,
+   "stock_queries": [],
+   "sfx_queries": [],
+   "onscreen": null,
+   "narration": "But \"Choosin' Texas\" is on her second album, Dandelion. That's the record that took her from rising country artist to somebody your cousin who doesn't listen to country can hum.",
+   "entities": [
+    "Choosin' Texas",
+    "Dandelion That"
+   ],
+   "image_queries": [
+    "Ella Langley Dandelion album",
+    "Ella Langley Hungover album"
+   ],
+   "image_files": [
+    {
+     "file": "assets/langley/scene-13/img-01.jpg",
+     "query": "Ella Langley Dandelion album",
+     "title": "Welcome to 'Dandelion' land: Ella Langley unveils sophomore album",
+     "source_page": "https://www.wnypapers.com/news/article/current/2026/04/10/165807/welcome-to-dandelion-land-ella-langley-unveils-sophomore-album",
+     "image_url": "https://www.wnypapers.com/content/images/109-Ent/Ella-Langley-Dandelion-cover-credit-Caylee-Robillard.jpg",
+     "width": 936,
+     "height": 936
+    },
+    {
+     "file": "assets/langley/scene-13/img-03.jpg",
+     "query": "Ella Langley Dandelion album",
+     "title": "Listen to Ella Langley’s New Album ‘Dandelion’",
+     "source_page": "https://albumism.com/storefront-new-releases/ella-langley-dandelion",
+     "image_url": "https://images.squarespace-cdn.com/content/v1/56858337cbced60d3b293aef/d7552813-d508-4364-92bb-eb195ef8e474/Albumism_EllaLangley_Dandelion_MainImage_16x9.jpg?format=2500w",
+     "width": 2500,
+     "height": 1407
+    },
+    {
+     "file": "assets/langley/scene-13/img-04.jpg",
+     "query": "Ella Langley Hungover album",
+     "title": "Ella Langley Hungover (Vinyl) 12\" Album Coloured Vinyl (Limited Edition ...",
+     "source_page": "https://www.ebay.com/itm/920007217135",
+     "image_url": "https://i.ebayimg.com/images/g/WH8AAeSwsjNqyJLx/s-l1600.jpg",
+     "width": 1600,
+     "height": 1600
+    }
+   ],
+   "clip_files": [],
+   "start_ms": 81280,
+   "end_ms": 91080,
+   "words": [
+    [
+     "but",
+     200
+    ],
+    [
+     "texas",
+     1280
+    ],
+    [
+     "is",
+     1520
+    ],
+    [
+     "on",
+     1900
+    ],
+    [
+     "her",
+     2040
+    ],
+    [
+     "second",
+     2160
+    ],
+    [
+     "album",
+     2440
+    ],
+    [
+     "dandelion",
+     3160
+    ],
+    [
+     "that's",
+     4120
+    ],
+    [
+     "the",
+     4420
+    ],
+    [
+     "record",
+     4520
+    ],
+    [
+     "that",
+     4740
+    ],
+    [
+     "took",
+     4960
+    ],
+    [
+     "her",
+     5180
+    ],
+    [
+     "from",
+     5320
+    ],
+    [
+     "rising",
+     5540
+    ],
+    [
+     "country",
+     5840
+    ],
+    [
+     "artist",
+     6200
+    ],
+    [
+     "to",
+     6580
+    ],
+    [
+     "somebody",
+     7000
+    ],
+    [
+     "your",
+     7300
+    ],
+    [
+     "cousin",
+     7540
+    ],
+    [
+     "who",
+     7820
+    ],
+    [
+     "doesn't",
+     8100
+    ],
+    [
+     "listen",
+     8480
+    ],
+    [
+     "to",
+     8680
+    ],
+    [
+     "country",
+     8820
+    ],
+    [
+     "can",
+     9140
+    ],
+    [
+     "hum",
+     9400
+    ]
+   ],
+   "speech_ms": [
+    81480,
+    90860
+   ]
+  },
+  {
+   "index": 14,
+   "title": "Where 4",
+   "line": 76,
+   "keywords": [
+    "song"
+   ],
+   "clips": [],
+   "transition": "cut",
+   "duration_ms": 1780,
+   "lower_thirds": [],
+   "callouts": [],
+   "chapter": null,
+   "mood": "calm",
+   "fx": [],
+   "fx_at": {},
+   "title_card": false,
+   "stock_queries": [],
+   "sfx_queries": [],
+   "onscreen": null,
+   "narration": "So what's the song about?",
+   "entities": [],
+   "image_queries": [
+    "Ella Langley Nashville",
+    "Ella Langley Alabama"
+   ],
+   "image_files": [
+    {
+     "file": "assets/langley/scene-14/img-01.png",
+     "query": "Ella Langley Alabama",
+     "title": "Ella Langley \"Splurges\" On Lakefront Home In Alabama Following Recent ...",
+     "source_page": "https://countrymusicnation.com/ella-langley-splurges-on-lakefront-home-in-alabama-following-recent-success",
+     "image_url": "https://countrymusicnation.com/wp-content/uploads/2025/07/Ella-Langley-Alabama-home-featured-3.png",
+     "width": 1200,
+     "height": 620
+    },
+    {
+     "file": "assets/langley/scene-14/img-02.jpg",
+     "query": "Ella Langley Alabama",
+     "title": "Alabama native Ella Langley makes Billboard Hot 100 history. See why",
+     "source_page": "https://www.yahoo.com/entertainment/music/articles/alabama-native-ella-langley-makes-144701950.html",
+     "image_url": "https://s.yimg.com/ny/api/res/1.2/8jP18PkrbLSQ62FBaCMnPA--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyNDI7aD05MTU7Y2Y9d2VicA--/https://media.zenfs.com/en/the-montgomery-advertiser/09fcff51fe8a31a60d6da7495d068d18",
+     "width": 1242,
+     "height": 915
+    }
+   ],
+   "clip_files": [],
+   "start_ms": 91080,
+   "end_ms": 92860,
+   "words": [
+    [
+     "so",
+     200
+    ],
+    [
+     "what's",
+     720
+    ],
+    [
+     "the",
+     940
+    ],
+    [
+     "song",
+     1020
+    ],
+    [
+     "about",
+     1200
+    ]
+   ],
+   "speech_ms": [
+    91280,
+    92580
+   ]
+  },
+  {
+   "index": 15,
+   "title": "Song 1",
+   "line": 80,
+   "keywords": [
+    "i'm",
+    "going",
+    "read",
+    "lyrics",
+    "i'll"
+   ],
+   "clips": [],
+   "transition": "cut",
+   "duration_ms": 4760,
+   "lower_thirds": [],
+   "callouts": [],
+   "chapter": "The song.",
+   "mood": "calm",
+   "fx": [],
+   "fx_at": {},
+   "title_card": false,
+   "stock_queries": [
+    "country bar nashville"
+   ],
+   "sfx_queries": [],
+   "onscreen": null,
+   "narration": "I'm not going to read you the lyrics. I'll just tell you the setup, because it's the whole trick.",
+   "entities": [],
+   "image_queries": [
+    "Ella Langley Choosin Texas live"
+   ],
+   "image_files": [
+    {
+     "file": "assets/langley/scene-15/img-01.webp",
+     "query": "Ella Langley Choosin Texas live",
+     "title": "Ella Langley Fans in Knoxville Are Not 'Choosin' Texas' Live",
+     "source_page": "https://tasteofcountry.com/ella-langley-fans-boo-choosin-texas-knoxville/",
+     "image_url": "https://townsquare.media/site/204/files/2026/09/attachment-ella-langley-cma-awards.jpg?w=980&q=75",
+     "width": 980,
+     "height": 653
+    },
+    {
+     "file": "assets/langley/scene-15/img-02.png",
+     "query": "Ella Langley Choosin Texas live",
+     "title": "How Ella Langley's 'Choosin' Texas' became a No. 1 hit - CultureMap Austin",
+     "source_page": "https://austin.culturemap.com/news/entertainment/ella-langley-choosin-texas-record/",
+     "image_url": "https://austin.culturemap.com/media-library/ella-langley.png?id=65444610&width=2000&height=1500&quality=50&coordinates=52,0,53,0",
+     "width": 2000,
+     "height": 1499
+    },
+    {
+     "file": "assets/langley/scene-15/img-03.png",
+     "query": "Ella Langley Choosin Texas live",
+     "title": "Ella Langley Breaks Mariah Carey's Billboard Record As 'Choosin' Texas ...",
+     "source_page": "https://sundayguardianlive.com/entertainment-news/ella-langley-breaks-mariah-careys-billboard-record-as-choosin-texas-becomes-longest-running-number-one-song-290619/",
+     "image_url": "https://sundayguardianlive.com/wp-content/uploads/2026/09/chatgpt-image-sep-23-2026-04-04-08-am.png",
+     "width": 1448,
+     "height": 1086
+    }
+   ],
+   "clip_files": [
+    {
+     "source": "pexels",
+     "file": "assets/langley/scene-15/stock-01.mp4",
+     "url": "https://www.pexels.com/video/buildings-with-prominent-business-name-and-logos-2836271/",
+     "start_ms": 0,
+     "end_ms": 15000,
+     "title": "Pexels video 2836271 ('country bar nashville')",
+     "channel": "K",
+     "source_page": "https://www.pexels.com/video/buildings-with-prominent-business-name-and-logos-2836271/",
+     "license": "Pexels License"
+    }
+   ],
+   "start_ms": 92860,
+   "end_ms": 97620,
+   "words": [
+    [
+     "i'm",
+     200
+    ],
+    [
+     "not",
+     380
+    ],
+    [
+     "going",
+     520
+    ],
+    [
+     "to",
+     720
+    ],
+    [
+     "read",
+     820
+    ],
+    [
+     "you",
+     1000
+    ],
+    [
+     "the",
+     1120
+    ],
+    [
+     "lyrics",
+     1240
+    ],
+    [
+     "i'll",
+     1960
+    ],
+    [
+     "just",
+     2080
+    ],
+    [
+     "tell",
+     2180
+    ],
+    [
+     "you",
+     2360
+    ],
+    [
+     "the",
+     2500
+    ],
+    [
+     "setup",
+     2620
+    ],
+    [
+     "because",
+     3160
+    ],
+    [
+     "it's",
+     3340
+    ],
+    [
+     "the",
+     3800
+    ],
+    [
+     "whole",
+     3900
+    ],
+    [
+     "trick",
+     4040
+    ]
+   ],
+   "speech_ms": [
+    93060,
+    97200
+   ]
+  },
+  {
+   "index": 16,
+   "title": "Song 2",
+   "line": 86,
+   "keywords": [
+    "Tennessee She",
+    "Texas You",
+    "woman",
+    "narrator",
+    "watches",
+    "partner",
+    "leave"
+   ],
+   "clips": [],
+   "transition": "cut",
+   "duration_ms": 9440,
+   "lower_thirds": [],
+   "callouts": [],
+   "chapter": null,
+   "mood": "calm",
+   "fx": [],
+   "fx_at": {},
+   "title_card": false,
+   "stock_queries": [
+    "heartbreak couple",
+    "boots dancing country"
+   ],
+   "sfx_queries": [],
+   "onscreen": null,
+   "narration": "The narrator is from Tennessee. She watches her partner leave her for another woman, and the other woman is from Texas. You can tell by how he two-steps. That's the whole heartbreak.",
+   "entities": [
+    "Tennessee She",
+    "Texas You"
+   ],
+   "image_queries": [
+    "country bar two-step dancing"
+   ],
+   "image_files": [
+    {
+     "file": "assets/langley/scene-16/img-01.jpg",
+     "query": "country bar two-step dancing",
+     "title": "Country Two Step Dancing & Country Swing Dancing Live - YouTube ...",
+     "source_page": "https://www.pinterest.com/pin/531213718540248960/",
+     "image_url": "https://i.pinimg.com/originals/58/19/2e/58192efbe13eb2f0e970d5c48483d6ad.jpg",
+     "width": 1324,
+     "height": 778
+    }
+   ],
+   "clip_files": [
+    {
+     "source": "pexels",
+     "file": "assets/langley/scene-16/stock-01.mp4",
+     "url": "https://www.pexels.com/video/upset-man-and-woman-sitting-on-wooden-bench-6670604/",
+     "start_ms": 0,
+     "end_ms": 8000,
+     "title": "Pexels video 6670604 ('heartbreak couple')",
+     "channel": "RDNE Stock project",
+     "source_page": "https://www.pexels.com/video/upset-man-and-woman-sitting-on-wooden-bench-6670604/",
+     "license": "Pexels License"
+    },
+    {
+     "source": "pexels",
+     "file": "assets/langley/scene-16/stock-02.mp4",
+     "url": "https://www.pexels.com/video/a-person-wearing-a-black-boots-8929510/",
+     "start_ms": 0,
+     "end_ms": 13000,
+     "title": "Pexels video 8929510 ('boots dancing country')",
+     "channel": "RDNE Stock project",
+     "source_page": "https://www.pexels.com/video/a-person-wearing-a-black-boots-8929510/",
+     "license": "Pexels License"
+    }
+   ],
+   "start_ms": 97620,
+   "end_ms": 107060,
+   "words": [
+    [
+     "the",
+     200
+    ],
+    [
+     "narrator",
+     220
+    ],
+    [
+     "is",
+     480
+    ],
+    [
+     "from",
+     880
+    ],
+    [
+     "tennessee",
+     1020
+    ],
+    [
+     "she",
+     2000
+    ],
+    [
+     "watches",
+     2080
+    ],
+    [
+     "her",
+     2260
+    ],
+    [
+     "partner",
+     2540
+    ],
+    [
+     "leave",
+     2860
+    ],
+    [
+     "her",
+     3100
+    ],
+    [
+     "for",
+     3320
+    ],
+    [
+     "another",
+     3500
+    ],
+    [
+     "woman",
+     3720
+    ],
+    [
+     "and",
+     4460
+    ],
+    [
+     "the",
+     4620
+    ],
+    [
+     "other",
+     4700
+    ],
+    [
+     "woman",
+     4860
+    ],
+    [
+     "is",
+     5160
+    ],
+    [
+     "from",
+     5520
+    ],
+    [
+     "texas",
+     5700
+    ],
+    [
+     "you",
+     6660
+    ],
+    [
+     "can",
+     6700
+    ],
+    [
+     "tell",
+     6800
+    ],
+    [
+     "by",
+     6980
+    ],
+    [
+     "how",
+     7180
+    ],
+    [
+     "he",
+     7360
+    ],
+    [
+     "two",
+     7460
+    ],
+    [
+     "steps",
+     7620
+    ],
+    [
+     "that's",
+     8460
+    ],
+    [
+     "the",
+     8780
+    ],
+    [
+     "whole",
+     8920
+    ],
+    [
+     "heartbreak",
+     9080
+    ]
+   ],
+   "speech_ms": [
+    97820,
+    107260
+   ]
+  },
+  {
+   "index": 17,
+   "title": "Song 3",
+   "line": 92,
+   "keywords": [
+    "Texas",
+    "two",
+    "man",
+    "country",
+    "music",
+    "told"
+   ],
+   "clips": [],
+   "transition": "cut",
+   "duration_ms": 12140,
+   "lower_thirds": [],
+   "callouts": [],
+   "chapter": null,
+   "mood": "calm",
+   "fx": [],
+   "fx_at": {},
+   "title_card": false,
+   "stock_queries": [
+    "country bar dancing"
+   ],
+   "sfx_queries": [],
+   "onscreen": null,
+   "narration": "Country music has told the love-triangle story a thousand times. This one changes it. The triangle isn't two women and a man. It's two places and a man. Tennessee against Texas.",
+   "entities": [
+    "Texas"
+   ],
+   "image_queries": [
+    "Tennessee state flag"
+   ],
+   "image_files": [
+    {
+     "file": "assets/langley/scene-17/img-01.jpg",
+     "query": "Tennessee state flag",
+     "title": "Tennessee State Flag In Animal House",
+     "source_page": "https://ar.inspiredpencil.com/pictures-2023/tennessee-state-flag-in-animal-house",
+     "image_url": "https://i5.walmartimages.com/asr/151ebf08-1501-427a-b1b9-19a3b3e72dc0.2efb172bfd7d900ff8fab0f33a7e7fd3.jpeg",
+     "width": 1600,
+     "height": 1600
+    },
+    {
+     "file": "assets/langley/scene-17/img-02.jpg",
+     "query": "Tennessee state flag",
+     "title": "Tennessee State Flag",
+     "source_page": "https://www.worldatlas.com/articles/tennessee-state-flag.html",
+     "image_url": "https://www.worldatlas.com/r/w1200/upload/ad/5a/2e/shutterstock-549467983.jpg",
+     "width": 1050,
+     "height": 700
+    },
+    {
+     "file": "assets/langley/scene-17/img-03.jpg",
+     "query": "Tennessee state flag",
+     "title": "Tennessee State Flag Printable",
+     "source_page": "https://old.sermitsiaq.ag/en/tennessee-state-flag-printable.html",
+     "image_url": "http://www.world-free-printable-flags.com/images/tennessee-printable-flag.jpg",
+     "width": 1181,
+     "height": 693
+    }
+   ],
+   "clip_files": [
+    {
+     "source": "pexels",
+     "file": "assets/langley/scene-17/stock-01.mp4",
+     "url": "https://www.pexels.com/video/women-dancing-together-6174236/",
+     "start_ms": 0,
+     "end_ms": 8000,
+     "title": "Pexels video 6174236 ('country bar dancing')",
+     "channel": "RDNE Stock project",
+     "source_page": "https://www.pexels.com/video/women-dancing-together-6174236/",
+     "license": "Pexels License"
+    }
+   ],
+   "start_ms": 107060,
+   "end_ms": 119200,
+   "words": [
+    [
+     "country",
+     200
+    ],
+    [
+     "music",
+     860
+    ],
+    [
+     "has",
+     1280
+    ],
+    [
+     "told",
+     1520
+    ],
+    [
+     "the",
+     1720
+    ],
+    [
+     "love",
+     1880
+    ],
+    [
+     "triangle",
+     2060
+    ],
+    [
+     "story",
+     2300
+    ],
+    [
+     "a",
+     2800
+    ],
+    [
+     "thousand",
+     3020
+    ],
+    [
+     "times",
+     3380
+    ],
+    [
+     "this",
+     4400
+    ],
+    [
+     "one",
+     4580
+    ],
+    [
+     "changes",
+     4780
+    ],
+    [
+     "it",
+     5200
+    ],
+    [
+     "the",
+     5940
+    ],
+    [
+     "triangle",
+     6020
+    ],
+    [
+     "isn't",
+     6280
+    ],
+    [
+     "two",
+     6820
+    ],
+    [
+     "women",
+     7020
+    ],
+    [
+     "and",
+     7280
+    ],
+    [
+     "a",
+     7440
+    ],
+    [
+     "man",
+     7520
+    ],
+    [
+     "it's",
+     8300
+    ],
+    [
+     "two",
+     8420
+    ],
+    [
+     "places",
+     8640
+    ],
+    [
+     "and",
+     9080
+    ],
+    [
+     "a",
+     9500
+    ],
+    [
+     "man",
+     9600
+    ],
+    [
+     "tennessee",
+     10280
+    ],
+    [
+     "against",
+     10580
+    ],
+    [
+     "texas",
+     11100
+    ]
+   ],
+   "speech_ms": [
+    107260,
+    118700
+   ]
+  },
+  {
+   "index": 18,
+   "title": "Song 4",
+   "line": 97,
+   "keywords": [
+    "hook",
+    "argue",
+    "bar",
+    "came",
+    "lot"
+   ],
+   "clips": [],
+   "transition": "cut",
+   "duration_ms": 4480,
+   "lower_thirds": [],
+   "callouts": [],
+   "chapter": null,
+   "mood": "calm",
+   "fx": [],
+   "fx_at": {},
+   "title_card": false,
+   "stock_queries": [
+    "friends bar talking"
+   ],
+   "sfx_queries": [],
+   "onscreen": null,
+   "narration": "That's a hook people argue about at a bar. And it came with a lot of help.",
+   "entities": [],
+   "image_queries": [],
+   "image_files": [],
+   "clip_files": [
+    {
+     "source": "pexels",
+     "file": "assets/langley/scene-18/stock-01.mp4",
+     "url": "https://www.pexels.com/video/female-bartender-talking-to-a-woman-in-a-bar-counter-10375044/",
+     "start_ms": 0,
+     "end_ms": 10000,
+     "title": "Pexels video 10375044 ('friends bar talking')",
+     "channel": "RDNE Stock project",
+     "source_page": "https://www.pexels.com/video/female-bartender-talking-to-a-woman-in-a-bar-counter-10375044/",
+     "license": "Pexels License"
+    }
+   ],
+   "start_ms": 119200,
+   "end_ms": 123680,
+   "words": [
+    [
+     "that's",
+     200
+    ],
+    [
+     "a",
+     400
+    ],
+    [
+     "hook",
+     480
+    ],
+    [
+     "people",
+     600
+    ],
+    [
+     "argue",
+     840
+    ],
+    [
+     "about",
+     1160
+    ],
+    [
+     "at",
+     1520
+    ],
+    [
+     "a",
+     1660
+    ],
+    [
+     "bar",
+     1740
+    ],
+    [
+     "and",
+     2560
+    ],
+    [
+     "it",
+     2680
+    ],
+    [
+     "came",
+     2780
+    ],
+    [
+     "with",
+     2980
+    ],
+    [
+     "a",
+     3220
+    ],
+    [
+     "lot",
+     3320
+    ],
+    [
+     "of",
+     3620
+    ],
+    [
+     "help",
+     3780
+    ]
+   ],
+   "speech_ms": [
+    119400,
+    123180
+   ]
+  },
+  {
+   "index": 19,
+   "title": "Miranda 1",
+   "line": 101,
+   "keywords": [
+    "Miranda Lambert",
+    "Luke Dick",
+    "Joybeth Taylor Langley",
+    "Lambert",
+    "Ben West",
+    "co-wrote",
+    "song",
+    "producer"
+   ],
+   "clips": [],
+   "transition": "cut",
+   "duration_ms": 7900,
+   "lower_thirds": [],
+   "callouts": [],
+   "chapter": "Miranda Lambert.",
+   "mood": "calm",
+   "fx": [],
+   "fx_at": {},
+   "title_card": false,
+   "stock_queries": [],
+   "sfx_queries": [],
+   "onscreen": null,
+   "narration": "Langley co-wrote the song with Miranda Lambert, Luke Dick, and Joybeth Taylor. Langley, Lambert, and a producer named Ben West produced it.",
+   "entities": [
+    "Miranda Lambert",
+    "Luke Dick",
+    "Joybeth Taylor Langley",
+    "Lambert",
+    "Ben West"
+   ],
+   "image_queries": [
+    "Miranda Lambert country singer",
+    "Ella Langley Miranda Lambert"
+   ],
+   "image_files": [
+    {
+     "file": "assets/langley/scene-19/img-01.jpg",
+     "query": "Miranda Lambert country singer",
+     "title": "Miranda Lambert Country Singer Miranda Lambert Adding New Dates On",
+     "source_page": "https://fity.club/lists/suggestions/Miranda-Lambert-Country-Singer/",
+     "image_url": "https://images.squarespace-cdn.com/content/v1/63126ea1e247b3652b89ef28/1726551208147-0ODL4SNOXYZNAR3EL8JT/TGC+-+Miranda+Lambert++-+Website+Art.jpg",
+     "width": 2500,
+     "height": 2500
+    },
+    {
+     "file": "assets/langley/scene-19/img-02.png",
+     "query": "Ella Langley Miranda Lambert",
+     "title": "Miranda Lambert's \"Crisco\" Includes New Ella Langley Duet",
+     "source_page": "https://countryrebel.com/miranda-lambert-releases-crisco-ella-langley-duet/",
+     "image_url": "https://countryrebel.com/wp-content/uploads/2026/10/miranda-lambert-crisco-release-ella-langley-duet.png",
+     "width": 1600,
+     "height": 838
+    },
+    {
+     "file": "assets/langley/scene-19/img-03.jpg",
+     "query": "Miranda Lambert country singer",
+     "title": "Miranda Lambert: Everything you need to know about the country singer",
+     "source_page": "https://www.hellorayo.co.uk/absolute-radio-country/entertainment/music/miranda-lambert",
+     "image_url": "https://cdn.apollo.audio/one/media/6615/07cb/f44c/4905/c390/7565/miranda-lambert.jpg?quality=80&format=jpg&crop=0,37,821,1500&resize=crop",
+     "width": 1463,
+     "height": 821
+    }
+   ],
+   "clip_files": [],
+   "start_ms": 123680,
+   "end_ms": 131580,
+   "words": [
+    [
+     "langley",
+     200
+    ],
+    [
+     "co",
+     320
+    ],
+    [
+     "wrote",
+     540
+    ],
+    [
+     "the",
+     760
+    ],
+    [
+     "song",
+     940
+    ],
+    [
+     "with",
+     1160
+    ],
+    [
+     "miranda",
+     1380
+    ],
+    [
+     "lambert",
+     1640
+    ],
+    [
+     "luke",
+     2560
+    ],
+    [
+     "dick",
+     2620
+    ],
+    [
+     "and",
+     3220
+    ],
+    [
+     "taylor",
+     3720
+    ],
+    [
+     "langley",
+     4640
+    ],
+    [
+     "lambert",
+     5239
+    ],
+    [
+     "and",
+     5780
+    ],
+    [
+     "a",
+     5780
+    ],
+    [
+     "producer",
+     5859
+    ],
+    [
+     "named",
+     6100
+    ],
+    [
+     "ben",
+     6440
+    ],
+    [
+     "west",
+     6680
+    ],
+    [
+     "produced",
+     6980
+    ],
+    [
+     "it",
+     7359
+    ]
+   ],
+   "speech_ms": [
+    123880,
+    131380
+   ]
+  },
+  {
+   "index": 20,
+   "title": "Miranda 2",
+   "line": 107,
+   "keywords": [
+    "room",
+    "biggest",
+    "voices",
+    "country",
+    "music"
+   ],
+   "clips": [],
+   "transition": "cut",
+   "duration_ms": 9840,
+   "lower_thirds": [],
+   "callouts": [],
+   "chapter": null,
+   "mood": "calm",
+   "fx": [],
+   "fx_at": {},
+   "title_card": false,
+   "stock_queries": [
+    "recording studio session"
+   ],
+   "sfx_queries": [],
+   "onscreen": null,
+   "narration": "So one of the biggest voices in country music over the last twenty years didn't just show up for a feature. She was in the room when the song was built, and she was in the room when it was recorded.",
+   "entities": [],
+   "image_queries": [
+    "Miranda Lambert performing"
+   ],
+   "image_files": [
+    {
+     "file": "assets/langley/scene-20/img-01.jpg",
+     "query": "Miranda Lambert performing",
+     "title": "'We Left. As Did LOTS of the Crowd': Fans Shame Miranda Lambert for Her ...",
+     "source_page": "https://news.amomama.com/432280-we-left-as-did-lots-of-the-crowd-fans.html",
+     "image_url": "https://cdn.amomama.com/13d5c341238a6819865c0a43c8c27c0e8d8e9d86bd31aa57de35d00b8a13e61c.jpg",
+     "width": 2400,
+     "height": 1601
+    },
+    {
+     "file": "assets/langley/scene-20/img-02.jpg",
+     "query": "Miranda Lambert performing",
+     "title": "Miranda Lambert’s Top 10 Most Memorable Live Performances – Billboard",
+     "source_page": "https://www.billboard.com/music/country/miranda-lambert-top-10-performances-videos-7616980/",
+     "image_url": "https://www.billboard.com/wp-content/uploads/media/miranda-lambert-2016-cma-awards-performance-billboard-1548.jpg",
+     "width": 1548,
+     "height": 1024
+    },
+    {
+     "file": "assets/langley/scene-20/img-03.jpg",
+     "query": "Miranda Lambert performing",
+     "title": "Miranda Lambert’s Bold Response: Turning Criticism into a Powerful ...",
+     "source_page": "https://news.fandomshows.com/trang/miranda-lamberts-bold-response-turning-criticism-into-a-powerful-statement-in-the-public-eye/",
+     "image_url": "https://cdn.britannica.com/97/249697-050-3E157919/Miranda-Lambert-performing-Nashville-2022.jpg",
+     "width": 1600,
+     "height": 1173
+    }
+   ],
+   "clip_files": [
+    {
+     "source": "pexels",
+     "file": "assets/langley/scene-20/stock-01.mp4",
+     "url": "https://www.pexels.com/video/singer-singing-in-a-recording-studio-12336229/",
+     "start_ms": 0,
+     "end_ms": 5000,
+     "title": "Pexels video 12336229 ('recording studio session')",
+     "channel": "utopia 36",
+     "source_page": "https://www.pexels.com/video/singer-singing-in-a-recording-studio-12336229/",
+     "license": "Pexels License"
+    }
+   ],
+   "start_ms": 131580,
+   "end_ms": 141420,
+   "words": [
+    [
+     "so",
+     200
+    ],
+    [
+     "one",
+     440
+    ],
+    [
+     "of",
+     580
+    ],
+    [
+     "the",
+     680
+    ],
+    [
+     "biggest",
+     760
+    ],
+    [
+     "voices",
+     1140
+    ],
+    [
+     "in",
+     1460
+    ],
+    [
+     "country",
+     1760
+    ],
+    [
+     "music",
+     2040
+    ],
+    [
+     "over",
+     2480
+    ],
+    [
+     "the",
+     2620
+    ],
+    [
+     "last",
+     2780
+    ],
+    [
+     "twenty",
+     2960
+    ],
+    [
+     "years",
+     3300
+    ],
+    [
+     "didn't",
+     3700
+    ],
+    [
+     "just",
+     4160
+    ],
+    [
+     "show",
+     4320
+    ],
+    [
+     "up",
+     4600
+    ],
+    [
+     "for",
+     4760
+    ],
+    [
+     "a",
+     4920
+    ],
+    [
+     "feature",
+     5020
+    ],
+    [
+     "she",
+     5700
+    ],
+    [
+     "was",
+     5820
+    ],
+    [
+     "in",
+     5940
+    ],
+    [
+     "the",
+     6080
+    ],
+    [
+     "room",
+     6160
+    ],
+    [
+     "when",
+     6380
+    ],
+    [
+     "the",
+     6600
+    ],
+    [
+     "song",
+     6720
+    ],
+    [
+     "was",
+     6940
+    ],
+    [
+     "built",
+     7120
+    ],
+    [
+     "and",
+     7780
+    ],
+    [
+     "she",
+     7980
+    ],
+    [
+     "was",
+     8220
+    ],
+    [
+     "in",
+     8340
+    ],
+    [
+     "the",
+     8480
+    ],
+    [
+     "room",
+     8560
+    ],
+    [
+     "when",
+     8780
+    ],
+    [
+     "it",
+     8980
+    ],
+    [
+     "was",
+     9060
+    ],
+    [
+     "recorded",
+     9160
+    ]
+   ],
+   "speech_ms": [
+    131780,
+    141060
+   ]
+  },
+  {
+   "index": 21,
+   "title": "Miranda 3",
+   "line": 112,
+   "keywords": [
+    "knows",
+    "matters",
+    "songs",
+    "don't",
+    "happen"
+   ],
+   "clips": [],
+   "transition": "cut",
+   "duration_ms": 11580,
+   "lower_thirds": [],
+   "callouts": [],
+   "chapter": null,
+   "mood": "calm",
+   "fx": [],
+   "fx_at": {},
+   "title_card": false,
+   "stock_queries": [
+    "songwriting acoustic guitar"
+   ],
+   "sfx_queries": [],
+   "onscreen": null,
+   "narration": "That matters, because songs like this don't happen by luck. You've got a writer who knows how to land a punchline, a producer who knows how to leave space for it, and a young artist who knew when to stay out of the way.",
+   "entities": [],
+   "image_queries": [
+    "Luke Dick songwriter",
+    "Luke Dick Miranda Lambert"
+   ],
+   "image_files": [
+    {
+     "file": "assets/langley/scene-21/img-01.webp",
+     "query": "Luke Dick Miranda Lambert",
+     "title": "Luke Dick, Miranda Lambert Can't Outrun Their Past in 'Polyester'",
+     "source_page": "https://tasteofcountry.com/luke-dick-miranda-lambert-polyester/",
+     "image_url": "https://townsquare.media/site/204/files/2020/10/luke-dick-miranda-lambert-polyester.jpg?w=1200&h=0&zc=1&s=0&a=t&q=89",
+     "width": 1200,
+     "height": 800
+    }
+   ],
+   "clip_files": [
+    {
+     "source": "pexels",
+     "file": "assets/langley/scene-21/stock-01.mp4",
+     "url": "https://www.pexels.com/video/a-woman-writing-a-song-8265275/",
+     "start_ms": 0,
+     "end_ms": 9000,
+     "title": "Pexels video 8265275 ('songwriting acoustic guitar')",
+     "channel": "ArtHouse Studio",
+     "source_page": "https://www.pexels.com/video/a-woman-writing-a-song-8265275/",
+     "license": "Pexels License"
+    }
+   ],
+   "start_ms": 141420,
+   "end_ms": 153000,
+   "words": [
+    [
+     "that",
+     200
+    ],
+    [
+     "matters",
+     340
+    ],
+    [
+     "because",
+     1040
+    ],
+    [
+     "songs",
+     1300
+    ],
+    [
+     "like",
+     1560
+    ],
+    [
+     "this",
+     1820
+    ],
+    [
+     "don't",
+     2020
+    ],
+    [
+     "happen",
+     2420
+    ],
+    [
+     "by",
+     2720
+    ],
+    [
+     "luck",
+     2940
+    ],
+    [
+     "you've",
+     3680
+    ],
+    [
+     "got",
+     3820
+    ],
+    [
+     "a",
+     3920
+    ],
+    [
+     "writer",
+     4040
+    ],
+    [
+     "who",
+     4280
+    ],
+    [
+     "knows",
+     4600
+    ],
+    [
+     "how",
+     4940
+    ],
+    [
+     "to",
+     5140
+    ],
+    [
+     "land",
+     5240
+    ],
+    [
+     "a",
+     5460
+    ],
+    [
+     "punchline",
+     5600
+    ],
+    [
+     "a",
+     6360
+    ],
+    [
+     "producer",
+     6540
+    ],
+    [
+     "who",
+     6760
+    ],
+    [
+     "knows",
+     7200
+    ],
+    [
+     "how",
+     7400
+    ],
+    [
+     "to",
+     7560
+    ],
+    [
+     "leave",
+     7660
+    ],
+    [
+     "space",
+     7820
+    ],
+    [
+     "for",
+     8060
+    ],
+    [
+     "it",
+     8420
+    ],
+    [
+     "and",
+     8780
+    ],
+    [
+     "a",
+     8900
+    ],
+    [
+     "young",
+     9000
+    ],
+    [
+     "artist",
+     9180
+    ],
+    [
+     "who",
+     9560
+    ],
+    [
+     "knew",
+     9880
+    ],
+    [
+     "when",
+     10100
+    ],
+    [
+     "to",
+     10380
+    ],
+    [
+     "stay",
+     10520
+    ],
+    [
+     "out",
+     10760
+    ],
+    [
+     "of",
+     10940
+    ],
+    [
+     "the",
+     11040
+    ],
+    [
+     "way",
+     11120
+    ]
+   ],
+   "speech_ms": [
+    141620,
+    152720
+   ]
+  },
+  {
+   "index": 22,
+   "title": "Harder 1",
+   "line": 117,
+   "keywords": [
+    "detail",
+    "coverage",
+    "skips",
+    "reason",
+    "think"
+   ],
+   "clips": [],
+   "transition": "cut",
+   "duration_ms": 4620,
+   "lower_thirds": [],
+   "callouts": [],
+   "chapter": "Why the record is harder than it looks.",
+   "mood": "calm",
+   "fx": [],
+   "fx_at": {},
+   "title_card": false,
+   "stock_queries": [
+    "calendar pages turning"
+   ],
+   "sfx_queries": [],
+   "onscreen": null,
+   "narration": "Here's the detail that most coverage skips, and it's the reason I think this record might stand.",
+   "entities": [],
+   "image_queries": [
+    "Billboard Hot 100 chart history"
+   ],
+   "image_files": [
+    {
+     "file": "assets/langley/scene-22/img-01.png",
+     "query": "Billboard Hot 100 chart history",
+     "title": "Today's Music from ww_adh: History of Billboard Hot 100 Design",
+     "source_page": "https://wwadh.blogspot.com/2010/09/history-of-billboard-hot-100-design.html",
+     "image_url": "https://4.bp.blogspot.com/_cCL3Taq_MoE/TJgN8AqF5sI/AAAAAAAACIQ/LSL4UB3AxYU/s1600/Screen+shot+2010-09-20+at+9.42.59+PM.png",
+     "width": 1215,
+     "height": 607
+    }
+   ],
+   "clip_files": [],
+   "start_ms": 153000,
+   "end_ms": 157620,
+   "words": [
+    [
+     "here's",
+     200
+    ],
+    [
+     "the",
+     480
+    ],
+    [
+     "detail",
+     600
+    ],
+    [
+     "that",
+     880
+    ],
+    [
+     "most",
+     1120
+    ],
+    [
+     "coverage",
+     1400
+    ],
+    [
+     "skips",
+     1700
+    ],
+    [
+     "and",
+     2640
+    ],
+    [
+     "it's",
+     2760
+    ],
+    [
+     "the",
+     3000
+    ],
+    [
+     "reason",
+     3100
+    ],
+    [
+     "i",
+     3360
+    ],
+    [
+     "think",
+     3520
+    ],
+    [
+     "this",
+     3700
+    ],
+    [
+     "record",
+     3860
+    ],
+    [
+     "might",
+     4120
+    ],
+    [
+     "stand",
+     4420
+    ]
+   ],
+   "speech_ms": [
+    153200,
+    157820
+   ]
+  },
+  {
+   "index": 23,
+   "title": "Harder 2",
+   "line": 123,
+   "keywords": [
+    "Mariah",
+    "December It",
+    "weeks",
+    "aren't",
+    "row",
+    "song",
+    "comes"
+   ],
+   "clips": [],
+   "transition": "cut",
+   "duration_ms": 9060,
+   "lower_thirds": [],
+   "callouts": [],
+   "chapter": null,
+   "mood": "calm",
+   "fx": [],
+   "fx_at": {},
+   "title_card": false,
+   "stock_queries": [
+    "december christmas snow"
+   ],
+   "sfx_queries": [],
+   "onscreen": null,
+   "narration": "Mariah's 22 weeks aren't in a row. Her song comes back every December. It collects its weeks across multiple years, a few at a time.",
+   "entities": [
+    "Mariah",
+    "December It"
+   ],
+   "image_queries": [
+    "Mariah Carey Christmas tree"
+   ],
+   "image_files": [
+    {
+     "file": "assets/langley/scene-23/img-01.jpg",
+     "query": "Mariah Carey Christmas tree",
+     "title": "Mariah Carey's 'Christmas' Sets New Streaming Songs Chart No. 1 Record",
+     "source_page": "https://www.billboard.com/music/chart-beat/mariah-carey-all-i-want-for-christmas-is-you-streaming-songs-chart-record-number-1-1235864766/",
+     "image_url": "https://www.billboard.com/wp-content/uploads/2024/08/Mariah-Carey-cr-Dennis-Leopold-2024-christmas-billboard-1548.jpg?w=1024",
+     "width": 1024,
+     "height": 677
+    },
+    {
+     "file": "assets/langley/scene-23/img-02.jpg",
+     "query": "Mariah Carey Christmas tree",
+     "title": "How much Mariah Carey makes from ‘All I Want For Christmas Is You ...",
+     "source_page": "https://www.nbcnewyork.com/news/business/money-report/how-much-money-does-mariah-carey-make-from-all-i-want-for-christmas-is-you-its-a-lot-music-expert-says/6083223/",
+     "image_url": "https://image.cnbcfm.com/api/v1/image/108078265-1734624152058-gettyimages-157071544-72431183.jpeg?w=1920&h=1080",
+     "width": 1920,
+     "height": 1080
+    },
+    {
+     "file": "assets/langley/scene-23/img-03.jpg",
+     "query": "Mariah Carey Christmas tree",
+     "title": "Mariah Carey Dropped the Trailer for “Mariah's Magical Christmas ...",
+     "source_page": "https://www.teenvogue.com/story/mariah-carey-magical-christmas-special-trailer",
+     "image_url": "https://assets.teenvogue.com/photos/5fc277953c499098534d9270/16:9/w_2560,c_limit/GettyImages-453432453.jpg",
+     "width": 2560,
+     "height": 1440
+    }
+   ],
+   "clip_files": [
+    {
+     "source": "pexels",
+     "file": "assets/langley/scene-23/stock-01.mp4",
+     "url": "https://www.pexels.com/video/close-up-shot-of-snow-falling-6933752/",
+     "start_ms": 0,
+     "end_ms": 15000,
+     "title": "Pexels video 6933752 ('december christmas snow')",
+     "channel": "James Cheney",
+     "source_page": "https://www.pexels.com/video/close-up-shot-of-snow-falling-6933752/",
+     "license": "Pexels License"
+    }
+   ],
+   "start_ms": 157620,
+   "end_ms": 166680,
+   "words": [
+    [
+     "mariah's",
+     200
+    ],
+    [
+     "22",
+     1220
+    ],
+    [
+     "weeks",
+     1460
+    ],
+    [
+     "aren't",
+     1960
+    ],
+    [
+     "in",
+     2460
+    ],
+    [
+     "a",
+     2560
+    ],
+    [
+     "row",
+     2660
+    ],
+    [
+     "her",
+     3440
+    ],
+    [
+     "song",
+     3500
+    ],
+    [
+     "comes",
+     3720
+    ],
+    [
+     "back",
+     4000
+    ],
+    [
+     "every",
+     4260
+    ],
+    [
+     "december",
+     4640
+    ],
+    [
+     "it",
+     5720
+    ],
+    [
+     "collects",
+     5740
+    ],
+    [
+     "its",
+     6000
+    ],
+    [
+     "weeks",
+     6240
+    ],
+    [
+     "across",
+     6460
+    ],
+    [
+     "multiple",
+     6840
+    ],
+    [
+     "years",
+     7120
+    ],
+    [
+     "a",
+     7720
+    ],
+    [
+     "few",
+     8180
+    ],
+    [
+     "at",
+     8320
+    ],
+    [
+     "a",
+     8460
+    ],
+    [
+     "time",
+     8500
+    ]
+   ],
+   "speech_ms": [
+    157820,
+    166420
+   ]
+  },
+  {
+   "index": 24,
+   "title": "Harder 3",
+   "line": 128,
+   "keywords": [
+    "Ella",
+    "December",
+    "week",
+    "run",
+    "weeks",
+    "stretch",
+    "holiday"
+   ],
+   "clips": [],
+   "transition": "cut",
+   "duration_ms": 15640,
+   "lower_thirds": [],
+   "callouts": [],
+   "chapter": null,
+   "mood": "calm",
+   "fx": [],
+   "fx_at": {},
+   "title_card": false,
+   "stock_queries": [
+    "streaming music phone"
+   ],
+   "sfx_queries": [],
+   "onscreen": null,
+   "narration": "Ella's run was one stretch. Week after week after week, with no holiday, no seasonal boost, no December to lean on. By one count, she reached 20 straight weeks when she passed the longest non-holiday run, and the record fell three weeks later.",
+   "entities": [
+    "Ella",
+    "December"
+   ],
+   "image_queries": [
+    "Ella Langley performing Choosin Texas"
+   ],
+   "image_files": [
+    {
+     "file": "assets/langley/scene-24/img-01.jpg",
+     "query": "Ella Langley performing Choosin Texas",
+     "title": "Ella Langley releases 'Choosin' Texas' video featuring Luke Grimes ...",
+     "source_page": "https://www.yahoo.com/entertainment/music/articles/ella-langley-releases-choosin-texas-175144432.html",
+     "image_url": "https://s.yimg.com/ny/api/res/1.2/O0BXxtg8OHYc6r.pWaE06A--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyNDI7aD04Mjg7Y2Y9d2VicA--/https://media.zenfs.com/en/houston_chronicle_hearst_715/e1dd009f43a02fbc165e9d67a00c7a54",
+     "width": 1242,
+     "height": 828
+    },
+    {
+     "file": "assets/langley/scene-24/img-02.jpg",
+     "query": "Ella Langley performing Choosin Texas",
+     "title": "Ella Langley Delivers Show-Stopping Performance of 'Choosin’ Texas' at ...",
+     "source_page": "https://countrynow.com/ella-langley-delivers-show-stopping-performance-of-choosin-texas-at-cma-awards/",
+     "image_url": "https://countrynow.com/wp-content/uploads/2025/11/Ella-Langley-Choosin-Texas.jpg",
+     "width": 1200,
+     "height": 800
+    },
+    {
+     "file": "assets/langley/scene-24/img-03.jpg",
+     "query": "Ella Langley performing Choosin Texas",
+     "title": "Ella Langley Delivers Show-Stopping Performance of 'Choosin’ Texas' at ...",
+     "source_page": "https://countrynow.com/ella-langley-delivers-show-stopping-performance-of-choosin-texas-at-cma-awards/",
+     "image_url": "https://countrynow.com/wp-content/uploads/2025/11/Ella-Langley-Choosin-Texas-23.jpg",
+     "width": 1200,
+     "height": 800
+    }
+   ],
+   "clip_files": [
+    {
+     "source": "pexels",
+     "file": "assets/langley/scene-24/stock-01.mp4",
+     "url": "https://www.pexels.com/video/woman-enjoying-the-music-8955638/",
+     "start_ms": 0,
+     "end_ms": 15000,
+     "title": "Pexels video 8955638 ('streaming music phone')",
+     "channel": "Kampus Production",
+     "source_page": "https://www.pexels.com/video/woman-enjoying-the-music-8955638/",
+     "license": "Pexels License"
+    }
+   ],
+   "start_ms": 166680,
+   "end_ms": 182320,
+   "words": [
+    [
+     "ella's",
+     200
+    ],
+    [
+     "run",
+     540
+    ],
+    [
+     "was",
+     720
+    ],
+    [
+     "one",
+     980
+    ],
+    [
+     "stretch",
+     1320
+    ],
+    [
+     "week",
+     2220
+    ],
+    [
+     "after",
+     2440
+    ],
+    [
+     "week",
+     2860
+    ],
+    [
+     "after",
+     3240
+    ],
+    [
+     "week",
+     3640
+    ],
+    [
+     "with",
+     4320
+    ],
+    [
+     "no",
+     4480
+    ],
+    [
+     "holiday",
+     4720
+    ],
+    [
+     "no",
+     5560
+    ],
+    [
+     "seasonal",
+     5640
+    ],
+    [
+     "boost",
+     5980
+    ],
+    [
+     "no",
+     6820
+    ],
+    [
+     "december",
+     6940
+    ],
+    [
+     "to",
+     7280
+    ],
+    [
+     "lean",
+     7640
+    ],
+    [
+     "on",
+     7780
+    ],
+    [
+     "by",
+     8420
+    ],
+    [
+     "one",
+     8560
+    ],
+    [
+     "count",
+     8740
+    ],
+    [
+     "she",
+     9220
+    ],
+    [
+     "reached",
+     9420
+    ],
+    [
+     "20",
+     9580
+    ],
+    [
+     "straight",
+     10040
+    ],
+    [
+     "weeks",
+     10420
+    ],
+    [
+     "when",
+     10760
+    ],
+    [
+     "she",
+     11060
+    ],
+    [
+     "passed",
+     11180
+    ],
+    [
+     "the",
+     11380
+    ],
+    [
+     "longest",
+     11620
+    ],
+    [
+     "non",
+     12100
+    ],
+    [
+     "holiday",
+     12380
+    ],
+    [
+     "run",
+     12760
+    ],
+    [
+     "and",
+     13500
+    ],
+    [
+     "the",
+     13680
+    ],
+    [
+     "record",
+     13760
+    ],
+    [
+     "fell",
+     13980
+    ],
+    [
+     "three",
+     14300
+    ],
+    [
+     "weeks",
+     14680
+    ],
+    [
+     "later",
+     14980
+    ]
+   ],
+   "speech_ms": [
+    166880,
+    182000
+   ]
+  },
+  {
+   "index": 25,
+   "title": "Harder 4",
+   "line": 133,
+   "keywords": [
+    "Mariah",
+    "Ella",
+    "song",
+    "different",
+    "kind",
+    "record",
+    "pull"
+   ],
+   "clips": [],
+   "transition": "cut",
+   "duration_ms": 8420,
+   "lower_thirds": [],
+   "callouts": [],
+   "chapter": null,
+   "mood": "calm",
+   "fx": [],
+   "fx_at": {},
+   "title_card": false,
+   "stock_queries": [],
+   "sfx_queries": [],
+   "onscreen": null,
+   "narration": "That's a different kind of record. Mariah's is a song people pull out every winter. Ella's is a song people wouldn't put down for half a year.",
+   "entities": [
+    "Mariah",
+    "Ella"
+   ],
+   "image_queries": [
+    "Ella Langley tour concert",
+    "Ella Langley headlining tour"
+   ],
+   "image_files": [
+    {
+     "file": "assets/langley/scene-25/img-01.jpg",
+     "query": "Ella Langley concert",
+     "title": "Ella Langley Tour: Latest Concert Dates, The Dandelion Tour Updates ...",
+     "source_page": "https://legalunitedstates.com/ella-langley-tour-2/",
+     "image_url": "https://legalunitedstates.com/wp-content/uploads/2026/10/ella-langley-tour-1068x617.jpg",
+     "width": 1068,
+     "height": 617
+    },
+    {
+     "file": "assets/langley/scene-25/img-03.jpg",
+     "query": "Ella Langley tour concert",
+     "title": "Ella Langley Concert: Tour Dates & Tickets",
+     "source_page": "https://www.myfirstevent.com/ella-langley/",
+     "image_url": "https://www.myfirstevent.com/wp-content/uploads/2025/06/ella-langley.jpg",
+     "width": 1920,
+     "height": 1080
+    }
+   ],
+   "clip_files": [],
+   "start_ms": 182320,
+   "end_ms": 190740,
+   "words": [
+    [
+     "that's",
+     200
+    ],
+    [
+     "a",
+     500
+    ],
+    [
+     "different",
+     560
+    ],
+    [
+     "kind",
+     800
+    ],
+    [
+     "of",
+     1180
+    ],
+    [
+     "record",
+     1340
+    ],
+    [
+     "mariah's",
+     2100
+    ],
+    [
+     "is",
+     2640
+    ],
+    [
+     "a",
+     2740
+    ],
+    [
+     "song",
+     2860
+    ],
+    [
+     "people",
+     3080
+    ],
+    [
+     "pull",
+     3320
+    ],
+    [
+     "out",
+     3640
+    ],
+    [
+     "every",
+     3860
+    ],
+    [
+     "winter",
+     4180
+    ],
+    [
+     "ella's",
+     4540
+    ],
+    [
+     "is",
+     5560
+    ],
+    [
+     "a",
+     5660
+    ],
+    [
+     "song",
+     5760
+    ],
+    [
+     "people",
+     6000
+    ],
+    [
+     "wouldn't",
+     6260
+    ],
+    [
+     "put",
+     6680
+    ],
+    [
+     "down",
+     6840
+    ],
+    [
+     "for",
+     7100
+    ],
+    [
+     "half",
+     7360
+    ],
+    [
+     "a",
+     7640
+    ],
+    [
+     "year",
+     7800
+    ]
+   ],
+   "speech_ms": [
+    182520,
+    190400
+   ]
+  },
+  {
+   "index": 26,
+   "title": "Else 1",
+   "line": 137,
+   "keywords": [
+    "Hot",
+    "part"
+   ],
+   "clips": [],
+   "transition": "cut",
+   "duration_ms": 2060,
+   "lower_thirds": [],
+   "callouts": [],
+   "chapter": "Everything else it did.",
+   "mood": "calm",
+   "fx": [],
+   "fx_at": {},
+   "title_card": false,
+   "stock_queries": [
+    "person listening headphones music"
+   ],
+   "sfx_queries": [],
+   "onscreen": null,
+   "narration": "The Hot 100 is only part of it.",
+   "entities": [
+    "Hot"
+   ],
+   "image_queries": [
+    "Ella Langley CMA"
+   ],
+   "image_files": [
+    {
+     "file": "assets/langley/scene-26/img-01.jpg",
+     "query": "Ella Langley CMA",
+     "title": "Ella Langley Reveals \"Choosin' Texas\" Performance Details Ahead Of 2025 ...",
+     "source_page": "https://musicmayhemmagazine.com/ella-langley-reveals-choosin-texas-performance-details-ahead-of-2025-cma-awards/",
+     "image_url": "https://musicmayhemmagazine.com/wp-content/uploads/2025/11/Ella-Langley-Photo-Courtesy-of-CMA-Awards.jpg",
+     "width": 1200,
+     "height": 800
+    },
+    {
+     "file": "assets/langley/scene-26/img-02.jpg",
+     "query": "Ella Langley CMA",
+     "title": "Ella Langley Performs Hit Song 'Weren’t For The Wind' at CMA Fest 2025",
+     "source_page": "https://entertainmentnow.com/country-music/ella-langley-cma-fest/",
+     "image_url": "https://entertainmentnow.com/wp-content/uploads/2025/06/Heavy-FI-32-2.jpg",
+     "width": 1920,
+     "height": 1080
+    }
+   ],
+   "clip_files": [
+    {
+     "source": "pexels",
+     "file": "assets/langley/scene-26/stock-01.mp4",
+     "url": "https://www.pexels.com/video/close-up-video-of-a-man-wearing-headphones-8103046/",
+     "start_ms": 0,
+     "end_ms": 15000,
+     "title": "Pexels video 8103046 ('person listening headphones music')",
+     "channel": "Ron Lach",
+     "source_page": "https://www.pexels.com/video/close-up-video-of-a-man-wearing-headphones-8103046/",
+     "license": "Pexels License"
+    }
+   ],
+   "start_ms": 190740,
+   "end_ms": 192800,
+   "words": [
+    [
+     "the",
+     200
+    ],
+    [
+     "hot",
+     260
+    ],
+    [
+     "100",
+     400
+    ],
+    [
+     "is",
+     600
+    ],
+    [
+     "only",
+     1040
+    ],
+    [
+     "part",
+     1300
+    ],
+    [
+     "of",
+     1620
+    ],
+    [
+     "it",
+     1800
+    ]
+   ],
+   "speech_ms": [
+    190940,
+    192680
+   ]
+  },
+  {
+   "index": 27,
+   "title": "Else 2",
+   "line": 143,
+   "keywords": [
+    "Hot Country Songs",
+    "Country Streaming Songs",
+    "Streaming Songs",
+    "Country Airplay",
+    "weeks",
+    "chart",
+    "tallies",
+    "show"
+   ],
+   "clips": [],
+   "transition": "cut",
+   "duration_ms": 14900,
+   "lower_thirds": [],
+   "callouts": [],
+   "chapter": null,
+   "mood": "calm",
+   "fx": [],
+   "fx_at": {},
+   "title_card": false,
+   "stock_queries": [
+    "country radio chart"
+   ],
+   "sfx_queries": [],
+   "onscreen": null,
+   "narration": "Chart tallies show the song has 41 weeks at No. 1 on Hot Country Songs, 34 weeks at No. 1 on Country Streaming Songs, and 23 weeks on the all-genre Streaming Songs chart. It also spent 18 weeks at No. 1 on Country Airplay.",
+   "entities": [
+    "Hot Country Songs",
+    "Country Streaming Songs",
+    "Streaming Songs",
+    "Country Airplay"
+   ],
+   "image_queries": [
+    "Ella Langley Country Airplay"
+   ],
+   "image_files": [
+    {
+     "file": "assets/langley/scene-27/img-01.jpg",
+     "query": "Ella Langley Country Airplay",
+     "title": "Ella Langley & Riley Green Hit Country Airplay Top 10",
+     "source_page": "https://www.billboard.com/music/chart-beat/ella-langley-riley-green-you-look-like-you-love-me-country-airplay-chart-top-10-1235805372/",
+     "image_url": "https://www.billboard.com/wp-content/uploads/2024/10/Riley-Green-and-Ella-Langley-july-29-2024-billboard-1548.jpg?w=942&h=623&crop=1",
+     "width": 942,
+     "height": 623
+    },
+    {
+     "file": "assets/langley/scene-27/img-02.jpg",
+     "query": "Ella Langley Country Airplay",
+     "title": "Ella Langley Tops Billboard Country Airplay Chart with Smash Hit \"You ...",
+     "source_page": "https://www.allcountrynews.com/post/ella-langley-tops-billboard-country-airplay-chart-with-smash-hit-you-look-like-you-love-me-featuri",
+     "image_url": "https://static.wixstatic.com/media/a08b34_fba1dba64d2743c5a609f1e6a5f5bb3f~mv2.jpg/v1/fill/w_1000,h_667,al_c,q_85,usm_0.66_1.00_0.01/a08b34_fba1dba64d2743c5a609f1e6a5f5bb3f~mv2.jpg",
+     "width": 1000,
+     "height": 667
+    },
+    {
+     "file": "assets/langley/scene-27/img-03.jpg",
+     "query": "Ella Langley Country Airplay",
+     "title": "Ella Langley & Riley Green Reach No. 1 on Country Airplay Chart",
+     "source_page": "https://www.billboard.com/music/chart-beat/ella-langley-riley-green-you-look-like-you-love-me-number-one-country-airplay-chart-1235846775/",
+     "image_url": "https://www.billboard.com/wp-content/uploads/2024/11/Riley-Green-Ella-Langley-cma-show-2024-billboard-1548.jpg?w=942&h=623&crop=1",
+     "width": 942,
+     "height": 623
+    }
+   ],
+   "clip_files": [
+    {
+     "source": "pexels",
+     "file": "assets/langley/scene-27/stock-01.mp4",
+     "url": "https://www.pexels.com/video/numbers-on-display-on-a-radio-8319633/",
+     "start_ms": 0,
+     "end_ms": 11000,
+     "title": "Pexels video 8319633 ('country radio chart')",
+     "channel": "Axinte Films",
+     "source_page": "https://www.pexels.com/video/numbers-on-display-on-a-radio-8319633/",
+     "license": "Pexels License"
+    }
+   ],
+   "start_ms": 192800,
+   "end_ms": 207700,
+   "words": [
+    [
+     "chart",
+     200
+    ],
+    [
+     "show",
+     820
+    ],
+    [
+     "the",
+     1000
+    ],
+    [
+     "song",
+     1140
+    ],
+    [
+     "has",
+     1380
+    ],
+    [
+     "41",
+     1580
+    ],
+    [
+     "weeks",
+     1940
+    ],
+    [
+     "at",
+     2460
+    ],
+    [
+     "one",
+     2820
+    ],
+    [
+     "on",
+     3220
+    ],
+    [
+     "hot",
+     3360
+    ],
+    [
+     "country",
+     3560
+    ],
+    [
+     "songs",
+     3860
+    ],
+    [
+     "34",
+     4520
+    ],
+    [
+     "weeks",
+     4940
+    ],
+    [
+     "at",
+     5440
+    ],
+    [
+     "one",
+     5760
+    ],
+    [
+     "on",
+     6120
+    ],
+    [
+     "country",
+     6240
+    ],
+    [
+     "streaming",
+     6520
+    ],
+    [
+     "songs",
+     6940
+    ],
+    [
+     "and",
+     7660
+    ],
+    [
+     "23",
+     7860
+    ],
+    [
+     "weeks",
+     8220
+    ],
+    [
+     "on",
+     8740
+    ],
+    [
+     "the",
+     9000
+    ],
+    [
+     "all",
+     9120
+    ],
+    [
+     "genre",
+     9360
+    ],
+    [
+     "streaming",
+     9640
+    ],
+    [
+     "songs",
+     10140
+    ],
+    [
+     "chart",
+     10560
+    ],
+    [
+     "it",
+     11360
+    ],
+    [
+     "also",
+     11420
+    ],
+    [
+     "spent",
+     11560
+    ],
+    [
+     "18",
+     11940
+    ],
+    [
+     "weeks",
+     12280
+    ],
+    [
+     "at",
+     12820
+    ],
+    [
+     "one",
+     13220
+    ],
+    [
+     "on",
+     13660
+    ],
+    [
+     "country",
+     13820
+    ],
+    [
+     "airplay",
+     14160
+    ]
+   ],
+   "speech_ms": [
+    193000,
+    207420
+   ]
+  },
+  {
+   "index": 28,
+   "title": "Else 3",
+   "line": 148,
+   "keywords": [
+    "Spotify",
+    "Spotify's U.S",
+    "passed",
+    "million",
+    "plays",
+    "holds",
+    "record"
+   ],
+   "clips": [],
+   "transition": "cut",
+   "duration_ms": 8040,
+   "lower_thirds": [],
+   "callouts": [],
+   "chapter": null,
+   "mood": "calm",
+   "fx": [],
+   "fx_at": {},
+   "title_card": false,
+   "stock_queries": [
+    "headphones streaming music"
+   ],
+   "sfx_queries": [],
+   "onscreen": null,
+   "narration": "On Spotify, it's passed 712 million plays, and it holds the record for the longest-running No. 1 on Spotify's U.S. chart.",
+   "entities": [
+    "Spotify",
+    "Spotify's U.S"
+   ],
+   "image_queries": [],
+   "image_files": [],
+   "clip_files": [
+    {
+     "source": "pexels",
+     "file": "assets/langley/scene-28/stock-01.mp4",
+     "url": "https://www.pexels.com/video/close-up-shot-of-headphones-854034/",
+     "start_ms": 0,
+     "end_ms": 15000,
+     "title": "Pexels video 854034 ('headphones streaming music')",
+     "channel": "Coverr",
+     "source_page": "https://www.pexels.com/video/close-up-shot-of-headphones-854034/",
+     "license": "Pexels License"
+    }
+   ],
+   "start_ms": 207700,
+   "end_ms": 215740,
+   "words": [
+    [
+     "on",
+     200
+    ],
+    [
+     "spotify",
+     320
+    ],
+    [
+     "it's",
+     1180
+    ],
+    [
+     "passed",
+     1280
+    ],
+    [
+     "712",
+     1460
+    ],
+    [
+     "million",
+     2620
+    ],
+    [
+     "plays",
+     3120
+    ],
+    [
+     "and",
+     3940
+    ],
+    [
+     "it",
+     4220
+    ],
+    [
+     "holds",
+     4360
+    ],
+    [
+     "the",
+     4500
+    ],
+    [
+     "record",
+     4720
+    ],
+    [
+     "for",
+     4940
+    ],
+    [
+     "the",
+     5200
+    ],
+    [
+     "longest",
+     5300
+    ],
+    [
+     "running",
+     5660
+    ],
+    [
+     "one",
+     6280
+    ],
+    [
+     "on",
+     6680
+    ],
+    [
+     "spotify's",
+     6900
+    ],
+    [
+     "u",
+     7600
+    ],
+    [
+     "s",
+     7740
+    ],
+    [
+     "chart",
+     8240
+    ]
+   ],
+   "speech_ms": [
+    207900,
+    215940
+   ]
+  },
+  {
+   "index": 29,
+   "title": "Else 4",
+   "line": 152,
+   "keywords": [
+    "Langley",
+    "Official U.K Singles Chart It",
+    "Canada",
+    "Australia",
+    "Netherlands",
+    "went",
+    "overseas",
+    "country"
+   ],
+   "clips": [],
+   "transition": "cut",
+   "duration_ms": 12480,
+   "lower_thirds": [],
+   "callouts": [],
+   "chapter": null,
+   "mood": "calm",
+   "fx": [],
+   "fx_at": {},
+   "title_card": false,
+   "stock_queries": [
+    "london city",
+    "world map globe"
+   ],
+   "sfx_queries": [],
+   "onscreen": null,
+   "narration": "And it went overseas. It made Langley the first country act in more than two decades to reach No. 1 on the Official U.K. Singles Chart. It hit similar peaks in Canada, Australia, and the Netherlands.",
+   "entities": [
+    "Langley",
+    "Official U.K Singles Chart It",
+    "Canada",
+    "Australia",
+    "Netherlands"
+   ],
+   "image_queries": [],
+   "image_files": [],
+   "clip_files": [
+    {
+     "source": "pexels",
+     "file": "assets/langley/scene-29/stock-01.mp4",
+     "url": "https://www.pexels.com/video/london-s-undergound-sign-5814581/",
+     "start_ms": 0,
+     "end_ms": 8000,
+     "title": "Pexels video 5814581 ('london city')",
+     "channel": "Videogrammer .com",
+     "source_page": "https://www.pexels.com/video/london-s-undergound-sign-5814581/",
+     "license": "Pexels License"
+    },
+    {
+     "source": "pexels",
+     "file": "assets/langley/scene-29/stock-02.mp4",
+     "url": "https://www.pexels.com/video/close-up-shot-of-a-spinning-globe-11268971/",
+     "start_ms": 0,
+     "end_ms": 15000,
+     "title": "Pexels video 11268971 ('world map globe')",
+     "channel": "Engin Akyurt",
+     "source_page": "https://www.pexels.com/video/close-up-shot-of-a-spinning-globe-11268971/",
+     "license": "Pexels License"
+    }
+   ],
+   "start_ms": 215740,
+   "end_ms": 228220,
+   "words": [
+    [
+     "and",
+     200
+    ],
+    [
+     "it",
+     820
+    ],
+    [
+     "went",
+     1080
+    ],
+    [
+     "overseas",
+     1220
+    ],
+    [
+     "it",
+     2340
+    ],
+    [
+     "made",
+     2400
+    ],
+    [
+     "langley",
+     2540
+    ],
+    [
+     "the",
+     3020
+    ],
+    [
+     "first",
+     3180
+    ],
+    [
+     "country",
+     3500
+    ],
+    [
+     "act",
+     3820
+    ],
+    [
+     "in",
+     4160
+    ],
+    [
+     "more",
+     4360
+    ],
+    [
+     "than",
+     4520
+    ],
+    [
+     "two",
+     4680
+    ],
+    [
+     "decades",
+     4940
+    ],
+    [
+     "to",
+     5420
+    ],
+    [
+     "reach",
+     5800
+    ],
+    [
+     "one",
+     6200
+    ],
+    [
+     "on",
+     6600
+    ],
+    [
+     "the",
+     6780
+    ],
+    [
+     "official",
+     6900
+    ],
+    [
+     "singles",
+     7640
+    ],
+    [
+     "chart",
+     8140
+    ],
+    [
+     "it",
+     8960
+    ],
+    [
+     "hit",
+     9020
+    ],
+    [
+     "similar",
+     9120
+    ],
+    [
+     "peaks",
+     9440
+    ],
+    [
+     "in",
+     9740
+    ],
+    [
+     "canada",
+     9960
+    ],
+    [
+     "australia",
+     10700
+    ],
+    [
+     "and",
+     11520
+    ],
+    [
+     "the",
+     11600
+    ],
+    [
+     "netherlands",
+     11720
+    ]
+   ],
+   "speech_ms": [
+    215940,
+    227640
+   ]
+  },
+  {
+   "index": 30,
+   "title": "Else 5",
+   "line": 157,
+   "keywords": [
+    "Academy",
+    "Country Music Awards",
+    "Female Artist",
+    "Single",
+    "American Music Awards",
+    "won",
+    "song",
+    "best"
+   ],
+   "clips": [],
+   "transition": "cut",
+   "duration_ms": 19300,
+   "lower_thirds": [],
+   "callouts": [],
+   "chapter": null,
+   "mood": "calm",
+   "fx": [],
+   "fx_at": {},
+   "title_card": false,
+   "stock_queries": [
+    "gold trophy award"
+   ],
+   "sfx_queries": [],
+   "onscreen": null,
+   "narration": "The awards followed. She won seven trophies at the 2026 Academy of Country Music Awards, the most any artist has won in a single year. Those included Female Artist of the Year and Single of the Year for this song. She also took home two American Music Awards, for best female country artist and best country song.",
+   "entities": [
+    "Academy",
+    "Country Music Awards",
+    "Female Artist",
+    "Single",
+    "American Music Awards"
+   ],
+   "image_queries": [
+    "Ella Langley ACM Awards trophy",
+    "ACM Awards 2026"
+   ],
+   "image_files": [
+    {
+     "file": "assets/langley/scene-30/img-01.jpg",
+     "query": "Ella Langley ACM Awards 2026",
+     "title": "Country star Ella Langley faces fears holding boa constrictor | Fox News",
+     "source_page": "https://www.foxnews.com/entertainment/country-music-star-ella-langley-faces-her-fears-following-record-breaking-week",
+     "image_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/09/1200/675/ella-langley-acm-awards-las-vegas_001.jpg?ve=1&tl=1",
+     "width": 1200,
+     "height": 675
+    },
+    {
+     "file": "assets/langley/scene-30/img-02.jpg",
+     "query": "Ella Langley American Music Awards",
+     "title": "Ella Langley Performs 'Choosin' Texas' at the 2025 CMA Awards",
+     "source_page": "https://www.rollingstone.com/music/music-country/ella-langley-performs-choosin-texas-2025-cma-awards-1235466006/",
+     "image_url": "https://www.rollingstone.com/wp-content/uploads/2025/11/BUC_8764-1.jpg?w=1200&h=857&crop=1",
+     "width": 1200,
+     "height": 857
+    },
+    {
+     "file": "assets/langley/scene-30/img-03.jpg",
+     "query": "Ella Langley ACM Awards 2026",
+     "title": "Ella Langley Performs 'Be Her' at 2026 ACM Awards",
+     "source_page": "https://www.hollywoodreporter.com/music/music-news/ella-langley-performs-be-her-2026-acm-awards-1236598184/",
+     "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2026/05/GettyImages-2276790323-1.jpg?w=1296&h=730&crop=1",
+     "width": 1296,
+     "height": 730
+    },
+    {
+     "file": "assets/langley/scene-30/img-04.jpg",
+     "query": "Ella Langley ACM Awards trophy",
+     "title": "Ella Langley Sweeps 2026 ACM Awards with Seven Trophies - Country Now",
+     "source_page": "https://countrynow.com/ella-langley-sweeps-2026-acm-awards-with-seven-trophies/",
+     "image_url": "https://countrynow.com/wp-content/uploads/2026/05/1-21-1024x683.jpg",
+     "width": 1024,
+     "height": 683
+    },
+    {
+     "file": "assets/langley/scene-30/img-05.jpg",
+     "query": "Ella Langley ACM Awards trophy",
+     "title": "ACM Awards 2026: Ella Langley Is Lost for Words as She Sweeps Her ...",
+     "source_page": "https://people.com/ella-langley-lost-for-words-sweeps-acm-awards-2026-11977164",
+     "image_url": "https://people.com/thmb/3mwBTp4ESc_aBTi4kqG599NC1Xs=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc():focal(749x0:751x2)/Ella-Langley-Female-Artist-of-the-Year-ACM-Awards-051726-f2ee1603ad1445acbccd95dc3d970ff3.jpg",
+     "width": 1500,
+     "height": 1000
+    }
+   ],
+   "clip_files": [
+    {
+     "source": "pexels",
+     "file": "assets/langley/scene-30/stock-01.mp4",
+     "url": "https://www.pexels.com/video/confetti-falling-on-medals-and-trophy-7005887/",
+     "start_ms": 0,
+     "end_ms": 15000,
+     "title": "Pexels video 7005887 ('gold trophy award')",
+     "channel": "RDNE Stock project",
+     "source_page": "https://www.pexels.com/video/confetti-falling-on-medals-and-trophy-7005887/",
+     "license": "Pexels License"
+    }
+   ],
+   "start_ms": 228220,
+   "end_ms": 247520,
+   "words": [
+    [
+     "the",
+     200
+    ],
+    [
+     "awards",
+     300
+    ],
+    [
+     "followed",
+     500
+    ],
+    [
+     "she",
+     1760
+    ],
+    [
+     "won",
+     1780
+    ],
+    [
+     "seven",
+     1920
+    ],
+    [
+     "trophies",
+     2360
+    ],
+    [
+     "at",
+     2680
+    ],
+    [
+     "the",
+     3080
+    ],
+    [
+     "2026",
+     3140
+    ],
+    [
+     "academy",
+     3860
+    ],
+    [
+     "of",
+     4460
+    ],
+    [
+     "country",
+     4700
+    ],
+    [
+     "music",
+     4880
+    ],
+    [
+     "awards",
+     5340
+    ],
+    [
+     "the",
+     6160
+    ],
+    [
+     "most",
+     6160
+    ],
+    [
+     "any",
+     6340
+    ],
+    [
+     "artist",
+     6720
+    ],
+    [
+     "has",
+     7080
+    ],
+    [
+     "won",
+     7320
+    ],
+    [
+     "in",
+     7580
+    ],
+    [
+     "a",
+     7760
+    ],
+    [
+     "single",
+     7840
+    ],
+    [
+     "year",
+     8040
+    ],
+    [
+     "those",
+     8900
+    ],
+    [
+     "included",
+     9000
+    ],
+    [
+     "female",
+     9240
+    ],
+    [
+     "artist",
+     9740
+    ],
+    [
+     "of",
+     10200
+    ],
+    [
+     "the",
+     10420
+    ],
+    [
+     "year",
+     10540
+    ],
+    [
+     "and",
+     10780
+    ],
+    [
+     "single",
+     11200
+    ],
+    [
+     "of",
+     11580
+    ],
+    [
+     "the",
+     11900
+    ],
+    [
+     "year",
+     12020
+    ],
+    [
+     "for",
+     12200
+    ],
+    [
+     "this",
+     12400
+    ],
+    [
+     "song",
+     12600
+    ],
+    [
+     "she",
+     13420
+    ],
+    [
+     "also",
+     13560
+    ],
+    [
+     "took",
+     13700
+    ],
+    [
+     "home",
+     14040
+    ],
+    [
+     "two",
+     14200
+    ],
+    [
+     "american",
+     14520
+    ],
+    [
+     "music",
+     15000
+    ],
+    [
+     "awards",
+     15400
+    ],
+    [
+     "for",
+     15620
+    ],
+    [
+     "best",
+     16240
+    ],
+    [
+     "female",
+     16480
+    ],
+    [
+     "country",
+     16760
+    ],
+    [
+     "artist",
+     17160
+    ],
+    [
+     "and",
+     17480
+    ],
+    [
+     "best",
+     17980
+    ],
+    [
+     "country",
+     18360
+    ],
+    [
+     "song",
+     18640
+    ]
+   ],
+   "speech_ms": [
+    228420,
+    247260
+   ]
+  },
+  {
+   "index": 31,
+   "title": "Else 6",
+   "line": 163,
+   "keywords": [
+    "CMA Awards",
+    "VMAs Grammy",
+    "November",
+    "nominations",
+    "done",
+    "song",
+    "three",
+    "upcoming"
+   ],
+   "clips": [],
+   "transition": "cut",
+   "duration_ms": 10119,
+   "lower_thirds": [],
+   "callouts": [],
+   "chapter": null,
+   "mood": "calm",
+   "fx": [],
+   "fx_at": {},
+   "title_card": false,
+   "stock_queries": [
+    "Grammy trophy"
+   ],
+   "sfx_queries": [],
+   "onscreen": null,
+   "narration": "And she's not done. The song has three nominations at the upcoming CMA Awards, and it was up for four honors at the VMAs. Grammy nominations come out in November.",
+   "entities": [
+    "CMA Awards",
+    "VMAs Grammy",
+    "November"
+   ],
+   "image_queries": [
+    "CMA Awards Nashville stage",
+    "CMA Awards red carpet"
+   ],
+   "image_files": [
+    {
+     "file": "assets/langley/scene-31/img-03.jpg",
+     "query": "CMA Awards Nashville",
+     "title": "CMA Award Show at the Bridgestone Arena in Nashville TN | Cma awards ...",
+     "source_page": "https://www.pinterest.com/pin/cma-award-show-at-the-bridgestone-arena-in-nashville-tn--393783561142067904/",
+     "image_url": "https://i.pinimg.com/originals/9d/73/cf/9d73cf6d4e337de62a01052e495b77a5.jpg",
+     "width": 4896,
+     "height": 3672
+    }
+   ],
+   "clip_files": [
+    {
+     "source": "pexels",
+     "file": "assets/langley/scene-31/stock-01.mp4",
+     "url": "https://www.pexels.com/video/a-cabinet-of-trophies-8499699/",
+     "start_ms": 0,
+     "end_ms": 8000,
+     "title": "Pexels video 8499699 ('Grammy trophy')",
+     "channel": "RDNE Stock project",
+     "source_page": "https://www.pexels.com/video/a-cabinet-of-trophies-8499699/",
+     "license": "Pexels License"
+    }
+   ],
+   "start_ms": 247520,
+   "end_ms": 257639,
+   "words": [
+    [
+     "and",
+     200
+    ],
+    [
+     "she's",
+     340
+    ],
+    [
+     "not",
+     660
+    ],
+    [
+     "done",
+     880
+    ],
+    [
+     "the",
+     1660
+    ],
+    [
+     "song",
+     1760
+    ],
+    [
+     "has",
+     1960
+    ],
+    [
+     "three",
+     2180
+    ],
+    [
+     "nominations",
+     2500
+    ],
+    [
+     "at",
+     2860
+    ],
+    [
+     "the",
+     3380
+    ],
+    [
+     "upcoming",
+     3480
+    ],
+    [
+     "cma",
+     3740
+    ],
+    [
+     "awards",
+     4380
+    ],
+    [
+     "and",
+     5220
+    ],
+    [
+     "it",
+     5340
+    ],
+    [
+     "was",
+     5500
+    ],
+    [
+     "up",
+     5600
+    ],
+    [
+     "for",
+     5740
+    ],
+    [
+     "four",
+     5900
+    ],
+    [
+     "honors",
+     6220
+    ],
+    [
+     "at",
+     6540
+    ],
+    [
+     "the",
+     6780
+    ],
+    [
+     "grammy",
+     7900
+    ],
+    [
+     "nominations",
+     8100
+    ],
+    [
+     "come",
+     8640
+    ],
+    [
+     "out",
+     9040
+    ],
+    [
+     "in",
+     9240
+    ],
+    [
+     "november",
+     9379
+    ]
+   ],
+   "speech_ms": [
+    247720,
+    257040
+   ]
+  },
+  {
+   "index": 32,
+   "title": "Why 1",
+   "line": 168,
+   "keywords": [
+    "I'd",
+    "can't",
+    "tell",
+    "sure",
+    "nobody",
+    "point"
+   ],
+   "clips": [],
+   "transition": "cut",
+   "duration_ms": 6281,
+   "lower_thirds": [],
+   "callouts": [],
+   "chapter": "Why did this one hit?",
+   "mood": "calm",
+   "fx": [],
+   "fx_at": {},
+   "title_card": false,
+   "stock_queries": [
+    "social media phone scrolling"
+   ],
+   "sfx_queries": [],
+   "onscreen": null,
+   "narration": "I can't tell you for sure. Nobody can. But here's what I'd point to, and this part is my take, not a fact.",
+   "entities": [
+    "I'd"
+   ],
+   "image_queries": [],
+   "image_files": [],
+   "clip_files": [
+    {
+     "source": "pexels",
+     "file": "assets/langley/scene-32/stock-01.mp4",
+     "url": "https://www.pexels.com/video/woman-scrolling-social-media-10238038/",
+     "start_ms": 0,
+     "end_ms": 15000,
+     "title": "Pexels video 10238038 ('social media phone scrolling')",
+     "channel": "Josh Tavernier | iCapture Media Digital Marketing Agency",
+     "source_page": "https://www.pexels.com/video/woman-scrolling-social-media-10238038/",
+     "license": "Pexels License"
+    }
+   ],
+   "start_ms": 257639,
+   "end_ms": 263920,
+   "words": [
+    [
+     "i",
+     200
+    ],
+    [
+     "can't",
+     241
+    ],
+    [
+     "tell",
+     501
+    ],
+    [
+     "you",
+     640
+    ],
+    [
+     "for",
+     781
+    ],
+    [
+     "sure",
+     921
+    ],
+    [
+     "nobody",
+     1640
+    ],
+    [
+     "can",
+     1741
+    ],
+    [
+     "but",
+     2541
+    ],
+    [
+     "here's",
+     2601
+    ],
+    [
+     "what",
+     2880
+    ],
+    [
+     "i'd",
+     2981
+    ],
+    [
+     "point",
+     3161
+    ],
+    [
+     "to",
+     3320
+    ],
+    [
+     "and",
+     3961
+    ],
+    [
+     "this",
+     4081
+    ],
+    [
+     "part",
+     4341
+    ],
+    [
+     "is",
+     4541
+    ],
+    [
+     "my",
+     4701
+    ],
+    [
+     "take",
+     4881
+    ],
+    [
+     "not",
+     5461
+    ],
+    [
+     "a",
+     5601
+    ],
+    [
+     "fact",
+     5681
+    ]
+   ],
+   "speech_ms": [
+    257839,
+    263560
+   ]
+  },
+  {
+   "index": 33,
+   "title": "Why 2",
+   "line": 173,
+   "keywords": [
+    "concept",
+    "easy",
+    "repeat",
+    "explain",
+    "sentence"
+   ],
+   "clips": [],
+   "transition": "cut",
+   "duration_ms": 5680,
+   "lower_thirds": [],
+   "callouts": [],
+   "chapter": null,
+   "mood": "calm",
+   "fx": [],
+   "fx_at": {},
+   "title_card": false,
+   "stock_queries": [
+    "friends talking laughing"
+   ],
+   "sfx_queries": [],
+   "onscreen": null,
+   "narration": "First, the concept is easy to repeat. You can explain it in one sentence to someone who's never heard it.",
+   "entities": [],
+   "image_queries": [],
+   "image_files": [],
+   "clip_files": [
+    {
+     "source": "pexels",
+     "file": "assets/langley/scene-33/stock-01.mp4",
+     "url": "https://www.pexels.com/video/two-women-hugging-each-other-while-smiling-5378231/",
+     "start_ms": 0,
+     "end_ms": 14000,
+     "title": "Pexels video 5378231 ('friends talking laughing')",
+     "channel": "Monstera Production",
+     "source_page": "https://www.pexels.com/video/two-women-hugging-each-other-while-smiling-5378231/",
+     "license": "Pexels License"
+    }
+   ],
+   "start_ms": 263920,
+   "end_ms": 269600,
+   "words": [
+    [
+     "first",
+     200
+    ],
+    [
+     "the",
+     760
+    ],
+    [
+     "concept",
+     920
+    ],
+    [
+     "is",
+     1220
+    ],
+    [
+     "easy",
+     1600
+    ],
+    [
+     "to",
+     1840
+    ],
+    [
+     "repeat",
+     2140
+    ],
+    [
+     "you",
+     2880
+    ],
+    [
+     "can",
+     3000
+    ],
+    [
+     "explain",
+     3100
+    ],
+    [
+     "it",
+     3400
+    ],
+    [
+     "in",
+     3620
+    ],
+    [
+     "one",
+     3740
+    ],
+    [
+     "sentence",
+     4020
+    ],
+    [
+     "to",
+     4320
+    ],
+    [
+     "someone",
+     4660
+    ],
+    [
+     "who's",
+     4920
+    ],
+    [
+     "never",
+     5180
+    ],
+    [
+     "heard",
+     5460
+    ],
+    [
+     "it",
+     5740
+    ]
+   ],
+   "speech_ms": [
+    264120,
+    269800
+   ]
+  },
+  {
+   "index": 34,
+   "title": "Why 3",
+   "line": 177,
+   "keywords": [
+    "Texas That",
+    "second",
+    "story",
+    "two",
+    "places",
+    "gets"
+   ],
+   "clips": [],
+   "transition": "cut",
+   "duration_ms": 10740,
+   "lower_thirds": [],
+   "callouts": [],
+   "chapter": null,
+   "mood": "calm",
+   "fx": [],
+   "fx_at": {},
+   "title_card": false,
+   "stock_queries": [
+    "stadium crowd cheering"
+   ],
+   "sfx_queries": [],
+   "onscreen": null,
+   "narration": "Second, it's a story about two places, so it gets people picking sides. Tennessee or Texas. That's free marketing. Every person who argues about it is promoting it.",
+   "entities": [
+    "Texas That"
+   ],
+   "image_queries": [
+    "Texas Tennessee rivalry"
+   ],
+   "image_files": [
+    {
+     "file": "assets/langley/scene-34/img-01.jpg",
+     "query": "Texas Tennessee rivalry",
+     "title": "Texas vs Tennessee: Longhorns earn 1,500th conference win in victory",
+     "source_page": "https://www.statesman.com/sports/college/longhorns/baseball/article/texas-tennessee-game-score-sunday-22252239.php",
+     "image_url": "https://s.hdnux.com/photos/01/65/37/60/30800906/3/rawImage.jpg",
+     "width": 2048,
+     "height": 1365
+    },
+    {
+     "file": "assets/langley/scene-34/img-02.jpg",
+     "query": "Texas Tennessee rivalry",
+     "title": "Texas vs. Tennessee basketball: Live updates, TV info as riveting ...",
+     "source_page": "https://www.msn.com/en-us/sports/other/texas-vs-tennessee-basketball-live-updates-tv-info-as-riveting-rivalry-resumes/ar-AA1Wpqh5",
+     "image_url": "https://img-s-msn-com.akamaized.net/tenant/amp/entityid/AA1Wpxil.img?w=1280&h=1018&m=4&q=60",
+     "width": 1280,
+     "height": 1018
+    },
+    {
+     "file": "assets/langley/scene-34/img-03.jpg",
+     "query": "Texas Tennessee rivalry",
+     "title": "Texas falls to No. 1 Tennessee in hard-fought 74-70 defeat - Burnt ...",
+     "source_page": "https://www.burntorangenation.com/2025/1/11/24341694/texas-longhorns-70-tennessee-volunteers-74-rick-barnes-rodney-terry",
+     "image_url": "https://cdn.vox-cdn.com/thumbor/vs5lba5yG6JvJapudf5vtAblRP4=/0x0:5222x3481/1200x800/filters:focal(1887x346:2721x1180)/cdn.vox-cdn.com/uploads/chorus_image/image/73841660/usa_today_25169049.0.jpg",
+     "width": 1200,
+     "height": 800
+    }
+   ],
+   "clip_files": [
+    {
+     "source": "pexels",
+     "file": "assets/langley/scene-34/stock-01.mp4",
+     "url": "https://www.pexels.com/video/vibrant-rugby-match-at-large-stadium-32469695/",
+     "start_ms": 0,
+     "end_ms": 15000,
+     "title": "Pexels video 32469695 ('stadium crowd cheering')",
+     "channel": "Magda Ehlers",
+     "source_page": "https://www.pexels.com/video/vibrant-rugby-match-at-large-stadium-32469695/",
+     "license": "Pexels License"
+    }
+   ],
+   "start_ms": 269600,
+   "end_ms": 280340,
+   "words": [
+    [
+     "second",
+     200
+    ],
+    [
+     "it's",
+     1240
+    ],
+    [
+     "a",
+     1360
+    ],
+    [
+     "story",
+     1440
+    ],
+    [
+     "about",
+     1660
+    ],
+    [
+     "two",
+     2000
+    ],
+    [
+     "places",
+     2320
+    ],
+    [
+     "so",
+     3240
+    ],
+    [
+     "it",
+     3340
+    ],
+    [
+     "gets",
+     3520
+    ],
+    [
+     "people",
+     3680
+    ],
+    [
+     "picking",
+     3880
+    ],
+    [
+     "sides",
+     4240
+    ],
+    [
+     "tennessee",
+     5160
+    ],
+    [
+     "or",
+     5380
+    ],
+    [
+     "texas",
+     5900
+    ],
+    [
+     "that's",
+     6920
+    ],
+    [
+     "free",
+     7200
+    ],
+    [
+     "marketing",
+     7420
+    ],
+    [
+     "every",
+     8560
+    ],
+    [
+     "person",
+     8560
+    ],
+    [
+     "who",
+     8980
+    ],
+    [
+     "argues",
+     9120
+    ],
+    [
+     "about",
+     9340
+    ],
+    [
+     "it",
+     9720
+    ],
+    [
+     "is",
+     9900
+    ],
+    [
+     "promoting",
+     10040
+    ],
+    [
+     "it",
+     10360
+    ]
+   ],
+   "speech_ms": [
+    269800,
+    280300
+   ]
+  },
+  {
+   "index": 35,
+   "title": "Why 4",
+   "line": 182,
+   "keywords": [
+    "already",
+    "open",
+    "third",
+    "came",
+    "stretch"
+   ],
+   "clips": [],
+   "transition": "cut",
+   "duration_ms": 12300,
+   "lower_thirds": [],
+   "callouts": [],
+   "chapter": null,
+   "mood": "calm",
+   "fx": [],
+   "fx_at": {},
+   "title_card": false,
+   "stock_queries": [
+    "country concert crowd"
+   ],
+   "sfx_queries": [],
+   "onscreen": null,
+   "narration": "Third, it came out in a stretch when country had already been crossing over. Shaboozey had just proven the audience was there. Ella walked through a door that was already open, and then she kept it open for months.",
+   "entities": [],
+   "image_queries": [
+    "Shaboozey A Bar Song",
+    "Shaboozey country singer"
+   ],
+   "image_files": [
+    {
+     "file": "assets/langley/scene-35/img-02.jpg",
+     "query": "Shaboozey",
+     "title": "Shaboozey’s ‘A Bar Song (Tipsy)’ Climbs to No. 1 In Australia",
+     "source_page": "https://www.yahoo.com/entertainment/shaboozey-bar-song-tipsy-climbs-092419388.html",
+     "image_url": "https://s.yimg.com/ny/api/res/1.2/DuTc_NklGH7BfObDzIUT7A--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyMDA7aD03OTQ7Y2Y9d2VicA--/https://media.zenfs.com/en/billboard_547/a699387a42bd8d205628b27f4aad2d65",
+     "width": 1200,
+     "height": 794
+    },
+    {
+     "file": "assets/langley/scene-35/img-03.jpg",
+     "query": "Shaboozey",
+     "title": "A Bar Song (Tipsy) | Shaboozey",
+     "source_page": "https://shaboozey.bandcamp.com/track/a-bar-song-tipsy?action=download",
+     "image_url": "https://f4.bcbits.com/img/a0077768978_10.jpg",
+     "width": 1200,
+     "height": 1200
+    },
+    {
+     "file": "assets/langley/scene-35/img-01.jpg",
+     "query": "Shaboozey country singer",
+     "title": "Shaboozey: Find out more about country music's hottest new artist",
+     "source_page": "https://www.hellorayo.co.uk/absolute-radio-country/entertainment/music/shaboozey",
+     "image_url": "https://cdn.apollo.audio/one/media/6707/cbe3/abe0/9a05/cbb7/0e33/Shaboozey.jpg?quality=80&format=jpg&crop=0,0,2250,3995&resize=crop",
+     "width": 3995,
+     "height": 2250
+    },
+    {
+     "file": "assets/langley/scene-35/img-04.jpg",
+     "query": "Shaboozey country singer",
+     "title": "Country Artist Shaboozey Thrills at BET Awards With 'Tipsy' Performance ...",
+     "source_page": "https://www.aol.com/lifestyle/country-artist-shaboozey-thrills-bet-020602259.html",
+     "image_url": "https://media.zenfs.com/en/aol_parade_744/a6f2d2b65c62c3f698b4b164a9273254",
+     "width": 1200,
+     "height": 800
+    }
+   ],
+   "clip_files": [
+    {
+     "source": "pexels",
+     "file": "assets/langley/scene-35/stock-01.mp4",
+     "url": "https://www.pexels.com/video/crowd-gathering-at-indoor-music-concert-venue-34059087/",
+     "start_ms": 0,
+     "end_ms": 6000,
+     "title": "Pexels video 34059087 ('country concert crowd')",
+     "channel": "WeStarMoney  Rec",
+     "source_page": "https://www.pexels.com/video/crowd-gathering-at-indoor-music-concert-venue-34059087/",
+     "license": "Pexels License"
+    }
+   ],
+   "start_ms": 280340,
+   "end_ms": 292640,
+   "words": [
+    [
+     "third",
+     200
+    ],
+    [
+     "it",
+     740
+    ],
+    [
+     "came",
+     880
+    ],
+    [
+     "out",
+     1080
+    ],
+    [
+     "in",
+     1280
+    ],
+    [
+     "a",
+     1380
+    ],
+    [
+     "stretch",
+     1460
+    ],
+    [
+     "when",
+     1740
+    ],
+    [
+     "country",
+     2020
+    ],
+    [
+     "had",
+     2340
+    ],
+    [
+     "already",
+     2620
+    ],
+    [
+     "been",
+     3000
+    ],
+    [
+     "crossing",
+     3240
+    ],
+    [
+     "over",
+     3500
+    ],
+    [
+     "had",
+     4860
+    ],
+    [
+     "just",
+     5020
+    ],
+    [
+     "proven",
+     5300
+    ],
+    [
+     "the",
+     5700
+    ],
+    [
+     "audience",
+     5920
+    ],
+    [
+     "was",
+     6220
+    ],
+    [
+     "there",
+     6460
+    ],
+    [
+     "ella",
+     7360
+    ],
+    [
+     "walked",
+     7460
+    ],
+    [
+     "through",
+     7680
+    ],
+    [
+     "a",
+     7920
+    ],
+    [
+     "door",
+     8020
+    ],
+    [
+     "that",
+     8280
+    ],
+    [
+     "was",
+     8440
+    ],
+    [
+     "already",
+     8580
+    ],
+    [
+     "open",
+     8980
+    ],
+    [
+     "and",
+     9740
+    ],
+    [
+     "then",
+     9900
+    ],
+    [
+     "she",
+     10080
+    ],
+    [
+     "kept",
+     10540
+    ],
+    [
+     "it",
+     10780
+    ],
+    [
+     "open",
+     11000
+    ],
+    [
+     "for",
+     11140
+    ],
+    [
+     "months",
+     11420
+    ]
+   ],
+   "speech_ms": [
+    280540,
+    292040
+   ]
+  },
+  {
+   "index": 36,
+   "title": "Why 5",
+   "line": 187,
+   "keywords": [
+    "disagree",
+    "tell",
+    "comments",
+    "i'd",
+    "hear"
+   ],
+   "clips": [],
+   "transition": "cut",
+   "duration_ms": 3740,
+   "lower_thirds": [],
+   "callouts": [],
+   "chapter": null,
+   "mood": "calm",
+   "fx": [],
+   "fx_at": {},
+   "title_card": false,
+   "stock_queries": [
+    "typing comment laptop"
+   ],
+   "sfx_queries": [],
+   "onscreen": null,
+   "narration": "If you disagree, tell me in the comments. I'd like to hear a better theory.",
+   "entities": [],
+   "image_queries": [],
+   "image_files": [],
+   "clip_files": [
+    {
+     "source": "pexels",
+     "file": "assets/langley/scene-36/stock-01.mp4",
+     "url": "https://www.pexels.com/video/a-man-typing-on-a-laptop-8165663/",
+     "start_ms": 0,
+     "end_ms": 15000,
+     "title": "Pexels video 8165663 ('typing comment laptop')",
+     "channel": "MART  PRODUCTION",
+     "source_page": "https://www.pexels.com/video/a-man-typing-on-a-laptop-8165663/",
+     "license": "Pexels License"
+    }
+   ],
+   "start_ms": 292640,
+   "end_ms": 296380,
+   "words": [
+    [
+     "if",
+     200
+    ],
+    [
+     "you",
+     240
+    ],
+    [
+     "disagree",
+     320
+    ],
+    [
+     "tell",
+     1080
+    ],
+    [
+     "me",
+     1260
+    ],
+    [
+     "in",
+     1400
+    ],
+    [
+     "the",
+     1480
+    ],
+    [
+     "comments",
+     1560
+    ],
+    [
+     "i'd",
+     2340
+    ],
+    [
+     "like",
+     2420
+    ],
+    [
+     "to",
+     2540
+    ],
+    [
+     "hear",
+     2660
+    ],
+    [
+     "a",
+     2780
+    ],
+    [
+     "better",
+     2900
+    ],
+    [
+     "theory",
+     3060
+    ]
+   ],
+   "speech_ms": [
+    292840,
+    295940
+   ]
+  },
+  {
+   "index": 37,
+   "title": "Done 1",
+   "line": 191,
+   "keywords": [
+    "obvious",
+    "question",
+    "whether"
+   ],
+   "clips": [],
+   "transition": "cut",
+   "duration_ms": 2320,
+   "lower_thirds": [],
+   "callouts": [],
+   "chapter": "Is she done?",
+   "mood": "calm",
+   "fx": [],
+   "fx_at": {},
+   "title_card": false,
+   "stock_queries": [
+    "concert stage lights"
+   ],
+   "sfx_queries": [],
+   "onscreen": null,
+   "narration": "The obvious question is whether she can do it again.",
+   "entities": [],
+   "image_queries": [
+    "Ella Langley CMA Awards",
+    "Ella Langley Nashville concert"
+   ],
+   "image_files": [
+    {
+     "file": "assets/langley/scene-37/img-03.jpg",
+     "query": "Ella Langley tour",
+     "title": "Country music star Ella Langley proves her social media dominance with ...",
+     "source_page": "https://www.foxnews.com/outkick-culture/country-music-star-ella-langley-proves-social-media-dominance-viral-tour-photos",
+     "image_url": "https://a57.foxnews.com/static.foxnews.com/foxnews.com/content/uploads/2026/08/1200/675/ella-langley-cma-awards-nashville.jpg?ve=1&tl=1",
+     "width": 1200,
+     "height": 675
+    },
+    {
+     "file": "assets/langley/scene-37/img-01.jpg",
+     "query": "Ella Langley CMA Awards",
+     "title": "Ella Langley, Riley Green Deliver Mesmerizing Performance of “You Look ...",
+     "source_page": "https://musicmayhemmagazine.com/ella-langley-riley-green-deliver-mesmerizing-performance-of-you-look-like-you-love-me-at-2024-cma-awards/",
+     "image_url": "https://musicmayhemmagazine.com/wp-content/uploads/2024/11/Ella-Langley-Photo-Courtesy-of-CMA_ABC.jpg",
+     "width": 1200,
+     "height": 800
+    }
+   ],
+   "clip_files": [
+    {
+     "source": "pexels",
+     "file": "assets/langley/scene-37/stock-01.mp4",
+     "url": "https://www.pexels.com/video/handheld-shot-of-spotlights-8515272/",
+     "start_ms": 0,
+     "end_ms": 15000,
+     "title": "Pexels video 8515272 ('concert stage lights')",
+     "channel": "Big Bag Films",
+     "source_page": "https://www.pexels.com/video/handheld-shot-of-spotlights-8515272/",
+     "license": "Pexels License"
+    }
+   ],
+   "start_ms": 296380,
+   "end_ms": 298700,
+   "words": [
+    [
+     "the",
+     200
+    ],
+    [
+     "obvious",
+     260
+    ],
+    [
+     "question",
+     520
+    ],
+    [
+     "is",
+     1020
+    ],
+    [
+     "whether",
+     1320
+    ],
+    [
+     "she",
+     1580
+    ],
+    [
+     "can",
+     1880
+    ],
+    [
+     "do",
+     1980
+    ],
+    [
+     "it",
+     2160
+    ],
+    [
+     "again",
+     2280
+    ]
+   ],
+   "speech_ms": [
+    296580,
+    298900
+   ]
+  },
+  {
+   "index": 38,
+   "title": "Done 2",
+   "line": 197,
+   "keywords": [
+    "history",
+    "isn't",
+    "kind",
+    "artists",
+    "song"
+   ],
+   "clips": [],
+   "transition": "cut",
+   "duration_ms": 9220,
+   "lower_thirds": [],
+   "callouts": [],
+   "chapter": null,
+   "mood": "calm",
+   "fx": [],
+   "fx_at": {},
+   "title_card": false,
+   "stock_queries": [
+    "recording studio empty"
+   ],
+   "sfx_queries": [],
+   "onscreen": null,
+   "narration": "History isn't kind to that. The artists who have a song this big often spend years chasing it. It's hard to follow a record that breaks records.",
+   "entities": [],
+   "image_queries": [],
+   "image_files": [],
+   "clip_files": [
+    {
+     "source": "pexels",
+     "file": "assets/langley/scene-38/stock-01.mp4",
+     "url": "https://www.pexels.com/video/an-empty-recording-studio-7586169/",
+     "start_ms": 0,
+     "end_ms": 7000,
+     "title": "Pexels video 7586169 ('recording studio empty')",
+     "channel": "Los Muertos Crew",
+     "source_page": "https://www.pexels.com/video/an-empty-recording-studio-7586169/",
+     "license": "Pexels License"
+    }
+   ],
+   "start_ms": 298700,
+   "end_ms": 307920,
+   "words": [
+    [
+     "history",
+     200
+    ],
+    [
+     "isn't",
+     880
+    ],
+    [
+     "kind",
+     1620
+    ],
+    [
+     "to",
+     1820
+    ],
+    [
+     "that",
+     2060
+    ],
+    [
+     "the",
+     2660
+    ],
+    [
+     "artists",
+     2760
+    ],
+    [
+     "who",
+     2940
+    ],
+    [
+     "have",
+     3260
+    ],
+    [
+     "a",
+     3400
+    ],
+    [
+     "song",
+     3460
+    ],
+    [
+     "this",
+     3720
+    ],
+    [
+     "big",
+     4000
+    ],
+    [
+     "often",
+     4360
+    ],
+    [
+     "spend",
+     4740
+    ],
+    [
+     "years",
+     5120
+    ],
+    [
+     "chasing",
+     5500
+    ],
+    [
+     "it",
+     6160
+    ],
+    [
+     "it's",
+     6680
+    ],
+    [
+     "hard",
+     6860
+    ],
+    [
+     "to",
+     7060
+    ],
+    [
+     "follow",
+     7160
+    ],
+    [
+     "a",
+     7460
+    ],
+    [
+     "record",
+     7640
+    ],
+    [
+     "that",
+     7940
+    ],
+    [
+     "breaks",
+     8160
+    ],
+    [
+     "records",
+     8440
+    ]
+   ],
+   "speech_ms": [
+    298900,
+    307480
+   ]
+  },
+  {
+   "index": 39,
+   "title": "Done 3",
+   "line": 201,
+   "keywords": [
+    "CMAs",
+    "Grammys",
+    "North American",
+    "artist",
+    "better",
+    "spot",
+    "coming",
+    "horizon"
+   ],
+   "clips": [],
+   "transition": "cut",
+   "duration_ms": 15440,
+   "lower_thirds": [],
+   "callouts": [],
+   "chapter": null,
+   "mood": "calm",
+   "fx": [],
+   "fx_at": {},
+   "title_card": false,
+   "stock_queries": [],
+   "sfx_queries": [],
+   "onscreen": null,
+   "narration": "But she's in a better spot than most. She has the CMAs coming, the Grammys on the horizon, and a North American headlining tour that's still running. She's not a one-song artist who suddenly got famous. She's an artist who got a song big enough to match the work she'd already done.",
+   "entities": [
+    "CMAs",
+    "Grammys",
+    "North American"
+   ],
+   "image_queries": [
+    "Grammy Awards ceremony stage",
+    "Grammy trophy"
+   ],
+   "image_files": [
+    {
+     "file": "assets/langley/scene-39/img-01.jpg",
+     "query": "Ella Langley headlining tour",
+     "title": "Ella Langley Proves Superstar Status With Biggest Sold-Out Headlining ...",
+     "source_page": "https://musicmayhemmagazine.com/ella-langley-proves-superstar-status-with-biggest-sold-out-headlining-show-of-her-career-on-the-dandelion-tour/",
+     "image_url": "https://musicmayhemmagazine.com/wp-content/uploads/2026/05/Ella-Langley-Photo-Provided-3.jpg",
+     "width": 1200,
+     "height": 633
+    },
+    {
+     "file": "assets/langley/scene-39/img-02.jpg",
+     "query": "Grammy Awards ceremony stage",
+     "title": "First Look: This Year's Grammy Awards Stage Captures…",
+     "source_page": "https://www.inkl.com/news/first-look-this-year-s-grammy-awards-stage-captures-one-of-the-biggest-color-trends-right-now-a-sunset-like-ode-to-the-gramophone",
+     "image_url": "https://cdn.mos.cms.futurecdn.net/xEMHqf5erMnNsECYFKhojQ.jpg",
+     "width": 1800,
+     "height": 1080
+    },
+    {
+     "file": "assets/langley/scene-39/img-03.jpg",
+     "query": "Grammy trophy",
+     "title": "Grammys 2026: Hip-hop and R&B winners revealed",
+     "source_page": "https://hiphophero.com/grammys-2026-hip-hop-winners/",
+     "image_url": "https://hiphophero.com/static/uploads/5/2024/11/Grammy-Awards-Grammy-Award-Trophy-Hip-Hop-Hero-1140x855.jpg",
+     "width": 1140,
+     "height": 855
+    }
+   ],
+   "clip_files": [],
+   "start_ms": 307920,
+   "end_ms": 323360,
+   "words": [
+    [
+     "but",
+     200
+    ],
+    [
+     "she's",
+     460
+    ],
+    [
+     "in",
+     860
+    ],
+    [
+     "a",
+     960
+    ],
+    [
+     "better",
+     1020
+    ],
+    [
+     "spot",
+     1180
+    ],
+    [
+     "than",
+     1480
+    ],
+    [
+     "most",
+     1700
+    ],
+    [
+     "she",
+     2460
+    ],
+    [
+     "has",
+     2580
+    ],
+    [
+     "the",
+     2740
+    ],
+    [
+     "coming",
+     3480
+    ],
+    [
+     "the",
+     4080
+    ],
+    [
+     "grammys",
+     4140
+    ],
+    [
+     "on",
+     4520
+    ],
+    [
+     "the",
+     4680
+    ],
+    [
+     "horizon",
+     4780
+    ],
+    [
+     "and",
+     5540
+    ],
+    [
+     "a",
+     5620
+    ],
+    [
+     "north",
+     5700
+    ],
+    [
+     "american",
+     5880
+    ],
+    [
+     "headlining",
+     6280
+    ],
+    [
+     "tour",
+     6840
+    ],
+    [
+     "that's",
+     7160
+    ],
+    [
+     "still",
+     7500
+    ],
+    [
+     "running",
+     7760
+    ],
+    [
+     "she's",
+     8640
+    ],
+    [
+     "not",
+     8760
+    ],
+    [
+     "a",
+     8940
+    ],
+    [
+     "one",
+     9040
+    ],
+    [
+     "song",
+     9260
+    ],
+    [
+     "artist",
+     9520
+    ],
+    [
+     "who",
+     9960
+    ],
+    [
+     "suddenly",
+     10220
+    ],
+    [
+     "got",
+     10580
+    ],
+    [
+     "famous",
+     10840
+    ],
+    [
+     "she's",
+     11740
+    ],
+    [
+     "an",
+     11960
+    ],
+    [
+     "artist",
+     12040
+    ],
+    [
+     "who",
+     12320
+    ],
+    [
+     "got",
+     12560
+    ],
+    [
+     "a",
+     12700
+    ],
+    [
+     "song",
+     12780
+    ],
+    [
+     "big",
+     13060
+    ],
+    [
+     "enough",
+     13380
+    ],
+    [
+     "to",
+     13640
+    ],
+    [
+     "match",
+     13920
+    ],
+    [
+     "the",
+     14160
+    ],
+    [
+     "work",
+     14440
+    ],
+    [
+     "she'd",
+     14640
+    ],
+    [
+     "already",
+     14960
+    ],
+    [
+     "done",
+     15300
+    ]
+   ],
+   "speech_ms": [
+    308120,
+    323560
+   ]
+  },
+  {
+   "index": 40,
+   "title": "Close 1",
+   "line": 206,
+   "keywords": [
+    "Alabama",
+    "Miranda Lambert",
+    "Texas",
+    "Tennessee And",
+    "landed",
+    "year-old",
+    "co-wrote",
+    "song"
+   ],
+   "clips": [],
+   "transition": "cut",
+   "duration_ms": 13300,
+   "lower_thirds": [],
+   "callouts": [],
+   "chapter": null,
+   "mood": "calm",
+   "fx": [],
+   "fx_at": {},
+   "title_card": false,
+   "stock_queries": [],
+   "sfx_queries": [],
+   "onscreen": null,
+   "narration": "So here's where it landed. A 27-year-old from Alabama co-wrote a song with Miranda Lambert about a man choosing Texas over Tennessee. And a chart that's been running for 68 years never had a run like it.",
+   "entities": [
+    "Alabama",
+    "Miranda Lambert",
+    "Texas",
+    "Tennessee And"
+   ],
+   "image_queries": [
+    "Ella Langley Alabama",
+    "Ella Langley Miranda Lambert"
+   ],
+   "image_files": [
+    {
+     "file": "assets/langley/scene-40/img-01.jpg",
+     "query": "Ella Langley Miranda Lambert",
+     "title": "Hear Miranda Lambert and Ella Langley’s Daring New Duet 'Snakeskin ...",
+     "source_page": "https://countrynow.com/hear-miranda-lambert-and-ella-langleys-daring-new-duet-snakeskin-boots/",
+     "image_url": "https://countrynow.com/wp-content/uploads/2026/10/2-5-1024x683.jpg",
+     "width": 1024,
+     "height": 683
+    },
+    {
+     "file": "assets/langley/scene-40/img-02.jpg",
+     "query": "Ella Langley Miranda Lambert",
+     "title": "Miranda Lambert And Ella Langley Go Full Disco Country On Highly ...",
+     "source_page": "https://www.whiskeyriff.com/2026/10/02/miranda-lambert-and-ella-langley-go-full-disco-country-on-highly-anticipated-new-duet-snakeskin-boots/",
+     "image_url": "https://www.whiskeyriff.com/wp-content/uploads/MirandaLambertEllaLangley-1-1024x790.jpg",
+     "width": 1024,
+     "height": 790
+    },
+    {
+     "file": "assets/langley/scene-40/img-03.png",
+     "query": "Ella Langley Alabama",
+     "title": "Ella Langley \"Splurges\" On Lakefront Home In Alabama Following Recent ...",
+     "source_page": "https://countrymusicnation.com/ella-langley-splurges-on-lakefront-home-in-alabama-following-recent-success",
+     "image_url": "https://countrymusicnation.com/wp-content/uploads/2025/07/Ella-Langley-Alabama-home-featured-3.png",
+     "width": 1200,
+     "height": 620
+    }
+   ],
+   "clip_files": [],
+   "start_ms": 323360,
+   "end_ms": 336660,
+   "words": [
+    [
+     "so",
+     200
+    ],
+    [
+     "here's",
+     1240
+    ],
+    [
+     "where",
+     1480
+    ],
+    [
+     "it",
+     1600
+    ],
+    [
+     "landed",
+     1700
+    ],
+    [
+     "a",
+     2520
+    ],
+    [
+     "27",
+     2520
+    ],
+    [
+     "year",
+     2840
+    ],
+    [
+     "old",
+     3340
+    ],
+    [
+     "from",
+     3520
+    ],
+    [
+     "alabama",
+     3700
+    ],
+    [
+     "co",
+     4120
+    ],
+    [
+     "wrote",
+     4600
+    ],
+    [
+     "a",
+     4800
+    ],
+    [
+     "song",
+     4920
+    ],
+    [
+     "with",
+     5200
+    ],
+    [
+     "miranda",
+     5380
+    ],
+    [
+     "lambert",
+     5620
+    ],
+    [
+     "about",
+     6180
+    ],
+    [
+     "a",
+     6580
+    ],
+    [
+     "man",
+     6680
+    ],
+    [
+     "choosing",
+     6960
+    ],
+    [
+     "texas",
+     7220
+    ],
+    [
+     "over",
+     7700
+    ],
+    [
+     "tennessee",
+     8160
+    ],
+    [
+     "and",
+     9160
+    ],
+    [
+     "a",
+     9240
+    ],
+    [
+     "chart",
+     9320
+    ],
+    [
+     "that's",
+     9580
+    ],
+    [
+     "been",
+     9840
+    ],
+    [
+     "running",
+     9960
+    ],
+    [
+     "for",
+     10160
+    ],
+    [
+     "68",
+     10440
+    ],
+    [
+     "years",
+     10840
+    ],
+    [
+     "never",
+     11560
+    ],
+    [
+     "had",
+     12000
+    ],
+    [
+     "a",
+     12360
+    ],
+    [
+     "run",
+     12440
+    ],
+    [
+     "like",
+     12660
+    ],
+    [
+     "it",
+     12960
+    ]
+   ],
+   "speech_ms": [
+    323560,
+    336480
+   ]
+  },
+  {
+   "index": 41,
+   "title": "Close 2",
+   "line": 211,
+   "keywords": [
+    "Mariah Carey It",
+    "beat",
+    "record",
+    "stood",
+    "seven",
+    "row"
+   ],
+   "clips": [],
+   "transition": "cut",
+   "duration_ms": 6260,
+   "lower_thirds": [],
+   "callouts": [],
+   "chapter": null,
+   "mood": "calm",
+   "fx": [],
+   "fx_at": {},
+   "title_card": false,
+   "stock_queries": [
+    "golden confetti celebration"
+   ],
+   "sfx_queries": [],
+   "onscreen": null,
+   "narration": "It beat Mariah Carey. It beat a record that stood for seven years. And it did it in a row.",
+   "entities": [
+    "Mariah Carey It"
+   ],
+   "image_queries": [
+    "Billboard number one record",
+    "Billboard Hot 100 number one song"
+   ],
+   "image_files": [],
+   "clip_files": [
+    {
+     "source": "pexels",
+     "file": "assets/langley/scene-41/stock-01.mp4",
+     "url": "https://www.pexels.com/video/close-up-video-of-broken-pieces-of-gold-plated-plastics-3752418/",
+     "start_ms": 0,
+     "end_ms": 15000,
+     "title": "Pexels video 3752418 ('golden confetti celebration')",
+     "channel": "Ricky Esquivel",
+     "source_page": "https://www.pexels.com/video/close-up-video-of-broken-pieces-of-gold-plated-plastics-3752418/",
+     "license": "Pexels License"
+    }
+   ],
+   "start_ms": 336660,
+   "end_ms": 342920,
+   "words": [
+    [
+     "it",
+     200
+    ],
+    [
+     "beat",
+     280
+    ],
+    [
+     "mariah",
+     500
+    ],
+    [
+     "carey",
+     940
+    ],
+    [
+     "it",
+     1940
+    ],
+    [
+     "beat",
+     1980
+    ],
+    [
+     "a",
+     2140
+    ],
+    [
+     "record",
+     2140
+    ],
+    [
+     "that",
+     2560
+    ],
+    [
+     "stood",
+     2760
+    ],
+    [
+     "for",
+     3020
+    ],
+    [
+     "seven",
+     3260
+    ],
+    [
+     "years",
+     3660
+    ],
+    [
+     "and",
+     4660
+    ],
+    [
+     "it",
+     4740
+    ],
+    [
+     "did",
+     4860
+    ],
+    [
+     "it",
+     5040
+    ],
+    [
+     "in",
+     5200
+    ],
+    [
+     "a",
+     5540
+    ],
+    [
+     "row",
+     5660
+    ]
+   ],
+   "speech_ms": [
+    336860,
+    342580
+   ]
+  },
+  {
+   "index": 42,
+   "title": "Close 3",
+   "line": 216,
+   "keywords": [
+    "want",
+    "full",
+    "list",
+    "songs",
+    "held"
+   ],
+   "clips": [],
+   "transition": "cut",
+   "duration_ms": 7800,
+   "lower_thirds": [],
+   "callouts": [],
+   "chapter": null,
+   "mood": "calm",
+   "fx": [],
+   "fx_at": {},
+   "title_card": false,
+   "stock_queries": [
+    "music chart history"
+   ],
+   "sfx_queries": [],
+   "onscreen": null,
+   "narration": "If you want the full list of the songs that held No. 1 the longest, I made a ranked breakdown, and it's the next video on the channel. I'll put it on screen now.",
+   "entities": [],
+   "image_queries": [],
+   "image_files": [],
+   "clip_files": [
+    {
+     "source": "pexels",
+     "file": "assets/langley/scene-42/stock-01.mp4",
+     "url": "https://www.pexels.com/video/a-collection-of-vinyl-records-and-covers-7135103/",
+     "start_ms": 0,
+     "end_ms": 15000,
+     "title": "Pexels video 7135103 ('music chart history')",
+     "channel": "Matthias Groeneveld",
+     "source_page": "https://www.pexels.com/video/a-collection-of-vinyl-records-and-covers-7135103/",
+     "license": "Pexels License"
+    }
+   ],
+   "start_ms": 342920,
+   "end_ms": 350720,
+   "words": [
+    [
+     "if",
+     200
+    ],
+    [
+     "you",
+     280
+    ],
+    [
+     "want",
+     360
+    ],
+    [
+     "the",
+     500
+    ],
+    [
+     "full",
+     620
+    ],
+    [
+     "list",
+     860
+    ],
+    [
+     "of",
+     1160
+    ],
+    [
+     "the",
+     1280
+    ],
+    [
+     "songs",
+     1380
+    ],
+    [
+     "that",
+     1660
+    ],
+    [
+     "held",
+     1880
+    ],
+    [
+     "one",
+     2300
+    ],
+    [
+     "the",
+     2580
+    ],
+    [
+     "longest",
+     2740
+    ],
+    [
+     "i",
+     3360
+    ],
+    [
+     "made",
+     3500
+    ],
+    [
+     "a",
+     3620
+    ],
+    [
+     "ranked",
+     3720
+    ],
+    [
+     "breakdown",
+     4000
+    ],
+    [
+     "and",
+     4820
+    ],
+    [
+     "it's",
+     4940
+    ],
+    [
+     "the",
+     5080
+    ],
+    [
+     "next",
+     5200
+    ],
+    [
+     "video",
+     5380
+    ],
+    [
+     "on",
+     5600
+    ],
+    [
+     "the",
+     5840
+    ],
+    [
+     "channel",
+     5940
+    ],
+    [
+     "i'll",
+     6580
+    ],
+    [
+     "put",
+     6700
+    ],
+    [
+     "it",
+     6860
+    ],
+    [
+     "on",
+     6960
+    ],
+    [
+     "screen",
+     7080
+    ],
+    [
+     "now",
+     7280
+    ]
+   ],
+   "speech_ms": [
+    343120,
+    350920
+   ]
+  },
+  {
+   "index": 43,
+   "title": "Close 4",
+   "line": 220,
+   "keywords": [
+    "Senpai See"
+   ],
+   "clips": [],
+   "transition": "cut",
+   "duration_ms": 2260,
+   "lower_thirds": [],
+   "callouts": [],
+   "chapter": null,
+   "mood": "calm",
+   "fx": [],
+   "fx_at": {},
+   "title_card": false,
+   "stock_queries": [],
+   "sfx_queries": [],
+   "onscreen": null,
+   "narration": "This is Senpai. See you in the next one.",
+   "entities": [
+    "Senpai See"
+   ],
+   "image_queries": [
+    "Ella Langley singer",
+    "Ella Langley live"
+   ],
+   "image_files": [
+    {
+     "file": "assets/langley/scene-43/img-01.jpg",
+     "query": "Ella Langley",
+     "title": "Ella Langley Defends Tulsa Cancellation as Police Say They Found No ...",
+     "source_page": "https://www.musictimes.com/articles/112980/20261013/ella-langley-defends-tulsa-cancellation-police-say-they-found-no-credible-threat.htm",
+     "image_url": "https://d.musictimes.com/en/full/97457/ella-langley-performs-onstage-siriusxms-small-stage.jpg",
+     "width": 1200,
+     "height": 778
+    }
+   ],
+   "clip_files": [],
+   "start_ms": 350720,
+   "end_ms": 352980,
+   "words": [
+    [
+     "this",
+     200
+    ],
+    [
+     "is",
+     480
+    ],
+    [
+     "senpai",
+     580
+    ],
+    [
+     "see",
+     1520
+    ],
+    [
+     "you",
+     1640
+    ],
+    [
+     "in",
+     1740
+    ],
+    [
+     "the",
+     1820
+    ],
+    [
+     "next",
+     1880
+    ],
+    [
+     "one",
+     2040
+    ]
+   ],
+   "speech_ms": [
+    350920,
+    352980
+   ]
+  }
+ ],
+ "sfx": {
+  "freesound": [
+   {
+    "file": "assets/langley/sfx/whoosh.mp3",
+    "title": "Sound Design Elements Whoosh SFX 052",
+    "author": "AudioPapkin",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "source_page": "https://freesound.org/people/AudioPapkin/sounds/812689/",
+    "duration_ms": 2426
+   },
+   {
+    "file": "assets/langley/sfx/ding.mp3",
+    "title": "notification chime",
+    "author": "mokasza",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "source_page": "https://freesound.org/people/mokasza/sounds/810191/",
+    "duration_ms": 2077
+   },
+   {
+    "file": "assets/langley/sfx/cash.mp3",
+    "title": "Cha Ching.wav",
+    "author": "deleted_user_96253",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "source_page": "https://freesound.org/people/deleted_user_96253/sounds/351304/",
+    "duration_ms": 3450
+   },
+   {
+    "file": "assets/langley/sfx/cheer.mp3",
+    "title": "CRWDCele_Large Crowd, Unison Surprise, Cheering_ShaneVincent_GSC24_FUMA-AmbeoVR.wav",
+    "author": "ShangusBurger",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "source_page": "https://freesound.org/people/ShangusBurger/sounds/764054/",
+    "duration_ms": 8126
+   },
+   {
+    "file": "assets/langley/sfx/applause.mp3",
+    "title": "The sound of one dude clapping",
+    "author": "pfranzen",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "source_page": "https://freesound.org/people/pfranzen/sounds/333775/",
+    "duration_ms": 3854
+   },
+   {
+    "file": "assets/langley/sfx/guitar-amb.mp3",
+    "title": "Apache Guitar - 90bpm - Cmin",
+    "author": "nnaudio",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "source_page": "https://freesound.org/people/nnaudio/sounds/548256/",
+    "duration_ms": 16000
+   },
+   {
+    "file": "assets/langley/sfx/city-hum.mp3",
+    "title": "City_Street_Traffic_01",
+    "author": "dheming",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "source_page": "https://freesound.org/people/dheming/sounds/173410/",
+    "duration_ms": 45205
+   },
+   {
+    "file": "assets/langley/sfx/bar-amb.mp3",
+    "title": "Spacious Bar Ambience With Music, Medium Crowd 02",
+    "author": "HECKFRICKER",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "source_page": "https://freesound.org/people/HECKFRICKER/sounds/729330/",
+    "duration_ms": 32560
+   },
+   {
+    "file": "assets/langley/sfx/guitar-soft.mp3",
+    "title": "Nylon Guitar Strumming",
+    "author": "Alex_hears_things",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "source_page": "https://freesound.org/people/Alex_hears_things/sounds/812617/",
+    "duration_ms": 36913
+   },
+   {
+    "file": "assets/langley/sfx/pop.mp3",
+    "title": "pop out, bubble, soft bursting",
+    "author": "chaferwitt",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "source_page": "https://freesound.org/people/chaferwitt/sounds/776443/",
+    "duration_ms": 406
+   },
+   {
+    "file": "assets/langley/sfx/clock.mp3",
+    "title": "Tick Tock Echoing with Quarter Ticks",
+    "author": "GammaGool",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "source_page": "https://freesound.org/people/GammaGool/sounds/759503/",
+    "duration_ms": 11708
+   },
+   {
+    "file": "assets/langley/sfx/notif.mp3",
+    "title": "Alert7",
+    "author": "RICHERlandTV",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "source_page": "https://freesound.org/people/RICHERlandTV/sounds/351544/",
+    "duration_ms": 2113
+   },
+   {
+    "file": "assets/langley/sfx/debate.mp3",
+    "title": "Walla Teatro",
+    "author": "Mariayolanda511",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "source_page": "https://freesound.org/people/Mariayolanda511/sounds/850562/",
+    "duration_ms": 60523
+   },
+   {
+    "file": "assets/langley/sfx/concert.mp3",
+    "title": "240615-15_FR_Applause_indoor",
+    "author": "kevp888",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "source_page": "https://freesound.org/people/kevp888/sounds/763630/",
+    "duration_ms": 16769
+   },
+   {
+    "file": "assets/langley/sfx/boots-b.mp3",
+    "title": "Footsteps boots.wav",
+    "author": "gpag1",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "source_page": "https://freesound.org/people/gpag1/sounds/392483/",
+    "duration_ms": 3581
+   },
+   {
+    "file": "assets/langley/sfx/page-b.mp3",
+    "title": "paper and hand",
+    "author": "pauliperez1999",
+    "license": "http://creativecommons.org/licenses/by/3.0/",
+    "source_page": "https://freesound.org/people/pauliperez1999/sounds/428740/",
+    "duration_ms": 1224
+   },
+   {
+    "file": "assets/langley/sfx/confetti-b.mp3",
+    "title": "IRtincanpopperinmicmonoCLEAN.wav",
+    "author": "NoiseCollector",
+    "license": "http://creativecommons.org/licenses/by/3.0/",
+    "source_page": "https://freesound.org/people/NoiseCollector/sounds/184132/",
+    "duration_ms": 2292
+   },
+   {
+    "file": "assets/langley/sfx/sting-b.mp3",
+    "title": "WinMutedGuitar.wav",
+    "author": "Fupicat",
+    "license": "http://creativecommons.org/publicdomain/zero/1.0/",
+    "source_page": "https://freesound.org/people/Fupicat/sounds/521646/",
+    "duration_ms": 3784
+   }
+  ]
+ },
+ "music": {
+  "title": "music.mp3 and music2.mp3 (supplied by the channel). Synthesised effects (drone, bass hit, room tone) are original."
+ }
+}
