@@ -1,0 +1,51 @@
+name: Render Roundup Video
+
+# Renders "The Bird, The Bird, and The Bird - Senpai Celebrity News Roundup" from the prepared
+# props (renders/roundup.json). All media is committed under public/. No downloads.
+on:
+  workflow_dispatch:
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install ffmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Check media referenced by the props exists
+        run: |
+          node -e '
+            const fs = require("fs");
+            const d = JSON.parse(fs.readFileSync("renders/roundup.json", "utf8"));
+            const files = new Set([d.voice.file, ...d.music.map((m) => m.file), ...d.sfx.map((s) => s.file)]);
+            for (const b of d.blocks) for (const s of b.slots) if (s.file) files.add(s.file);
+            const missing = [...files].filter((f) => !fs.existsSync("public/" + f));
+            if (missing.length) { console.error("Missing:", missing); process.exit(1); }
+            console.log(files.size + " media files found");
+          '
+
+      - name: Render 1080p MP4
+        run: |
+          mkdir -p out
+          npx remotion render src/roundup/index.js RoundupVideo out/The-Bird-The-Bird-and-The-Bird-Senpai-Celebrity-News-Roundup.mp4 --props=renders/roundup.json --crf=18
+
+      - name: Write credits
+        run: python3 credits.py renders/roundup-scenes.json -o out/credits.txt
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rendered-video
+          path: |
+            out/The-Bird-The-Bird-and-The-Bird-Senpai-Celebrity-News-Roundup.mp4
+            out/credits.txt
