@@ -61,8 +61,8 @@ jobs:
             const line = fs.readFileSync("comps.txt", "utf8").split("\n")
               .map((l) => l.trim().split(/\s+/)).find((p) => p[0] === process.env.COMP);
             if (!line) { console.error("Composition not found:", process.env.COMP); process.exit(1); }
-            // columns: id fps width height duration(frames) (...)
-            let total = parseInt(line[4], 10);
+            // columns: id fps WxH frames (seconds)
+            let total = parseInt(line[3], 10);
             if (!(total > 0)) { console.error("Cannot read frame count from:", line.join(" ")); process.exit(1); }
             const limit = parseInt(process.env.LIMIT, 10) || 0;
             if (limit > 0) total = Math.min(total, limit);
