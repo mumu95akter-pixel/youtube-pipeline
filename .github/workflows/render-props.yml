@@ -2,6 +2,7 @@ name: Render Prepared Video
 
 # Renders a finished scenes.json whose media is already committed under
 # public/ (e.g. after voice sync and manual media review). No downloads.
+# Renders in parallel with the reusable render-matrix.yml (20 workers + FFmpeg join).
 on:
   workflow_dispatch:
     inputs:
@@ -17,54 +18,19 @@ on:
         description: "Output file name"
         required: true
         default: "DB-Cooper-The-Man-Who-Vanished.mp4"
+      frame_limit:
+        description: "Render only the first N frames (0 = full video)"
+        required: false
+        default: "0"
 
 jobs:
   render:
-    runs-on: ubuntu-latest
-    timeout-minutes: 300
-    env:
-      PROPS: ${{ inputs.props }}
-      COMPOSITION: ${{ inputs.composition }}
-      OUTPUT: ${{ inputs.output }}
-    steps:
-      - uses: actions/checkout@v4
-
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 22
-          cache: npm
-
-      - name: Install ffmpeg
-        run: sudo apt-get update && sudo apt-get install -y ffmpeg
-
-      - name: Install dependencies
-        run: npm ci
-
-      - name: Check media referenced by the props exists
-        run: |
-          node -e '
-            const fs = require("fs");
-            const d = JSON.parse(fs.readFileSync(process.env.PROPS, "utf8"));
-            const files = new Set([d.voiceover?.file, d.music?.file, d.audio?.file].filter(Boolean));
-            for (const g of Object.values(d.sfx || {})) for (const x of g) files.add(x.file);
-            for (const s of d.scenes) for (const k of ["image_files", "clip_files", "sfx_files"])
-              for (const m of s[k] || []) files.add(m.file);
-            const missing = [...files].filter((f) => !fs.existsSync("public/" + f));
-            if (missing.length) { console.error("Missing:", missing); process.exit(1); }
-            console.log(files.size + " media files found");
-          '
-
-      - name: Render 1080p MP4
-        run: |
-          mkdir -p out
-          npx remotion render src/index.js "$COMPOSITION" "out/$OUTPUT" --props="$PROPS" --crf=18
-
-      - name: Write credits
-        run: python3 credits.py "$PROPS" -o out/credits.txt
-
-      - uses: actions/upload-artifact@v4
-        with:
-          name: rendered-video
-          path: |
-            out/${{ inputs.output }}
-            out/credits.txt
+    uses: ./.github/workflows/render-matrix.yml
+    with:
+      entry: src/index.js
+      composition: ${{ inputs.composition }}
+      props: ${{ inputs.props }}
+      output: ${{ inputs.output }}
+      credits_cmd: "python3 credits.py ${{ inputs.props }} -o out/credits.txt"
+      chunks: 20
+      frame_limit: ${{ fromJSON(inputs.frame_limit) }}

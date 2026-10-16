@@ -1,51 +1,24 @@
 name: Render Langley Video
 
-# Renders "She Beat Mariah Carey's Record - The Ella Langley Story" from the prepared
-# props (renders/langley.json). All media is committed under public/. No downloads.
+# Ella Langley story, from renders/langley.json. Media is committed under public/.
+# Renders in parallel with the reusable render-matrix.yml (20 workers + FFmpeg join).
+# frame_limit > 0 renders only the first N frames, for a quick test.
 on:
   workflow_dispatch:
+    inputs:
+      frame_limit:
+        description: "Render only the first N frames (0 = full video)"
+        required: false
+        default: "0"
 
 jobs:
   render:
-    runs-on: ubuntu-latest
-    timeout-minutes: 340
-    steps:
-      - uses: actions/checkout@v4
-
-      - uses: actions/setup-node@v4
-        with:
-          node-version: 22
-          cache: npm
-
-      - name: Install ffmpeg
-        run: sudo apt-get update && sudo apt-get install -y ffmpeg
-
-      - name: Install dependencies
-        run: npm ci
-
-      - name: Check media referenced by the props exists
-        run: |
-          node -e '
-            const fs = require("fs");
-            const d = JSON.parse(fs.readFileSync("renders/langley.json", "utf8"));
-            const files = new Set([d.voice.file, ...d.music.map((m) => m.file), ...d.sfx.map((s) => s.file)]);
-            for (const b of d.blocks) for (const s of b.slots) if (s.file) files.add(s.file);
-            const missing = [...files].filter((f) => !fs.existsSync("public/" + f));
-            if (missing.length) { console.error("Missing:", missing); process.exit(1); }
-            console.log(files.size + " media files found");
-          '
-
-      - name: Render 1080p MP4
-        run: |
-          mkdir -p out
-          npx remotion render src/langley/index.js LangleyVideo out/She-Beat-Mariah-Careys-Record-The-Ella-Langley-Story.mp4 --props=renders/langley.json --crf=18
-
-      - name: Write credits
-        run: python3 credits.py renders/langley-scenes.json -o out/credits.txt
-
-      - uses: actions/upload-artifact@v4
-        with:
-          name: rendered-video
-          path: |
-            out/She-Beat-Mariah-Careys-Record-The-Ella-Langley-Story.mp4
-            out/credits.txt
+    uses: ./.github/workflows/render-matrix.yml
+    with:
+      entry: src/langley/index.js
+      composition: LangleyVideo
+      props: renders/langley.json
+      output: She-Beat-Mariah-Careys-Record-The-Ella-Langley-Story.mp4
+      credits_cmd: "python3 credits.py renders/langley-scenes.json -o out/credits.txt"
+      chunks: 20
+      frame_limit: ${{ fromJSON(inputs.frame_limit) }}

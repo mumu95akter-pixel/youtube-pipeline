@@ -1,0 +1,180 @@
+name: Render (matrix, reusable)
+
+# Splits one Remotion render across parallel workers:
+#   plan    -> reads the composition length, builds the frame ranges
+#   chunks  -> one matrix worker per range (video only, no audio)
+#   audio   -> renders the full audio track once
+#   combine -> joins the chunks with FFmpeg, adds the audio, writes credits
+# Called by the render-*.yml workflows. Can also be started by hand.
+on:
+  workflow_call:
+    inputs:
+      entry: { type: string, required: true }        # e.g. src/roundup/index.js
+      composition: { type: string, required: true }  # e.g. RoundupVideo
+      props: { type: string, required: true }        # props JSON path in the repo
+      output: { type: string, required: true }       # output file name, no folder
+      credits_cmd: { type: string, default: "" }     # shell command that writes out/credits.txt
+      chunks: { type: number, default: 20 }
+      frame_limit: { type: number, default: 0 }      # >0 renders only the first N frames (test)
+      prepared: { type: boolean, default: false }    # download the "prepared" artifact first
+      artifact_name: { type: string, default: rendered-video }
+  workflow_dispatch:
+    inputs:
+      entry: { description: "Remotion entry file", required: true, default: "src/roundup/index.js" }
+      composition: { description: "Composition id", required: true, default: "RoundupVideo" }
+      props: { description: "Props JSON in the repo", required: true, default: "renders/roundup.json" }
+      output: { description: "Output file name", required: true, default: "video.mp4" }
+      credits_cmd: { description: "Command that writes out/credits.txt (optional)", required: false, default: "" }
+      chunks: { description: "Parallel workers", required: true, default: "20" }
+      frame_limit: { description: "Render only the first N frames (0 = all)", required: true, default: "0" }
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      ranges: ${{ steps.plan.outputs.ranges }}
+      last: ${{ steps.plan.outputs.last }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - name: Install dependencies
+        run: npm ci
+      - uses: actions/download-artifact@v4
+        if: ${{ inputs.prepared }}
+        with:
+          name: prepared
+      - name: Plan frame ranges
+        id: plan
+        env:
+          ENTRY: ${{ inputs.entry }}
+          COMP: ${{ inputs.composition }}
+          PROPS: ${{ inputs.props }}
+          CHUNKS: ${{ inputs.chunks }}
+          LIMIT: ${{ inputs.frame_limit }}
+        run: |
+          npx remotion compositions "$ENTRY" --props="$PROPS" | tee comps.txt
+          node -e '
+            const fs = require("fs");
+            const line = fs.readFileSync("comps.txt", "utf8").split("\n")
+              .map((l) => l.trim().split(/\s+/)).find((p) => p[0] === process.env.COMP);
+            if (!line) { console.error("Composition not found:", process.env.COMP); process.exit(1); }
+            // columns: id fps width height duration(frames) (...)
+            let total = parseInt(line[4], 10);
+            if (!(total > 0)) { console.error("Cannot read frame count from:", line.join(" ")); process.exit(1); }
+            const limit = parseInt(process.env.LIMIT, 10) || 0;
+            if (limit > 0) total = Math.min(total, limit);
+            const n = Math.max(1, Math.min(parseInt(process.env.CHUNKS, 10) || 20, total));
+            const size = Math.ceil(total / n);
+            const ranges = [];
+            for (let i = 0, s = 0; s < total; i++, s += size) {
+              ranges.push({ id: String(i).padStart(3, "0"), from: s, to: Math.min(s + size, total) - 1 });
+            }
+            console.log("total frames", total, "chunks", ranges.length);
+            fs.appendFileSync(process.env.GITHUB_OUTPUT,
+              "ranges=" + JSON.stringify(ranges) + "\nlast=" + (total - 1) + "\n");
+          '
+
+  chunks:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: true
+      matrix:
+        range: ${{ fromJSON(needs.plan.outputs.ranges) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - name: Install ffmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - name: Install dependencies
+        run: npm ci
+      - uses: actions/download-artifact@v4
+        if: ${{ inputs.prepared }}
+        with:
+          name: prepared
+      - name: Render frames ${{ matrix.range.from }}-${{ matrix.range.to }}
+        run: |
+          mkdir -p out
+          npx remotion render "${{ inputs.entry }}" "${{ inputs.composition }}" "out/chunk-${{ matrix.range.id }}.mp4" \
+            --props="${{ inputs.props }}" --crf=18 --codec=h264 --muted \
+            --frames=${{ matrix.range.from }}-${{ matrix.range.to }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: chunk-${{ matrix.range.id }}
+          path: out/chunk-${{ matrix.range.id }}.mp4
+          retention-days: 1
+          compression-level: 0
+
+  audio:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - name: Install ffmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - name: Install dependencies
+        run: npm ci
+      - uses: actions/download-artifact@v4
+        if: ${{ inputs.prepared }}
+        with:
+          name: prepared
+      - name: Render audio track
+        run: |
+          mkdir -p out
+          npx remotion render "${{ inputs.entry }}" "${{ inputs.composition }}" out/audio.aac \
+            --props="${{ inputs.props }}" --codec=aac --frames=0-${{ needs.plan.outputs.last }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: audio
+          path: out/audio.aac
+          retention-days: 1
+
+  combine:
+    needs: [plan, chunks, audio]
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: chunk-*
+          path: parts
+          merge-multiple: true
+      - uses: actions/download-artifact@v4
+        with:
+          name: audio
+          path: parts
+      - name: Join chunks with FFmpeg
+        env:
+          OUTPUT: ${{ inputs.output }}
+        run: |
+          sudo apt-get update && sudo apt-get install -y ffmpeg
+          mkdir -p out
+          ls parts
+          for f in $(ls parts/chunk-*.mp4 | sort); do echo "file '$PWD/$f'"; done > list.txt
+          ffmpeg -y -f concat -safe 0 -i list.txt -c copy video-only.mp4
+          ffmpeg -y -i video-only.mp4 -i parts/audio.aac -map 0:v:0 -map 1:a:0 \
+            -c:v copy -c:a aac -b:a 192k -movflags +faststart "out/$OUTPUT"
+          ffprobe -v error -show_entries format=duration -of csv=p=0 "out/$OUTPUT"
+      - name: Write credits
+        if: ${{ inputs.credits_cmd != '' }}
+        run: ${{ inputs.credits_cmd }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ${{ inputs.artifact_name }}
+          path: |
+            out/${{ inputs.output }}
+            out/credits.txt
+          if-no-files-found: warn

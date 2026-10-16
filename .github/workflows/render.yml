@@ -24,9 +24,9 @@ on:
         default: any
 
 jobs:
-  render:
+  prepare:
     runs-on: ubuntu-latest
-    timeout-minutes: 300
+    timeout-minutes: 120
     env:
       SCRIPT: ${{ inputs.script }}
       AUDIO: ${{ inputs.audio }}
@@ -87,13 +87,26 @@ jobs:
       - name: Write credits
         run: python credits.py out/scenes.json -o out/credits.txt
 
-      - name: 5. Render 1080p MP4
-        run: npx remotion render src/index.js VideoComposition out/video.mp4 --props=out/scenes.json --crf=18
-
       - uses: actions/upload-artifact@v4
         with:
-          name: rendered-video
+          name: prepared
           path: |
-            out/video.mp4
             out/scenes.json
             out/credits.txt
+            public/assets/scene-*
+            public/audio/track.*
+          retention-days: 1
+          if-no-files-found: error
+
+  # 5. Render 1080p MP4 in parallel (20 workers + FFmpeg join)
+  render:
+    needs: prepare
+    uses: ./.github/workflows/render-matrix.yml
+    with:
+      entry: src/index.js
+      composition: VideoComposition
+      props: out/scenes.json
+      output: video.mp4
+      credits_cmd: "python3 credits.py out/scenes.json -o out/credits.txt"
+      chunks: 20
+      prepared: true
