@@ -41,6 +41,7 @@ jobs:
         run: npm run render:ci
 
       - uses: actions/upload-artifact@v4
+        continue-on-error: true  # artifact storage quota may be full; the MP4 is still committed below
         with:
           name: brake-test
           path: brake-test/out/brake-test.mp4
