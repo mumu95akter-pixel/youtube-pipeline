@@ -37,7 +37,7 @@ jobs:
       - name: Generate sound effects
         run: npm run audio
 
-      - name: Render (software GL)
+      - name: Render (ANGLE software GL)
         run: npm run render:ci
 
       - uses: actions/upload-artifact@v4
