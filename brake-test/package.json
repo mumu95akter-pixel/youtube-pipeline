@@ -8,7 +8,7 @@
     "audio": "node scripts/make-audio.mjs",
     "dev": "remotion studio src/index.ts",
     "render": "remotion render src/index.ts BrakeTest out/brake-test.mp4 --gl=angle --crf=18",
-    "render:ci": "remotion render src/index.ts BrakeTest out/brake-test.mp4 --gl=angle --crf=18",
+    "render:ci": "remotion render src/index.ts BrakeTest out/brake-test.mp4 --gl=swangle --crf=18",
     "still": "remotion still src/index.ts BrakeTest --gl=angle",
     "typecheck": "tsc --noEmit"
   },
