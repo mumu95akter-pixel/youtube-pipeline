@@ -1,0 +1,11710 @@
+{
+ "total_ms": 566810,
+ "fps": 30,
+ "slots": [
+  {
+   "type": "video",
+   "file": "clips/scene_01_01.mp4",
+   "in_ms": 500,
+   "play_ms": 10000,
+   "grade": "archive",
+   "w": 1920,
+   "h": 1080,
+   "ref": "scene_01_01",
+   "push": true,
+   "start": 0,
+   "end": 4301,
+   "fade": 14
+  },
+  {
+   "type": "video",
+   "file": "clips/scene_01_02.mp4",
+   "in_ms": 500,
+   "play_ms": 5000,
+   "grade": "archive",
+   "w": 1920,
+   "h": 1080,
+   "ref": "scene_01_02",
+   "push": true,
+   "start": 4301,
+   "end": 7420,
+   "fade": 14
+  },
+  {
+   "type": "video",
+   "file": "clips/scene_01_03.mp4",
+   "in_ms": 6800,
+   "play_ms": 3800,
+   "grade": "archive",
+   "w": 1920,
+   "h": 1080,
+   "ref": "scene_01_03",
+   "push": true,
+   "start": 7420,
+   "end": 10660,
+   "fade": 14
+  },
+  {
+   "type": "video",
+   "file": "clips/scene_01_04.mp4",
+   "in_ms": 500,
+   "play_ms": 8000,
+   "grade": "archive",
+   "w": 1920,
+   "h": 1080,
+   "ref": "scene_01_04",
+   "push": true,
+   "start": 10660,
+   "end": 13260,
+   "fade": 14
+  },
+  {
+   "type": "image",
+   "file": "assets/stewart/scene-01/img-05.jpg",
+   "w": 1280,
+   "h": 720,
+   "ref": "scene-01/img-05.jpg",
+   "start": 13260,
+   "end": 18453,
+   "move": "in",
+   "grade": "warm",
+   "fade": 14
+  },
+  {
+   "type": "image",
+   "file": "assets/stewart/scene-01/img-03.jpg",
+   "w": 1200,
+   "h": 900,
+   "ref": "scene-01/img-03.jpg",
+   "start": 18453,
+   "end": 23057,
+   "move": "panL",
+   "grade": "warm",
+   "fade": 14
+  },
+  {
+   "type": "image",
+   "file": "assets/stewart/scene-01/img-01.jpg",
+   "w": 1200,
+   "h": 898,
+   "ref": "scene-01/img-01.jpg",
+   "start": 23057,
+   "end": 26755,
+   "move": "out",
+   "grade": "warm",
+   "fade": 14
+  },
+  {
+   "type": "image",
+   "file": "assets/stewart/scene-01/img-02.jpg",
+   "w": 1500,
+   "h": 1000,
+   "ref": "scene-01/img-02.jpg",
+   "start": 26755,
+   "end": 32420,
+   "move": "panR",
+   "grade": "warm",
+   "fade": 14
+  },
+  {
+   "type": "black",
+   "ref": "black",
+   "fade": 10,
+   "start": 32420,
+   "end": 33420
+  },
+  {
+   "type": "image",
+   "file": "assets/stewart/scene-01/img-04.jpg",
+   "w": 1200,
+   "h": 800,
+   "ref": "scene-01/img-04.jpg",
+   "start": 33420,
+   "end": 42960,
+   "move": "rise",
+   "grade": "warm",
+   "fade": 14
+  },
+  {
+   "type": "video",
+   "file": "clips/scene_02_01.mp4",
+   "in_ms": 500,
+   "play_ms": 12000,
+   "grade": "archive",
+   "w": 1920,
+   "h": 1080,
+   "ref": "scene_02_01",
+   "start": 42960,
+   "end": 51100,
+   "fade": 14
+  },
+  {
+   "type": "image",
+   "file": "assets/stewart/scene-11/img-05.jpg",
+   "w": 1200,
+   "h": 800,
+   "ref": "scene-11/img-05.jpg",
+   "start": 51100,
+   "end": 57100,
+   "move": "in",
+   "grade": "warm",
+   "fade": 14
+  },
+  {
+   "type": "image",
+   "file": "assets/stewart/scene-11/img-05.jpg",
+   "w": 1200,
+   "h": 800,
+   "ref": "scene-11/img-05.jpg",
+   "start": 57100,
+   "end": 62182,
+   "move": "panL",
+   "grade": "warm",
+   "fade": 14
+  },
+  {
+   "type": "video",
+   "file": "clips/scene_02_02.mp4",
+   "in_ms": 500,
+   "play_ms": 10000,
+   "grade": "archive",
+   "w": 1920,
+   "h": 1080,
+   "ref": "scene_02_02",
+   "start": 62182,
+   "end": 72642,
+   "fade": 14
+  },
+  {
+   "type": "image",
+   "file": "assets/stewart/scene-12/img-01.png",
+   "w": 1672,
+   "h": 941,
+   "ref": "scene-12/img-01.png",
+   "start": 72642,
+   "end": 78280,
+   "move": "out",
+   "grade": "warm",
+   "fade": 14
+  },
+  {
+   "type": "black",
+   "ref": "black",
+   "fade": 12,
+   "start": 78280,
+   "end": 79480
+  },
+  {
+   "type": "video",
+   "file": "assets/stewart/scene-03/stock-02.mp4",
+   "in_ms": 0,
+   "play_ms": 9000,
+   "grade": "warm",
+   "w": 1920,
+   "h": 1080,
+   "ref": "scene-03/stock-02",
+   "start": 79480,
+   "end": 86062,
+   "fade": 14
+  },
+  {
+   "type": "image",
+   "file": "assets/stewart/scene-03/img-11.jpg",
+   "w": 2000,
+   "h": 1216,
+   "ref": "scene-03/img-11.jpg",
+   "paper": true,
+   "start": 86062,
+   "end": 89362,
+   "move": "panR",
+   "grade": "warm",
+   "fade": 14
+  },
+  {
+   "type": "video",
+   "file": "clips/scene_03_01.mp4",
+   "in_ms": 500,
+   "play_ms": 12000,
+   "grade": "archive",
+   "w": 1920,
+   "h": 1080,
+   "ref": "scene_03_01",
+   "start": 89362,
+   "end": 97655,
+   "fade": 14
+  },
+  {
+   "type": "image",
+   "file": "assets/stewart/scene-03/img-10.png",
+   "w": 1024,
+   "h": 615,
+   "ref": "scene-03/img-10.png",
+   "paper": true,
+   "start": 97655,
+   "end": 102380,
+   "move": "rise",
+   "grade": "warm",
+   "fade": 14
+  },
+  {
+   "type": "video",
+   "file": "assets/stewart/scene-03/stock-01.mp4",
+   "in_ms": 0,
+   "play_ms": 9000,
+   "grade": "warm",
+   "w": 1920,
+   "h": 1080,
+   "ref": "scene-03/stock-01",
+   "start": 102380,
+   "end": 107836,
+   "fade": 14
+  },
+  {
+   "type": "video",
+   "file": "clips/scene_03_02.mp4",
+   "in_ms": 0,
+   "play_ms": 10770,
+   "grade": "archive",
+   "w": 1920,
+   "h": 1080,
+   "ref": "scene_03_02",
+   "audio": true,
+   "vol": 1.0,
+   "fade": 10,
+   "start": 107836,
+   "end": 118606
+  },
+  {
+   "type": "image",
+   "file": "assets/stewart/scene-03/img-01.jpg",
+   "w": 2560,
+   "h": 1757,
+   "ref": "scene-03/img-01.jpg",
+   "start": 118606,
+   "end": 121906,
+   "move": "in",
+   "grade": "warm",
+   "fade": 14
+  },
+  {
+   "type": "video",
+   "file": "clips/scene_03_03.mp4",
+   "in_ms": 500,
+   "play_ms": 8000,
+   "grade": "archive",
+   "w": 1920,
+   "h": 1080,
+   "ref": "scene_03_03",
+   "start": 121906,
+   "end": 128086,
+   "fade": 14
+  },
+  {
+   "type": "image",
+   "file": "assets/stewart/scene-03/img-08.jpg",
+   "w": 800,
+   "h": 600,
+   "ref": "scene-03/img-08.jpg",
+   "paper": true,
+   "start": 128086,
+   "end": 131386,
+   "move": "panL",
+   "grade": "warm",
+   "fade": 14
+  },
+  {
+   "type": "video",
+   "file": "clips/scene_03_04.mp4",
+   "in_ms": 500,
+   "play_ms": 9000,
+   "grade": "archive",
+   "w": 1920,
+   "h": 1080,
+   "ref": "scene_03_04",
+   "start": 131386,
+   "end": 136968,
+   "fade": 14
+  },
+  {
+   "type": "image",
+   "file": "assets/stewart/scene-03/img-01.jpg",
+   "w": 2560,
+   "h": 1757,
+   "ref": "scene-03/img-01.jpg",
+   "start": 136968,
+   "end": 142968,
+   "move": "out",
+   "grade": "warm",
+   "fade": 14
+  },
+  {
+   "type": "image",
+   "file": "assets/stewart/scene-03/img-06.jpg",
+   "w": 1801,
+   "h": 1227,
+   "ref": "scene-03/img-06.jpg",
+   "start": 142968,
+   "end": 150290,
+   "move": "panR",
+   "grade": "warm",
+   "fade": 14
+  },
+  {
+   "type": "image",
+   "file": "assets/stewart/scene-04/img-05.jpg",
+   "w": 1024,
+   "h": 680,
+   "ref": "scene-04/img-05.jpg",
+   "start": 150290,
+   "end": 153040,
+   "move": "rise",
+   "grade": "warm",
+   "fade": 14
+  },
+  {
+   "type": "video",
+   "file": "clips/scene_04_01.mp4",
+   "in_ms": 500,
+   "play_ms": 10000,
+   "grade": "archive",
+   "w": 1920,
+   "h": 1080,
+   "ref": "scene_04_01",
+   "start": 153040,
+   "end": 155790,
+   "fade": 14
+  },
+  {
+   "type": "video",
+   "file": "assets/stewart/scene-04/stock-01.mp4",
+   "in_ms": 0,
+   "play_ms": 9000,
+   "grade": "warm",
+   "w": 1920,
+   "h": 1080,
+   "ref": "scene-04/stock-01",
+   "start": 155790,
+   "end": 158540,
+   "fade": 14
+  },
+  {
+   "type": "image",
+   "file": "assets/stewart/scene-04/img-01.jpg",
+   "w": 2048,
+   "h": 1365,
+   "ref": "scene-04/img-01.jpg",
+   "start": 158540,
+   "end": 162043,
+   "move": "in",
+   "grade": "warm",
+   "fade": 14
+  },
+  {
+   "type": "video",
+   "file": "clips/scene_04_02.mp4",
+   "in_ms": 0,
+   "play_ms": 6630,
+   "grade": "archive",
+   "w": 1920,
+   "h": 1080,
+   "ref": "scene_04_02",
+   "audio": true,
+   "vol": 1.0,
+   "fade": 10,
+   "start": 162043,
+   "end": 168673
+  },
+  {
+   "type": "image",
+   "file": "assets/stewart/scene-04/img-10.jpg",
+   "w": 1918,
+   "h": 1080,
+   "ref": "scene-04/img-10.jpg",
+   "start": 168673,
+   "end": 171423,
+   "move": "panL",
+   "grade": "warm",
+   "fade": 14
+  },
+  {
+   "type": "video",
+   "file": "clips/scene_04_03.mp4",
+   "in_ms": 500,
+   "play_ms": 10000,
+   "grade": "archive",
+   "w": 1920,
+   "h": 1080,
+   "ref": "scene_04_03",
+   "start": 171423,
+   "end": 174173,
+   "fade": 14
+  },
+  {
+   "type": "image",
+   "file": "assets/stewart/scene-04/img-07.jpg",
+   "w": 1600,
+   "h": 900,
+   "ref": "scene-04/img-07.jpg",
+   "start": 174173,
+   "end": 178007,
+   "move": "out",
+   "grade": "warm",
+   "fade": 14
+  },
+  {
+   "type": "image",
+   "file": "assets/stewart/scene-04/img-03.jpg",
+   "w": 1600,
+   "h": 1200,
+   "ref": "scene-04/img-03.jpg",
+   "start": 178007,
+   "end": 182580,
+   "move": "panR",
+   "grade": "warm",
+   "fade": 14
+  },
+  {
+   "type": "image",
+   "file": "assets/stewart/scene-04/img-09.jpg",
+   "w": 3621,
+   "h": 2505,
+   "ref": "scene-04/img-09.jpg",
+   "start": 182580,
+   "end": 186540,
+   "move": "rise",
+   "grade": "warm",
+   "fade": 14
+  },
+  {
+   "type": "image",
+   "file": "assets/stewart/scene-04/img-11.jpg",
+   "w": 1024,
+   "h": 767,
+   "ref": "scene-04/img-11.jpg",
+   "start": 186540,
+   "end": 189321,
+   "move": "in",
+   "grade": "warm",
+   "fade": 14
+  },
+  {
+   "type": "video",
+   "file": "assets/stewart/scene-04/stock-02.mp4",
+   "in_ms": 0,
+   "play_ms": 9000,
+   "grade": "warm",
+   "w": 1920,
+   "h": 1080,
+   "ref": "scene-04/stock-02",
+   "start": 189321,
+   "end": 192360,
+   "fade": 14
+  },
+  {
+   "type": "image",
+   "file": "assets/stewart/scene-05/img-01.jpg",
+   "w": 2500,
+   "h": 1250,
+   "ref": "scene-05/img-01.jpg",
+   "start": 192360,
+   "end": 194960,
+   "move": "panL",
+   "grade": "warm",
+   "fade": 14
+  },
+  {
+   "type": "video",
+   "file": "assets/stewart/scene-05/stock-01.mp4",
+   "in_ms": 0,
+   "play_ms": 9000,
+   "grade": "warm",
+   "w": 1920,
+   "h": 1080,
+   "ref": "scene-05/stock-01",
+   "start": 194960,
+   "end": 199500,
+   "fade": 14
+  },
+  {
+   "type": "image",
+   "file": "assets/stewart/scene-05/img-02.jpg",
+   "w": 998,
+   "h": 860,
+   "ref": "scene-05/img-02.jpg",
+   "start": 199500,
+   "end": 202100,
+   "move": "out",
+   "grade": "warm",
+   "fade": 14
+  },
+  {
+   "type": "video",
+   "file": "clips/scene_05_04.mp4",
+   "in_ms": 500,
+   "play_ms": 10000,
+   "grade": "archive",
+   "w": 1920,
+   "h": 1080,
+   "ref": "scene_05_04",
+   "start": 202100,
+   "end": 204700,
+   "fade": 14
+  },
+  {
+   "type": "image",
+   "file": "assets/stewart/scene-05/img-04.jpg",
+   "w": 1600,
+   "h": 900,
+   "ref": "scene-05/img-04.jpg",
+   "start": 204700,
+   "end": 209018,
+   "move": "panR",
+   "grade": "warm",
+   "fade": 14
+  },
+  {
+   "type": "image",
+   "file": "assets/stewart/scene-05/img-03.jpg",
+   "w": 1920,
+   "h": 1080,
+   "ref": "scene-05/img-03.jpg",
+   "start": 209018,
+   "end": 216065,
+   "move": "rise",
+   "grade": "warm",
+   "fade": 14
+  },
+  {
+   "type": "video",
+   "file": "clips/scene_05_01.mp4",
+   "in_ms": 0,
+   "play_ms": 13090,
+   "grade": "archive",
+   "w": 1920,
+   "h": 1080,
+   "ref": "scene_05_01",
+   "audio": true,
+   "vol": 1.0,
+   "fade": 10,
+   "start": 216065,
+   "end": 229155
+  },
+  {
+   "type": "image",
+   "file": "assets/stewart/scene-05/img-05.jpg",
+   "w": 1280,
+   "h": 720,
+   "ref": "scene-05/img-05.jpg",
+   "start": 229155,
+   "end": 233755,
+   "move": "in",
+   "grade": "warm",
+   "fade": 14
+  },
+  {
+   "type": "image",
+   "file": "assets/stewart/scene-05/img-05.jpg",
+   "w": 1280,
+   "h": 720,
+   "ref": "scene-05/img-05.jpg",
+   "start": 233755,
+   "end": 237590,
+   "move": "panL",
+   "grade": "warm",
+   "fade": 14
+  },
+  {
+   "type": "video",
+   "file": "clips/scene_05_03.mp4",
+   "in_ms": 500,
+   "play_ms": 11000,
+   "grade": "archive",
+   "w": 1920,
+   "h": 1080,
+   "ref": "scene_05_03",
+   "start": 237590,
+   "end": 241026,
+   "fade": 14
+  },
+  {
+   "type": "video",
+   "file": "clips/scene_05_05.mp4",
+   "in_ms": 500,
+   "play_ms": 11000,
+   "grade": "archive",
+   "w": 1920,
+   "h": 1080,
+   "ref": "scene_05_05",
+   "start": 241026,
+   "end": 243906,
+   "fade": 14
+  },
+  {
+   "type": "image",
+   "file": "assets/stewart/scene-05/img-03.jpg",
+   "w": 1920,
+   "h": 1080,
+   "ref": "scene-05/img-03.jpg",
+   "start": 243906,
+   "end": 246706,
+   "move": "out",
+   "grade": "warm",
+   "fade": 14
+  },
+  {
+   "type": "image",
+   "file": "assets/stewart/scene-05/img-01.jpg",
+   "w": 2500,
+   "h": 1250,
+   "ref": "scene-05/img-01.jpg",
+   "start": 246706,
+   "end": 253330,
+   "move": "panR",
+   "grade": "warm",
+   "fade": 14
+  },
+  {
+   "type": "video",
+   "file": "clips/scene_06_01.mp4",
+   "in_ms": 500,
+   "play_ms": 6000,
+   "grade": "archive",
+   "w": 1920,
+   "h": 1080,
+   "ref": "scene_06_01",
+   "scan": true,
+   "start": 253330,
+   "end": 256758,
+   "fade": 14
+  },
+  {
+   "type": "image",
+   "file": "assets/stewart/scene-06/img-04.jpg",
+   "w": 1400,
+   "h": 700,
+   "ref": "scene-06/img-04.jpg",
+   "start": 256758,
+   "end": 259358,
+   "move": "rise",
+   "grade": "warm",
+   "fade": 14
+  },
+  {
+   "type": "video",
+   "file": "clips/scene_06_03.mp4",
+   "in_ms": 0,
+   "play_ms": 2900,
+   "grade": "archive",
+   "w": 1920,
+   "h": 1080,
+   "ref": "scene_06_03",
+   "start": 259358,
+   "end": 262490,
+   "fade": 14
+  },
+  {
+   "type": "image",
+   "file": "assets/stewart/scene-06/img-03.jpg",
+   "w": 1600,
+   "h": 1200,
+   "ref": "scene-06/img-03.jpg",
+   "start": 262490,
+   "end": 269030,
+   "move": "in",
+   "grade": "warm",
+   "fade": 14
+  },
+  {
+   "type": "video",
+   "file": "clips/scene_06_04.mp4",
+   "in_ms": 500,
+   "play_ms": 7000,
+   "grade": "archive",
+   "w": 1920,
+   "h": 1080,
+   "ref": "scene_06_04",
+   "start": 269030,
+   "end": 271630,
+   "fade": 14
+  },
+  {
+   "type": "video",
+   "file": "clips/scene_06_02.mp4",
+   "in_ms": 500,
+   "play_ms": 7000,
+   "grade": "archive",
+   "w": 1920,
+   "h": 1080,
+   "ref": "scene_06_02",
+   "scan": true,
+   "start": 271630,
+   "end": 274230,
+   "fade": 14
+  },
+  {
+   "type": "image",
+   "file": "assets/stewart/scene-06/img-02.jpg",
+   "w": 2000,
+   "h": 1000,
+   "ref": "scene-06/img-02.jpg",
+   "start": 274230,
+   "end": 276830,
+   "move": "panL",
+   "grade": "warm",
+   "fade": 14
+  },
+  {
+   "type": "image",
+   "file": "assets/stewart/scene-06/img-05.jpg",
+   "w": 2100,
+   "h": 1181,
+   "ref": "scene-06/img-05.jpg",
+   "start": 276830,
+   "end": 279430,
+   "move": "out",
+   "grade": "warm",
+   "fade": 14
+  },
+  {
+   "type": "image",
+   "file": "assets/stewart/scene-06/img-01.jpg",
+   "w": 2160,
+   "h": 1080,
+   "ref": "scene-06/img-01.jpg",
+   "start": 279430,
+   "end": 283850,
+   "move": "panR",
+   "grade": "warm",
+   "fade": 14
+  },
+  {
+   "type": "video",
+   "file": "assets/stewart/scene-06/stock-01.mp4",
+   "in_ms": 0,
+   "play_ms": 9000,
+   "grade": "warm",
+   "w": 1920,
+   "h": 1080,
+   "ref": "scene-06/stock-01",
+   "start": 283850,
+   "end": 286450,
+   "fade": 14
+  },
+  {
+   "type": "video",
+   "file": "clips/scene_06_01.mp4",
+   "in_ms": 500,
+   "play_ms": 6000,
+   "grade": "archive",
+   "w": 1920,
+   "h": 1080,
+   "ref": "scene_06_01",
+   "scan": true,
+   "start": 286450,
+   "end": 289850,
+   "fade": 14
+  },
+  {
+   "type": "video",
+   "file": "clips/scene_07_01.mp4",
+   "in_ms": 0,
+   "play_ms": 3000,
+   "grade": "archive",
+   "w": 1920,
+   "h": 1080,
+   "ref": "scene_07_01",
+   "start": 289850,
+   "end": 293150,
+   "fade": 14
+  },
+  {
+   "type": "image",
+   "file": "assets/stewart/scene-07/img-01.jpg",
+   "w": 2560,
+   "h": 1728,
+   "ref": "scene-07/img-01.jpg",
+   "start": 293150,
+   "end": 297435,
+   "move": "rise",
+   "grade": "warm",
+   "fade": 14
+  },
+  {
+   "type": "image",
+   "file": "assets/stewart/scene-07/img-04.jpg",
+   "w": 1176,
+   "h": 675,
+   "ref": "scene-07/img-04.jpg",
+   "start": 297435,
+   "end": 300035,
+   "move": "in",
+   "grade": "warm",
+   "fade": 14
+  },
+  {
+   "type": "image",
+   "file": "assets/stewart/scene-07/img-01.jpg",
+   "w": 2560,
+   "h": 1728,
+   "ref": "scene-07/img-01.jpg",
+   "start": 300035,
+   "end": 304761,
+   "move": "panL",
+   "grade": "warm",
+   "fade": 14
+  },
+  {
+   "type": "video",
+   "file": "clips/scene_07_03.mp4",
+   "in_ms": 2500,
+   "play_ms": 3000,
+   "grade": "archive",
+   "w": 1920,
+   "h": 1080,
+   "ref": "scene_07_03",
+   "start": 304761,
+   "end": 308372,
+   "fade": 14
+  },
+  {
+   "type": "image",
+   "file": "assets/stewart/scene-07/img-05.jpg",
+   "w": 976,
+   "h": 651,
+   "ref": "scene-07/img-05.jpg",
+   "start": 308372,
+   "end": 312371,
+   "move": "out",
+   "grade": "warm",
+   "fade": 14
+  },
+  {
+   "type": "video",
+   "file": "clips/scene_07_04.mp4",
+   "in_ms": 500,
+   "play_ms": 5000,
+   "grade": "archive",
+   "w": 1920,
+   "h": 1080,
+   "ref": "scene_07_04",
+   "start": 312371,
+   "end": 315530,
+   "fade": 14
+  },
+  {
+   "type": "image",
+   "file": "assets/stewart/scene-07/img-02.jpg",
+   "w": 976,
+   "h": 637,
+   "ref": "scene-07/img-02.jpg",
+   "start": 315530,
+   "end": 321496,
+   "move": "panR",
+   "grade": "warm",
+   "fade": 14
+  },
+  {
+   "type": "video",
+   "file": "clips/scene_07_02.mp4",
+   "in_ms": 500,
+   "play_ms": 9000,
+   "grade": "archive",
+   "w": 1920,
+   "h": 1080,
+   "ref": "scene_07_02",
+   "start": 321496,
+   "end": 325444,
+   "fade": 14
+  },
+  {
+   "type": "image",
+   "file": "assets/stewart/scene-07/img-03.jpg",
+   "w": 1400,
+   "h": 700,
+   "ref": "scene-07/img-03.jpg",
+   "start": 325444,
+   "end": 329290,
+   "move": "rise",
+   "grade": "warm",
+   "fade": 14
+  },
+  {
+   "type": "image",
+   "file": "assets/stewart/scene-08/img-07.jpg",
+   "w": 2000,
+   "h": 1338,
+   "ref": "scene-08/img-07.jpg",
+   "start": 329290,
+   "end": 334290,
+   "move": "in",
+   "grade": "warm",
+   "fade": 14
+  },
+  {
+   "type": "image",
+   "file": "assets/stewart/scene-08/img-01.jpg",
+   "w": 1200,
+   "h": 600,
+   "ref": "scene-08/img-01.jpg",
+   "start": 334290,
+   "end": 342262,
+   "move": "panL",
+   "grade": "warm",
+   "fade": 14
+  },
+  {
+   "type": "video",
+   "file": "clips/scene_08_01.mp4",
+   "in_ms": 500,
+   "play_ms": 6000,
+   "grade": "archive",
+   "w": 1920,
+   "h": 1080,
+   "ref": "scene_08_01",
+   "start": 342262,
+   "end": 345012,
+   "fade": 14
+  },
+  {
+   "type": "image",
+   "file": "assets/stewart/scene-04/img-09.jpg",
+   "w": 3621,
+   "h": 2505,
+   "ref": "scene-04/img-09.jpg",
+   "start": 345012,
+   "end": 347762,
+   "move": "out",
+   "grade": "warm",
+   "fade": 14
+  },
+  {
+   "type": "image",
+   "file": "assets/stewart/scene-08/img-01.jpg",
+   "w": 1200,
+   "h": 600,
+   "ref": "scene-08/img-01.jpg",
+   "start": 347762,
+   "end": 354010,
+   "move": "panR",
+   "grade": "warm",
+   "fade": 14
+  },
+  {
+   "type": "video",
+   "file": "clips/scene_08_02.mp4",
+   "in_ms": 920,
+   "play_ms": 9460,
+   "grade": "archive",
+   "w": 1920,
+   "h": 1080,
+   "ref": "scene_08_02",
+   "audio": true,
+   "vol": 1.0,
+   "fade": 10,
+   "start": 354010,
+   "end": 363470
+  },
+  {
+   "type": "image",
+   "file": "assets/stewart/scene-09/img-02.jpg",
+   "w": 2400,
+   "h": 1200,
+   "ref": "scene-09/img-02.jpg",
+   "start": 363470,
+   "end": 368379,
+   "move": "rise",
+   "grade": "golden",
+   "fade": 14
+  },
+  {
+   "type": "video",
+   "file": "clips/scene_09_01.mp4",
+   "in_ms": 500,
+   "play_ms": 10000,
+   "grade": "archive",
+   "w": 1920,
+   "h": 1080,
+   "ref": "scene_09_01",
+   "start": 368379,
+   "end": 370944,
+   "fade": 14
+  },
+  {
+   "type": "video",
+   "file": "clips/scene_09_04.mp4",
+   "in_ms": 0,
+   "play_ms": 8210,
+   "grade": "archive",
+   "w": 1920,
+   "h": 1080,
+   "ref": "scene_09_04",
+   "audio": true,
+   "vol": 1.0,
+   "fade": 10,
+   "start": 370944,
+   "end": 379154
+  },
+  {
+   "type": "video",
+   "file": "clips/scene_09_02.mp4",
+   "in_ms": 500,
+   "play_ms": 9000,
+   "grade": "archive",
+   "w": 1920,
+   "h": 1080,
+   "ref": "scene_09_02",
+   "start": 379154,
+   "end": 381904,
+   "fade": 14
+  },
+  {
+   "type": "image",
+   "file": "assets/stewart/scene-09/img-04.jpg",
+   "w": 1600,
+   "h": 1155,
+   "ref": "scene-09/img-04.jpg",
+   "start": 381904,
+   "end": 388941,
+   "move": "in",
+   "grade": "golden",
+   "fade": 14
+  },
+  {
+   "type": "image",
+   "file": "assets/stewart/scene-09/img-01.jpg",
+   "w": 1200,
+   "h": 1200,
+   "ref": "scene-09/img-01.jpg",
+   "fade": 18,
+   "start": 388941,
+   "end": 391941,
+   "move": "out",
+   "grade": "golden"
+  },
+  {
+   "type": "image",
+   "file": "assets/stewart/scene-09/img-07.jpg",
+   "w": 1024,
+   "h": 838,
+   "ref": "scene-09/img-07.jpg",
+   "fade": 18,
+   "start": 391941,
+   "end": 394941,
+   "move": "panR",
+   "grade": "golden"
+  },
+  {
+   "type": "image",
+   "file": "assets/stewart/scene-09/img-04.jpg",
+   "w": 1600,
+   "h": 1155,
+   "ref": "scene-09/img-04.jpg",
+   "fade": 18,
+   "start": 394941,
+   "end": 397941,
+   "move": "rise",
+   "grade": "golden"
+  },
+  {
+   "type": "image",
+   "file": "assets/stewart/scene-09/img-03.jpg",
+   "w": 2000,
+   "h": 1333,
+   "ref": "scene-09/img-03.jpg",
+   "start": 397941,
+   "end": 401314,
+   "move": "panL",
+   "grade": "golden",
+   "fade": 14
+  },
+  {
+   "type": "video",
+   "file": "clips/scene_09_05.mp4",
+   "in_ms": 500,
+   "play_ms": 10000,
+   "grade": "archive",
+   "w": 1920,
+   "h": 1080,
+   "ref": "scene_09_05",
+   "start": 401314,
+   "end": 407440,
+   "fade": 14
+  },
+  {
+   "type": "image",
+   "file": "assets/stewart/scene-05/img-03.jpg",
+   "w": 1920,
+   "h": 1080,
+   "ref": "scene-05/img-03.jpg",
+   "start": 407440,
+   "end": 411675,
+   "move": "in",
+   "grade": "warm",
+   "fade": 14
+  },
+  {
+   "type": "image",
+   "file": "assets/stewart/scene-10/img-10.jpg",
+   "w": 1920,
+   "h": 1280,
+   "ref": "scene-10/img-10.jpg",
+   "start": 411675,
+   "end": 414275,
+   "move": "panL",
+   "grade": "warm",
+   "fade": 14
+  },
+  {
+   "type": "video",
+   "file": "clips/scene_10_01.mp4",
+   "in_ms": 500,
+   "play_ms": 7000,
+   "grade": "archive",
+   "w": 1920,
+   "h": 1080,
+   "ref": "scene_10_01",
+   "start": 414275,
+   "end": 416875,
+   "fade": 14
+  },
+  {
+   "type": "image",
+   "file": "assets/stewart/scene-10/img-12.jpg",
+   "w": 1920,
+   "h": 1080,
+   "ref": "scene-10/img-12.jpg",
+   "start": 416875,
+   "end": 420380,
+   "move": "out",
+   "grade": "warm",
+   "fade": 14
+  },
+  {
+   "type": "image",
+   "file": "assets/stewart/scene-03/img-10.png",
+   "w": 1024,
+   "h": 615,
+   "ref": "scene-03/img-10.png",
+   "start": 420380,
+   "end": 422980,
+   "move": "panR",
+   "grade": "warm",
+   "fade": 14
+  },
+  {
+   "type": "image",
+   "file": "assets/stewart/scene-10/img-08.jpg",
+   "w": 1200,
+   "h": 600,
+   "ref": "scene-10/img-08.jpg",
+   "start": 422980,
+   "end": 426164,
+   "move": "rise",
+   "grade": "warm",
+   "fade": 14
+  },
+  {
+   "type": "video",
+   "file": "clips/scene_10_02.mp4",
+   "in_ms": 0,
+   "play_ms": 8630,
+   "grade": "archive",
+   "w": 1920,
+   "h": 1080,
+   "ref": "scene_10_02",
+   "audio": true,
+   "vol": 1.0,
+   "fade": 10,
+   "start": 426164,
+   "end": 434794
+  },
+  {
+   "type": "image",
+   "file": "assets/stewart/scene-10/img-09.jpg",
+   "w": 3000,
+   "h": 3000,
+   "ref": "scene-10/img-09.jpg",
+   "start": 434794,
+   "end": 439170,
+   "move": "in",
+   "grade": "warm",
+   "fade": 14
+  },
+  {
+   "type": "video",
+   "file": "clips/scene_10_03.mp4",
+   "in_ms": 500,
+   "play_ms": 9000,
+   "grade": "archive",
+   "w": 1920,
+   "h": 1080,
+   "ref": "scene_10_03",
+   "start": 439170,
+   "end": 441970,
+   "fade": 14
+  },
+  {
+   "type": "image",
+   "file": "assets/stewart/scene-10/img-04.jpg",
+   "w": 1200,
+   "h": 675,
+   "ref": "scene-10/img-04.jpg",
+   "start": 441970,
+   "end": 444570,
+   "move": "panL",
+   "grade": "warm",
+   "fade": 14
+  },
+  {
+   "type": "image",
+   "file": "assets/stewart/scene-10/img-12.jpg",
+   "w": 1920,
+   "h": 1080,
+   "ref": "scene-10/img-12.jpg",
+   "start": 444570,
+   "end": 447182,
+   "move": "out",
+   "grade": "warm",
+   "fade": 14
+  },
+  {
+   "type": "image",
+   "file": "assets/stewart/scene-10/img-02.jpg",
+   "w": 1200,
+   "h": 900,
+   "ref": "scene-10/img-02.jpg",
+   "start": 447182,
+   "end": 457510,
+   "move": "panR",
+   "grade": "warm",
+   "fade": 14
+  },
+  {
+   "type": "black",
+   "ref": "black",
+   "fade": 12,
+   "start": 457510,
+   "end": 458710
+  },
+  {
+   "type": "image",
+   "file": "assets/stewart/scene-07/img-01.jpg",
+   "w": 2560,
+   "h": 1728,
+   "ref": "scene-07/img-01.jpg",
+   "start": 458710,
+   "end": 468370,
+   "move": "rise",
+   "grade": "warm",
+   "fade": 14
+  },
+  {
+   "type": "image",
+   "file": "assets/stewart/scene-11/img-02.jpg",
+   "w": 3000,
+   "h": 2253,
+   "ref": "scene-11/img-02.jpg",
+   "start": 468370,
+   "end": 475490,
+   "move": "in",
+   "grade": "warm",
+   "fade": 14
+  },
+  {
+   "type": "image",
+   "file": "assets/stewart/scene-11/img-03.webp",
+   "w": 993,
+   "h": 989,
+   "ref": "scene-11/img-03.webp",
+   "start": 475490,
+   "end": 481308,
+   "move": "panL",
+   "grade": "warm",
+   "fade": 14
+  },
+  {
+   "type": "image",
+   "file": "assets/stewart/scene-11/img-01.jpg",
+   "w": 1300,
+   "h": 880,
+   "ref": "scene-11/img-01.jpg",
+   "start": 481308,
+   "end": 490030,
+   "move": "out",
+   "grade": "warm",
+   "fade": 14
+  },
+  {
+   "type": "image",
+   "file": "assets/stewart/scene-09/img-02.jpg",
+   "w": 2400,
+   "h": 1200,
+   "ref": "scene-09/img-02.jpg",
+   "start": 490030,
+   "end": 498110,
+   "move": "panR",
+   "grade": "warm",
+   "fade": 14
+  },
+  {
+   "type": "image",
+   "file": "assets/stewart/scene-12/img-01.png",
+   "w": 1672,
+   "h": 941,
+   "ref": "scene-12/img-01.png",
+   "push": true,
+   "start": 498110,
+   "end": 503957,
+   "move": "rise",
+   "grade": "golden",
+   "fade": 14
+  },
+  {
+   "type": "video",
+   "file": "assets/stewart/scene-12/stock-01.mp4",
+   "in_ms": 0,
+   "play_ms": 9000,
+   "grade": "golden",
+   "w": 1920,
+   "h": 1080,
+   "ref": "scene-12/stock-01",
+   "start": 503957,
+   "end": 511387,
+   "fade": 14
+  },
+  {
+   "type": "video",
+   "file": "clips/scene_12_01.mp4",
+   "in_ms": 310,
+   "play_ms": 11480,
+   "grade": "archive",
+   "w": 1920,
+   "h": 1080,
+   "ref": "scene_12_01",
+   "audio": true,
+   "vol": 1.0,
+   "fade": 10,
+   "start": 511387,
+   "end": 522867
+  },
+  {
+   "type": "video",
+   "file": "clips/scene_12_02.mp4",
+   "in_ms": 500,
+   "play_ms": 13000,
+   "grade": "archive",
+   "w": 1920,
+   "h": 1080,
+   "ref": "scene_12_02",
+   "start": 522867,
+   "end": 528968,
+   "fade": 14
+  },
+  {
+   "type": "image",
+   "file": "assets/stewart/scene-12/img-04.jpg",
+   "w": 1000,
+   "h": 993,
+   "ref": "scene-12/img-04.jpg",
+   "start": 528968,
+   "end": 533473,
+   "move": "in",
+   "grade": "golden",
+   "fade": 14
+  },
+  {
+   "type": "image",
+   "file": "assets/stewart/scene-12/img-02.jpg",
+   "w": 960,
+   "h": 639,
+   "ref": "scene-12/img-02.jpg",
+   "start": 533473,
+   "end": 536782,
+   "move": "panL",
+   "grade": "golden",
+   "fade": 14
+  },
+  {
+   "type": "image",
+   "file": "assets/stewart/scene-12/img-05.jpg",
+   "w": 3080,
+   "h": 1980,
+   "ref": "scene-12/img-05.jpg",
+   "start": 536782,
+   "end": 541792,
+   "move": "out",
+   "grade": "golden",
+   "fade": 14
+  },
+  {
+   "type": "image",
+   "file": "assets/stewart/scene-12/img-02.jpg",
+   "w": 960,
+   "h": 639,
+   "ref": "scene-12/img-02.jpg",
+   "start": 541792,
+   "end": 546558,
+   "move": "panR",
+   "grade": "golden",
+   "fade": 14
+  },
+  {
+   "type": "image",
+   "file": "assets/stewart/scene-12/img-04.jpg",
+   "w": 1000,
+   "h": 993,
+   "ref": "scene-12/img-04.jpg",
+   "start": 546558,
+   "end": 550310,
+   "move": "rise",
+   "grade": "golden",
+   "fade": 14
+  },
+  {
+   "type": "video",
+   "file": "clips/scene_12_03.mp4",
+   "in_ms": 500,
+   "play_ms": 7000,
+   "grade": "archive",
+   "w": 1920,
+   "h": 1080,
+   "ref": "scene_12_03",
+   "audio": true,
+   "vol": 1.0,
+   "fade": 16,
+   "start": 550310,
+   "end": 557310
+  },
+  {
+   "type": "black",
+   "ref": "black",
+   "fade": 60,
+   "start": 557310,
+   "end": 566810
+  }
+ ],
+ "chapters": [
+  {
+   "start": 0,
+   "end": 42960,
+   "vignette": 0.55,
+   "grain": 0.08
+  },
+  {
+   "start": 42960,
+   "end": 78280,
+   "vignette": 0.5,
+   "grain": 0.08
+  },
+  {
+   "start": 78280,
+   "end": 150290,
+   "vignette": 0.66,
+   "grain": 0.1
+  },
+  {
+   "start": 150290,
+   "end": 192360,
+   "vignette": 0.72,
+   "grain": 0.1
+  },
+  {
+   "start": 192360,
+   "end": 253330,
+   "vignette": 0.5,
+   "grain": 0.08
+  },
+  {
+   "start": 253330,
+   "end": 289850,
+   "vignette": 0.5,
+   "grain": 0.1
+  },
+  {
+   "start": 289850,
+   "end": 329290,
+   "vignette": 0.5,
+   "grain": 0.08
+  },
+  {
+   "start": 329290,
+   "end": 363470,
+   "vignette": 0.6,
+   "grain": 0.08
+  },
+  {
+   "start": 363470,
+   "end": 407440,
+   "vignette": 0.5,
+   "grain": 0.08
+  },
+  {
+   "start": 407440,
+   "end": 457510,
+   "vignette": 0.5,
+   "grain": 0.08
+  },
+  {
+   "start": 457510,
+   "end": 498110,
+   "vignette": 0.55,
+   "grain": 0.08
+  },
+  {
+   "start": 498110,
+   "end": 566810,
+   "vignette": 0.55,
+   "grain": 0.09
+  }
+ ],
+ "overlays": [
+  {
+   "kind": "caption",
+   "start": 107836,
+   "dur": 1730,
+   "text": "In france"
+  },
+  {
+   "kind": "caption",
+   "start": 109876,
+   "dur": 2950,
+   "text": "With the british expeditionary force my"
+  },
+  {
+   "kind": "caption",
+   "start": 112476,
+   "dur": 2810,
+   "text": "Father was suffering from what was"
+  },
+  {
+   "kind": "caption",
+   "start": 114936,
+   "dur": 2970,
+   "text": "Then called severe shell shock"
+  },
+  {
+   "kind": "caption",
+   "start": 162043,
+   "dur": 1750,
+   "text": "Is that when you lost your"
+  },
+  {
+   "kind": "caption",
+   "start": 163443,
+   "dur": 900,
+   "text": "Hair at 19"
+  },
+  {
+   "kind": "caption",
+   "start": 164523,
+   "dur": 1290,
+   "text": "19 it all happened within the"
+  },
+  {
+   "kind": "caption",
+   "start": 165463,
+   "dur": 1390,
+   "text": "Space of a year it was"
+  },
+  {
+   "kind": "caption",
+   "start": 166503,
+   "dur": 1470,
+   "text": "Horrible it was horrible I"
+  },
+  {
+   "kind": "caption",
+   "start": 216065,
+   "dur": 5310,
+   "text": "Reporter asked gene roddenberry look you"
+  },
+  {
+   "kind": "caption",
+   "start": 221025,
+   "dur": 1870,
+   "text": "Know it doesn't make any sense"
+  },
+  {
+   "kind": "caption",
+   "start": 222545,
+   "dur": 1690,
+   "text": "You've got a bald actor playing"
+  },
+  {
+   "kind": "caption",
+   "start": 223885,
+   "dur": 2290,
+   "text": "This part surely by the 24th"
+  },
+  {
+   "kind": "caption",
+   "start": 225825,
+   "dur": 1430,
+   "text": "Century they will have found a"
+  },
+  {
+   "kind": "caption",
+   "start": 226905,
+   "dur": 1550,
+   "text": "Cure for male pattern"
+  },
+  {
+   "kind": "solo",
+   "start": 352010,
+   "dur": 2000,
+   "text": "Sir Patrick.",
+   "flare": true
+  },
+  {
+   "kind": "caption",
+   "start": 354310,
+   "dur": 9010,
+   "text": "It was an unlooked for an unexpected honour and I'm still somewhat bemused by the fact"
+  },
+  {
+   "kind": "caption",
+   "start": 370944,
+   "dur": 2670,
+   "text": "The the productions I adore and"
+  },
+  {
+   "kind": "caption",
+   "start": 373264,
+   "dur": 2750,
+   "text": "And and he's a rock and"
+  },
+  {
+   "kind": "caption",
+   "start": 375664,
+   "dur": 1830,
+   "text": "I feel nothing can go wrong"
+  },
+  {
+   "kind": "caption",
+   "start": 377144,
+   "dur": 1310,
+   "text": "When I'm with pat"
+  },
+  {
+   "kind": "lightleak",
+   "start": 388741,
+   "dur": 2600
+  },
+  {
+   "kind": "caption",
+   "start": 426164,
+   "dur": 2530,
+   "text": "Okay well this is sonnet 17"
+  },
+  {
+   "kind": "caption",
+   "start": 429424,
+   "dur": 2730,
+   "text": "Who will believe my verse in"
+  },
+  {
+   "kind": "caption",
+   "start": 431804,
+   "dur": 1930,
+   "text": "Time to come if it were"
+  },
+  {
+   "kind": "caption",
+   "start": 433384,
+   "dur": 900,
+   "text": "Filled"
+  },
+  {
+   "kind": "caption",
+   "start": 511637,
+   "dur": 2810,
+   "text": "I do what I do in"
+  },
+  {
+   "kind": "caption",
+   "start": 514097,
+   "dur": 2650,
+   "text": "My mother's name because"
+  },
+  {
+   "kind": "caption",
+   "start": 517897,
+   "dur": 1750,
+   "text": "I couldn't help her then"
+  },
+  {
+   "kind": "caption",
+   "start": 520737,
+   "dur": 1430,
+   "text": "Now I can"
+  },
+  {
+   "kind": "name",
+   "start": 24300,
+   "dur": 3600,
+   "name": "Ian McKellen",
+   "role": "Actor, friend of 50 years"
+  },
+  {
+   "kind": "goldmark",
+   "start": 30420,
+   "dur": 4200,
+   "text": "One line we'll come back to."
+  },
+  {
+   "kind": "caption",
+   "start": 16140,
+   "dur": 3200,
+   "text": "Almost everyone told him no.",
+   "key": true
+  },
+  {
+   "kind": "videotitle",
+   "start": 38460,
+   "dur": 4500,
+   "line1": "Sir Patrick Stewart Has Died at 86",
+   "line2": "The Life Behind the Captain"
+  },
+  {
+   "kind": "quote",
+   "start": 50920,
+   "dur": 7600,
+   "text": "\u201cin the loving care of his beloved wife Sunny,\nfollowing a brief and poignant journey with\nAlzheimer\u2019s Disease and Lewy Body Dementia.\u201d",
+   "attr": "The Stewart family",
+   "size": 56,
+   "scrim": 0.8
+  },
+  {
+   "kind": "name",
+   "start": 53140,
+   "dur": 3200,
+   "name": "Sunny Ozell",
+   "role": "Singer, his wife since 2013"
+  },
+  {
+   "kind": "quote",
+   "start": 64860,
+   "dur": 8200,
+   "text": "\u201cHe has been held in the warm embrace of family and friends,\nsurrounded by live music, prayer, tears, laughter.\u201d",
+   "attr": "The Stewart family",
+   "size": 54,
+   "scrim": 0.8
+  },
+  {
+   "kind": "chapter",
+   "start": 78280,
+   "dur": 1800,
+   "text": "Mirfield",
+   "solid": true
+  },
+  {
+   "kind": "map",
+   "start": 79880,
+   "dur": 5600,
+   "map": "uk"
+  },
+  {
+   "kind": "location",
+   "start": 84280,
+   "dur": 5600,
+   "text": "Mirfield, West Yorkshire"
+  },
+  {
+   "kind": "caption",
+   "start": 142210,
+   "dur": 4200,
+   "text": "Sneaking off to rehearsals.",
+   "key": true
+  },
+  {
+   "kind": "chapter",
+   "start": 150290,
+   "dur": 1800,
+   "text": "The Stage Years",
+   "solid": false
+  },
+  {
+   "kind": "location",
+   "start": 152390,
+   "dur": 4200,
+   "text": "Bristol",
+   "row": 0
+  },
+  {
+   "kind": "location",
+   "start": 180020,
+   "dur": 4600,
+   "text": "Stratford-upon-Avon",
+   "row": 0
+  },
+  {
+   "kind": "timeline",
+   "start": 151490,
+   "dur": 38000,
+   "items": [
+    {
+     "year": "1940",
+     "label": "Born in Mirfield",
+     "at": 600
+    },
+    {
+     "year": "~1959",
+     "label": "Bald at 19",
+     "at": 8680,
+     "anchor": "went completely bald"
+    },
+    {
+     "year": "1966",
+     "label": "Royal Shakespeare Company",
+     "at": 28530,
+     "anchor": "royal shakespeare company"
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "start": 192360,
+   "dur": 1800,
+   "text": "Almost Not Picard",
+   "solid": false
+  },
+  {
+   "kind": "location",
+   "start": 196400,
+   "dur": 4200,
+   "text": "UCLA, Los Angeles"
+  },
+  {
+   "kind": "map",
+   "start": 195260,
+   "dur": 5200,
+   "map": "arc"
+  },
+  {
+   "kind": "name",
+   "start": 199620,
+   "dur": 3400,
+   "name": "Robert Justman",
+   "role": "Star Trek producer"
+  },
+  {
+   "kind": "name",
+   "start": 206880,
+   "dur": 3400,
+   "name": "Gene Roddenberry",
+   "role": "Creator of Star Trek"
+  },
+  {
+   "kind": "stat",
+   "start": 247710,
+   "dur": 5600,
+   "to": 178,
+   "text": "Episodes",
+   "sub": "7 seasons"
+  },
+  {
+   "kind": "caption",
+   "start": 212580,
+   "dur": 3600,
+   "text": "A bald, middle-aged Shakespeare actor\nplaying a French captain?",
+   "key": true
+  },
+  {
+   "kind": "chapter",
+   "start": 253330,
+   "dur": 1800,
+   "text": "Make It So",
+   "solid": false
+  },
+  {
+   "kind": "kinetic",
+   "start": 266400,
+   "dur": 1700,
+   "text": "Make it so."
+  },
+  {
+   "kind": "kinetic",
+   "start": 267520,
+   "dur": 1700,
+   "text": "Engage."
+  },
+  {
+   "kind": "chapter",
+   "start": 289850,
+   "dur": 1800,
+   "text": "Professor X",
+   "solid": false
+  },
+  {
+   "kind": "name",
+   "start": 302170,
+   "dur": 3400,
+   "name": "Hugh Jackman",
+   "role": "Wolverine"
+  },
+  {
+   "kind": "name",
+   "start": 325730,
+   "dur": 3400,
+   "name": "Seth MacFarlane",
+   "role": "Creator, American Dad"
+  },
+  {
+   "kind": "stat",
+   "start": 298510,
+   "dur": 4800,
+   "to": 5,
+   "text": "X-Men films"
+  },
+  {
+   "kind": "quote",
+   "start": 326870,
+   "dur": 4800,
+   "text": "\u201ca great writer sound masterful.\u201d",
+   "attr": "Seth MacFarlane",
+   "size": 76,
+   "scrim": 0.55
+  },
+  {
+   "kind": "chapter",
+   "start": 329290,
+   "dur": 1800,
+   "text": "Sir Patrick",
+   "solid": false
+  },
+  {
+   "kind": "awards",
+   "start": 332750,
+   "dur": 14500,
+   "items": [
+    {
+     "title": "2 Olivier Awards",
+     "sub": "Antony and Cleopatra \u00b7 Hamlet",
+     "at": 0
+    },
+    {
+     "title": "Grammy",
+     "sub": "Narrating Peter and the Wolf",
+     "at": 4600
+    },
+    {
+     "title": "Tony nomination",
+     "sub": "Macbeth",
+     "at": 7600
+    }
+   ]
+  },
+  {
+   "kind": "chapter",
+   "start": 363470,
+   "dur": 1800,
+   "text": "Patrick and Ian",
+   "solid": false
+  },
+  {
+   "kind": "location",
+   "start": 381540,
+   "dur": 4200,
+   "text": "Broadway, New York"
+  },
+  {
+   "kind": "name",
+   "start": 400340,
+   "dur": 3400,
+   "name": "Sunny Ozell",
+   "role": "Singer"
+  },
+  {
+   "kind": "chapter",
+   "start": 407440,
+   "dur": 1800,
+   "text": "The Last Act",
+   "solid": false
+  },
+  {
+   "kind": "timeline",
+   "start": 420500,
+   "dur": 31000,
+   "items": [
+    {
+     "year": "2020",
+     "label": "A sonnet a day",
+     "at": 0
+    },
+    {
+     "year": "2023",
+     "label": "Making It So",
+     "at": 16450,
+     "anchor": "memoir"
+    },
+    {
+     "year": "2026",
+     "label": "The Sheep Detectives",
+     "at": 18790,
+     "anchor": "this year he voiced"
+    },
+    {
+     "year": "Dec 18",
+     "label": "Avengers: Doomsday",
+     "at": 30210,
+     "anchor": "december 18th"
+    }
+   ]
+  },
+  {
+   "kind": "datehold",
+   "start": 450310,
+   "dur": 7200,
+   "l1": "Avengers: Doomsday",
+   "date": "December 18"
+  },
+  {
+   "kind": "name",
+   "start": 458710,
+   "dur": 2800,
+   "name": "Hugh Jackman",
+   "role": "Actor"
+  },
+  {
+   "kind": "quote",
+   "start": 460130,
+   "dur": 7800,
+   "text": "\u201cWe lost one of the greats of stage and screen today.\nI learned so much from him.\nI will miss you, Patrick Stewart, all of my days.\u201d",
+   "attr": "Hugh Jackman",
+   "size": 60
+  },
+  {
+   "kind": "name",
+   "start": 468490,
+   "dur": 2800,
+   "name": "Jonathan Frakes",
+   "role": "Commander Riker"
+  },
+  {
+   "kind": "quote",
+   "start": 470310,
+   "dur": 6000,
+   "text": "\u201cThere is no one on this planet that I have\nacted with or directed more often.\u201d",
+   "attr": "Jonathan Frakes",
+   "size": 62
+  },
+  {
+   "kind": "name",
+   "start": 475610,
+   "dur": 2800,
+   "name": "William Shatner",
+   "role": "Captain Kirk"
+  },
+  {
+   "kind": "quote",
+   "start": 477750,
+   "dur": 5600,
+   "text": "\u201ca friend, a colleague,\nand a magnificent actor.\u201d",
+   "attr": "William Shatner",
+   "size": 72
+  },
+  {
+   "kind": "quote",
+   "start": 484390,
+   "dur": 7600,
+   "text": "\u201cwhich made him a man to rely on,\nto admire and in my case, love.\u201d",
+   "attr": "Ian McKellen",
+   "size": 68
+  },
+  {
+   "kind": "quote",
+   "start": 495310,
+   "dur": 7200,
+   "text": "\u201cThank goodness for us all that he did.\u201d",
+   "attr": "Ian McKellen",
+   "size": 84,
+   "gold": true,
+   "scrim": 0.7
+  },
+  {
+   "kind": "quote",
+   "start": 531050,
+   "dur": 6400,
+   "text": "\u201cthe peace on his face,\nan enduring reminder of his invincible grace.\u201d",
+   "attr": "The Stewart family",
+   "size": 62
+  },
+  {
+   "kind": "quote",
+   "start": 550810,
+   "dur": 6500,
+   "text": "\u201cThank you, Captain. Engage.\u201d",
+   "attr": "",
+   "size": 88,
+   "gold": true,
+   "scrim": 0.62
+  },
+  {
+   "kind": "endcard",
+   "start": 557310,
+   "dur": 9500,
+   "channel": "SENPAI",
+   "sub": "Celebrity News"
+  }
+ ],
+ "voice": [
+  {
+   "file": "audio/scene_01.wav",
+   "src_start": 0,
+   "src_end": 32420,
+   "out_start": 0,
+   "gain": 1.2023
+  },
+  {
+   "file": "audio/scene_01.wav",
+   "src_start": 32420,
+   "src_end": 37160,
+   "out_start": 33420,
+   "gain": 1.2023
+  },
+  {
+   "file": "audio/scene_02.wav",
+   "src_start": 0,
+   "src_end": 34720,
+   "out_start": 43560,
+   "gain": 1.2445
+  },
+  {
+   "file": "audio/scene_03.wav",
+   "src_start": 0,
+   "src_end": 28356,
+   "out_start": 79480,
+   "gain": 1.4791
+  },
+  {
+   "file": "audio/scene_03.wav",
+   "src_start": 28356,
+   "src_end": 60040,
+   "out_start": 118606,
+   "gain": 1.4791
+  },
+  {
+   "file": "audio/scene_04.wav",
+   "src_start": 0,
+   "src_end": 10553,
+   "out_start": 151490,
+   "gain": 1.2303
+  },
+  {
+   "file": "audio/scene_04.wav",
+   "src_start": 10553,
+   "src_end": 34240,
+   "out_start": 168673,
+   "gain": 1.2303
+  },
+  {
+   "file": "audio/scene_05.wav",
+   "src_start": 0,
+   "src_end": 22505,
+   "out_start": 193560,
+   "gain": 1.0593
+  },
+  {
+   "file": "audio/scene_05.wav",
+   "src_start": 22505,
+   "src_end": 46680,
+   "out_start": 229155,
+   "gain": 1.0593
+  },
+  {
+   "file": "audio/scene_06.wav",
+   "src_start": 0,
+   "src_end": 35320,
+   "out_start": 254530,
+   "gain": 1.1749
+  },
+  {
+   "file": "audio/scene_07.wav",
+   "src_start": 0,
+   "src_end": 38240,
+   "out_start": 291050,
+   "gain": 1.8197
+  },
+  {
+   "file": "audio/scene_08.wav",
+   "src_start": 0,
+   "src_end": 21520,
+   "out_start": 330490,
+   "gain": 1.5849
+  },
+  {
+   "file": "audio/scene_09.wav",
+   "src_start": 0,
+   "src_end": 6274,
+   "out_start": 364670,
+   "gain": 1.3183
+  },
+  {
+   "file": "audio/scene_09.wav",
+   "src_start": 6274,
+   "src_end": 16061,
+   "out_start": 379154,
+   "gain": 1.3183
+  },
+  {
+   "file": "audio/scene_09.wav",
+   "src_start": 16061,
+   "src_end": 25560,
+   "out_start": 397941,
+   "gain": 1.3183
+  },
+  {
+   "file": "audio/scene_10.wav",
+   "src_start": 0,
+   "src_end": 17524,
+   "out_start": 408640,
+   "gain": 1.2162
+  },
+  {
+   "file": "audio/scene_10.wav",
+   "src_start": 17524,
+   "src_end": 37240,
+   "out_start": 434794,
+   "gain": 1.2162
+  },
+  {
+   "file": "audio/scene_11.wav",
+   "src_start": 0,
+   "src_end": 39400,
+   "out_start": 458710,
+   "gain": 1.1749
+  },
+  {
+   "file": "audio/scene_12.wav",
+   "src_start": 0,
+   "src_end": 12677,
+   "out_start": 498710,
+   "gain": 1.3335
+  },
+  {
+   "file": "audio/scene_12.wav",
+   "src_start": 12677,
+   "src_end": 40120,
+   "out_start": 522867,
+   "gain": 1.3335
+  }
+ ],
+ "music": [
+  {
+   "file": "audio/music_emotional.mp3",
+   "start": 0,
+   "end": 96000,
+   "src_off": 0,
+   "fade_in": 400,
+   "fade_out": 1500,
+   "keys": [
+    [
+     0,
+     0.5028
+    ],
+    [
+     250,
+     0.5028
+    ],
+    [
+     500,
+     0.5028
+    ],
+    [
+     750,
+     0.5028
+    ],
+    [
+     1000,
+     0.5028
+    ],
+    [
+     1250,
+     0.5028
+    ],
+    [
+     1500,
+     0.5028
+    ],
+    [
+     1750,
+     0.95531
+    ],
+    [
+     2000,
+     0.5028
+    ],
+    [
+     2250,
+     0.5028
+    ],
+    [
+     2500,
+     0.5028
+    ],
+    [
+     2750,
+     0.5028
+    ],
+    [
+     3000,
+     0.95531
+    ],
+    [
+     3250,
+     0.95531
+    ],
+    [
+     3500,
+     0.5028
+    ],
+    [
+     3750,
+     0.5028
+    ],
+    [
+     4000,
+     0.5028
+    ],
+    [
+     4250,
+     0.5028
+    ],
+    [
+     4500,
+     0.5028
+    ],
+    [
+     4750,
+     0.5028
+    ],
+    [
+     5000,
+     0.5028
+    ],
+    [
+     5250,
+     0.5028
+    ],
+    [
+     5500,
+     0.5028
+    ],
+    [
+     5750,
+     0.5028
+    ],
+    [
+     6000,
+     0.95531
+    ],
+    [
+     6250,
+     0.95531
+    ],
+    [
+     6500,
+     0.5028
+    ],
+    [
+     6750,
+     0.5028
+    ],
+    [
+     7000,
+     0.5028
+    ],
+    [
+     7250,
+     0.5028
+    ],
+    [
+     7500,
+     0.5028
+    ],
+    [
+     7750,
+     0.5028
+    ],
+    [
+     8000,
+     0.5028
+    ],
+    [
+     8250,
+     0.5028
+    ],
+    [
+     8500,
+     0.95531
+    ],
+    [
+     8750,
+     0.5028
+    ],
+    [
+     9000,
+     0.5028
+    ],
+    [
+     9250,
+     0.5028
+    ],
+    [
+     9500,
+     0.5028
+    ],
+    [
+     9750,
+     0.5028
+    ],
+    [
+     10000,
+     0.5028
+    ],
+    [
+     10250,
+     0.5028
+    ],
+    [
+     10500,
+     0.5028
+    ],
+    [
+     10750,
+     0.5028
+    ],
+    [
+     11000,
+     0.5028
+    ],
+    [
+     11250,
+     0.5028
+    ],
+    [
+     11500,
+     0.5028
+    ],
+    [
+     11750,
+     0.5028
+    ],
+    [
+     12000,
+     0.5028
+    ],
+    [
+     12250,
+     0.5028
+    ],
+    [
+     12500,
+     0.5028
+    ],
+    [
+     12750,
+     0.95531
+    ],
+    [
+     13000,
+     0.95531
+    ],
+    [
+     13250,
+     0.5028
+    ],
+    [
+     13500,
+     0.5028
+    ],
+    [
+     13750,
+     0.5028
+    ],
+    [
+     14000,
+     0.5028
+    ],
+    [
+     14250,
+     0.5028
+    ],
+    [
+     14500,
+     0.5028
+    ],
+    [
+     14750,
+     0.5028
+    ],
+    [
+     15000,
+     0.5028
+    ],
+    [
+     15250,
+     0.5028
+    ],
+    [
+     15500,
+     0.5028
+    ],
+    [
+     15750,
+     0.95531
+    ],
+    [
+     16000,
+     0.5028
+    ],
+    [
+     16250,
+     0.5028
+    ],
+    [
+     16500,
+     0.5028
+    ],
+    [
+     16750,
+     0.5028
+    ],
+    [
+     17000,
+     0.5028
+    ],
+    [
+     17250,
+     0.5028
+    ],
+    [
+     17500,
+     0.5028
+    ],
+    [
+     17750,
+     0.5028
+    ],
+    [
+     18000,
+     0.5028
+    ],
+    [
+     18250,
+     0.95531
+    ],
+    [
+     18500,
+     0.95531
+    ],
+    [
+     18750,
+     0.5028
+    ],
+    [
+     19000,
+     0.5028
+    ],
+    [
+     19250,
+     0.5028
+    ],
+    [
+     19500,
+     0.5028
+    ],
+    [
+     19750,
+     0.5028
+    ],
+    [
+     20000,
+     0.5028
+    ],
+    [
+     20250,
+     0.5028
+    ],
+    [
+     20500,
+     0.5028
+    ],
+    [
+     20750,
+     0.5028
+    ],
+    [
+     21000,
+     0.5028
+    ],
+    [
+     21250,
+     0.5028
+    ],
+    [
+     21500,
+     0.5028
+    ],
+    [
+     21750,
+     0.5028
+    ],
+    [
+     22000,
+     0.5028
+    ],
+    [
+     22250,
+     0.5028
+    ],
+    [
+     22500,
+     0.5028
+    ],
+    [
+     22750,
+     0.5028
+    ],
+    [
+     23000,
+     0.5028
+    ],
+    [
+     23250,
+     0.5028
+    ],
+    [
+     23500,
+     0.5028
+    ],
+    [
+     23750,
+     0.5028
+    ],
+    [
+     24000,
+     0.5028
+    ],
+    [
+     24250,
+     0.5028
+    ],
+    [
+     24500,
+     0.5028
+    ],
+    [
+     24750,
+     0.5028
+    ],
+    [
+     25000,
+     0.5028
+    ],
+    [
+     25250,
+     0.5028
+    ],
+    [
+     25500,
+     0.5028
+    ],
+    [
+     25750,
+     0.5028
+    ],
+    [
+     26000,
+     0.5028
+    ],
+    [
+     26250,
+     0.5028
+    ],
+    [
+     26500,
+     0.95531
+    ],
+    [
+     26750,
+     0.95531
+    ],
+    [
+     27000,
+     0.95531
+    ],
+    [
+     27250,
+     0.5028
+    ],
+    [
+     27500,
+     0.5028
+    ],
+    [
+     27750,
+     0.5028
+    ],
+    [
+     28000,
+     0.5028
+    ],
+    [
+     28250,
+     0.5028
+    ],
+    [
+     28500,
+     0.5028
+    ],
+    [
+     28750,
+     0.5028
+    ],
+    [
+     29000,
+     0.5028
+    ],
+    [
+     29250,
+     0.5028
+    ],
+    [
+     29500,
+     0.5028
+    ],
+    [
+     29750,
+     0.5028
+    ],
+    [
+     30000,
+     0.5028
+    ],
+    [
+     30250,
+     0.5028
+    ],
+    [
+     30500,
+     0.5028
+    ],
+    [
+     30750,
+     0.5028
+    ],
+    [
+     31000,
+     0.5028
+    ],
+    [
+     31250,
+     0.5028
+    ],
+    [
+     31500,
+     0.5028
+    ],
+    [
+     31750,
+     0.5028
+    ],
+    [
+     32000,
+     0.5028
+    ],
+    [
+     32250,
+     0.5028
+    ],
+    [
+     32500,
+     0.95531
+    ],
+    [
+     32750,
+     0.95531
+    ],
+    [
+     33000,
+     0.95531
+    ],
+    [
+     33250,
+     0.95531
+    ],
+    [
+     33500,
+     0.95531
+    ],
+    [
+     33750,
+     0.5028
+    ],
+    [
+     34000,
+     0.5028
+    ],
+    [
+     34250,
+     0.5028
+    ],
+    [
+     34500,
+     0.5028
+    ],
+    [
+     34750,
+     0.5028
+    ],
+    [
+     35000,
+     0.5028
+    ],
+    [
+     35250,
+     0.5028
+    ],
+    [
+     35500,
+     0.95531
+    ],
+    [
+     35750,
+     0.5028
+    ],
+    [
+     36000,
+     0.5028
+    ],
+    [
+     36250,
+     0.5028
+    ],
+    [
+     36500,
+     0.5028
+    ],
+    [
+     36750,
+     0.5028
+    ],
+    [
+     37000,
+     0.5028
+    ],
+    [
+     37250,
+     0.5028
+    ],
+    [
+     37500,
+     0.5028
+    ],
+    [
+     37750,
+     0.5028
+    ],
+    [
+     38000,
+     0.95531
+    ],
+    [
+     38250,
+     0.95531
+    ],
+    [
+     38500,
+     0.95531
+    ],
+    [
+     38750,
+     0.95531
+    ],
+    [
+     39000,
+     0.95531
+    ],
+    [
+     39250,
+     0.95531
+    ],
+    [
+     39500,
+     0.95531
+    ],
+    [
+     39750,
+     0.95531
+    ],
+    [
+     40000,
+     0.95531
+    ],
+    [
+     40250,
+     0.95531
+    ],
+    [
+     40500,
+     0.95531
+    ],
+    [
+     40750,
+     0.95531
+    ],
+    [
+     41000,
+     0.95531
+    ],
+    [
+     41250,
+     0.95531
+    ],
+    [
+     41500,
+     0.95531
+    ],
+    [
+     41750,
+     0.95531
+    ],
+    [
+     42000,
+     0.95531
+    ],
+    [
+     42250,
+     0.95531
+    ],
+    [
+     42500,
+     0.95531
+    ],
+    [
+     42750,
+     0.95531
+    ],
+    [
+     43000,
+     0.0
+    ],
+    [
+     43250,
+     0.0
+    ],
+    [
+     43500,
+     0.0
+    ],
+    [
+     43750,
+     0.0
+    ],
+    [
+     44000,
+     0.0
+    ],
+    [
+     44250,
+     0.0
+    ],
+    [
+     44500,
+     0.0
+    ],
+    [
+     44750,
+     0.0
+    ],
+    [
+     45000,
+     0.0
+    ],
+    [
+     45250,
+     0.0
+    ],
+    [
+     45500,
+     0.0
+    ],
+    [
+     45750,
+     0.0
+    ],
+    [
+     46000,
+     0.0
+    ],
+    [
+     46250,
+     0.0
+    ],
+    [
+     46500,
+     0.0
+    ],
+    [
+     46750,
+     0.0
+    ],
+    [
+     47000,
+     0.0
+    ],
+    [
+     47250,
+     0.0
+    ],
+    [
+     47500,
+     0.0
+    ],
+    [
+     47750,
+     0.0
+    ],
+    [
+     48000,
+     0.0
+    ],
+    [
+     48250,
+     0.0
+    ],
+    [
+     48500,
+     0.0
+    ],
+    [
+     48750,
+     0.0
+    ],
+    [
+     49000,
+     0.0
+    ],
+    [
+     49250,
+     0.0
+    ],
+    [
+     49500,
+     0.0
+    ],
+    [
+     49750,
+     0.5028
+    ],
+    [
+     50000,
+     0.5028
+    ],
+    [
+     50250,
+     0.5028
+    ],
+    [
+     50500,
+     0.5028
+    ],
+    [
+     50750,
+     0.5028
+    ],
+    [
+     51000,
+     0.5028
+    ],
+    [
+     51250,
+     0.5028
+    ],
+    [
+     51500,
+     0.5028
+    ],
+    [
+     51750,
+     0.5028
+    ],
+    [
+     52000,
+     0.5028
+    ],
+    [
+     52250,
+     0.5028
+    ],
+    [
+     52500,
+     0.5028
+    ],
+    [
+     52750,
+     0.5028
+    ],
+    [
+     53000,
+     0.5028
+    ],
+    [
+     53250,
+     0.5028
+    ],
+    [
+     53500,
+     0.5028
+    ],
+    [
+     53750,
+     0.5028
+    ],
+    [
+     54000,
+     0.5028
+    ],
+    [
+     54250,
+     0.5028
+    ],
+    [
+     54500,
+     0.5028
+    ],
+    [
+     54750,
+     0.5028
+    ],
+    [
+     55000,
+     0.5028
+    ],
+    [
+     55250,
+     0.5028
+    ],
+    [
+     55500,
+     0.5028
+    ],
+    [
+     55750,
+     0.5028
+    ],
+    [
+     56000,
+     0.5028
+    ],
+    [
+     56250,
+     0.5028
+    ],
+    [
+     56500,
+     0.5028
+    ],
+    [
+     56750,
+     0.5028
+    ],
+    [
+     57000,
+     0.5028
+    ],
+    [
+     57250,
+     0.5028
+    ],
+    [
+     57500,
+     0.5028
+    ],
+    [
+     57750,
+     0.5028
+    ],
+    [
+     58000,
+     0.5028
+    ],
+    [
+     58250,
+     0.5028
+    ],
+    [
+     58500,
+     0.5028
+    ],
+    [
+     58750,
+     0.95531
+    ],
+    [
+     59000,
+     0.95531
+    ],
+    [
+     59250,
+     0.5028
+    ],
+    [
+     59500,
+     0.5028
+    ],
+    [
+     59750,
+     0.5028
+    ],
+    [
+     60000,
+     0.5028
+    ],
+    [
+     60250,
+     0.5028
+    ],
+    [
+     60500,
+     0.5028
+    ],
+    [
+     60750,
+     0.5028
+    ],
+    [
+     61000,
+     0.5028
+    ],
+    [
+     61250,
+     0.5028
+    ],
+    [
+     61500,
+     0.5028
+    ],
+    [
+     61750,
+     0.5028
+    ],
+    [
+     62000,
+     0.95531
+    ],
+    [
+     62250,
+     0.95531
+    ],
+    [
+     62500,
+     0.5028
+    ],
+    [
+     62750,
+     0.5028
+    ],
+    [
+     63000,
+     0.5028
+    ],
+    [
+     63250,
+     0.5028
+    ],
+    [
+     63500,
+     0.5028
+    ],
+    [
+     63750,
+     0.5028
+    ],
+    [
+     64000,
+     0.5028
+    ],
+    [
+     64250,
+     0.5028
+    ],
+    [
+     64500,
+     0.5028
+    ],
+    [
+     64750,
+     0.95531
+    ],
+    [
+     65000,
+     0.5028
+    ],
+    [
+     65250,
+     0.5028
+    ],
+    [
+     65500,
+     0.5028
+    ],
+    [
+     65750,
+     0.5028
+    ],
+    [
+     66000,
+     0.5028
+    ],
+    [
+     66250,
+     0.5028
+    ],
+    [
+     66500,
+     0.5028
+    ],
+    [
+     66750,
+     0.5028
+    ],
+    [
+     67000,
+     0.5028
+    ],
+    [
+     67250,
+     0.5028
+    ],
+    [
+     67500,
+     0.5028
+    ],
+    [
+     67750,
+     0.5028
+    ],
+    [
+     68000,
+     0.5028
+    ],
+    [
+     68250,
+     0.5028
+    ],
+    [
+     68500,
+     0.5028
+    ],
+    [
+     68750,
+     0.5028
+    ],
+    [
+     69000,
+     0.5028
+    ],
+    [
+     69250,
+     0.5028
+    ],
+    [
+     69500,
+     0.5028
+    ],
+    [
+     69750,
+     0.5028
+    ],
+    [
+     70000,
+     0.5028
+    ],
+    [
+     70250,
+     0.5028
+    ],
+    [
+     70500,
+     0.95531
+    ],
+    [
+     70750,
+     0.95531
+    ],
+    [
+     71000,
+     0.95531
+    ],
+    [
+     71250,
+     0.5028
+    ],
+    [
+     71500,
+     0.95531
+    ],
+    [
+     71750,
+     0.5028
+    ],
+    [
+     72000,
+     0.5028
+    ],
+    [
+     72250,
+     0.95531
+    ],
+    [
+     72500,
+     0.95531
+    ],
+    [
+     72750,
+     0.95531
+    ],
+    [
+     73000,
+     0.5028
+    ],
+    [
+     73250,
+     0.5028
+    ],
+    [
+     73500,
+     0.5028
+    ],
+    [
+     73750,
+     0.5028
+    ],
+    [
+     74000,
+     0.5028
+    ],
+    [
+     74250,
+     0.5028
+    ],
+    [
+     74500,
+     0.95531
+    ],
+    [
+     74750,
+     0.5028
+    ],
+    [
+     75000,
+     0.5028
+    ],
+    [
+     75250,
+     0.5028
+    ],
+    [
+     75500,
+     0.5028
+    ],
+    [
+     75750,
+     0.5028
+    ],
+    [
+     76000,
+     0.5028
+    ],
+    [
+     76250,
+     0.5028
+    ],
+    [
+     76500,
+     0.5028
+    ],
+    [
+     76750,
+     0.5028
+    ],
+    [
+     77000,
+     0.5028
+    ],
+    [
+     77250,
+     0.5028
+    ],
+    [
+     77500,
+     0.5028
+    ],
+    [
+     77750,
+     0.5028
+    ],
+    [
+     78000,
+     0.5028
+    ],
+    [
+     78250,
+     0.95531
+    ],
+    [
+     78500,
+     0.95531
+    ],
+    [
+     78750,
+     0.95531
+    ],
+    [
+     79000,
+     0.95531
+    ],
+    [
+     79250,
+     0.95531
+    ],
+    [
+     79500,
+     0.5028
+    ],
+    [
+     79750,
+     0.5028
+    ],
+    [
+     80000,
+     0.5028
+    ],
+    [
+     80250,
+     0.5028
+    ],
+    [
+     80500,
+     0.5028
+    ],
+    [
+     80750,
+     0.5028
+    ],
+    [
+     81000,
+     0.5028
+    ],
+    [
+     81250,
+     0.5028
+    ],
+    [
+     81500,
+     0.5028
+    ],
+    [
+     81750,
+     0.5028
+    ],
+    [
+     82000,
+     0.5028
+    ],
+    [
+     82250,
+     0.5028
+    ],
+    [
+     82500,
+     0.5028
+    ],
+    [
+     82750,
+     0.5028
+    ],
+    [
+     83000,
+     0.5028
+    ],
+    [
+     83250,
+     0.5028
+    ],
+    [
+     83500,
+     0.5028
+    ],
+    [
+     83750,
+     0.5028
+    ],
+    [
+     84000,
+     0.5028
+    ],
+    [
+     84250,
+     0.5028
+    ],
+    [
+     84500,
+     0.5028
+    ],
+    [
+     84750,
+     0.5028
+    ],
+    [
+     85000,
+     0.5028
+    ],
+    [
+     85250,
+     0.5028
+    ],
+    [
+     85500,
+     0.5028
+    ],
+    [
+     85750,
+     0.5028
+    ],
+    [
+     86000,
+     0.95531
+    ],
+    [
+     86250,
+     0.5028
+    ],
+    [
+     86500,
+     0.5028
+    ],
+    [
+     86750,
+     0.5028
+    ],
+    [
+     87000,
+     0.5028
+    ],
+    [
+     87250,
+     0.5028
+    ],
+    [
+     87500,
+     0.5028
+    ],
+    [
+     87750,
+     0.5028
+    ],
+    [
+     88000,
+     0.95531
+    ],
+    [
+     88250,
+     0.5028
+    ],
+    [
+     88500,
+     0.5028
+    ],
+    [
+     88750,
+     0.5028
+    ],
+    [
+     89000,
+     0.5028
+    ],
+    [
+     89250,
+     0.5028
+    ],
+    [
+     89500,
+     0.5028
+    ],
+    [
+     89750,
+     0.5028
+    ],
+    [
+     90000,
+     0.5028
+    ],
+    [
+     90250,
+     0.95531
+    ],
+    [
+     90500,
+     0.5028
+    ],
+    [
+     90750,
+     0.5028
+    ],
+    [
+     91000,
+     0.5028
+    ],
+    [
+     91250,
+     0.5028
+    ],
+    [
+     91500,
+     0.5028
+    ],
+    [
+     91750,
+     0.5028
+    ],
+    [
+     92000,
+     0.5028
+    ],
+    [
+     92250,
+     0.5028
+    ],
+    [
+     92500,
+     0.5028
+    ],
+    [
+     92750,
+     0.5028
+    ],
+    [
+     93000,
+     0.5028
+    ],
+    [
+     93250,
+     0.5028
+    ],
+    [
+     93500,
+     0.5028
+    ],
+    [
+     93750,
+     0.5028
+    ],
+    [
+     94000,
+     0.5028
+    ],
+    [
+     94250,
+     0.5028
+    ],
+    [
+     94500,
+     0.1257
+    ],
+    [
+     94750,
+     0.1257
+    ],
+    [
+     95000,
+     0.1257
+    ],
+    [
+     95250,
+     0.1257
+    ],
+    [
+     95500,
+     0.1257
+    ],
+    [
+     95750,
+     0.1257
+    ],
+    [
+     96000,
+     0.1257
+    ],
+    [
+     96250,
+     0.1257
+    ]
+   ]
+  },
+  {
+   "file": "audio/music_emotional.mp3",
+   "start": 94500,
+   "end": 151290,
+   "src_off": 0,
+   "fade_in": 400,
+   "fade_out": 2000,
+   "keys": [
+    [
+     94500,
+     0.1257
+    ],
+    [
+     94750,
+     0.1257
+    ],
+    [
+     95000,
+     0.1257
+    ],
+    [
+     95250,
+     0.1257
+    ],
+    [
+     95500,
+     0.1257
+    ],
+    [
+     95750,
+     0.1257
+    ],
+    [
+     96000,
+     0.1257
+    ],
+    [
+     96250,
+     0.1257
+    ],
+    [
+     96500,
+     0.1257
+    ],
+    [
+     96750,
+     0.1257
+    ],
+    [
+     97000,
+     0.1257
+    ],
+    [
+     97250,
+     0.1257
+    ],
+    [
+     97500,
+     0.1257
+    ],
+    [
+     97750,
+     0.1257
+    ],
+    [
+     98000,
+     0.1257
+    ],
+    [
+     98250,
+     0.1257
+    ],
+    [
+     98500,
+     0.1257
+    ],
+    [
+     98750,
+     0.1257
+    ],
+    [
+     99000,
+     0.1257
+    ],
+    [
+     99250,
+     0.1257
+    ],
+    [
+     99500,
+     0.1257
+    ],
+    [
+     99750,
+     0.1257
+    ],
+    [
+     100000,
+     0.1257
+    ],
+    [
+     100250,
+     0.1257
+    ],
+    [
+     100500,
+     0.1257
+    ],
+    [
+     100750,
+     0.1257
+    ],
+    [
+     101000,
+     0.1257
+    ],
+    [
+     101250,
+     0.1257
+    ],
+    [
+     101500,
+     0.1257
+    ],
+    [
+     101750,
+     0.1257
+    ],
+    [
+     102000,
+     0.1257
+    ],
+    [
+     102250,
+     0.1257
+    ],
+    [
+     102500,
+     0.1257
+    ],
+    [
+     102750,
+     0.1257
+    ],
+    [
+     103000,
+     0.5028
+    ],
+    [
+     103250,
+     0.5028
+    ],
+    [
+     103500,
+     0.5028
+    ],
+    [
+     103750,
+     0.5028
+    ],
+    [
+     104000,
+     0.5028
+    ],
+    [
+     104250,
+     0.5028
+    ],
+    [
+     104500,
+     0.5028
+    ],
+    [
+     104750,
+     0.5028
+    ],
+    [
+     105000,
+     0.5028
+    ],
+    [
+     105250,
+     0.5028
+    ],
+    [
+     105500,
+     0.5028
+    ],
+    [
+     105750,
+     0.5028
+    ],
+    [
+     106000,
+     0.5028
+    ],
+    [
+     106250,
+     0.5028
+    ],
+    [
+     106500,
+     0.5028
+    ],
+    [
+     106750,
+     0.5028
+    ],
+    [
+     107000,
+     0.5028
+    ],
+    [
+     107250,
+     0.95531
+    ],
+    [
+     107500,
+     0.95531
+    ],
+    [
+     107750,
+     0.10056
+    ],
+    [
+     108000,
+     0.10056
+    ],
+    [
+     108250,
+     0.10056
+    ],
+    [
+     108500,
+     0.10056
+    ],
+    [
+     108750,
+     0.10056
+    ],
+    [
+     109000,
+     0.10056
+    ],
+    [
+     109250,
+     0.10056
+    ],
+    [
+     109500,
+     0.10056
+    ],
+    [
+     109750,
+     0.10056
+    ],
+    [
+     110000,
+     0.10056
+    ],
+    [
+     110250,
+     0.10056
+    ],
+    [
+     110500,
+     0.10056
+    ],
+    [
+     110750,
+     0.10056
+    ],
+    [
+     111000,
+     0.10056
+    ],
+    [
+     111250,
+     0.10056
+    ],
+    [
+     111500,
+     0.10056
+    ],
+    [
+     111750,
+     0.10056
+    ],
+    [
+     112000,
+     0.10056
+    ],
+    [
+     112250,
+     0.10056
+    ],
+    [
+     112500,
+     0.10056
+    ],
+    [
+     112750,
+     0.10056
+    ],
+    [
+     113000,
+     0.10056
+    ],
+    [
+     113250,
+     0.10056
+    ],
+    [
+     113500,
+     0.10056
+    ],
+    [
+     113750,
+     0.10056
+    ],
+    [
+     114000,
+     0.10056
+    ],
+    [
+     114250,
+     0.10056
+    ],
+    [
+     114500,
+     0.10056
+    ],
+    [
+     114750,
+     0.10056
+    ],
+    [
+     115000,
+     0.10056
+    ],
+    [
+     115250,
+     0.10056
+    ],
+    [
+     115500,
+     0.10056
+    ],
+    [
+     115750,
+     0.10056
+    ],
+    [
+     116000,
+     0.10056
+    ],
+    [
+     116250,
+     0.10056
+    ],
+    [
+     116500,
+     0.10056
+    ],
+    [
+     116750,
+     0.10056
+    ],
+    [
+     117000,
+     0.10056
+    ],
+    [
+     117250,
+     0.10056
+    ],
+    [
+     117500,
+     0.10056
+    ],
+    [
+     117750,
+     0.10056
+    ],
+    [
+     118000,
+     0.10056
+    ],
+    [
+     118250,
+     0.10056
+    ],
+    [
+     118500,
+     0.10056
+    ],
+    [
+     118750,
+     0.5028
+    ],
+    [
+     119000,
+     0.5028
+    ],
+    [
+     119250,
+     0.5028
+    ],
+    [
+     119500,
+     0.5028
+    ],
+    [
+     119750,
+     0.5028
+    ],
+    [
+     120000,
+     0.5028
+    ],
+    [
+     120250,
+     0.5028
+    ],
+    [
+     120500,
+     0.5028
+    ],
+    [
+     120750,
+     0.5028
+    ],
+    [
+     121000,
+     0.95531
+    ],
+    [
+     121250,
+     0.5028
+    ],
+    [
+     121500,
+     0.5028
+    ],
+    [
+     121750,
+     0.5028
+    ],
+    [
+     122000,
+     0.5028
+    ],
+    [
+     122250,
+     0.5028
+    ],
+    [
+     122500,
+     0.5028
+    ],
+    [
+     122750,
+     0.5028
+    ],
+    [
+     123000,
+     0.5028
+    ],
+    [
+     123250,
+     0.5028
+    ],
+    [
+     123500,
+     0.5028
+    ],
+    [
+     123750,
+     0.5028
+    ],
+    [
+     124000,
+     0.5028
+    ],
+    [
+     124250,
+     0.95531
+    ],
+    [
+     124500,
+     0.5028
+    ],
+    [
+     124750,
+     0.5028
+    ],
+    [
+     125000,
+     0.5028
+    ],
+    [
+     125250,
+     0.5028
+    ],
+    [
+     125500,
+     0.5028
+    ],
+    [
+     125750,
+     0.5028
+    ],
+    [
+     126000,
+     0.5028
+    ],
+    [
+     126250,
+     0.5028
+    ],
+    [
+     126500,
+     0.5028
+    ],
+    [
+     126750,
+     0.5028
+    ],
+    [
+     127000,
+     0.5028
+    ],
+    [
+     127250,
+     0.5028
+    ],
+    [
+     127500,
+     0.5028
+    ],
+    [
+     127750,
+     0.5028
+    ],
+    [
+     128000,
+     0.95531
+    ],
+    [
+     128250,
+     0.95531
+    ],
+    [
+     128500,
+     0.5028
+    ],
+    [
+     128750,
+     0.5028
+    ],
+    [
+     129000,
+     0.5028
+    ],
+    [
+     129250,
+     0.5028
+    ],
+    [
+     129500,
+     0.5028
+    ],
+    [
+     129750,
+     0.5028
+    ],
+    [
+     130000,
+     0.5028
+    ],
+    [
+     130250,
+     0.95531
+    ],
+    [
+     130500,
+     0.5028
+    ],
+    [
+     130750,
+     0.5028
+    ],
+    [
+     131000,
+     0.5028
+    ],
+    [
+     131250,
+     0.5028
+    ],
+    [
+     131500,
+     0.5028
+    ],
+    [
+     131750,
+     0.5028
+    ],
+    [
+     132000,
+     0.5028
+    ],
+    [
+     132250,
+     0.5028
+    ],
+    [
+     132500,
+     0.5028
+    ],
+    [
+     132750,
+     0.5028
+    ],
+    [
+     133000,
+     0.5028
+    ],
+    [
+     133250,
+     0.5028
+    ],
+    [
+     133500,
+     0.5028
+    ],
+    [
+     133750,
+     0.5028
+    ],
+    [
+     134000,
+     0.5028
+    ],
+    [
+     134250,
+     0.5028
+    ],
+    [
+     134500,
+     0.5028
+    ],
+    [
+     134750,
+     0.5028
+    ],
+    [
+     135000,
+     0.5028
+    ],
+    [
+     135250,
+     0.5028
+    ],
+    [
+     135500,
+     0.5028
+    ],
+    [
+     135750,
+     0.5028
+    ],
+    [
+     136000,
+     0.5028
+    ],
+    [
+     136250,
+     0.5028
+    ],
+    [
+     136500,
+     0.5028
+    ],
+    [
+     136750,
+     0.5028
+    ],
+    [
+     137000,
+     0.95531
+    ],
+    [
+     137250,
+     0.5028
+    ],
+    [
+     137500,
+     0.5028
+    ],
+    [
+     137750,
+     0.5028
+    ],
+    [
+     138000,
+     0.5028
+    ],
+    [
+     138250,
+     0.5028
+    ],
+    [
+     138500,
+     0.5028
+    ],
+    [
+     138750,
+     0.5028
+    ],
+    [
+     139000,
+     0.5028
+    ],
+    [
+     139250,
+     0.5028
+    ],
+    [
+     139500,
+     0.5028
+    ],
+    [
+     139750,
+     0.5028
+    ],
+    [
+     140000,
+     0.5028
+    ],
+    [
+     140250,
+     0.5028
+    ],
+    [
+     140500,
+     0.5028
+    ],
+    [
+     140750,
+     0.95531
+    ],
+    [
+     141000,
+     0.5028
+    ],
+    [
+     141250,
+     0.5028
+    ],
+    [
+     141500,
+     0.5028
+    ],
+    [
+     141750,
+     0.5028
+    ],
+    [
+     142000,
+     0.5028
+    ],
+    [
+     142250,
+     0.5028
+    ],
+    [
+     142500,
+     0.5028
+    ],
+    [
+     142750,
+     0.5028
+    ],
+    [
+     143000,
+     0.5028
+    ],
+    [
+     143250,
+     0.5028
+    ],
+    [
+     143500,
+     0.5028
+    ],
+    [
+     143750,
+     0.5028
+    ],
+    [
+     144000,
+     0.5028
+    ],
+    [
+     144250,
+     0.5028
+    ],
+    [
+     144500,
+     0.5028
+    ],
+    [
+     144750,
+     0.5028
+    ],
+    [
+     145000,
+     0.5028
+    ],
+    [
+     145250,
+     0.5028
+    ],
+    [
+     145500,
+     0.5028
+    ],
+    [
+     145750,
+     0.5028
+    ],
+    [
+     146000,
+     0.5028
+    ],
+    [
+     146250,
+     0.5028
+    ],
+    [
+     146500,
+     0.5028
+    ],
+    [
+     146750,
+     0.5028
+    ],
+    [
+     147000,
+     0.5028
+    ],
+    [
+     147250,
+     0.5028
+    ],
+    [
+     147500,
+     0.5028
+    ],
+    [
+     147750,
+     0.5028
+    ],
+    [
+     148000,
+     0.5028
+    ],
+    [
+     148250,
+     0.95531
+    ],
+    [
+     148500,
+     0.95531
+    ],
+    [
+     148750,
+     0.5028
+    ],
+    [
+     149000,
+     0.5028
+    ],
+    [
+     149250,
+     0.5028
+    ],
+    [
+     149500,
+     0.5028
+    ],
+    [
+     149750,
+     0.5028
+    ],
+    [
+     150000,
+     0.95531
+    ],
+    [
+     150250,
+     0.95531
+    ],
+    [
+     150500,
+     0.95531
+    ],
+    [
+     150750,
+     0.95531
+    ],
+    [
+     151000,
+     0.95531
+    ],
+    [
+     151250,
+     0.95531
+    ],
+    [
+     151500,
+     0.5028
+    ]
+   ]
+  },
+  {
+   "file": "audio/music_stage.mp3",
+   "start": 149290,
+   "end": 238560,
+   "src_off": 0,
+   "fade_in": 2000,
+   "fade_out": 2000,
+   "keys": [
+    [
+     149290,
+     0.19548
+    ],
+    [
+     149540,
+     0.19548
+    ],
+    [
+     149790,
+     0.19548
+    ],
+    [
+     150040,
+     0.3714
+    ],
+    [
+     150290,
+     0.3714
+    ],
+    [
+     150540,
+     0.3714
+    ],
+    [
+     150790,
+     0.3714
+    ],
+    [
+     151040,
+     0.3714
+    ],
+    [
+     151290,
+     0.3714
+    ],
+    [
+     151540,
+     0.19548
+    ],
+    [
+     151790,
+     0.19548
+    ],
+    [
+     152040,
+     0.19548
+    ],
+    [
+     152290,
+     0.19548
+    ],
+    [
+     152540,
+     0.19548
+    ],
+    [
+     152790,
+     0.19548
+    ],
+    [
+     153040,
+     0.19548
+    ],
+    [
+     153290,
+     0.19548
+    ],
+    [
+     153540,
+     0.19548
+    ],
+    [
+     153790,
+     0.19548
+    ],
+    [
+     154040,
+     0.19548
+    ],
+    [
+     154290,
+     0.19548
+    ],
+    [
+     154540,
+     0.19548
+    ],
+    [
+     154790,
+     0.19548
+    ],
+    [
+     155040,
+     0.19548
+    ],
+    [
+     155290,
+     0.19548
+    ],
+    [
+     155540,
+     0.19548
+    ],
+    [
+     155790,
+     0.19548
+    ],
+    [
+     156040,
+     0.19548
+    ],
+    [
+     156290,
+     0.19548
+    ],
+    [
+     156540,
+     0.19548
+    ],
+    [
+     156790,
+     0.19548
+    ],
+    [
+     157040,
+     0.19548
+    ],
+    [
+     157290,
+     0.19548
+    ],
+    [
+     157540,
+     0.19548
+    ],
+    [
+     157790,
+     0.19548
+    ],
+    [
+     158040,
+     0.19548
+    ],
+    [
+     158290,
+     0.19548
+    ],
+    [
+     158540,
+     0.19548
+    ],
+    [
+     158790,
+     0.19548
+    ],
+    [
+     159040,
+     0.19548
+    ],
+    [
+     159290,
+     0.19548
+    ],
+    [
+     159540,
+     0.19548
+    ],
+    [
+     159790,
+     0.3714
+    ],
+    [
+     160040,
+     0.19548
+    ],
+    [
+     160290,
+     0.19548
+    ],
+    [
+     160540,
+     0.19548
+    ],
+    [
+     160790,
+     0.19548
+    ],
+    [
+     161040,
+     0.19548
+    ],
+    [
+     161290,
+     0.19548
+    ],
+    [
+     161540,
+     0.19548
+    ],
+    [
+     161790,
+     0.3714
+    ],
+    [
+     162040,
+     0.0391
+    ],
+    [
+     162290,
+     0.0391
+    ],
+    [
+     162540,
+     0.0391
+    ],
+    [
+     162790,
+     0.0391
+    ],
+    [
+     163040,
+     0.0391
+    ],
+    [
+     163290,
+     0.0391
+    ],
+    [
+     163540,
+     0.0391
+    ],
+    [
+     163790,
+     0.0391
+    ],
+    [
+     164040,
+     0.0391
+    ],
+    [
+     164290,
+     0.0391
+    ],
+    [
+     164540,
+     0.0391
+    ],
+    [
+     164790,
+     0.0391
+    ],
+    [
+     165040,
+     0.0391
+    ],
+    [
+     165290,
+     0.0391
+    ],
+    [
+     165540,
+     0.0391
+    ],
+    [
+     165790,
+     0.0391
+    ],
+    [
+     166040,
+     0.0391
+    ],
+    [
+     166290,
+     0.0391
+    ],
+    [
+     166540,
+     0.0391
+    ],
+    [
+     166790,
+     0.0391
+    ],
+    [
+     167040,
+     0.0391
+    ],
+    [
+     167290,
+     0.0391
+    ],
+    [
+     167540,
+     0.0391
+    ],
+    [
+     167790,
+     0.0391
+    ],
+    [
+     168040,
+     0.0391
+    ],
+    [
+     168290,
+     0.0391
+    ],
+    [
+     168540,
+     0.0391
+    ],
+    [
+     168790,
+     0.19548
+    ],
+    [
+     169040,
+     0.19548
+    ],
+    [
+     169290,
+     0.19548
+    ],
+    [
+     169540,
+     0.19548
+    ],
+    [
+     169790,
+     0.19548
+    ],
+    [
+     170040,
+     0.19548
+    ],
+    [
+     170290,
+     0.19548
+    ],
+    [
+     170540,
+     0.19548
+    ],
+    [
+     170790,
+     0.19548
+    ],
+    [
+     171040,
+     0.19548
+    ],
+    [
+     171290,
+     0.19548
+    ],
+    [
+     171540,
+     0.19548
+    ],
+    [
+     171790,
+     0.19548
+    ],
+    [
+     172040,
+     0.19548
+    ],
+    [
+     172290,
+     0.19548
+    ],
+    [
+     172540,
+     0.19548
+    ],
+    [
+     172790,
+     0.19548
+    ],
+    [
+     173040,
+     0.19548
+    ],
+    [
+     173290,
+     0.19548
+    ],
+    [
+     173540,
+     0.3714
+    ],
+    [
+     173790,
+     0.3714
+    ],
+    [
+     174040,
+     0.19548
+    ],
+    [
+     174290,
+     0.19548
+    ],
+    [
+     174540,
+     0.19548
+    ],
+    [
+     174790,
+     0.19548
+    ],
+    [
+     175040,
+     0.19548
+    ],
+    [
+     175290,
+     0.19548
+    ],
+    [
+     175540,
+     0.19548
+    ],
+    [
+     175790,
+     0.19548
+    ],
+    [
+     176040,
+     0.19548
+    ],
+    [
+     176290,
+     0.19548
+    ],
+    [
+     176540,
+     0.19548
+    ],
+    [
+     176790,
+     0.19548
+    ],
+    [
+     177040,
+     0.19548
+    ],
+    [
+     177290,
+     0.19548
+    ],
+    [
+     177540,
+     0.19548
+    ],
+    [
+     177790,
+     0.3714
+    ],
+    [
+     178040,
+     0.3714
+    ],
+    [
+     178290,
+     0.19548
+    ],
+    [
+     178540,
+     0.19548
+    ],
+    [
+     178790,
+     0.19548
+    ],
+    [
+     179040,
+     0.19548
+    ],
+    [
+     179290,
+     0.3714
+    ],
+    [
+     179540,
+     0.19548
+    ],
+    [
+     179790,
+     0.19548
+    ],
+    [
+     180040,
+     0.19548
+    ],
+    [
+     180290,
+     0.19548
+    ],
+    [
+     180540,
+     0.19548
+    ],
+    [
+     180790,
+     0.19548
+    ],
+    [
+     181040,
+     0.19548
+    ],
+    [
+     181290,
+     0.19548
+    ],
+    [
+     181540,
+     0.19548
+    ],
+    [
+     181790,
+     0.19548
+    ],
+    [
+     182040,
+     0.19548
+    ],
+    [
+     182290,
+     0.19548
+    ],
+    [
+     182540,
+     0.19548
+    ],
+    [
+     182790,
+     0.19548
+    ],
+    [
+     183040,
+     0.19548
+    ],
+    [
+     183290,
+     0.19548
+    ],
+    [
+     183540,
+     0.19548
+    ],
+    [
+     183790,
+     0.19548
+    ],
+    [
+     184040,
+     0.19548
+    ],
+    [
+     184290,
+     0.19548
+    ],
+    [
+     184540,
+     0.19548
+    ],
+    [
+     184790,
+     0.19548
+    ],
+    [
+     185040,
+     0.19548
+    ],
+    [
+     185290,
+     0.19548
+    ],
+    [
+     185540,
+     0.19548
+    ],
+    [
+     185790,
+     0.19548
+    ],
+    [
+     186040,
+     0.19548
+    ],
+    [
+     186290,
+     0.19548
+    ],
+    [
+     186540,
+     0.19548
+    ],
+    [
+     186790,
+     0.19548
+    ],
+    [
+     187040,
+     0.19548
+    ],
+    [
+     187290,
+     0.19548
+    ],
+    [
+     187540,
+     0.19548
+    ],
+    [
+     187790,
+     0.19548
+    ],
+    [
+     188040,
+     0.19548
+    ],
+    [
+     188290,
+     0.19548
+    ],
+    [
+     188540,
+     0.19548
+    ],
+    [
+     188790,
+     0.19548
+    ],
+    [
+     189040,
+     0.19548
+    ],
+    [
+     189290,
+     0.3714
+    ],
+    [
+     189540,
+     0.19548
+    ],
+    [
+     189790,
+     0.19548
+    ],
+    [
+     190040,
+     0.19548
+    ],
+    [
+     190290,
+     0.19548
+    ],
+    [
+     190540,
+     0.19548
+    ],
+    [
+     190790,
+     0.19548
+    ],
+    [
+     191040,
+     0.19548
+    ],
+    [
+     191290,
+     0.19548
+    ],
+    [
+     191540,
+     0.19548
+    ],
+    [
+     191790,
+     0.19548
+    ],
+    [
+     192040,
+     0.3714
+    ],
+    [
+     192290,
+     0.3714
+    ],
+    [
+     192540,
+     0.3714
+    ],
+    [
+     192790,
+     0.3714
+    ],
+    [
+     193040,
+     0.3714
+    ],
+    [
+     193290,
+     0.3714
+    ],
+    [
+     193540,
+     0.19548
+    ],
+    [
+     193790,
+     0.19548
+    ],
+    [
+     194040,
+     0.19548
+    ],
+    [
+     194290,
+     0.19548
+    ],
+    [
+     194540,
+     0.19548
+    ],
+    [
+     194790,
+     0.19548
+    ],
+    [
+     195040,
+     0.19548
+    ],
+    [
+     195290,
+     0.19548
+    ],
+    [
+     195540,
+     0.19548
+    ],
+    [
+     195790,
+     0.19548
+    ],
+    [
+     196040,
+     0.19548
+    ],
+    [
+     196290,
+     0.19548
+    ],
+    [
+     196540,
+     0.19548
+    ],
+    [
+     196790,
+     0.19548
+    ],
+    [
+     197040,
+     0.3714
+    ],
+    [
+     197290,
+     0.19548
+    ],
+    [
+     197540,
+     0.19548
+    ],
+    [
+     197790,
+     0.19548
+    ],
+    [
+     198040,
+     0.19548
+    ],
+    [
+     198290,
+     0.19548
+    ],
+    [
+     198540,
+     0.19548
+    ],
+    [
+     198790,
+     0.19548
+    ],
+    [
+     199040,
+     0.19548
+    ],
+    [
+     199290,
+     0.19548
+    ],
+    [
+     199540,
+     0.19548
+    ],
+    [
+     199790,
+     0.19548
+    ],
+    [
+     200040,
+     0.19548
+    ],
+    [
+     200290,
+     0.19548
+    ],
+    [
+     200540,
+     0.19548
+    ],
+    [
+     200790,
+     0.19548
+    ],
+    [
+     201040,
+     0.19548
+    ],
+    [
+     201290,
+     0.19548
+    ],
+    [
+     201540,
+     0.19548
+    ],
+    [
+     201790,
+     0.19548
+    ],
+    [
+     202040,
+     0.19548
+    ],
+    [
+     202290,
+     0.19548
+    ],
+    [
+     202540,
+     0.19548
+    ],
+    [
+     202790,
+     0.19548
+    ],
+    [
+     203040,
+     0.19548
+    ],
+    [
+     203290,
+     0.19548
+    ],
+    [
+     203540,
+     0.19548
+    ],
+    [
+     203790,
+     0.3714
+    ],
+    [
+     204040,
+     0.3714
+    ],
+    [
+     204290,
+     0.19548
+    ],
+    [
+     204540,
+     0.19548
+    ],
+    [
+     204790,
+     0.19548
+    ],
+    [
+     205040,
+     0.19548
+    ],
+    [
+     205290,
+     0.19548
+    ],
+    [
+     205540,
+     0.3714
+    ],
+    [
+     205790,
+     0.19548
+    ],
+    [
+     206040,
+     0.19548
+    ],
+    [
+     206290,
+     0.19548
+    ],
+    [
+     206540,
+     0.19548
+    ],
+    [
+     206790,
+     0.19548
+    ],
+    [
+     207040,
+     0.19548
+    ],
+    [
+     207290,
+     0.19548
+    ],
+    [
+     207540,
+     0.19548
+    ],
+    [
+     207790,
+     0.19548
+    ],
+    [
+     208040,
+     0.19548
+    ],
+    [
+     208290,
+     0.19548
+    ],
+    [
+     208540,
+     0.19548
+    ],
+    [
+     208790,
+     0.19548
+    ],
+    [
+     209040,
+     0.19548
+    ],
+    [
+     209290,
+     0.19548
+    ],
+    [
+     209540,
+     0.19548
+    ],
+    [
+     209790,
+     0.19548
+    ],
+    [
+     210040,
+     0.19548
+    ],
+    [
+     210290,
+     0.19548
+    ],
+    [
+     210540,
+     0.19548
+    ],
+    [
+     210790,
+     0.19548
+    ],
+    [
+     211040,
+     0.19548
+    ],
+    [
+     211290,
+     0.19548
+    ],
+    [
+     211540,
+     0.19548
+    ],
+    [
+     211790,
+     0.19548
+    ],
+    [
+     212040,
+     0.19548
+    ],
+    [
+     212290,
+     0.3714
+    ],
+    [
+     212540,
+     0.19548
+    ],
+    [
+     212790,
+     0.19548
+    ],
+    [
+     213040,
+     0.19548
+    ],
+    [
+     213290,
+     0.19548
+    ],
+    [
+     213540,
+     0.19548
+    ],
+    [
+     213790,
+     0.19548
+    ],
+    [
+     214040,
+     0.19548
+    ],
+    [
+     214290,
+     0.19548
+    ],
+    [
+     214540,
+     0.19548
+    ],
+    [
+     214790,
+     0.19548
+    ],
+    [
+     215040,
+     0.19548
+    ],
+    [
+     215290,
+     0.19548
+    ],
+    [
+     215540,
+     0.19548
+    ],
+    [
+     215790,
+     0.3714
+    ],
+    [
+     216040,
+     0.0391
+    ],
+    [
+     216290,
+     0.0391
+    ],
+    [
+     216540,
+     0.0391
+    ],
+    [
+     216790,
+     0.0391
+    ],
+    [
+     217040,
+     0.0391
+    ],
+    [
+     217290,
+     0.0391
+    ],
+    [
+     217540,
+     0.0391
+    ],
+    [
+     217790,
+     0.0391
+    ],
+    [
+     218040,
+     0.0391
+    ],
+    [
+     218290,
+     0.0391
+    ],
+    [
+     218540,
+     0.0391
+    ],
+    [
+     218790,
+     0.0391
+    ],
+    [
+     219040,
+     0.0391
+    ],
+    [
+     219290,
+     0.0391
+    ],
+    [
+     219540,
+     0.0391
+    ],
+    [
+     219790,
+     0.0391
+    ],
+    [
+     220040,
+     0.0391
+    ],
+    [
+     220290,
+     0.0391
+    ],
+    [
+     220540,
+     0.0391
+    ],
+    [
+     220790,
+     0.0391
+    ],
+    [
+     221040,
+     0.0391
+    ],
+    [
+     221290,
+     0.0391
+    ],
+    [
+     221540,
+     0.0391
+    ],
+    [
+     221790,
+     0.0391
+    ],
+    [
+     222040,
+     0.0391
+    ],
+    [
+     222290,
+     0.0391
+    ],
+    [
+     222540,
+     0.0391
+    ],
+    [
+     222790,
+     0.0391
+    ],
+    [
+     223040,
+     0.0391
+    ],
+    [
+     223290,
+     0.0391
+    ],
+    [
+     223540,
+     0.0391
+    ],
+    [
+     223790,
+     0.0391
+    ],
+    [
+     224040,
+     0.0391
+    ],
+    [
+     224290,
+     0.0391
+    ],
+    [
+     224540,
+     0.0391
+    ],
+    [
+     224790,
+     0.0391
+    ],
+    [
+     225040,
+     0.0391
+    ],
+    [
+     225290,
+     0.0391
+    ],
+    [
+     225540,
+     0.0391
+    ],
+    [
+     225790,
+     0.0391
+    ],
+    [
+     226040,
+     0.0391
+    ],
+    [
+     226290,
+     0.0391
+    ],
+    [
+     226540,
+     0.0391
+    ],
+    [
+     226790,
+     0.0391
+    ],
+    [
+     227040,
+     0.0391
+    ],
+    [
+     227290,
+     0.0391
+    ],
+    [
+     227540,
+     0.0391
+    ],
+    [
+     227790,
+     0.0391
+    ],
+    [
+     228040,
+     0.0391
+    ],
+    [
+     228290,
+     0.0391
+    ],
+    [
+     228540,
+     0.0391
+    ],
+    [
+     228790,
+     0.0391
+    ],
+    [
+     229040,
+     0.0391
+    ],
+    [
+     229290,
+     0.3714
+    ],
+    [
+     229540,
+     0.19548
+    ],
+    [
+     229790,
+     0.19548
+    ],
+    [
+     230040,
+     0.19548
+    ],
+    [
+     230290,
+     0.19548
+    ],
+    [
+     230540,
+     0.19548
+    ],
+    [
+     230790,
+     0.19548
+    ],
+    [
+     231040,
+     0.19548
+    ],
+    [
+     231290,
+     0.19548
+    ],
+    [
+     231540,
+     0.19548
+    ],
+    [
+     231790,
+     0.19548
+    ],
+    [
+     232040,
+     0.19548
+    ],
+    [
+     232290,
+     0.19548
+    ],
+    [
+     232540,
+     0.19548
+    ],
+    [
+     232790,
+     0.19548
+    ],
+    [
+     233040,
+     0.19548
+    ],
+    [
+     233290,
+     0.3714
+    ],
+    [
+     233540,
+     0.19548
+    ],
+    [
+     233790,
+     0.19548
+    ],
+    [
+     234040,
+     0.19548
+    ],
+    [
+     234290,
+     0.19548
+    ],
+    [
+     234540,
+     0.19548
+    ],
+    [
+     234790,
+     0.19548
+    ],
+    [
+     235040,
+     0.19548
+    ],
+    [
+     235290,
+     0.19548
+    ],
+    [
+     235540,
+     0.19548
+    ],
+    [
+     235790,
+     0.19548
+    ],
+    [
+     236040,
+     0.19548
+    ],
+    [
+     236290,
+     0.19548
+    ],
+    [
+     236540,
+     0.19548
+    ],
+    [
+     236790,
+     0.19548
+    ],
+    [
+     237040,
+     0.3714
+    ],
+    [
+     237290,
+     0.3714
+    ],
+    [
+     237540,
+     0.3714
+    ],
+    [
+     237790,
+     0.19548
+    ],
+    [
+     238040,
+     0.19548
+    ],
+    [
+     238290,
+     0.19548
+    ],
+    [
+     238540,
+     0.3714
+    ],
+    [
+     238790,
+     0.3714
+    ]
+   ]
+  },
+  {
+   "file": "audio/music_heroic.mp3",
+   "start": 236560,
+   "end": 330290,
+   "src_off": 0,
+   "fade_in": 2000,
+   "fade_out": 2000,
+   "keys": [
+    [
+     236560,
+     0.07605
+    ],
+    [
+     236810,
+     0.07605
+    ],
+    [
+     237060,
+     0.14449
+    ],
+    [
+     237310,
+     0.14449
+    ],
+    [
+     237560,
+     0.07605
+    ],
+    [
+     237810,
+     0.07605
+    ],
+    [
+     238060,
+     0.07605
+    ],
+    [
+     238310,
+     0.07605
+    ],
+    [
+     238560,
+     0.14449
+    ],
+    [
+     238810,
+     0.14449
+    ],
+    [
+     239060,
+     0.07605
+    ],
+    [
+     239310,
+     0.07605
+    ],
+    [
+     239560,
+     0.07605
+    ],
+    [
+     239810,
+     0.07605
+    ],
+    [
+     240060,
+     0.07605
+    ],
+    [
+     240310,
+     0.07605
+    ],
+    [
+     240560,
+     0.07605
+    ],
+    [
+     240810,
+     0.07605
+    ],
+    [
+     241060,
+     0.07605
+    ],
+    [
+     241310,
+     0.07605
+    ],
+    [
+     241560,
+     0.07605
+    ],
+    [
+     241810,
+     0.07605
+    ],
+    [
+     242060,
+     0.07605
+    ],
+    [
+     242310,
+     0.07605
+    ],
+    [
+     242560,
+     0.07605
+    ],
+    [
+     242810,
+     0.07605
+    ],
+    [
+     243060,
+     0.07605
+    ],
+    [
+     243310,
+     0.07605
+    ],
+    [
+     243560,
+     0.07605
+    ],
+    [
+     243810,
+     0.22815
+    ],
+    [
+     244060,
+     0.22815
+    ],
+    [
+     244310,
+     0.22815
+    ],
+    [
+     244560,
+     0.22815
+    ],
+    [
+     244810,
+     0.22815
+    ],
+    [
+     245060,
+     0.22815
+    ],
+    [
+     245310,
+     0.22815
+    ],
+    [
+     245560,
+     0.22815
+    ],
+    [
+     245810,
+     0.22815
+    ],
+    [
+     246060,
+     0.22815
+    ],
+    [
+     246310,
+     0.22815
+    ],
+    [
+     246560,
+     0.22815
+    ],
+    [
+     246810,
+     0.22815
+    ],
+    [
+     247060,
+     0.22815
+    ],
+    [
+     247310,
+     0.22815
+    ],
+    [
+     247560,
+     0.22815
+    ],
+    [
+     247810,
+     0.22815
+    ],
+    [
+     248060,
+     0.22815
+    ],
+    [
+     248310,
+     0.22815
+    ],
+    [
+     248560,
+     0.22815
+    ],
+    [
+     248810,
+     0.22815
+    ],
+    [
+     249060,
+     0.22815
+    ],
+    [
+     249310,
+     0.22815
+    ],
+    [
+     249560,
+     0.22815
+    ],
+    [
+     249810,
+     0.22815
+    ],
+    [
+     250060,
+     0.22815
+    ],
+    [
+     250310,
+     0.22815
+    ],
+    [
+     250560,
+     0.22815
+    ],
+    [
+     250810,
+     0.22815
+    ],
+    [
+     251060,
+     0.22815
+    ],
+    [
+     251310,
+     0.22815
+    ],
+    [
+     251560,
+     0.22815
+    ],
+    [
+     251810,
+     0.22815
+    ],
+    [
+     252060,
+     0.22815
+    ],
+    [
+     252310,
+     0.22815
+    ],
+    [
+     252560,
+     0.22815
+    ],
+    [
+     252810,
+     0.22815
+    ],
+    [
+     253060,
+     0.22815
+    ],
+    [
+     253310,
+     0.22815
+    ],
+    [
+     253560,
+     0.14449
+    ],
+    [
+     253810,
+     0.14449
+    ],
+    [
+     254060,
+     0.14449
+    ],
+    [
+     254310,
+     0.14449
+    ],
+    [
+     254560,
+     0.07605
+    ],
+    [
+     254810,
+     0.07605
+    ],
+    [
+     255060,
+     0.07605
+    ],
+    [
+     255310,
+     0.07605
+    ],
+    [
+     255560,
+     0.07605
+    ],
+    [
+     255810,
+     0.07605
+    ],
+    [
+     256060,
+     0.07605
+    ],
+    [
+     256310,
+     0.07605
+    ],
+    [
+     256560,
+     0.14449
+    ],
+    [
+     256810,
+     0.07605
+    ],
+    [
+     257060,
+     0.07605
+    ],
+    [
+     257310,
+     0.07605
+    ],
+    [
+     257560,
+     0.07605
+    ],
+    [
+     257810,
+     0.14449
+    ],
+    [
+     258060,
+     0.07605
+    ],
+    [
+     258310,
+     0.07605
+    ],
+    [
+     258560,
+     0.07605
+    ],
+    [
+     258810,
+     0.07605
+    ],
+    [
+     259060,
+     0.07605
+    ],
+    [
+     259310,
+     0.07605
+    ],
+    [
+     259560,
+     0.07605
+    ],
+    [
+     259810,
+     0.07605
+    ],
+    [
+     260060,
+     0.07605
+    ],
+    [
+     260310,
+     0.07605
+    ],
+    [
+     260560,
+     0.07605
+    ],
+    [
+     260810,
+     0.07605
+    ],
+    [
+     261060,
+     0.07605
+    ],
+    [
+     261310,
+     0.07605
+    ],
+    [
+     261560,
+     0.07605
+    ],
+    [
+     261810,
+     0.07605
+    ],
+    [
+     262060,
+     0.14449
+    ],
+    [
+     262310,
+     0.14449
+    ],
+    [
+     262560,
+     0.07605
+    ],
+    [
+     262810,
+     0.07605
+    ],
+    [
+     263060,
+     0.07605
+    ],
+    [
+     263310,
+     0.07605
+    ],
+    [
+     263560,
+     0.07605
+    ],
+    [
+     263810,
+     0.07605
+    ],
+    [
+     264060,
+     0.07605
+    ],
+    [
+     264310,
+     0.07605
+    ],
+    [
+     264560,
+     0.07605
+    ],
+    [
+     264810,
+     0.07605
+    ],
+    [
+     265060,
+     0.07605
+    ],
+    [
+     265310,
+     0.07605
+    ],
+    [
+     265560,
+     0.07605
+    ],
+    [
+     265810,
+     0.07605
+    ],
+    [
+     266060,
+     0.14449
+    ],
+    [
+     266310,
+     0.14449
+    ],
+    [
+     266560,
+     0.07605
+    ],
+    [
+     266810,
+     0.07605
+    ],
+    [
+     267060,
+     0.07605
+    ],
+    [
+     267310,
+     0.14449
+    ],
+    [
+     267560,
+     0.07605
+    ],
+    [
+     267810,
+     0.07605
+    ],
+    [
+     268060,
+     0.07605
+    ],
+    [
+     268310,
+     0.14449
+    ],
+    [
+     268560,
+     0.14449
+    ],
+    [
+     268810,
+     0.14449
+    ],
+    [
+     269060,
+     0.07605
+    ],
+    [
+     269310,
+     0.07605
+    ],
+    [
+     269560,
+     0.07605
+    ],
+    [
+     269810,
+     0.07605
+    ],
+    [
+     270060,
+     0.07605
+    ],
+    [
+     270310,
+     0.07605
+    ],
+    [
+     270560,
+     0.07605
+    ],
+    [
+     270810,
+     0.07605
+    ],
+    [
+     271060,
+     0.07605
+    ],
+    [
+     271310,
+     0.07605
+    ],
+    [
+     271560,
+     0.07605
+    ],
+    [
+     271810,
+     0.07605
+    ],
+    [
+     272060,
+     0.07605
+    ],
+    [
+     272310,
+     0.07605
+    ],
+    [
+     272560,
+     0.07605
+    ],
+    [
+     272810,
+     0.07605
+    ],
+    [
+     273060,
+     0.07605
+    ],
+    [
+     273310,
+     0.14449
+    ],
+    [
+     273560,
+     0.14449
+    ],
+    [
+     273810,
+     0.14449
+    ],
+    [
+     274060,
+     0.07605
+    ],
+    [
+     274310,
+     0.07605
+    ],
+    [
+     274560,
+     0.07605
+    ],
+    [
+     274810,
+     0.07605
+    ],
+    [
+     275060,
+     0.07605
+    ],
+    [
+     275310,
+     0.07605
+    ],
+    [
+     275560,
+     0.07605
+    ],
+    [
+     275810,
+     0.07605
+    ],
+    [
+     276060,
+     0.07605
+    ],
+    [
+     276310,
+     0.07605
+    ],
+    [
+     276560,
+     0.07605
+    ],
+    [
+     276810,
+     0.07605
+    ],
+    [
+     277060,
+     0.07605
+    ],
+    [
+     277310,
+     0.07605
+    ],
+    [
+     277560,
+     0.07605
+    ],
+    [
+     277810,
+     0.07605
+    ],
+    [
+     278060,
+     0.14449
+    ],
+    [
+     278310,
+     0.07605
+    ],
+    [
+     278560,
+     0.07605
+    ],
+    [
+     278810,
+     0.07605
+    ],
+    [
+     279060,
+     0.07605
+    ],
+    [
+     279310,
+     0.07605
+    ],
+    [
+     279560,
+     0.07605
+    ],
+    [
+     279810,
+     0.07605
+    ],
+    [
+     280060,
+     0.07605
+    ],
+    [
+     280310,
+     0.07605
+    ],
+    [
+     280560,
+     0.07605
+    ],
+    [
+     280810,
+     0.07605
+    ],
+    [
+     281060,
+     0.07605
+    ],
+    [
+     281310,
+     0.07605
+    ],
+    [
+     281560,
+     0.07605
+    ],
+    [
+     281810,
+     0.07605
+    ],
+    [
+     282060,
+     0.07605
+    ],
+    [
+     282310,
+     0.07605
+    ],
+    [
+     282560,
+     0.07605
+    ],
+    [
+     282810,
+     0.07605
+    ],
+    [
+     283060,
+     0.07605
+    ],
+    [
+     283310,
+     0.07605
+    ],
+    [
+     283560,
+     0.07605
+    ],
+    [
+     283810,
+     0.14449
+    ],
+    [
+     284060,
+     0.14449
+    ],
+    [
+     284310,
+     0.07605
+    ],
+    [
+     284560,
+     0.07605
+    ],
+    [
+     284810,
+     0.07605
+    ],
+    [
+     285060,
+     0.07605
+    ],
+    [
+     285310,
+     0.07605
+    ],
+    [
+     285560,
+     0.07605
+    ],
+    [
+     285810,
+     0.07605
+    ],
+    [
+     286060,
+     0.07605
+    ],
+    [
+     286310,
+     0.07605
+    ],
+    [
+     286560,
+     0.07605
+    ],
+    [
+     286810,
+     0.07605
+    ],
+    [
+     287060,
+     0.07605
+    ],
+    [
+     287310,
+     0.07605
+    ],
+    [
+     287560,
+     0.07605
+    ],
+    [
+     287810,
+     0.07605
+    ],
+    [
+     288060,
+     0.07605
+    ],
+    [
+     288310,
+     0.07605
+    ],
+    [
+     288560,
+     0.07605
+    ],
+    [
+     288810,
+     0.07605
+    ],
+    [
+     289060,
+     0.07605
+    ],
+    [
+     289310,
+     0.07605
+    ],
+    [
+     289560,
+     0.14449
+    ],
+    [
+     289810,
+     0.14449
+    ],
+    [
+     290060,
+     0.14449
+    ],
+    [
+     290310,
+     0.14449
+    ],
+    [
+     290560,
+     0.14449
+    ],
+    [
+     290810,
+     0.14449
+    ],
+    [
+     291060,
+     0.07605
+    ],
+    [
+     291310,
+     0.07605
+    ],
+    [
+     291560,
+     0.07605
+    ],
+    [
+     291810,
+     0.07605
+    ],
+    [
+     292060,
+     0.07605
+    ],
+    [
+     292310,
+     0.07605
+    ],
+    [
+     292560,
+     0.07605
+    ],
+    [
+     292810,
+     0.07605
+    ],
+    [
+     293060,
+     0.07605
+    ],
+    [
+     293310,
+     0.07605
+    ],
+    [
+     293560,
+     0.07605
+    ],
+    [
+     293810,
+     0.07605
+    ],
+    [
+     294060,
+     0.14449
+    ],
+    [
+     294310,
+     0.14449
+    ],
+    [
+     294560,
+     0.14449
+    ],
+    [
+     294810,
+     0.07605
+    ],
+    [
+     295060,
+     0.07605
+    ],
+    [
+     295310,
+     0.07605
+    ],
+    [
+     295560,
+     0.07605
+    ],
+    [
+     295810,
+     0.07605
+    ],
+    [
+     296060,
+     0.07605
+    ],
+    [
+     296310,
+     0.07605
+    ],
+    [
+     296560,
+     0.07605
+    ],
+    [
+     296810,
+     0.07605
+    ],
+    [
+     297060,
+     0.07605
+    ],
+    [
+     297310,
+     0.14449
+    ],
+    [
+     297560,
+     0.07605
+    ],
+    [
+     297810,
+     0.07605
+    ],
+    [
+     298060,
+     0.07605
+    ],
+    [
+     298310,
+     0.07605
+    ],
+    [
+     298560,
+     0.07605
+    ],
+    [
+     298810,
+     0.07605
+    ],
+    [
+     299060,
+     0.07605
+    ],
+    [
+     299310,
+     0.07605
+    ],
+    [
+     299560,
+     0.07605
+    ],
+    [
+     299810,
+     0.07605
+    ],
+    [
+     300060,
+     0.07605
+    ],
+    [
+     300310,
+     0.07605
+    ],
+    [
+     300560,
+     0.07605
+    ],
+    [
+     300810,
+     0.07605
+    ],
+    [
+     301060,
+     0.07605
+    ],
+    [
+     301310,
+     0.07605
+    ],
+    [
+     301560,
+     0.07605
+    ],
+    [
+     301810,
+     0.07605
+    ],
+    [
+     302060,
+     0.07605
+    ],
+    [
+     302310,
+     0.07605
+    ],
+    [
+     302560,
+     0.07605
+    ],
+    [
+     302810,
+     0.07605
+    ],
+    [
+     303060,
+     0.07605
+    ],
+    [
+     303310,
+     0.14449
+    ],
+    [
+     303560,
+     0.07605
+    ],
+    [
+     303810,
+     0.07605
+    ],
+    [
+     304060,
+     0.07605
+    ],
+    [
+     304310,
+     0.07605
+    ],
+    [
+     304560,
+     0.07605
+    ],
+    [
+     304810,
+     0.14449
+    ],
+    [
+     305060,
+     0.07605
+    ],
+    [
+     305310,
+     0.07605
+    ],
+    [
+     305560,
+     0.07605
+    ],
+    [
+     305810,
+     0.07605
+    ],
+    [
+     306060,
+     0.07605
+    ],
+    [
+     306310,
+     0.07605
+    ],
+    [
+     306560,
+     0.07605
+    ],
+    [
+     306810,
+     0.07605
+    ],
+    [
+     307060,
+     0.07605
+    ],
+    [
+     307310,
+     0.07605
+    ],
+    [
+     307560,
+     0.07605
+    ],
+    [
+     307810,
+     0.07605
+    ],
+    [
+     308060,
+     0.07605
+    ],
+    [
+     308310,
+     0.14449
+    ],
+    [
+     308560,
+     0.14449
+    ],
+    [
+     308810,
+     0.07605
+    ],
+    [
+     309060,
+     0.07605
+    ],
+    [
+     309310,
+     0.07605
+    ],
+    [
+     309560,
+     0.07605
+    ],
+    [
+     309810,
+     0.07605
+    ],
+    [
+     310060,
+     0.07605
+    ],
+    [
+     310310,
+     0.07605
+    ],
+    [
+     310560,
+     0.07605
+    ],
+    [
+     310810,
+     0.07605
+    ],
+    [
+     311060,
+     0.07605
+    ],
+    [
+     311310,
+     0.07605
+    ],
+    [
+     311560,
+     0.07605
+    ],
+    [
+     311810,
+     0.07605
+    ],
+    [
+     312060,
+     0.07605
+    ],
+    [
+     312310,
+     0.14449
+    ],
+    [
+     312560,
+     0.07605
+    ],
+    [
+     312810,
+     0.07605
+    ],
+    [
+     313060,
+     0.07605
+    ],
+    [
+     313310,
+     0.07605
+    ],
+    [
+     313560,
+     0.07605
+    ],
+    [
+     313810,
+     0.07605
+    ],
+    [
+     314060,
+     0.07605
+    ],
+    [
+     314310,
+     0.07605
+    ],
+    [
+     314560,
+     0.07605
+    ],
+    [
+     314810,
+     0.07605
+    ],
+    [
+     315060,
+     0.07605
+    ],
+    [
+     315310,
+     0.07605
+    ],
+    [
+     315560,
+     0.07605
+    ],
+    [
+     315810,
+     0.07605
+    ],
+    [
+     316060,
+     0.07605
+    ],
+    [
+     316310,
+     0.07605
+    ],
+    [
+     316560,
+     0.07605
+    ],
+    [
+     316810,
+     0.07605
+    ],
+    [
+     317060,
+     0.07605
+    ],
+    [
+     317310,
+     0.07605
+    ],
+    [
+     317560,
+     0.14449
+    ],
+    [
+     317810,
+     0.07605
+    ],
+    [
+     318060,
+     0.07605
+    ],
+    [
+     318310,
+     0.07605
+    ],
+    [
+     318560,
+     0.14449
+    ],
+    [
+     318810,
+     0.07605
+    ],
+    [
+     319060,
+     0.07605
+    ],
+    [
+     319310,
+     0.07605
+    ],
+    [
+     319560,
+     0.07605
+    ],
+    [
+     319810,
+     0.07605
+    ],
+    [
+     320060,
+     0.07605
+    ],
+    [
+     320310,
+     0.07605
+    ],
+    [
+     320560,
+     0.07605
+    ],
+    [
+     320810,
+     0.07605
+    ],
+    [
+     321060,
+     0.07605
+    ],
+    [
+     321310,
+     0.14449
+    ],
+    [
+     321560,
+     0.14449
+    ],
+    [
+     321810,
+     0.07605
+    ],
+    [
+     322060,
+     0.07605
+    ],
+    [
+     322310,
+     0.07605
+    ],
+    [
+     322560,
+     0.07605
+    ],
+    [
+     322810,
+     0.07605
+    ],
+    [
+     323060,
+     0.07605
+    ],
+    [
+     323310,
+     0.07605
+    ],
+    [
+     323560,
+     0.07605
+    ],
+    [
+     323810,
+     0.07605
+    ],
+    [
+     324060,
+     0.07605
+    ],
+    [
+     324310,
+     0.07605
+    ],
+    [
+     324560,
+     0.07605
+    ],
+    [
+     324810,
+     0.07605
+    ],
+    [
+     325060,
+     0.07605
+    ],
+    [
+     325310,
+     0.07605
+    ],
+    [
+     325560,
+     0.14449
+    ],
+    [
+     325810,
+     0.07605
+    ],
+    [
+     326060,
+     0.07605
+    ],
+    [
+     326310,
+     0.07605
+    ],
+    [
+     326560,
+     0.07605
+    ],
+    [
+     326810,
+     0.07605
+    ],
+    [
+     327060,
+     0.07605
+    ],
+    [
+     327310,
+     0.07605
+    ],
+    [
+     327560,
+     0.07605
+    ],
+    [
+     327810,
+     0.07605
+    ],
+    [
+     328060,
+     0.07605
+    ],
+    [
+     328310,
+     0.07605
+    ],
+    [
+     328560,
+     0.07605
+    ],
+    [
+     328810,
+     0.07605
+    ],
+    [
+     329060,
+     0.07605
+    ],
+    [
+     329310,
+     0.14449
+    ],
+    [
+     329560,
+     0.14449
+    ],
+    [
+     329810,
+     0.14449
+    ],
+    [
+     330060,
+     0.14449
+    ],
+    [
+     330310,
+     0.14449
+    ]
+   ]
+  },
+  {
+   "file": "audio/music_stage.mp3",
+   "start": 328290,
+   "end": 408440,
+   "src_off": 86270,
+   "fade_in": 2000,
+   "fade_out": 2000,
+   "keys": [
+    [
+     328290,
+     0.19548
+    ],
+    [
+     328540,
+     0.19548
+    ],
+    [
+     328790,
+     0.19548
+    ],
+    [
+     329040,
+     0.19548
+    ],
+    [
+     329290,
+     0.3714
+    ],
+    [
+     329540,
+     0.3714
+    ],
+    [
+     329790,
+     0.3714
+    ],
+    [
+     330040,
+     0.3714
+    ],
+    [
+     330290,
+     0.3714
+    ],
+    [
+     330540,
+     0.19548
+    ],
+    [
+     330790,
+     0.19548
+    ],
+    [
+     331040,
+     0.19548
+    ],
+    [
+     331290,
+     0.19548
+    ],
+    [
+     331540,
+     0.19548
+    ],
+    [
+     331790,
+     0.19548
+    ],
+    [
+     332040,
+     0.19548
+    ],
+    [
+     332290,
+     0.19548
+    ],
+    [
+     332540,
+     0.3714
+    ],
+    [
+     332790,
+     0.19548
+    ],
+    [
+     333040,
+     0.19548
+    ],
+    [
+     333290,
+     0.19548
+    ],
+    [
+     333540,
+     0.19548
+    ],
+    [
+     333790,
+     0.19548
+    ],
+    [
+     334040,
+     0.19548
+    ],
+    [
+     334290,
+     0.19548
+    ],
+    [
+     334540,
+     0.19548
+    ],
+    [
+     334790,
+     0.19548
+    ],
+    [
+     335040,
+     0.19548
+    ],
+    [
+     335290,
+     0.19548
+    ],
+    [
+     335540,
+     0.19548
+    ],
+    [
+     335790,
+     0.19548
+    ],
+    [
+     336040,
+     0.19548
+    ],
+    [
+     336290,
+     0.19548
+    ],
+    [
+     336540,
+     0.19548
+    ],
+    [
+     336790,
+     0.19548
+    ],
+    [
+     337040,
+     0.19548
+    ],
+    [
+     337290,
+     0.19548
+    ],
+    [
+     337540,
+     0.19548
+    ],
+    [
+     337790,
+     0.19548
+    ],
+    [
+     338040,
+     0.19548
+    ],
+    [
+     338290,
+     0.19548
+    ],
+    [
+     338540,
+     0.19548
+    ],
+    [
+     338790,
+     0.19548
+    ],
+    [
+     339040,
+     0.19548
+    ],
+    [
+     339290,
+     0.3714
+    ],
+    [
+     339540,
+     0.19548
+    ],
+    [
+     339790,
+     0.19548
+    ],
+    [
+     340040,
+     0.19548
+    ],
+    [
+     340290,
+     0.19548
+    ],
+    [
+     340540,
+     0.19548
+    ],
+    [
+     340790,
+     0.19548
+    ],
+    [
+     341040,
+     0.19548
+    ],
+    [
+     341290,
+     0.19548
+    ],
+    [
+     341540,
+     0.19548
+    ],
+    [
+     341790,
+     0.19548
+    ],
+    [
+     342040,
+     0.19548
+    ],
+    [
+     342290,
+     0.3714
+    ],
+    [
+     342540,
+     0.19548
+    ],
+    [
+     342790,
+     0.19548
+    ],
+    [
+     343040,
+     0.19548
+    ],
+    [
+     343290,
+     0.19548
+    ],
+    [
+     343540,
+     0.19548
+    ],
+    [
+     343790,
+     0.19548
+    ],
+    [
+     344040,
+     0.19548
+    ],
+    [
+     344290,
+     0.19548
+    ],
+    [
+     344540,
+     0.19548
+    ],
+    [
+     344790,
+     0.3714
+    ],
+    [
+     345040,
+     0.19548
+    ],
+    [
+     345290,
+     0.19548
+    ],
+    [
+     345540,
+     0.19548
+    ],
+    [
+     345790,
+     0.19548
+    ],
+    [
+     346040,
+     0.19548
+    ],
+    [
+     346290,
+     0.19548
+    ],
+    [
+     346540,
+     0.19548
+    ],
+    [
+     346790,
+     0.3714
+    ],
+    [
+     347040,
+     0.3714
+    ],
+    [
+     347290,
+     0.19548
+    ],
+    [
+     347540,
+     0.19548
+    ],
+    [
+     347790,
+     0.19548
+    ],
+    [
+     348040,
+     0.19548
+    ],
+    [
+     348290,
+     0.3714
+    ],
+    [
+     348540,
+     0.19548
+    ],
+    [
+     348790,
+     0.19548
+    ],
+    [
+     349040,
+     0.19548
+    ],
+    [
+     349290,
+     0.19548
+    ],
+    [
+     349540,
+     0.19548
+    ],
+    [
+     349790,
+     0.19548
+    ],
+    [
+     350040,
+     0.19548
+    ],
+    [
+     350290,
+     0.19548
+    ],
+    [
+     350540,
+     0.39095
+    ],
+    [
+     350790,
+     0.39095
+    ],
+    [
+     351040,
+     0.39095
+    ],
+    [
+     351290,
+     0.39095
+    ],
+    [
+     351540,
+     0.39095
+    ],
+    [
+     351790,
+     0.39095
+    ],
+    [
+     352040,
+     0.39095
+    ],
+    [
+     352290,
+     0.39095
+    ],
+    [
+     352540,
+     0.39095
+    ],
+    [
+     352790,
+     0.39095
+    ],
+    [
+     353040,
+     0.39095
+    ],
+    [
+     353290,
+     0.39095
+    ],
+    [
+     353540,
+     0.39095
+    ],
+    [
+     353790,
+     0.39095
+    ],
+    [
+     354040,
+     0.39095
+    ],
+    [
+     354290,
+     0.39095
+    ],
+    [
+     354540,
+     0.0391
+    ],
+    [
+     354790,
+     0.0391
+    ],
+    [
+     355040,
+     0.0391
+    ],
+    [
+     355290,
+     0.0391
+    ],
+    [
+     355540,
+     0.0391
+    ],
+    [
+     355790,
+     0.0391
+    ],
+    [
+     356040,
+     0.0391
+    ],
+    [
+     356290,
+     0.0391
+    ],
+    [
+     356540,
+     0.0391
+    ],
+    [
+     356790,
+     0.0391
+    ],
+    [
+     357040,
+     0.0391
+    ],
+    [
+     357290,
+     0.0391
+    ],
+    [
+     357540,
+     0.0391
+    ],
+    [
+     357790,
+     0.0391
+    ],
+    [
+     358040,
+     0.0391
+    ],
+    [
+     358290,
+     0.0391
+    ],
+    [
+     358540,
+     0.0391
+    ],
+    [
+     358790,
+     0.0391
+    ],
+    [
+     359040,
+     0.0391
+    ],
+    [
+     359290,
+     0.0391
+    ],
+    [
+     359540,
+     0.0391
+    ],
+    [
+     359790,
+     0.0391
+    ],
+    [
+     360040,
+     0.0391
+    ],
+    [
+     360290,
+     0.0391
+    ],
+    [
+     360540,
+     0.0391
+    ],
+    [
+     360790,
+     0.0391
+    ],
+    [
+     361040,
+     0.0391
+    ],
+    [
+     361290,
+     0.0391
+    ],
+    [
+     361540,
+     0.0391
+    ],
+    [
+     361790,
+     0.0391
+    ],
+    [
+     362040,
+     0.0391
+    ],
+    [
+     362290,
+     0.0391
+    ],
+    [
+     362540,
+     0.0391
+    ],
+    [
+     362790,
+     0.0391
+    ],
+    [
+     363040,
+     0.0391
+    ],
+    [
+     363290,
+     0.0391
+    ],
+    [
+     363540,
+     0.0391
+    ],
+    [
+     363790,
+     0.3714
+    ],
+    [
+     364040,
+     0.3714
+    ],
+    [
+     364290,
+     0.3714
+    ],
+    [
+     364540,
+     0.19548
+    ],
+    [
+     364790,
+     0.19548
+    ],
+    [
+     365040,
+     0.19548
+    ],
+    [
+     365290,
+     0.19548
+    ],
+    [
+     365540,
+     0.19548
+    ],
+    [
+     365790,
+     0.19548
+    ],
+    [
+     366040,
+     0.19548
+    ],
+    [
+     366290,
+     0.19548
+    ],
+    [
+     366540,
+     0.19548
+    ],
+    [
+     366790,
+     0.19548
+    ],
+    [
+     367040,
+     0.19548
+    ],
+    [
+     367290,
+     0.19548
+    ],
+    [
+     367540,
+     0.19548
+    ],
+    [
+     367790,
+     0.19548
+    ],
+    [
+     368040,
+     0.19548
+    ],
+    [
+     368290,
+     0.3714
+    ],
+    [
+     368540,
+     0.3714
+    ],
+    [
+     368790,
+     0.19548
+    ],
+    [
+     369040,
+     0.19548
+    ],
+    [
+     369290,
+     0.19548
+    ],
+    [
+     369540,
+     0.19548
+    ],
+    [
+     369790,
+     0.19548
+    ],
+    [
+     370040,
+     0.19548
+    ],
+    [
+     370290,
+     0.19548
+    ],
+    [
+     370540,
+     0.19548
+    ],
+    [
+     370790,
+     0.3714
+    ],
+    [
+     371040,
+     0.0391
+    ],
+    [
+     371290,
+     0.0391
+    ],
+    [
+     371540,
+     0.0391
+    ],
+    [
+     371790,
+     0.0391
+    ],
+    [
+     372040,
+     0.0391
+    ],
+    [
+     372290,
+     0.0391
+    ],
+    [
+     372540,
+     0.0391
+    ],
+    [
+     372790,
+     0.0391
+    ],
+    [
+     373040,
+     0.0391
+    ],
+    [
+     373290,
+     0.0391
+    ],
+    [
+     373540,
+     0.0391
+    ],
+    [
+     373790,
+     0.0391
+    ],
+    [
+     374040,
+     0.0391
+    ],
+    [
+     374290,
+     0.0391
+    ],
+    [
+     374540,
+     0.0391
+    ],
+    [
+     374790,
+     0.0391
+    ],
+    [
+     375040,
+     0.0391
+    ],
+    [
+     375290,
+     0.0391
+    ],
+    [
+     375540,
+     0.0391
+    ],
+    [
+     375790,
+     0.0391
+    ],
+    [
+     376040,
+     0.0391
+    ],
+    [
+     376290,
+     0.0391
+    ],
+    [
+     376540,
+     0.0391
+    ],
+    [
+     376790,
+     0.0391
+    ],
+    [
+     377040,
+     0.0391
+    ],
+    [
+     377290,
+     0.0391
+    ],
+    [
+     377540,
+     0.0391
+    ],
+    [
+     377790,
+     0.0391
+    ],
+    [
+     378040,
+     0.0391
+    ],
+    [
+     378290,
+     0.0391
+    ],
+    [
+     378540,
+     0.0391
+    ],
+    [
+     378790,
+     0.0391
+    ],
+    [
+     379040,
+     0.0391
+    ],
+    [
+     379290,
+     0.19548
+    ],
+    [
+     379540,
+     0.19548
+    ],
+    [
+     379790,
+     0.19548
+    ],
+    [
+     380040,
+     0.19548
+    ],
+    [
+     380290,
+     0.19548
+    ],
+    [
+     380540,
+     0.19548
+    ],
+    [
+     380790,
+     0.19548
+    ],
+    [
+     381040,
+     0.19548
+    ],
+    [
+     381290,
+     0.19548
+    ],
+    [
+     381540,
+     0.19548
+    ],
+    [
+     381790,
+     0.19548
+    ],
+    [
+     382040,
+     0.19548
+    ],
+    [
+     382290,
+     0.19548
+    ],
+    [
+     382540,
+     0.19548
+    ],
+    [
+     382790,
+     0.19548
+    ],
+    [
+     383040,
+     0.3714
+    ],
+    [
+     383290,
+     0.19548
+    ],
+    [
+     383540,
+     0.19548
+    ],
+    [
+     383790,
+     0.19548
+    ],
+    [
+     384040,
+     0.19548
+    ],
+    [
+     384290,
+     0.19548
+    ],
+    [
+     384540,
+     0.19548
+    ],
+    [
+     384790,
+     0.19548
+    ],
+    [
+     385040,
+     0.19548
+    ],
+    [
+     385290,
+     0.19548
+    ],
+    [
+     385540,
+     0.19548
+    ],
+    [
+     385790,
+     0.19548
+    ],
+    [
+     386040,
+     0.19548
+    ],
+    [
+     386290,
+     0.19548
+    ],
+    [
+     386540,
+     0.19548
+    ],
+    [
+     386790,
+     0.19548
+    ],
+    [
+     387040,
+     0.19548
+    ],
+    [
+     387290,
+     0.19548
+    ],
+    [
+     387540,
+     0.19548
+    ],
+    [
+     387790,
+     0.19548
+    ],
+    [
+     388040,
+     0.19548
+    ],
+    [
+     388290,
+     0.19548
+    ],
+    [
+     388540,
+     0.19548
+    ],
+    [
+     388790,
+     0.3714
+    ],
+    [
+     389040,
+     0.3714
+    ],
+    [
+     389290,
+     0.3714
+    ],
+    [
+     389540,
+     0.3714
+    ],
+    [
+     389790,
+     0.3714
+    ],
+    [
+     390040,
+     0.3714
+    ],
+    [
+     390290,
+     0.3714
+    ],
+    [
+     390540,
+     0.3714
+    ],
+    [
+     390790,
+     0.3714
+    ],
+    [
+     391040,
+     0.3714
+    ],
+    [
+     391290,
+     0.3714
+    ],
+    [
+     391540,
+     0.3714
+    ],
+    [
+     391790,
+     0.3714
+    ],
+    [
+     392040,
+     0.3714
+    ],
+    [
+     392290,
+     0.3714
+    ],
+    [
+     392540,
+     0.3714
+    ],
+    [
+     392790,
+     0.3714
+    ],
+    [
+     393040,
+     0.3714
+    ],
+    [
+     393290,
+     0.3714
+    ],
+    [
+     393540,
+     0.3714
+    ],
+    [
+     393790,
+     0.3714
+    ],
+    [
+     394040,
+     0.3714
+    ],
+    [
+     394290,
+     0.3714
+    ],
+    [
+     394540,
+     0.3714
+    ],
+    [
+     394790,
+     0.3714
+    ],
+    [
+     395040,
+     0.3714
+    ],
+    [
+     395290,
+     0.3714
+    ],
+    [
+     395540,
+     0.3714
+    ],
+    [
+     395790,
+     0.3714
+    ],
+    [
+     396040,
+     0.3714
+    ],
+    [
+     396290,
+     0.3714
+    ],
+    [
+     396540,
+     0.3714
+    ],
+    [
+     396790,
+     0.3714
+    ],
+    [
+     397040,
+     0.3714
+    ],
+    [
+     397290,
+     0.3714
+    ],
+    [
+     397540,
+     0.3714
+    ],
+    [
+     397790,
+     0.36489
+    ],
+    [
+     398040,
+     0.36489
+    ],
+    [
+     398290,
+     0.36489
+    ],
+    [
+     398540,
+     0.36489
+    ],
+    [
+     398790,
+     0.36489
+    ],
+    [
+     399040,
+     0.36489
+    ],
+    [
+     399290,
+     0.36489
+    ],
+    [
+     399540,
+     0.36489
+    ],
+    [
+     399790,
+     0.36489
+    ],
+    [
+     400040,
+     0.36489
+    ],
+    [
+     400290,
+     0.36489
+    ],
+    [
+     400540,
+     0.36489
+    ],
+    [
+     400790,
+     0.36489
+    ],
+    [
+     401040,
+     0.36489
+    ],
+    [
+     401290,
+     0.36489
+    ],
+    [
+     401540,
+     0.36489
+    ],
+    [
+     401790,
+     0.36489
+    ],
+    [
+     402040,
+     0.36489
+    ],
+    [
+     402290,
+     0.36489
+    ],
+    [
+     402540,
+     0.36489
+    ],
+    [
+     402790,
+     0.36489
+    ],
+    [
+     403040,
+     0.36489
+    ],
+    [
+     403290,
+     0.36489
+    ],
+    [
+     403540,
+     0.36489
+    ],
+    [
+     403790,
+     0.36489
+    ],
+    [
+     404040,
+     0.36489
+    ],
+    [
+     404290,
+     0.36489
+    ],
+    [
+     404540,
+     0.36489
+    ],
+    [
+     404790,
+     0.36489
+    ],
+    [
+     405040,
+     0.36489
+    ],
+    [
+     405290,
+     0.19548
+    ],
+    [
+     405540,
+     0.19548
+    ],
+    [
+     405790,
+     0.19548
+    ],
+    [
+     406040,
+     0.19548
+    ],
+    [
+     406290,
+     0.19548
+    ],
+    [
+     406540,
+     0.19548
+    ],
+    [
+     406790,
+     0.19548
+    ],
+    [
+     407040,
+     0.3714
+    ],
+    [
+     407290,
+     0.3714
+    ],
+    [
+     407540,
+     0.3714
+    ],
+    [
+     407790,
+     0.3714
+    ],
+    [
+     408040,
+     0.3714
+    ],
+    [
+     408290,
+     0.3714
+    ],
+    [
+     408540,
+     0.19548
+    ]
+   ]
+  },
+  {
+   "file": "audio/music_heroic.mp3",
+   "start": 406440,
+   "end": 412710,
+   "src_off": 90730,
+   "fade_in": 2000,
+   "fade_out": 1500,
+   "keys": [
+    [
+     406440,
+     0.07605
+    ],
+    [
+     406690,
+     0.07605
+    ],
+    [
+     406940,
+     0.07605
+    ],
+    [
+     407190,
+     0.14449
+    ],
+    [
+     407440,
+     0.14449
+    ],
+    [
+     407690,
+     0.14449
+    ],
+    [
+     407940,
+     0.14449
+    ],
+    [
+     408190,
+     0.14449
+    ],
+    [
+     408440,
+     0.14449
+    ],
+    [
+     408690,
+     0.07605
+    ],
+    [
+     408940,
+     0.07605
+    ],
+    [
+     409190,
+     0.07605
+    ],
+    [
+     409440,
+     0.07605
+    ],
+    [
+     409690,
+     0.07605
+    ],
+    [
+     409940,
+     0.07605
+    ],
+    [
+     410190,
+     0.07605
+    ],
+    [
+     410440,
+     0.07605
+    ],
+    [
+     410690,
+     0.07605
+    ],
+    [
+     410940,
+     0.07605
+    ],
+    [
+     411190,
+     0.07605
+    ],
+    [
+     411440,
+     0.07605
+    ],
+    [
+     411690,
+     0.07605
+    ],
+    [
+     411940,
+     0.07605
+    ],
+    [
+     412190,
+     0.07605
+    ],
+    [
+     412440,
+     0.07605
+    ],
+    [
+     412690,
+     0.07605
+    ],
+    [
+     412940,
+     0.07605
+    ]
+   ]
+  },
+  {
+   "file": "audio/music_heroic.mp3",
+   "start": 411210,
+   "end": 458510,
+   "src_off": 0,
+   "fade_in": 400,
+   "fade_out": 2000,
+   "keys": [
+    [
+     411210,
+     0.07605
+    ],
+    [
+     411460,
+     0.07605
+    ],
+    [
+     411710,
+     0.07605
+    ],
+    [
+     411960,
+     0.07605
+    ],
+    [
+     412210,
+     0.07605
+    ],
+    [
+     412460,
+     0.07605
+    ],
+    [
+     412710,
+     0.07605
+    ],
+    [
+     412960,
+     0.07605
+    ],
+    [
+     413210,
+     0.14449
+    ],
+    [
+     413460,
+     0.14449
+    ],
+    [
+     413710,
+     0.07605
+    ],
+    [
+     413960,
+     0.07605
+    ],
+    [
+     414210,
+     0.07605
+    ],
+    [
+     414460,
+     0.07605
+    ],
+    [
+     414710,
+     0.07605
+    ],
+    [
+     414960,
+     0.07605
+    ],
+    [
+     415210,
+     0.07605
+    ],
+    [
+     415460,
+     0.07605
+    ],
+    [
+     415710,
+     0.07605
+    ],
+    [
+     415960,
+     0.07605
+    ],
+    [
+     416210,
+     0.07605
+    ],
+    [
+     416460,
+     0.07605
+    ],
+    [
+     416710,
+     0.07605
+    ],
+    [
+     416960,
+     0.07605
+    ],
+    [
+     417210,
+     0.07605
+    ],
+    [
+     417460,
+     0.07605
+    ],
+    [
+     417710,
+     0.07605
+    ],
+    [
+     417960,
+     0.07605
+    ],
+    [
+     418210,
+     0.07605
+    ],
+    [
+     418460,
+     0.07605
+    ],
+    [
+     418710,
+     0.07605
+    ],
+    [
+     418960,
+     0.07605
+    ],
+    [
+     419210,
+     0.07605
+    ],
+    [
+     419460,
+     0.07605
+    ],
+    [
+     419710,
+     0.07605
+    ],
+    [
+     419960,
+     0.14449
+    ],
+    [
+     420210,
+     0.14449
+    ],
+    [
+     420460,
+     0.07605
+    ],
+    [
+     420710,
+     0.07605
+    ],
+    [
+     420960,
+     0.07605
+    ],
+    [
+     421210,
+     0.07605
+    ],
+    [
+     421460,
+     0.07605
+    ],
+    [
+     421710,
+     0.07605
+    ],
+    [
+     421960,
+     0.14449
+    ],
+    [
+     422210,
+     0.07605
+    ],
+    [
+     422460,
+     0.07605
+    ],
+    [
+     422710,
+     0.07605
+    ],
+    [
+     422960,
+     0.07605
+    ],
+    [
+     423210,
+     0.07605
+    ],
+    [
+     423460,
+     0.07605
+    ],
+    [
+     423710,
+     0.07605
+    ],
+    [
+     423960,
+     0.07605
+    ],
+    [
+     424210,
+     0.07605
+    ],
+    [
+     424460,
+     0.07605
+    ],
+    [
+     424710,
+     0.07605
+    ],
+    [
+     424960,
+     0.07605
+    ],
+    [
+     425210,
+     0.07605
+    ],
+    [
+     425460,
+     0.07605
+    ],
+    [
+     425710,
+     0.07605
+    ],
+    [
+     425960,
+     0.14449
+    ],
+    [
+     426210,
+     0.01521
+    ],
+    [
+     426460,
+     0.01521
+    ],
+    [
+     426710,
+     0.01521
+    ],
+    [
+     426960,
+     0.01521
+    ],
+    [
+     427210,
+     0.01521
+    ],
+    [
+     427460,
+     0.01521
+    ],
+    [
+     427710,
+     0.01521
+    ],
+    [
+     427960,
+     0.01521
+    ],
+    [
+     428210,
+     0.01521
+    ],
+    [
+     428460,
+     0.01521
+    ],
+    [
+     428710,
+     0.01521
+    ],
+    [
+     428960,
+     0.01521
+    ],
+    [
+     429210,
+     0.01521
+    ],
+    [
+     429460,
+     0.01521
+    ],
+    [
+     429710,
+     0.01521
+    ],
+    [
+     429960,
+     0.01521
+    ],
+    [
+     430210,
+     0.01521
+    ],
+    [
+     430460,
+     0.01521
+    ],
+    [
+     430710,
+     0.01521
+    ],
+    [
+     430960,
+     0.01521
+    ],
+    [
+     431210,
+     0.01521
+    ],
+    [
+     431460,
+     0.01521
+    ],
+    [
+     431710,
+     0.01521
+    ],
+    [
+     431960,
+     0.01521
+    ],
+    [
+     432210,
+     0.01521
+    ],
+    [
+     432460,
+     0.01521
+    ],
+    [
+     432710,
+     0.01521
+    ],
+    [
+     432960,
+     0.01521
+    ],
+    [
+     433210,
+     0.01521
+    ],
+    [
+     433460,
+     0.01521
+    ],
+    [
+     433710,
+     0.01521
+    ],
+    [
+     433960,
+     0.01521
+    ],
+    [
+     434210,
+     0.01521
+    ],
+    [
+     434460,
+     0.01521
+    ],
+    [
+     434710,
+     0.01521
+    ],
+    [
+     434960,
+     0.14449
+    ],
+    [
+     435210,
+     0.07605
+    ],
+    [
+     435460,
+     0.07605
+    ],
+    [
+     435710,
+     0.07605
+    ],
+    [
+     435960,
+     0.07605
+    ],
+    [
+     436210,
+     0.07605
+    ],
+    [
+     436460,
+     0.07605
+    ],
+    [
+     436710,
+     0.07605
+    ],
+    [
+     436960,
+     0.07605
+    ],
+    [
+     437210,
+     0.07605
+    ],
+    [
+     437460,
+     0.07605
+    ],
+    [
+     437710,
+     0.07605
+    ],
+    [
+     437960,
+     0.07605
+    ],
+    [
+     438210,
+     0.07605
+    ],
+    [
+     438460,
+     0.07605
+    ],
+    [
+     438710,
+     0.14449
+    ],
+    [
+     438960,
+     0.14449
+    ],
+    [
+     439210,
+     0.07605
+    ],
+    [
+     439460,
+     0.07605
+    ],
+    [
+     439710,
+     0.07605
+    ],
+    [
+     439960,
+     0.07605
+    ],
+    [
+     440210,
+     0.07605
+    ],
+    [
+     440460,
+     0.07605
+    ],
+    [
+     440710,
+     0.07605
+    ],
+    [
+     440960,
+     0.07605
+    ],
+    [
+     441210,
+     0.07605
+    ],
+    [
+     441460,
+     0.07605
+    ],
+    [
+     441710,
+     0.07605
+    ],
+    [
+     441960,
+     0.07605
+    ],
+    [
+     442210,
+     0.07605
+    ],
+    [
+     442460,
+     0.07605
+    ],
+    [
+     442710,
+     0.07605
+    ],
+    [
+     442960,
+     0.07605
+    ],
+    [
+     443210,
+     0.07605
+    ],
+    [
+     443460,
+     0.07605
+    ],
+    [
+     443710,
+     0.07605
+    ],
+    [
+     443960,
+     0.07605
+    ],
+    [
+     444210,
+     0.14449
+    ],
+    [
+     444460,
+     0.14449
+    ],
+    [
+     444710,
+     0.07605
+    ],
+    [
+     444960,
+     0.07605
+    ],
+    [
+     445210,
+     0.07605
+    ],
+    [
+     445460,
+     0.07605
+    ],
+    [
+     445710,
+     0.07605
+    ],
+    [
+     445960,
+     0.07605
+    ],
+    [
+     446210,
+     0.07605
+    ],
+    [
+     446460,
+     0.07605
+    ],
+    [
+     446710,
+     0.07605
+    ],
+    [
+     446960,
+     0.07605
+    ],
+    [
+     447210,
+     0.14449
+    ],
+    [
+     447460,
+     0.07605
+    ],
+    [
+     447710,
+     0.07605
+    ],
+    [
+     447960,
+     0.07605
+    ],
+    [
+     448210,
+     0.07605
+    ],
+    [
+     448460,
+     0.07605
+    ],
+    [
+     448710,
+     0.07605
+    ],
+    [
+     448960,
+     0.07605
+    ],
+    [
+     449210,
+     0.07605
+    ],
+    [
+     449460,
+     0.07605
+    ],
+    [
+     449710,
+     0.07605
+    ],
+    [
+     449960,
+     0.07605
+    ],
+    [
+     450210,
+     0.22815
+    ],
+    [
+     450460,
+     0.22815
+    ],
+    [
+     450710,
+     0.22815
+    ],
+    [
+     450960,
+     0.22815
+    ],
+    [
+     451210,
+     0.22815
+    ],
+    [
+     451460,
+     0.22815
+    ],
+    [
+     451710,
+     0.22815
+    ],
+    [
+     451960,
+     0.22815
+    ],
+    [
+     452210,
+     0.22815
+    ],
+    [
+     452460,
+     0.22815
+    ],
+    [
+     452710,
+     0.22815
+    ],
+    [
+     452960,
+     0.22815
+    ],
+    [
+     453210,
+     0.22815
+    ],
+    [
+     453460,
+     0.22815
+    ],
+    [
+     453710,
+     0.22815
+    ],
+    [
+     453960,
+     0.22815
+    ],
+    [
+     454210,
+     0.22815
+    ],
+    [
+     454460,
+     0.22815
+    ],
+    [
+     454710,
+     0.22815
+    ],
+    [
+     454960,
+     0.22815
+    ],
+    [
+     455210,
+     0.22815
+    ],
+    [
+     455460,
+     0.22815
+    ],
+    [
+     455710,
+     0.22815
+    ],
+    [
+     455960,
+     0.22815
+    ],
+    [
+     456210,
+     0.22815
+    ],
+    [
+     456460,
+     0.22815
+    ],
+    [
+     456710,
+     0.22815
+    ],
+    [
+     456960,
+     0.22815
+    ],
+    [
+     457210,
+     0.22815
+    ],
+    [
+     457460,
+     0.22815
+    ],
+    [
+     457710,
+     0.22815
+    ],
+    [
+     457960,
+     0.22815
+    ],
+    [
+     458210,
+     0.22815
+    ],
+    [
+     458460,
+     0.22815
+    ],
+    [
+     458710,
+     0.22815
+    ]
+   ]
+  },
+  {
+   "file": "audio/music_emotional.mp3",
+   "start": 456510,
+   "end": 497720,
+   "src_off": 54790,
+   "fade_in": 2000,
+   "fade_out": 1500,
+   "keys": [
+    [
+     456510,
+     2.0569
+    ],
+    [
+     456760,
+     2.0569
+    ],
+    [
+     457010,
+     2.0569
+    ],
+    [
+     457260,
+     2.0569
+    ],
+    [
+     457510,
+     2.0569
+    ],
+    [
+     457760,
+     2.0569
+    ],
+    [
+     458010,
+     2.0569
+    ],
+    [
+     458260,
+     2.0569
+    ],
+    [
+     458510,
+     2.0569
+    ],
+    [
+     458760,
+     2.0569
+    ],
+    [
+     459010,
+     2.0569
+    ],
+    [
+     459260,
+     2.0569
+    ],
+    [
+     459510,
+     2.0569
+    ],
+    [
+     459760,
+     0.5028
+    ],
+    [
+     460010,
+     0.95531
+    ],
+    [
+     460260,
+     0.5028
+    ],
+    [
+     460510,
+     0.5028
+    ],
+    [
+     460760,
+     0.5028
+    ],
+    [
+     461010,
+     0.5028
+    ],
+    [
+     461260,
+     0.5028
+    ],
+    [
+     461510,
+     0.5028
+    ],
+    [
+     461760,
+     0.5028
+    ],
+    [
+     462010,
+     0.5028
+    ],
+    [
+     462260,
+     0.5028
+    ],
+    [
+     462510,
+     0.5028
+    ],
+    [
+     462760,
+     0.5028
+    ],
+    [
+     463010,
+     0.95531
+    ],
+    [
+     463260,
+     0.5028
+    ],
+    [
+     463510,
+     0.5028
+    ],
+    [
+     463760,
+     0.5028
+    ],
+    [
+     464010,
+     0.5028
+    ],
+    [
+     464260,
+     0.5028
+    ],
+    [
+     464510,
+     0.5028
+    ],
+    [
+     464760,
+     0.95531
+    ],
+    [
+     465010,
+     0.5028
+    ],
+    [
+     465260,
+     0.5028
+    ],
+    [
+     465510,
+     0.5028
+    ],
+    [
+     465760,
+     0.5028
+    ],
+    [
+     466010,
+     0.5028
+    ],
+    [
+     466260,
+     0.5028
+    ],
+    [
+     466510,
+     0.5028
+    ],
+    [
+     466760,
+     0.5028
+    ],
+    [
+     467010,
+     0.5028
+    ],
+    [
+     467260,
+     0.5028
+    ],
+    [
+     467510,
+     0.95531
+    ],
+    [
+     467760,
+     0.95531
+    ],
+    [
+     468010,
+     0.95531
+    ],
+    [
+     468260,
+     0.95531
+    ],
+    [
+     468510,
+     0.5028
+    ],
+    [
+     468760,
+     0.5028
+    ],
+    [
+     469010,
+     0.5028
+    ],
+    [
+     469260,
+     0.5028
+    ],
+    [
+     469510,
+     0.5028
+    ],
+    [
+     469760,
+     0.5028
+    ],
+    [
+     470010,
+     0.5028
+    ],
+    [
+     470260,
+     0.95531
+    ],
+    [
+     470510,
+     0.5028
+    ],
+    [
+     470760,
+     0.5028
+    ],
+    [
+     471010,
+     0.5028
+    ],
+    [
+     471260,
+     0.5028
+    ],
+    [
+     471510,
+     0.5028
+    ],
+    [
+     471760,
+     0.5028
+    ],
+    [
+     472010,
+     0.5028
+    ],
+    [
+     472260,
+     0.5028
+    ],
+    [
+     472510,
+     0.5028
+    ],
+    [
+     472760,
+     0.5028
+    ],
+    [
+     473010,
+     0.5028
+    ],
+    [
+     473260,
+     0.5028
+    ],
+    [
+     473510,
+     0.5028
+    ],
+    [
+     473760,
+     0.5028
+    ],
+    [
+     474010,
+     0.5028
+    ],
+    [
+     474260,
+     0.5028
+    ],
+    [
+     474510,
+     0.5028
+    ],
+    [
+     474760,
+     0.95531
+    ],
+    [
+     475010,
+     0.95531
+    ],
+    [
+     475260,
+     0.95531
+    ],
+    [
+     475510,
+     0.5028
+    ],
+    [
+     475760,
+     0.5028
+    ],
+    [
+     476010,
+     0.5028
+    ],
+    [
+     476260,
+     0.5028
+    ],
+    [
+     476510,
+     0.5028
+    ],
+    [
+     476760,
+     0.5028
+    ],
+    [
+     477010,
+     0.5028
+    ],
+    [
+     477260,
+     0.5028
+    ],
+    [
+     477510,
+     0.5028
+    ],
+    [
+     477760,
+     0.5028
+    ],
+    [
+     478010,
+     0.5028
+    ],
+    [
+     478260,
+     0.5028
+    ],
+    [
+     478510,
+     0.5028
+    ],
+    [
+     478760,
+     0.5028
+    ],
+    [
+     479010,
+     0.5028
+    ],
+    [
+     479260,
+     0.5028
+    ],
+    [
+     479510,
+     0.5028
+    ],
+    [
+     479760,
+     0.5028
+    ],
+    [
+     480010,
+     0.5028
+    ],
+    [
+     480260,
+     0.5028
+    ],
+    [
+     480510,
+     0.5028
+    ],
+    [
+     480760,
+     0.5028
+    ],
+    [
+     481010,
+     0.5028
+    ],
+    [
+     481260,
+     0.95531
+    ],
+    [
+     481510,
+     0.95531
+    ],
+    [
+     481760,
+     0.5028
+    ],
+    [
+     482010,
+     0.5028
+    ],
+    [
+     482260,
+     0.5028
+    ],
+    [
+     482510,
+     0.5028
+    ],
+    [
+     482760,
+     0.5028
+    ],
+    [
+     483010,
+     0.5028
+    ],
+    [
+     483260,
+     0.5028
+    ],
+    [
+     483510,
+     0.5028
+    ],
+    [
+     483760,
+     0.5028
+    ],
+    [
+     484010,
+     0.5028
+    ],
+    [
+     484260,
+     0.5028
+    ],
+    [
+     484510,
+     0.95531
+    ],
+    [
+     484760,
+     0.5028
+    ],
+    [
+     485010,
+     0.5028
+    ],
+    [
+     485260,
+     0.5028
+    ],
+    [
+     485510,
+     0.5028
+    ],
+    [
+     485760,
+     0.5028
+    ],
+    [
+     486010,
+     0.5028
+    ],
+    [
+     486260,
+     0.5028
+    ],
+    [
+     486510,
+     0.5028
+    ],
+    [
+     486760,
+     0.5028
+    ],
+    [
+     487010,
+     0.5028
+    ],
+    [
+     487260,
+     0.5028
+    ],
+    [
+     487510,
+     0.5028
+    ],
+    [
+     487760,
+     0.5028
+    ],
+    [
+     488010,
+     0.5028
+    ],
+    [
+     488260,
+     0.5028
+    ],
+    [
+     488510,
+     0.5028
+    ],
+    [
+     488760,
+     0.95531
+    ],
+    [
+     489010,
+     0.5028
+    ],
+    [
+     489260,
+     0.5028
+    ],
+    [
+     489510,
+     0.95531
+    ],
+    [
+     489760,
+     0.95531
+    ],
+    [
+     490010,
+     0.5028
+    ],
+    [
+     490260,
+     0.5028
+    ],
+    [
+     490510,
+     0.5028
+    ],
+    [
+     490760,
+     0.5028
+    ],
+    [
+     491010,
+     0.5028
+    ],
+    [
+     491260,
+     0.5028
+    ],
+    [
+     491510,
+     0.5028
+    ],
+    [
+     491760,
+     0.5028
+    ],
+    [
+     492010,
+     0.5028
+    ],
+    [
+     492260,
+     0.5028
+    ],
+    [
+     492510,
+     0.5028
+    ],
+    [
+     492760,
+     0.5028
+    ],
+    [
+     493010,
+     0.95531
+    ],
+    [
+     493260,
+     0.5028
+    ],
+    [
+     493510,
+     0.5028
+    ],
+    [
+     493760,
+     0.5028
+    ],
+    [
+     494010,
+     0.5028
+    ],
+    [
+     494260,
+     0.5028
+    ],
+    [
+     494510,
+     0.95531
+    ],
+    [
+     494760,
+     0.5028
+    ],
+    [
+     495010,
+     1.82835
+    ],
+    [
+     495260,
+     1.82835
+    ],
+    [
+     495510,
+     1.82835
+    ],
+    [
+     495760,
+     1.82835
+    ],
+    [
+     496010,
+     1.82835
+    ],
+    [
+     496260,
+     1.82835
+    ],
+    [
+     496510,
+     1.82835
+    ],
+    [
+     496760,
+     1.82835
+    ],
+    [
+     497010,
+     1.82835
+    ],
+    [
+     497260,
+     1.82835
+    ],
+    [
+     497510,
+     1.82835
+    ],
+    [
+     497760,
+     1.82835
+    ],
+    [
+     557310,
+     0.82276
+    ],
+    [
+     558510,
+     1.46268
+    ],
+    [
+     559310,
+     1.37126
+    ],
+    [
+     566810,
+     0.0
+    ]
+   ]
+  },
+  {
+   "file": "audio/music_emotional.mp3",
+   "start": 496220,
+   "end": 566810,
+   "src_off": 0,
+   "fade_in": 400,
+   "fade_out": 8000,
+   "keys": [
+    [
+     496220,
+     1.82835
+    ],
+    [
+     496470,
+     1.82835
+    ],
+    [
+     496720,
+     1.82835
+    ],
+    [
+     496970,
+     1.82835
+    ],
+    [
+     497220,
+     1.82835
+    ],
+    [
+     497470,
+     1.82835
+    ],
+    [
+     497720,
+     1.82835
+    ],
+    [
+     497970,
+     1.82835
+    ],
+    [
+     498220,
+     1.82835
+    ],
+    [
+     498470,
+     1.82835
+    ],
+    [
+     498720,
+     1.82835
+    ],
+    [
+     498970,
+     1.82835
+    ],
+    [
+     499220,
+     1.82835
+    ],
+    [
+     499470,
+     1.82835
+    ],
+    [
+     499720,
+     1.82835
+    ],
+    [
+     499970,
+     1.82835
+    ],
+    [
+     500220,
+     1.82835
+    ],
+    [
+     500470,
+     1.82835
+    ],
+    [
+     500720,
+     1.82835
+    ],
+    [
+     500970,
+     1.82835
+    ],
+    [
+     501220,
+     1.82835
+    ],
+    [
+     501470,
+     1.82835
+    ],
+    [
+     501720,
+     1.82835
+    ],
+    [
+     501970,
+     1.82835
+    ],
+    [
+     502220,
+     1.82835
+    ],
+    [
+     502470,
+     1.82835
+    ],
+    [
+     502720,
+     1.82835
+    ],
+    [
+     502970,
+     1.82835
+    ],
+    [
+     503220,
+     1.82835
+    ],
+    [
+     503470,
+     1.82835
+    ],
+    [
+     503720,
+     1.82835
+    ],
+    [
+     503970,
+     1.82835
+    ],
+    [
+     504220,
+     1.82835
+    ],
+    [
+     504470,
+     1.82835
+    ],
+    [
+     504720,
+     0.5028
+    ],
+    [
+     504970,
+     0.5028
+    ],
+    [
+     505220,
+     0.5028
+    ],
+    [
+     505470,
+     0.5028
+    ],
+    [
+     505720,
+     0.5028
+    ],
+    [
+     505970,
+     0.5028
+    ],
+    [
+     506220,
+     0.5028
+    ],
+    [
+     506470,
+     0.5028
+    ],
+    [
+     506720,
+     0.5028
+    ],
+    [
+     506970,
+     0.5028
+    ],
+    [
+     507220,
+     0.5028
+    ],
+    [
+     507470,
+     0.5028
+    ],
+    [
+     507720,
+     0.5028
+    ],
+    [
+     507970,
+     0.5028
+    ],
+    [
+     508220,
+     0.95531
+    ],
+    [
+     508470,
+     0.5028
+    ],
+    [
+     508720,
+     0.5028
+    ],
+    [
+     508970,
+     0.5028
+    ],
+    [
+     509220,
+     0.5028
+    ],
+    [
+     509470,
+     0.5028
+    ],
+    [
+     509720,
+     0.5028
+    ],
+    [
+     509970,
+     0.5028
+    ],
+    [
+     510220,
+     0.5028
+    ],
+    [
+     510470,
+     0.5028
+    ],
+    [
+     510720,
+     0.5028
+    ],
+    [
+     510970,
+     0.5028
+    ],
+    [
+     511220,
+     0.95531
+    ],
+    [
+     511470,
+     0.10056
+    ],
+    [
+     511720,
+     0.10056
+    ],
+    [
+     511970,
+     0.10056
+    ],
+    [
+     512220,
+     0.10056
+    ],
+    [
+     512470,
+     0.10056
+    ],
+    [
+     512720,
+     0.10056
+    ],
+    [
+     512970,
+     0.10056
+    ],
+    [
+     513220,
+     0.10056
+    ],
+    [
+     513470,
+     0.10056
+    ],
+    [
+     513720,
+     0.10056
+    ],
+    [
+     513970,
+     0.10056
+    ],
+    [
+     514220,
+     0.10056
+    ],
+    [
+     514470,
+     0.10056
+    ],
+    [
+     514720,
+     0.10056
+    ],
+    [
+     514970,
+     0.10056
+    ],
+    [
+     515220,
+     0.10056
+    ],
+    [
+     515470,
+     0.10056
+    ],
+    [
+     515720,
+     0.10056
+    ],
+    [
+     515970,
+     0.10056
+    ],
+    [
+     516220,
+     0.10056
+    ],
+    [
+     516470,
+     0.10056
+    ],
+    [
+     516720,
+     0.10056
+    ],
+    [
+     516970,
+     0.10056
+    ],
+    [
+     517220,
+     0.10056
+    ],
+    [
+     517470,
+     0.10056
+    ],
+    [
+     517720,
+     0.10056
+    ],
+    [
+     517970,
+     0.10056
+    ],
+    [
+     518220,
+     0.10056
+    ],
+    [
+     518470,
+     0.10056
+    ],
+    [
+     518720,
+     0.10056
+    ],
+    [
+     518970,
+     0.10056
+    ],
+    [
+     519220,
+     0.10056
+    ],
+    [
+     519470,
+     0.10056
+    ],
+    [
+     519720,
+     0.10056
+    ],
+    [
+     519970,
+     0.10056
+    ],
+    [
+     520220,
+     0.10056
+    ],
+    [
+     520470,
+     0.10056
+    ],
+    [
+     520720,
+     0.10056
+    ],
+    [
+     520970,
+     0.10056
+    ],
+    [
+     521220,
+     0.10056
+    ],
+    [
+     521470,
+     0.10056
+    ],
+    [
+     521720,
+     0.10056
+    ],
+    [
+     521970,
+     0.10056
+    ],
+    [
+     522220,
+     0.10056
+    ],
+    [
+     522470,
+     0.10056
+    ],
+    [
+     522720,
+     0.10056
+    ],
+    [
+     522970,
+     0.95531
+    ],
+    [
+     523220,
+     0.5028
+    ],
+    [
+     523470,
+     0.5028
+    ],
+    [
+     523720,
+     0.5028
+    ],
+    [
+     523970,
+     0.5028
+    ],
+    [
+     524220,
+     0.5028
+    ],
+    [
+     524470,
+     0.5028
+    ],
+    [
+     524720,
+     0.5028
+    ],
+    [
+     524970,
+     0.5028
+    ],
+    [
+     525220,
+     0.5028
+    ],
+    [
+     525470,
+     0.5028
+    ],
+    [
+     525720,
+     0.5028
+    ],
+    [
+     525970,
+     0.5028
+    ],
+    [
+     526220,
+     0.5028
+    ],
+    [
+     526470,
+     0.5028
+    ],
+    [
+     526720,
+     0.5028
+    ],
+    [
+     526970,
+     0.5028
+    ],
+    [
+     527220,
+     0.5028
+    ],
+    [
+     527470,
+     0.5028
+    ],
+    [
+     527720,
+     0.5028
+    ],
+    [
+     527970,
+     0.5028
+    ],
+    [
+     528220,
+     0.5028
+    ],
+    [
+     528470,
+     0.5028
+    ],
+    [
+     528720,
+     0.95531
+    ],
+    [
+     528970,
+     0.95531
+    ],
+    [
+     529220,
+     0.5028
+    ],
+    [
+     529470,
+     0.5028
+    ],
+    [
+     529720,
+     0.5028
+    ],
+    [
+     529970,
+     0.5028
+    ],
+    [
+     530220,
+     0.5028
+    ],
+    [
+     530470,
+     0.5028
+    ],
+    [
+     530720,
+     0.5028
+    ],
+    [
+     530970,
+     0.5028
+    ],
+    [
+     531220,
+     0.5028
+    ],
+    [
+     531470,
+     0.5028
+    ],
+    [
+     531720,
+     0.5028
+    ],
+    [
+     531970,
+     0.5028
+    ],
+    [
+     532220,
+     0.5028
+    ],
+    [
+     532470,
+     0.5028
+    ],
+    [
+     532720,
+     0.5028
+    ],
+    [
+     532970,
+     0.5028
+    ],
+    [
+     533220,
+     0.5028
+    ],
+    [
+     533470,
+     0.95531
+    ],
+    [
+     533720,
+     0.5028
+    ],
+    [
+     533970,
+     0.5028
+    ],
+    [
+     534220,
+     0.5028
+    ],
+    [
+     534470,
+     0.5028
+    ],
+    [
+     534720,
+     0.5028
+    ],
+    [
+     534970,
+     0.5028
+    ],
+    [
+     535220,
+     0.5028
+    ],
+    [
+     535470,
+     0.5028
+    ],
+    [
+     535720,
+     0.5028
+    ],
+    [
+     535970,
+     0.5028
+    ],
+    [
+     536220,
+     0.5028
+    ],
+    [
+     536470,
+     0.95531
+    ],
+    [
+     536720,
+     0.95531
+    ],
+    [
+     536970,
+     0.5028
+    ],
+    [
+     537220,
+     0.5028
+    ],
+    [
+     537470,
+     0.5028
+    ],
+    [
+     537720,
+     0.5028
+    ],
+    [
+     537970,
+     0.5028
+    ],
+    [
+     538220,
+     0.5028
+    ],
+    [
+     538470,
+     0.5028
+    ],
+    [
+     538720,
+     0.5028
+    ],
+    [
+     538970,
+     0.5028
+    ],
+    [
+     539220,
+     0.5028
+    ],
+    [
+     539470,
+     0.5028
+    ],
+    [
+     539720,
+     0.5028
+    ],
+    [
+     539970,
+     0.95531
+    ],
+    [
+     540220,
+     0.5028
+    ],
+    [
+     540470,
+     0.5028
+    ],
+    [
+     540720,
+     0.5028
+    ],
+    [
+     540970,
+     0.5028
+    ],
+    [
+     541220,
+     0.5028
+    ],
+    [
+     541470,
+     0.5028
+    ],
+    [
+     541720,
+     0.95531
+    ],
+    [
+     541970,
+     0.95531
+    ],
+    [
+     542220,
+     0.5028
+    ],
+    [
+     542470,
+     0.5028
+    ],
+    [
+     542720,
+     0.5028
+    ],
+    [
+     542970,
+     0.5028
+    ],
+    [
+     543220,
+     0.5028
+    ],
+    [
+     543470,
+     0.5028
+    ],
+    [
+     543720,
+     0.5028
+    ],
+    [
+     543970,
+     0.5028
+    ],
+    [
+     544220,
+     0.5028
+    ],
+    [
+     544470,
+     0.5028
+    ],
+    [
+     544720,
+     0.95531
+    ],
+    [
+     544970,
+     0.5028
+    ],
+    [
+     545220,
+     0.5028
+    ],
+    [
+     545470,
+     0.95531
+    ],
+    [
+     545720,
+     0.5028
+    ],
+    [
+     545970,
+     0.5028
+    ],
+    [
+     546220,
+     0.5028
+    ],
+    [
+     546470,
+     0.95531
+    ],
+    [
+     546720,
+     0.5028
+    ],
+    [
+     546970,
+     0.5028
+    ],
+    [
+     547220,
+     0.5028
+    ],
+    [
+     547470,
+     0.5028
+    ],
+    [
+     547720,
+     0.5028
+    ],
+    [
+     547970,
+     0.95531
+    ],
+    [
+     548220,
+     0.95531
+    ],
+    [
+     548470,
+     0.5028
+    ],
+    [
+     548720,
+     0.5028
+    ],
+    [
+     548970,
+     0.5028
+    ],
+    [
+     549220,
+     0.95531
+    ],
+    [
+     549470,
+     0.5028
+    ],
+    [
+     549720,
+     0.5028
+    ],
+    [
+     549970,
+     0.5028
+    ],
+    [
+     550220,
+     0.95531
+    ],
+    [
+     550470,
+     0.95531
+    ],
+    [
+     550720,
+     0.95531
+    ],
+    [
+     550970,
+     0.95531
+    ],
+    [
+     551220,
+     0.95531
+    ],
+    [
+     551470,
+     0.95531
+    ],
+    [
+     551720,
+     0.95531
+    ],
+    [
+     551970,
+     0.95531
+    ],
+    [
+     552220,
+     0.95531
+    ],
+    [
+     552470,
+     0.95531
+    ],
+    [
+     552720,
+     0.95531
+    ],
+    [
+     552970,
+     0.95531
+    ],
+    [
+     553220,
+     0.95531
+    ],
+    [
+     553470,
+     0.95531
+    ],
+    [
+     553720,
+     0.95531
+    ],
+    [
+     553970,
+     0.95531
+    ],
+    [
+     554220,
+     0.95531
+    ],
+    [
+     554470,
+     0.95531
+    ],
+    [
+     554720,
+     0.95531
+    ],
+    [
+     554970,
+     0.95531
+    ],
+    [
+     555220,
+     0.95531
+    ],
+    [
+     555470,
+     0.95531
+    ],
+    [
+     555720,
+     0.95531
+    ],
+    [
+     555970,
+     0.95531
+    ],
+    [
+     556220,
+     0.95531
+    ],
+    [
+     556470,
+     0.95531
+    ],
+    [
+     556720,
+     0.95531
+    ],
+    [
+     556970,
+     0.95531
+    ],
+    [
+     557220,
+     0.95531
+    ],
+    [
+     557310,
+     0.82276
+    ],
+    [
+     558510,
+     1.46268
+    ],
+    [
+     559310,
+     1.37126
+    ],
+    [
+     566810,
+     0.0
+    ]
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "file": "assets/stewart/sfx/theatre.mp3",
+   "start": 150290,
+   "dur": 42070,
+   "fade": 2500,
+   "volume": 0.1,
+   "loop": true
+  },
+  {
+   "file": "assets/stewart/sfx/theatre.mp3",
+   "start": 329290,
+   "dur": 34180,
+   "fade": 2500,
+   "volume": 0.1,
+   "loop": true
+  },
+  {
+   "file": "assets/stewart/sfx/theatre.mp3",
+   "start": 363470,
+   "dur": 43970,
+   "fade": 2500,
+   "volume": 0.1,
+   "loop": true
+  },
+  {
+   "file": "assets/stewart/sfx/starship.mp3",
+   "start": 253330,
+   "dur": 36520,
+   "fade": 2500,
+   "volume": 0.1,
+   "loop": true
+  },
+  {
+   "file": "assets/stewart/sfx/nyc.mp3",
+   "start": 388641,
+   "dur": 10500,
+   "fade": 1500,
+   "volume": 0.22,
+   "loop": true
+  },
+  {
+   "file": "assets/stewart/sfx/paper.mp3",
+   "start": 79680,
+   "dur": 2500,
+   "fade": 1200,
+   "volume": 0.25,
+   "loop": false
+  },
+  {
+   "file": "assets/stewart/sfx/paper.mp3",
+   "start": 151890,
+   "dur": 2500,
+   "fade": 1200,
+   "volume": 0.22,
+   "loop": false
+  },
+  {
+   "file": "assets/stewart/sfx/whoosh.mp3",
+   "start": 256640,
+   "dur": 1400,
+   "fade": 300,
+   "volume": 0.16,
+   "loop": false
+  },
+  {
+   "file": "assets/stewart/sfx/whoosh.mp3",
+   "start": 273820,
+   "dur": 1400,
+   "fade": 300,
+   "volume": 0.16,
+   "loop": false
+  },
+  {
+   "file": "assets/stewart/sfx/whoosh.mp3",
+   "start": 297340,
+   "dur": 1400,
+   "fade": 300,
+   "volume": 0.16,
+   "loop": false
+  },
+  {
+   "file": "assets/stewart/sfx/applause.mp3",
+   "start": 333790,
+   "dur": 4500,
+   "fade": 1500,
+   "volume": 0.2,
+   "loop": false
+  }
+ ]
+}

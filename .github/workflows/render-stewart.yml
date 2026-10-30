@@ -1,0 +1,24 @@
+name: Render Stewart Tribute
+
+# Sir Patrick Stewart tribute, from renders/stewart.json. All media (voice, music, public/clips, images, sfx) is
+# committed under public/. NOTHING here touches YouTube: the clips were downloaded and cut locally.
+# Renders in parallel with the reusable render-matrix.yml (20 workers + FFmpeg join).
+# frame_limit > 0 renders only the first N frames, for a quick test.
+on:
+  workflow_dispatch:
+    inputs:
+      frame_limit:
+        description: "Render only the first N frames (0 = full video)"
+        required: false
+        default: "0"
+
+jobs:
+  render:
+    uses: ./.github/workflows/render-matrix.yml
+    with:
+      entry: src/stewart/index.js
+      composition: StewartVideo
+      props: renders/stewart.json
+      output: Sir-Patrick-Stewart-Has-Died-at-86-The-Life-Behind-the-Captain.mp4
+      chunks: 20
+      frame_limit: ${{ fromJSON(inputs.frame_limit) }}
