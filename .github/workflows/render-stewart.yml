@@ -21,4 +21,23 @@ jobs:
       props: renders/stewart.json
       output: Sir-Patrick-Stewart-Has-Died-at-86-The-Life-Behind-the-Captain.mp4
       chunks: 20
+      final_retention_days: 3   # final MP4 kept 3 days; chunk + audio artifacts already use retention-days: 1
       frame_limit: ${{ fromJSON(inputs.frame_limit) }}
+
+  # delete the chunk and audio artifacts as soon as the merged MP4 exists, so they stop counting against the storage quota
+  cleanup:
+    needs: render
+    if: ${{ always() && needs.render.result == 'success' }}
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write
+    steps:
+      - name: Delete chunk and audio artifacts
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api --paginate "repos/${{ github.repository }}/actions/runs/${{ github.run_id }}/artifacts"             --jq '.artifacts[] | select(.name | test("^(chunk-|audio$)")) | "\(.id) \(.name)"' |
+          while read -r id name; do
+            echo "deleting $name"
+            gh api -X DELETE "repos/${{ github.repository }}/actions/artifacts/$id"
+          done

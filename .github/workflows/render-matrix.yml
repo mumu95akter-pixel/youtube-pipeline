@@ -18,6 +18,7 @@ on:
       frame_limit: { type: number, default: 0 }      # >0 renders only the first N frames (test)
       prepared: { type: boolean, default: false }    # download the "prepared" artifact first
       artifact_name: { type: string, default: rendered-video }
+      final_retention_days: { type: number, default: 90 }  # how long the final MP4 artifact is kept
   workflow_dispatch:
     inputs:
       entry: { description: "Remotion entry file", required: true, default: "src/roundup/index.js" }
@@ -178,3 +179,4 @@ jobs:
             out/${{ inputs.output }}
             out/credits.txt
           if-no-files-found: warn
+          retention-days: ${{ inputs.final_retention_days || 90 }}
