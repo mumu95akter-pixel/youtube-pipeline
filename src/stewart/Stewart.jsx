@@ -137,17 +137,28 @@ const MusicSeg = ({ seg, fps }) => {
   const len = Math.max(1, ms(seg.end, fps) - from);
   const fin = Math.max(1, ms(seg.fade_in, fps));
   const fout = Math.max(1, ms(seg.fade_out, fps));
+  // Remotion turns a per-frame volume into one nested ffmpeg if() chain per <Audio>; a long ramp overflows
+  // ffmpeg's expression parser, so the segment is cut into short frame-aligned pieces (the join is seamless).
+  const CH = 30;
+  const off = ms(seg.src_off, fps);
+  const pieces = [];
+  for (let c = 0; c < len; c += CH) pieces.push(c);
   return (
-    <Sequence from={from} durationInFrames={len} name={`Music ${seg.file}`}>
-      <Audio
-        src={staticFile(seg.file)}
-        trimBefore={ms(seg.src_off, fps)}
-        volume={(f) => {
-          const t = ((from + f) / fps) * 1000;
-          return Math.max(0, interp(seg.keys, t) * Math.min(1, f / fin, (len - f) / fout));
-        }}
-      />
-    </Sequence>
+    <>
+      {pieces.map((c) => (
+        <Sequence key={c} from={from + c} durationInFrames={Math.min(CH, len - c)} name={`Music ${seg.file}`}>
+          <Audio
+            src={staticFile(seg.file)}
+            trimBefore={off + c}
+            volume={(f) => {
+              const g = c + f;
+              const t = ((from + g) / fps) * 1000;
+              return Math.max(0, interp(seg.keys, t) * Math.min(1, g / fin, (len - g) / fout));
+            }}
+          />
+        </Sequence>
+      ))}
+    </>
   );
 };
 
