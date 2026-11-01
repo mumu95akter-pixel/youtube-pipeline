@@ -1,0 +1,85 @@
+CREDITS — "Lewis Hamilton Called Kim His Girlfriend. Then Her Book Dropped"
+SENPAI channel | Produced November 2026
+================================================================================
+
+BOOK / PRIMARY SOURCE
+  Citizen Kim by Jonathan Van Meter
+  Viking / Penguin Random House, 2026
+
+VOICEOVER
+  Amuse (host) — original recording, all rights reserved
+
+MUSIC
+  "On the Flip" (music_groove.mp3)
+    — royalty-free / licensed
+  "The Great Pig in the Sty" (music_sly.mp3)
+    — royalty-free / licensed
+  "Clean Soul" by Kevin MacLeod (music_calm.mp3)
+    — Licensed under Creative Commons Attribution 4.0
+      https://creativecommons.org/licenses/by/4.0/
+      incompetech.com
+  "Demented 90s Cartoon Theme" (sfx_cartoon.mp3)
+    — royalty-free / licensed
+
+VIDEO CLIPS (downloaded locally, no online fetch in CI)
+  scene_01_01  youtube: wFy4Xczo9x4  (Uganda b-roll)
+  scene_01_02  youtube: 3ZbbL2ySDAo  (Jimmy Kimmel Live)
+  scene_01_03  youtube: opsAbIaM610  (Lewis Hamilton Austin press conference)
+  scene_02_01  youtube: 8MoebYVbu14  (Jonathan Van Meter interview)
+  scene_02_02  youtube: 3ZbbL2ySDAo  (Kimmel / Kris Jenner)
+  scene_02_03  youtube: svcaoPcXho4
+  scene_02_04  youtube: P6wYFZ79cUo
+  scene_03_01  youtube: 1rY6YQenI6A  (BBC Uganda coverage)
+  scene_03_02  youtube: m4gjnPb0qt8  (Museveni / Uganda)
+  scene_03_03  PRIVATE — replaced with still image (F5lOIR_8fpo unavailable)
+  scene_03_04  youtube: u66Q6SlxNtE
+  scene_04_01  youtube: 5wF4P7U89Z0
+  scene_04_02  youtube: VWhb9YJII5I  (Kanye KUWTK)
+  scene_05_01  youtube: FFj_q_tem1k  (Met Gala)
+  scene_05_02  youtube: fLmn7RNxDvs
+  scene_06_01  youtube: vCsXkmacrv0  (Super Bowl)
+  scene_06_02  youtube: 0H-C5_zqnyQ  (Tokyo)
+  scene_06_03  PRIVATE — replaced with still image (2kmsMQNu2wo unavailable)
+  scene_06_04  youtube: vTkOuzChjQY  (Singapore Short)
+  scene_06_05  youtube: L2lE70mv_zU  (Martin Brundle / Sky F1)
+  scene_06_06  youtube: opsAbIaM610  (Lewis "girlfriend" quote, Austin)
+  scene_06_07  youtube: xURWeH6GxAU  (Chicago / Halo dog)
+  scene_07_01  youtube: dPuJql2tLxM  (All's Fair trailer)
+  scene_07_02  youtube: 3ZbbL2ySDAo  (Kimmel reuse)
+  scene_07_03  PRIVATE — replaced with still image (2kmsMQNu2wo unavailable)
+
+STILL IMAGES (DuckDuckGo search, verified non-watermarked)
+  scene_01  img-01  Citizen Kim book cover, Viking 2026
+  scene_01  img-02  Lewis Hamilton Ferrari / Austin press conference
+  scene_01  img-03  Kim Kardashian / Kanye West Uganda 2018
+  scene_02  img-01  Jonathan Van Meter portrait
+  scene_02  img-02  Kim Kardashian Vogue cover 2019
+  scene_02  img-03  Kris Jenner 2024
+  scene_02  img-04  Citizen Kim book pages
+  scene_03  img-01  Kim / Kanye Uganda 2018
+  scene_03  img-02  Kim Kardashian / divorce 2022 headline
+  scene_03  img-03  Farnaz Farjam (KUWTK producer)
+  scene_04  img-01  Kim / Kanye fashion 2012–13
+  scene_04  img-02  Donda West
+  scene_04  img-03  Bianca Censori 2024
+  scene_04  img-04  Carpet texture (stock)
+  scene_05  img-01  LA Review of Books screenshot
+  scene_05  img-02  MJ Corey author photo
+  scene_05  img-03  Kris Jenner & Kylie Jenner
+  scene_06  img-01  The Kardashians / Hulu still
+  scene_06  img-02  Ferrari F1 #44 Lewis Hamilton
+  scene_06  img-03  MISSING — Kim / Lewis Aspen New Year (not found)
+  scene_06  img-04  Chicago West & Halo (golden retriever)
+  scene_07  img-01  Mexico City skyline / Zócalo
+  scene_07  img-02  Autodromo Hermanos Rodriguez circuit
+  scene_07  img-03  All's Fair (Hulu) key art
+
+SFX
+  All SFX sourced from Freesound.org under CC0 / CC-BY licences
+  or royalty-free libraries. See kim_sfx.py for individual IDs.
+
+================================================================================
+This video is editorial commentary under fair use.
+All third-party footage, images and music used in accordance with their
+respective licences or fair-use doctrine. All rights to original works
+remain with their respective owners.
