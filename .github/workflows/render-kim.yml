@@ -11,6 +11,10 @@ on:
         description: "Render only the first N frames (0 = full video)"
         required: false
         default: "0"
+      version:
+        description: "v2 (renders/kim.json) or v3 (renders/kim3.json)"
+        required: false
+        default: "v3"
 
 permissions:
   contents: write
@@ -38,26 +42,33 @@ jobs:
       - name: Render the video
         env:
           LIMIT: ${{ inputs.frame_limit }}
+          VER:   ${{ inputs.version }}
         run: |
           mkdir -p out
+          PROPS="renders/kim.json"
+          OUTFILE="out/kim.mp4"
+          if [ "${VER:-v3}" = "v3" ]; then PROPS="renders/kim3.json"; OUTFILE="out/kim-v3.mp4"; fi
           FRAMES=""
           if [ "${LIMIT:-0}" -gt 0 ]; then FRAMES="--frames=0-$((LIMIT - 1))"; fi
-          npx remotion render src/kim/index.js KimVideo out/kim.mp4 \
-            --props=renders/kim.json --crf=18 --codec=h264 $FRAMES
-          ffprobe -v error -show_entries format=duration -of csv=p=0 out/kim.mp4
-          ls -la out/kim.mp4
+          npx remotion render src/kim/index.js KimVideo "$OUTFILE" \
+            --props="$PROPS" --crf=18 --codec=h264 $FRAMES
+          ffprobe -v error -show_entries format=duration -of csv=p=0 "$OUTFILE"
+          ls -la "$OUTFILE"
 
       - name: Publish MP4 as release asset
         env:
           GH_TOKEN: ${{ github.token }}
           LIMIT: ${{ inputs.frame_limit }}
+          VER:   ${{ inputs.version }}
         run: |
+          OUTFILE="out/kim.mp4"
           TAG=kim-v1
-          if [ "${LIMIT:-0}" -gt 0 ]; then TAG=kim-test; fi
+          if [ "${VER:-v3}" = "v3" ]; then OUTFILE="out/kim-v3.mp4"; TAG=kim-v3; fi
+          if [ "${LIMIT:-0}" -gt 0 ]; then TAG="${TAG}-test"; fi
           if gh release view "$TAG" >/dev/null 2>&1; then
-            gh release upload "$TAG" out/kim.mp4 --clobber
+            gh release upload "$TAG" "$OUTFILE" --clobber
           else
-            gh release create "$TAG" out/kim.mp4 \
+            gh release create "$TAG" "$OUTFILE" \
               --title "$TAG" \
               --notes "Kim video render (run ${{ github.run_id }})"
           fi
