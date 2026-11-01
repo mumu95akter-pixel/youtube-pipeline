@@ -9,3 +9,7 @@ public/audio/demo.wav
 # Old D.B. Cooper media (kept locally; recoverable from history at 2f71647)
 public/assets/scene-*/
 public/assets/sfx/
+
+# Explicitly track Kim and future video asset directories
+!public/assets/kim/
+!public/assets/stewart/
