@@ -4,6 +4,8 @@ import { VideoComposition } from './VideoComposition.jsx';
 import { FPS, HEIGHT, WIDTH } from './theme.js';
 import { SenpaiIntro } from './senpai/SenpaiIntro.jsx';
 import senpaiProps from '../renders/senpai-intro.json';
+import { TributeVideo } from './tribute/Tribute.jsx';
+import tributeProps from '../renders/mitte.json';
 
 // Preview data for Remotion Studio (no media needed). Real renders pass
 // out/scenes.json with --props.
@@ -53,6 +55,16 @@ export const RemotionRoot = () => (
     width={WIDTH}
     height={HEIGHT}
     defaultProps={senpaiProps}
+  />
+  <Composition
+    id="TributeVideo"
+    component={TributeVideo}
+    durationInFrames={30}
+    fps={FPS}
+    width={WIDTH}
+    height={HEIGHT}
+    defaultProps={tributeProps}
+    calculateMetadata={({ props }) => ({ durationInFrames: Math.ceil((props.total_ms / 1000) * FPS) })}
   />
   </>
 );

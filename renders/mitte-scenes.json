@@ -1,0 +1,7617 @@
+{
+  "title": "RJ Mitte's Story Beyond Breaking Bad — The Life Behind Walt Jr.",
+  "channel": "Senpai",
+  "grade": "documentary",
+  "scenes": [
+    {
+      "index": 1,
+      "title": "Hook 1",
+      "line": 5,
+      "keywords": [
+        "Monday",
+        "Walter White Jr",
+        "RJ Mitte",
+        "kid",
+        "played",
+        "died"
+      ],
+      "clips": [],
+      "transition": "fade",
+      "duration_ms": 5740,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": null,
+      "mood": "calm",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [],
+      "sfx_queries": [],
+      "onscreen": null,
+      "narration": "On Monday, the kid who played Walter White Jr. died. RJ Mitte was 34.",
+      "entities": [
+        "Monday",
+        "Walter White Jr",
+        "RJ Mitte"
+      ],
+      "image_queries": [
+        "RJ Mitte actor",
+        "RJ Mitte Breaking Bad"
+      ],
+      "start_ms": 0,
+      "end_ms": 5740,
+      "words": [
+        [
+          "on",
+          0
+        ],
+        [
+          "monday",
+          160
+        ],
+        [
+          "the",
+          860
+        ],
+        [
+          "kid",
+          1040
+        ],
+        [
+          "who",
+          1260
+        ],
+        [
+          "played",
+          1400
+        ],
+        [
+          "walter",
+          1640
+        ],
+        [
+          "white",
+          1940
+        ],
+        [
+          "jr",
+          2280
+        ],
+        [
+          "died",
+          2960
+        ],
+        [
+          "rj",
+          3800
+        ],
+        [
+          "was",
+          4320
+        ],
+        [
+          "34",
+          4700
+        ]
+      ],
+      "speech_ms": [
+        0,
+        5000
+      ],
+      "image_files": [
+        {
+          "file": "assets/mitte/scene-01/img-01.jpg",
+          "query": "RJ Mitte actor",
+          "title": "RJ Mitte Cause Of Death: What We Know About Breaking Bad’s Walter White ...",
+          "source_page": "https://www.newsx.com/entertainment/rj-mitte-cause-of-death-what-we-know-about-breaking-bads-walter-white-jr-actor-282683/",
+          "image_url": "https://www.newsx.com/wp-content/uploads/2026/10/rj-mitte.jpg",
+          "width": 1200,
+          "height": 900
+        },
+        {
+          "file": "assets/mitte/scene-01/img-03.jpg",
+          "query": "RJ Mitte Breaking Bad",
+          "title": "RJ Mitte, Star of 'Breaking Bad,' Dies Aged 34",
+          "source_page": "https://movieweb.com/rj-mitte-breaking-bad-dies-34/",
+          "image_url": "https://static0.moviewebimages.com/wordpress/wp-content/uploads/2026/10/breaking-bad.jpg?&fit=crop&w=1600&h=900",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "file": "assets/mitte/scene-01/img-04.jpg",
+          "query": "RJ Mitte Breaking Bad",
+          "title": "RJ Mitte, Walter White Jr. On Breaking Bad, Dead At 34",
+          "source_page": "https://www.slashfilm.com/2284711/rj-mitte-walter-white-jr-breaking-bad-actor-dead-obituary/",
+          "image_url": "https://www.slashfilm.com/img/gallery/rj-mitte-walter-white-jr-on-breaking-bad-dead-at-34/l-intro-1791839515.jpg",
+          "width": 1600,
+          "height": 898
+        },
+        {
+          "file": "assets/mitte/scene-01/img-05.webp",
+          "query": "RJ Mitte actor",
+          "title": "‘Breaking Bad’ Actor RJ Mitte Dies at 34, Remembered for Disability ...",
+          "source_page": "https://254news.com/breaking-bad-actor-rj-mitte-dies-at-34-remembered-for-disability-advocacy/",
+          "image_url": "https://254news.com/wp-content/uploads/2026/10/261012-rj-mitte-bf-1655-8521f2.webp",
+          "width": 1500,
+          "height": 1058
+        }
+      ],
+      "clip_files": []
+    },
+    {
+      "index": 2,
+      "title": "Hook 2",
+      "line": 11,
+      "keywords": [
+        "remember",
+        "breakfast",
+        "table",
+        "crutches",
+        "flynn"
+      ],
+      "clips": [],
+      "transition": "cut",
+      "duration_ms": 7560,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": null,
+      "mood": "calm",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [],
+      "sfx_queries": [],
+      "onscreen": null,
+      "narration": "You remember him from the breakfast table. The crutches. The \"Flynn\" thing. The son who kept loving a man who was lying to him.",
+      "entities": [],
+      "image_queries": [
+        "Walter White Jr Breaking Bad",
+        "Walt Jr breakfast Breaking Bad"
+      ],
+      "start_ms": 5740,
+      "end_ms": 13300,
+      "words": [
+        [
+          "you",
+          200
+        ],
+        [
+          "remember",
+          360
+        ],
+        [
+          "him",
+          500
+        ],
+        [
+          "from",
+          860
+        ],
+        [
+          "the",
+          1040
+        ],
+        [
+          "breakfast",
+          1160
+        ],
+        [
+          "table",
+          1360
+        ],
+        [
+          "the",
+          2299
+        ],
+        [
+          "crutches",
+          2320
+        ],
+        [
+          "the",
+          3260
+        ],
+        [
+          "flynn",
+          3340
+        ],
+        [
+          "thing",
+          3840
+        ],
+        [
+          "the",
+          4880
+        ],
+        [
+          "son",
+          4880
+        ],
+        [
+          "who",
+          5080
+        ],
+        [
+          "kept",
+          5320
+        ],
+        [
+          "loving",
+          5500
+        ],
+        [
+          "a",
+          5800
+        ],
+        [
+          "man",
+          6000
+        ],
+        [
+          "who",
+          6240
+        ],
+        [
+          "was",
+          6460
+        ],
+        [
+          "lying",
+          6560
+        ],
+        [
+          "to",
+          6820
+        ],
+        [
+          "him",
+          7080
+        ]
+      ],
+      "speech_ms": [
+        5940,
+        13000
+      ],
+      "image_files": [
+        {
+          "file": "assets/mitte/scene-02/img-01.jpg",
+          "query": "Walter White Jr Breaking Bad",
+          "title": "RJ Mitte, Breaking Bad's 'Walter White Jr', dies by suicide at the age ...",
+          "source_page": "https://theprint.in/world/rj-mitte-breaking-bads-walter-white-jr-dies-by-suicide-at-the-age-of-34/3070060/",
+          "image_url": "https://staticprintenglish.theprint.in/wp-content/uploads/2026/10/2026-10-13T022720Z_3_LYNXMPEM9B1QB_RTROPTP_4_FILM-BREAKING-BAD-scaled-e1791872546246-2048x1152.jpg",
+          "width": 2048,
+          "height": 1152
+        },
+        {
+          "file": "assets/mitte/scene-02/img-02.jpg",
+          "query": "Walt Jr breakfast Breaking Bad",
+          "title": "Breaking Bad Walter Jr Breakfast - Taxtany",
+          "source_page": "https://textany.vercel.app/post/breaking-bad-walter-jr-breakfast/",
+          "image_url": "https://s2.dmcdn.net/v/Akx2r1LirF5eMTx-3/x1080",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "file": "assets/mitte/scene-02/img-03.jpg",
+          "query": "Walt Jr breakfast Breaking Bad",
+          "title": "Breaking Bad: Everything Walt Jr. Ate For Breakfast",
+          "source_page": "https://screenrant.com/breaking-bad-walt-jr-every-breakfast-meal/",
+          "image_url": "https://static1.srcdn.com/wordpress/wp-content/uploads/2020/05/Breaking-Bad-Walt-Jr-Eating.jpg",
+          "width": 1400,
+          "height": 700
+        }
+      ],
+      "clip_files": []
+    },
+    {
+      "index": 3,
+      "title": "Hook 3",
+      "line": 17,
+      "keywords": [
+        "RJ",
+        "part",
+        "everyone",
+        "knows",
+        "smallest",
+        "actually"
+      ],
+      "clips": [],
+      "transition": "cut",
+      "duration_ms": 5740,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": null,
+      "mood": "calm",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [],
+      "sfx_queries": [],
+      "onscreen": null,
+      "narration": "That's the part of RJ everyone knows. It might also be the smallest part of what he actually did.",
+      "entities": [
+        "RJ"
+      ],
+      "image_queries": [
+        "RJ Mitte cerebral palsy",
+        "RJ Mitte portrait"
+      ],
+      "start_ms": 13300,
+      "end_ms": 19040,
+      "words": [
+        [
+          "that's",
+          200
+        ],
+        [
+          "the",
+          440
+        ],
+        [
+          "part",
+          540
+        ],
+        [
+          "of",
+          720
+        ],
+        [
+          "rj",
+          860
+        ],
+        [
+          "everyone",
+          1040
+        ],
+        [
+          "knows",
+          1620
+        ],
+        [
+          "it",
+          2620
+        ],
+        [
+          "might",
+          2720
+        ],
+        [
+          "also",
+          2860
+        ],
+        [
+          "be",
+          3220
+        ],
+        [
+          "the",
+          3400
+        ],
+        [
+          "smallest",
+          3500
+        ],
+        [
+          "part",
+          3780
+        ],
+        [
+          "of",
+          4260
+        ],
+        [
+          "what",
+          4420
+        ],
+        [
+          "he",
+          4560
+        ],
+        [
+          "actually",
+          4660
+        ],
+        [
+          "did",
+          5000
+        ]
+      ],
+      "speech_ms": [
+        13500,
+        18720
+      ],
+      "image_files": [
+        {
+          "file": "assets/mitte/scene-03/img-01.jpg",
+          "query": "RJ Mitte cerebral palsy",
+          "title": "RJ Mitte had opened up about self-doubt, life with cerebral palsy in ...",
+          "source_page": "https://www.onmanorama.com/entertainment/entertainment-news/2026/10/13/rj-mitte-breaking-bad-star-passes-away-final-words.html",
+          "image_url": "https://img.onmanorama.com/content/dam/mm/en/archive/entertainment/entertainment-news/images/2026/10/13/rj-mitte.jpg",
+          "width": 1248,
+          "height": 650
+        },
+        {
+          "file": "assets/mitte/scene-03/img-02.jpg",
+          "query": "RJ Mitte portrait",
+          "title": "Rj Mitte 2018",
+          "source_page": "https://fity.club/lists/suggestions/RJ-Mitte-2018/",
+          "image_url": "https://i.guim.co.uk/img/media/92915f4886c5f6a25533b7111b952fd05549ab05/1418_342_4288_2573/master/4288.jpg?width=1200&height=1200&quality=85&auto=format&fit=crop&s=8a8bc2567911b15d8f5cf52f01085679",
+          "width": 1200,
+          "height": 1200
+        },
+        {
+          "file": "assets/mitte/scene-03/img-03.png",
+          "query": "RJ Mitte cerebral palsy",
+          "title": "RJ Mitte 'regressed' to exaggerate Cerebral Palsy for physically ...",
+          "source_page": "https://www.ladbible.com/entertainment/celebrity/rj-mitte-cerebral-palsy-breaking-bad-health-467533-20261013?amp;utm_medium=Social&amp;utm_content=lad&amp;utm_source=twitter",
+          "image_url": "https://resizer.ladbiblegroup.com/ogimage/v3/assets/bltcd74acc1d0a99f3a/bltfc1558b73242c8a9/6ace4492d0836e46ac290b3e/rj_mitte_breaking_bad.png",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "file": "assets/mitte/scene-03/img-04.jpg",
+          "query": "RJ Mitte portrait",
+          "title": "RJ Mitte's Net Worth 2026: How Much Was the Breaking Bad Actor Worth ...",
+          "source_page": "https://www.mensjournal.com/news/rj-mittes-net-worth-2026-how-much-was-the-breaking-bad-actor-worth",
+          "image_url": "https://www.mensjournal.com/.image/NDI6MDAwMDAwMDAxNDEwODk1/rj-mitte-smiling-at-a-red-carpet-event-cropped.jpg?profile=w2560&ar=16-9",
+          "width": 2560,
+          "height": 1440
+        },
+        {
+          "file": "assets/mitte/scene-03/img-05.jpg",
+          "query": "RJ Mitte cerebral palsy",
+          "title": "Cerebral palsy explained after death of RJ Mitte, aged 34 | Wales Online",
+          "source_page": "https://www.walesonline.co.uk/news/health/cerebral-palsy-explained-after-death-34755728",
+          "image_url": "https://i2-prod.walesonline.co.uk/article34755730.ece/ALTERNATES/s1200f/0_GettyImages-2298044465.jpg",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "file": "assets/mitte/scene-03/img-06.jpg",
+          "query": "RJ Mitte cerebral palsy",
+          "title": "Breaking Bad star RJ Mitte opened up on brave cerebral palsy battle ...",
+          "source_page": "https://www.thesun.co.uk/tvandshowbiz/40663976/rj-mitte-cerebral-palsy-battle-never-give-up/",
+          "image_url": "https://www.thesun.co.uk/wp-content/uploads/2026/10/actor-rj-mitte-arrives-los-1115253355.jpg?resize=300",
+          "width": 5770,
+          "height": 3847
+        }
+      ],
+      "clip_files": []
+    },
+    {
+      "index": 4,
+      "title": "Hook 4",
+      "line": 23,
+      "keywords": [
+        "I'll",
+        "Bryan Cranston",
+        "stick",
+        "around",
+        "date",
+        "attached",
+        "family"
+      ],
+      "clips": [],
+      "transition": "cut",
+      "duration_ms": 10500,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": null,
+      "mood": "calm",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [],
+      "sfx_queries": [],
+      "onscreen": null,
+      "narration": "Stick around, because there's a date attached to his family's foundation that makes no sense until you do the math. And near the end, I'll tell you what Bryan Cranston said about a lunch that never happened.",
+      "entities": [
+        "I'll",
+        "Bryan Cranston"
+      ],
+      "image_queries": [
+        "RJ Mitte actor interview",
+        "RJ Mitte advocate speaking"
+      ],
+      "start_ms": 19040,
+      "end_ms": 29540,
+      "words": [
+        [
+          "stick",
+          200
+        ],
+        [
+          "around",
+          360
+        ],
+        [
+          "because",
+          660
+        ],
+        [
+          "there's",
+          1160
+        ],
+        [
+          "a",
+          1520
+        ],
+        [
+          "date",
+          1580
+        ],
+        [
+          "attached",
+          1780
+        ],
+        [
+          "to",
+          2140
+        ],
+        [
+          "his",
+          2420
+        ],
+        [
+          "family's",
+          2520
+        ],
+        [
+          "foundation",
+          2960
+        ],
+        [
+          "that",
+          3200
+        ],
+        [
+          "makes",
+          3700
+        ],
+        [
+          "no",
+          3880
+        ],
+        [
+          "sense",
+          4260
+        ],
+        [
+          "until",
+          4640
+        ],
+        [
+          "you",
+          4980
+        ],
+        [
+          "do",
+          5220
+        ],
+        [
+          "the",
+          5320
+        ],
+        [
+          "math",
+          5440
+        ],
+        [
+          "and",
+          6280
+        ],
+        [
+          "near",
+          6340
+        ],
+        [
+          "the",
+          6440
+        ],
+        [
+          "end",
+          6600
+        ],
+        [
+          "i'll",
+          7060
+        ],
+        [
+          "tell",
+          7320
+        ],
+        [
+          "you",
+          7460
+        ],
+        [
+          "what",
+          7620
+        ],
+        [
+          "cranston",
+          8040
+        ],
+        [
+          "said",
+          8560
+        ],
+        [
+          "about",
+          8900
+        ],
+        [
+          "a",
+          9140
+        ],
+        [
+          "lunch",
+          9280
+        ],
+        [
+          "that",
+          9520
+        ],
+        [
+          "never",
+          9900
+        ],
+        [
+          "happened",
+          10220
+        ]
+      ],
+      "speech_ms": [
+        19240,
+        29740
+      ],
+      "image_files": [
+        {
+          "file": "assets/mitte/scene-04/img-01.jpg",
+          "query": "RJ Mitte advocate speaking",
+          "title": "RJ Mitte | RJ Mitte speaking at the 2012 San Diego Comic-Con… | Flickr",
+          "source_page": "https://www.flickr.com/photos/gageskidmore/7598839504/",
+          "image_url": "https://live.staticflickr.com/7115/7598839504_dc7b5ecdc5_b.jpg",
+          "width": 1024,
+          "height": 683
+        },
+        {
+          "file": "assets/mitte/scene-04/img-02.jpg",
+          "query": "RJ Mitte actor interview",
+          "title": "SuzeeBehindTheScenes: Feel Good Interview Series: RJ Mitte of 'Breaking ...",
+          "source_page": "https://www.suzeebehindthescenes.com/2025/07/feel-good-interview-series-rj-mitte-of.html",
+          "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgahs-fvMdUKjo2V3GQrScbfAxRynV2uk14xe_pE4ZbyiMTygPuMuqn7cuoR8X8a-csuq7T_3LRyMp8sM6xiCinuyG_ITQLb0amRjVp8IfqBN1-rc8B2HCblrWP_pa1nGUfaK4bv4g3AzqIXIsbzeIZQyzNDZLvf6jXSTWUooggnhGfk_D55oTe_C5FJFt/s2048/RJ+Mitte.jpg",
+          "width": 2048,
+          "height": 2048
+        },
+        {
+          "file": "assets/mitte/scene-04/img-03.jpg",
+          "query": "RJ Mitte advocate speaking",
+          "title": "RJ Mitte | RJ Mitte speaking at the 2013 San Diego Comic Con… | Flickr",
+          "source_page": "https://www.flickr.com/photos/gageskidmore/9365155504",
+          "image_url": "https://live.staticflickr.com/7288/9365155504_292b2f7f18_b.jpg",
+          "width": 1024,
+          "height": 683
+        }
+      ],
+      "clip_files": []
+    },
+    {
+      "index": 5,
+      "title": "Hook 5",
+      "line": 29,
+      "keywords": [
+        "I'm Amuse",
+        "Senpai",
+        "full",
+        "story"
+      ],
+      "clips": [],
+      "transition": "cut",
+      "duration_ms": 4840,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": null,
+      "mood": "calm",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [],
+      "sfx_queries": [],
+      "onscreen": null,
+      "narration": "I'm Amuse, this is Senpai, and this is the full story.",
+      "entities": [
+        "I'm Amuse",
+        "Senpai"
+      ],
+      "image_queries": [
+        "RJ Mitte smiling"
+      ],
+      "start_ms": 29540,
+      "end_ms": 34380,
+      "words": [
+        [
+          "i'm",
+          200
+        ],
+        [
+          "this",
+          1840
+        ],
+        [
+          "is",
+          1860
+        ],
+        [
+          "senpai",
+          2000
+        ],
+        [
+          "and",
+          2880
+        ],
+        [
+          "this",
+          2939
+        ],
+        [
+          "is",
+          3200
+        ],
+        [
+          "the",
+          3620
+        ],
+        [
+          "full",
+          3780
+        ],
+        [
+          "story",
+          3960
+        ]
+      ],
+      "speech_ms": [
+        29740,
+        33840
+      ],
+      "image_files": [
+        {
+          "file": "assets/mitte/scene-05/img-01.jpg",
+          "query": "RJ Mitte smiling",
+          "title": "RJ Mitte: The Truth About The Former 'Breaking Bad' Star",
+          "source_page": "https://www.suggest.com/who-is-rj-mitte-breaking-bad/414/",
+          "image_url": "https://www.suggest.com/wp-content/uploads/2021/01/rj-mitte-at-elton-john-aids-fd45f50-scaled.jpg?w=2000",
+          "width": 2000,
+          "height": 1318
+        },
+        {
+          "file": "assets/mitte/scene-05/img-02.jpg",
+          "query": "RJ Mitte smiling",
+          "title": "Rj Mitte",
+          "source_page": "https://ar.inspiredpencil.com/pictures-2023/rj-mitte",
+          "image_url": "https://www.looper.com/img/gallery/rj-mitte-felt-breaking-bad-was-a-double-edged-sword-for-his-career/l-intro-1674111627.jpg",
+          "width": 1600,
+          "height": 899
+        },
+        {
+          "file": "assets/mitte/scene-05/img-03.jpg",
+          "query": "RJ Mitte smiling",
+          "title": "RJ Mitte's Breaking Bad co-stars pay tribute as actor dies, aged 34 ...",
+          "source_page": "https://www.radiotimes.com/tv/drama/rj-mitte-dies-breaking-bad-tributes-newsupdate/",
+          "image_url": "https://images.immediate.co.uk/production/volatile/sites/3/2026/10/RJ-Mitte-2-a1428de.jpg?quality=90&resize=980,654",
+          "width": 980,
+          "height": 654
+        },
+        {
+          "file": "assets/mitte/scene-05/img-04.jpg",
+          "query": "RJ Mitte smiling",
+          "title": "RJ Mitte (@RjMitte) / Posts / X",
+          "source_page": "https://x.com/rjmitte",
+          "image_url": "https://pbs.twimg.com/profile_images/468800650877206528/5MXpDzn5.jpeg",
+          "width": 1252,
+          "height": 1252
+        },
+        {
+          "file": "assets/mitte/scene-05/img-05.jpg",
+          "query": "RJ Mitte smiling",
+          "title": "RJ Mitte’s Cause of Death Revealed After His Death at 34",
+          "source_page": "https://www.instyle.com/rj-mitte-cause-death-revealed-after-death-12171622",
+          "image_url": "https://www.instyle.com/thmb/fb1FFmqIstHoNzlgegEicbENo2A=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/rj-bb5560115ff94c3c856cd6d311b37814.jpg",
+          "width": 1500,
+          "height": 1125
+        },
+        {
+          "file": "assets/mitte/scene-05/img-06.jpg",
+          "query": "RJ Mitte smiling",
+          "title": "Rj Mitte Modeling",
+          "source_page": "https://ar.inspiredpencil.com/pictures-2023/rj-mitte-modeling",
+          "image_url": "https://img.olympics.com/images/image/private/t_s_pog_staticContent_hero_lg_2x/f_auto/primary/ahhkwn5dbqhtwzstbeij",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "clip_files": []
+    },
+    {
+      "index": 6,
+      "title": "Born",
+      "line": 34,
+      "keywords": [
+        "RJ",
+        "August",
+        "Roy Frank Mitte Jr",
+        "Dyna Mitte",
+        "later",
+        "born",
+        "weeks",
+        "adopted"
+      ],
+      "clips": [],
+      "transition": "fade",
+      "duration_ms": 10760,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": "A kid along for his sister's ride",
+      "mood": "calm",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "child crutches"
+      ],
+      "sfx_queries": [],
+      "onscreen": null,
+      "narration": "RJ was born August 21, 1992. A few weeks later, Roy Frank Mitte Jr. and Dyna Mitte adopted him. His parents later separated, and his mother raised him.",
+      "entities": [
+        "RJ",
+        "August",
+        "Roy Frank Mitte Jr",
+        "Dyna Mitte"
+      ],
+      "image_queries": [
+        "RJ Mitte young actor",
+        "cerebral palsy child crutches"
+      ],
+      "start_ms": 34380,
+      "end_ms": 45140,
+      "words": [
+        [
+          "rj",
+          200
+        ],
+        [
+          "was",
+          340
+        ],
+        [
+          "born",
+          660
+        ],
+        [
+          "august",
+          920
+        ],
+        [
+          "21",
+          1240
+        ],
+        [
+          "1992",
+          2200
+        ],
+        [
+          "a",
+          3620
+        ],
+        [
+          "few",
+          3740
+        ],
+        [
+          "weeks",
+          3880
+        ],
+        [
+          "later",
+          4060
+        ],
+        [
+          "roy",
+          4680
+        ],
+        [
+          "frank",
+          4940
+        ],
+        [
+          "jr",
+          5540
+        ],
+        [
+          "and",
+          6260
+        ],
+        [
+          "adopted",
+          6900
+        ],
+        [
+          "him",
+          7240
+        ],
+        [
+          "his",
+          8020
+        ],
+        [
+          "parents",
+          8120
+        ],
+        [
+          "later",
+          8400
+        ],
+        [
+          "separated",
+          8660
+        ],
+        [
+          "and",
+          9140
+        ],
+        [
+          "his",
+          9640
+        ],
+        [
+          "mother",
+          9760
+        ],
+        [
+          "raised",
+          10020
+        ],
+        [
+          "him",
+          10260
+        ]
+      ],
+      "speech_ms": [
+        34580,
+        44920
+      ],
+      "image_files": [
+        {
+          "file": "assets/mitte/scene-06/img-01.jpg",
+          "query": "cerebral palsy child crutches",
+          "title": "Cerebral Palsy Walking Crutches at Albert Dickey blog",
+          "source_page": "https://storage.googleapis.com/dfcvwuvkthyvse/cerebral-palsy-walking-crutches.html",
+          "image_url": "https://scx2.b-cdn.net/gfx/news/hires/2017/spinesurgery.jpg",
+          "width": 1330,
+          "height": 1018
+        },
+        {
+          "file": "assets/mitte/scene-06/img-02.jpg",
+          "query": "cerebral palsy child crutches",
+          "title": "Severe Cerebral Palsy Children",
+          "source_page": "https://animalia-life.club/qa/pictures/severe-cerebral-palsy-children",
+          "image_url": "https://cdn.apollohospitals.com/health-library-prod/2024/04/cerebral-palsy-1.jpg",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "clip_files": []
+    },
+    {
+      "index": 7,
+      "title": "Diagnosis",
+      "line": 42,
+      "keywords": [
+        "three",
+        "doctors",
+        "diagnosed",
+        "cerebral",
+        "palsy"
+      ],
+      "clips": [],
+      "transition": "cut",
+      "duration_ms": 10080,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": null,
+      "mood": "calm",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "child physical therapy"
+      ],
+      "sfx_queries": [],
+      "onscreen": null,
+      "narration": "When he was three, doctors diagnosed him with cerebral palsy. His was mild. One film database says he spent much of his childhood on crutches, and that sports made him stronger.",
+      "entities": [],
+      "image_queries": [
+        "cerebral palsy child crutches"
+      ],
+      "start_ms": 45140,
+      "end_ms": 55220,
+      "words": [
+        [
+          "when",
+          200
+        ],
+        [
+          "he",
+          300
+        ],
+        [
+          "was",
+          420
+        ],
+        [
+          "three",
+          540
+        ],
+        [
+          "doctors",
+          1200
+        ],
+        [
+          "diagnosed",
+          1480
+        ],
+        [
+          "him",
+          1880
+        ],
+        [
+          "with",
+          2320
+        ],
+        [
+          "cerebral",
+          2440
+        ],
+        [
+          "palsy",
+          2720
+        ],
+        [
+          "his",
+          3800
+        ],
+        [
+          "was",
+          3880
+        ],
+        [
+          "mild",
+          4060
+        ],
+        [
+          "one",
+          4940
+        ],
+        [
+          "film",
+          5060
+        ],
+        [
+          "database",
+          5300
+        ],
+        [
+          "says",
+          5660
+        ],
+        [
+          "he",
+          6080
+        ],
+        [
+          "spent",
+          6240
+        ],
+        [
+          "much",
+          6420
+        ],
+        [
+          "of",
+          6700
+        ],
+        [
+          "his",
+          6880
+        ],
+        [
+          "childhood",
+          6980
+        ],
+        [
+          "on",
+          7280
+        ],
+        [
+          "crutches",
+          7620
+        ],
+        [
+          "and",
+          8040
+        ],
+        [
+          "that",
+          8420
+        ],
+        [
+          "sports",
+          8540
+        ],
+        [
+          "made",
+          8760
+        ],
+        [
+          "him",
+          9140
+        ],
+        [
+          "stronger",
+          9300
+        ]
+      ],
+      "speech_ms": [
+        45340,
+        54780
+      ],
+      "image_files": [
+        {
+          "file": "assets/mitte/scene-07/img-01.jpg",
+          "query": "cerebral palsy child crutches",
+          "title": "Cerebral Palsy Walking Crutches at Albert Dickey blog",
+          "source_page": "https://storage.googleapis.com/dfcvwuvkthyvse/cerebral-palsy-walking-crutches.html",
+          "image_url": "https://scx2.b-cdn.net/gfx/news/hires/2017/spinesurgery.jpg",
+          "width": 1330,
+          "height": 1018
+        },
+        {
+          "file": "assets/mitte/scene-07/img-02.jpg",
+          "query": "cerebral palsy child crutches",
+          "title": "Severe Cerebral Palsy Children",
+          "source_page": "https://animalia-life.club/qa/pictures/severe-cerebral-palsy-children",
+          "image_url": "https://cdn.apollohospitals.com/health-library-prod/2024/04/cerebral-palsy-1.jpg",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/mitte/scene-07/stock-01.mp4",
+          "url": "https://www.pexels.com/video/a-kid-playing-blocks-7831165/",
+          "start_ms": 0,
+          "end_ms": 12000,
+          "title": "Pexels video 7831165 ('child physical therapy')",
+          "channel": "Ksenia Chernaya",
+          "source_page": "https://www.pexels.com/video/a-kid-playing-blocks-7831165/",
+          "license": "Pexels License"
+        }
+      ]
+    },
+    {
+      "index": 8,
+      "title": "Not chasing it",
+      "line": 48,
+      "keywords": [
+        "Hollywood He",
+        "wrong",
+        "ended",
+        "wasn't",
+        "chasing"
+      ],
+      "clips": [],
+      "transition": "cut",
+      "duration_ms": 5240,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": null,
+      "mood": "calm",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "hollywood sign"
+      ],
+      "sfx_queries": [],
+      "onscreen": null,
+      "narration": "Here's what people get wrong about how he ended up in Hollywood. He wasn't the one chasing it.",
+      "entities": [
+        "Hollywood He"
+      ],
+      "image_queries": [
+        "RJ Mitte young actor"
+      ],
+      "start_ms": 55220,
+      "end_ms": 60460,
+      "words": [
+        [
+          "here's",
+          200
+        ],
+        [
+          "what",
+          440
+        ],
+        [
+          "people",
+          540
+        ],
+        [
+          "get",
+          700
+        ],
+        [
+          "wrong",
+          980
+        ],
+        [
+          "about",
+          1260
+        ],
+        [
+          "how",
+          1560
+        ],
+        [
+          "he",
+          1840
+        ],
+        [
+          "ended",
+          2040
+        ],
+        [
+          "up",
+          2200
+        ],
+        [
+          "in",
+          2420
+        ],
+        [
+          "hollywood",
+          2540
+        ],
+        [
+          "wasn't",
+          3620
+        ],
+        [
+          "the",
+          4080
+        ],
+        [
+          "one",
+          4160
+        ],
+        [
+          "chasing",
+          4340
+        ],
+        [
+          "it",
+          4640
+        ]
+      ],
+      "speech_ms": [
+        55420,
+        60200
+      ],
+      "image_files": [],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/mitte/scene-08/stock-01.mp4",
+          "url": "https://www.pexels.com/video/view-from-drone-on-hollywood-sign-11558361/",
+          "start_ms": 0,
+          "end_ms": 15000,
+          "title": "Pexels video 11558361 ('hollywood sign')",
+          "channel": "Daniel Narinian",
+          "source_page": "https://www.pexels.com/video/view-from-drone-on-hollywood-sign-11558361/",
+          "license": "Pexels License"
+        }
+      ]
+    },
+    {
+      "index": 9,
+      "title": "Los Angeles",
+      "line": 54,
+      "keywords": [
+        "Los Angeles",
+        "Lacianne",
+        "Dixie RJ",
+        "Hannah Montana",
+        "acting",
+        "family",
+        "moved",
+        "younger"
+      ],
+      "clips": [],
+      "transition": "cut",
+      "duration_ms": 15160,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": null,
+      "mood": "calm",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "los angeles street"
+      ],
+      "sfx_queries": [],
+      "onscreen": null,
+      "narration": "In 2006, the family moved to Los Angeles so his younger sister, Lacianne, could pursue acting. She goes by Dixie. RJ came along as the sibling. Then he picked up a few background roles, including one on Hannah Montana, and decided to take acting lessons.",
+      "entities": [
+        "Los Angeles",
+        "Lacianne",
+        "Dixie RJ",
+        "Hannah Montana"
+      ],
+      "image_queries": [
+        "Los Angeles 2006 street",
+        "Hannah Montana TV show set",
+        "child actor Hollywood audition"
+      ],
+      "start_ms": 60460,
+      "end_ms": 75620,
+      "words": [
+        [
+          "in",
+          200
+        ],
+        [
+          "2006",
+          280
+        ],
+        [
+          "the",
+          1060
+        ],
+        [
+          "family",
+          1480
+        ],
+        [
+          "moved",
+          1720
+        ],
+        [
+          "to",
+          2040
+        ],
+        [
+          "los",
+          2220
+        ],
+        [
+          "angeles",
+          2340
+        ],
+        [
+          "so",
+          2740
+        ],
+        [
+          "his",
+          3100
+        ],
+        [
+          "younger",
+          3240
+        ],
+        [
+          "sister",
+          3420
+        ],
+        [
+          "could",
+          4859
+        ],
+        [
+          "pursue",
+          4940
+        ],
+        [
+          "acting",
+          5240
+        ],
+        [
+          "she",
+          6160
+        ],
+        [
+          "goes",
+          6260
+        ],
+        [
+          "by",
+          6400
+        ],
+        [
+          "dixie",
+          6580
+        ],
+        [
+          "rj",
+          7480
+        ],
+        [
+          "came",
+          7620
+        ],
+        [
+          "along",
+          8020
+        ],
+        [
+          "as",
+          8240
+        ],
+        [
+          "the",
+          8500
+        ],
+        [
+          "sibling",
+          8620
+        ],
+        [
+          "then",
+          9460
+        ],
+        [
+          "he",
+          9620
+        ],
+        [
+          "picked",
+          9800
+        ],
+        [
+          "up",
+          9960
+        ],
+        [
+          "a",
+          10160
+        ],
+        [
+          "few",
+          10280
+        ],
+        [
+          "background",
+          10440
+        ],
+        [
+          "roles",
+          10700
+        ],
+        [
+          "including",
+          11600
+        ],
+        [
+          "one",
+          11720
+        ],
+        [
+          "on",
+          12100
+        ],
+        [
+          "hannah",
+          12240
+        ],
+        [
+          "montana",
+          12460
+        ],
+        [
+          "and",
+          13340
+        ],
+        [
+          "decided",
+          13380
+        ],
+        [
+          "to",
+          13640
+        ],
+        [
+          "take",
+          13900
+        ],
+        [
+          "acting",
+          14140
+        ],
+        [
+          "lessons",
+          14360
+        ]
+      ],
+      "speech_ms": [
+        60660,
+        75180
+      ],
+      "image_files": [
+        {
+          "file": "assets/mitte/scene-09/img-01.jpg",
+          "query": "Los Angeles 2006 street",
+          "title": "Downtown Los Angeles Juli 2006 | streunerin | Flickr",
+          "source_page": "https://www.flickr.com/photos/b-richter/210950197",
+          "image_url": "https://live.staticflickr.com/83/210950197_5f672f246d_b.jpg",
+          "width": 1024,
+          "height": 1024
+        },
+        {
+          "file": "assets/mitte/scene-09/img-02.jpg",
+          "query": "Hannah Montana TV show set",
+          "title": "Watch Hannah Montana Online - Full Episodes - All Seasons - Yidio",
+          "source_page": "https://www.yidio.com/show/hannah-montana",
+          "image_url": "https://cfm.yidio.com/images/tv/280/backdrop-1280x720.jpg",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "file": "assets/mitte/scene-09/img-03.jpg",
+          "query": "child actor Hollywood audition",
+          "title": "Child Actor Auditions 60 Photos - Moonagedaydream.film",
+          "source_page": "https://moonagedaydream.film/actors/child-actor-auditions",
+          "image_url": "https://d26oc3sg82pgk3.cloudfront.net/files/media/edit/image/55392/large_thumb@2x.jpg",
+          "width": 1350,
+          "height": 960
+        }
+      ],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/mitte/scene-09/stock-01.mp4",
+          "url": "https://www.pexels.com/video/driving-on-street-in-los-angeles-13565018/",
+          "start_ms": 0,
+          "end_ms": 15000,
+          "title": "Pexels video 13565018 ('los angeles street')",
+          "channel": "Dimitri Baret",
+          "source_page": "https://www.pexels.com/video/driving-on-street-in-los-angeles-13565018/",
+          "license": "Pexels License"
+        }
+      ]
+    },
+    {
+      "index": 10,
+      "title": "The call",
+      "line": 62,
+      "keywords": [
+        "Addison Witt",
+        "manager",
+        "named",
+        "started",
+        "working",
+        "months"
+      ],
+      "clips": [],
+      "transition": "cut",
+      "duration_ms": 7390,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": null,
+      "mood": "calm",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "chemistry lab"
+      ],
+      "sfx_queries": [],
+      "onscreen": null,
+      "narration": "A manager named Addison Witt started working with him. And a few months later, the call came for a show about a chemistry teacher with cancer.",
+      "entities": [
+        "Addison Witt"
+      ],
+      "image_queries": [
+        "RJ Mitte young actor",
+        "chemistry teacher classroom"
+      ],
+      "start_ms": 75620,
+      "end_ms": 83010,
+      "words": [
+        [
+          "a",
+          200
+        ],
+        [
+          "manager",
+          280
+        ],
+        [
+          "named",
+          520
+        ],
+        [
+          "addison",
+          900
+        ],
+        [
+          "witt",
+          1380
+        ],
+        [
+          "started",
+          1640
+        ],
+        [
+          "working",
+          2000
+        ],
+        [
+          "with",
+          2360
+        ],
+        [
+          "him",
+          2600
+        ],
+        [
+          "and",
+          3120
+        ],
+        [
+          "a",
+          3180
+        ],
+        [
+          "few",
+          3260
+        ],
+        [
+          "months",
+          3400
+        ],
+        [
+          "later",
+          3580
+        ],
+        [
+          "the",
+          4320
+        ],
+        [
+          "call",
+          4340
+        ],
+        [
+          "came",
+          4520
+        ],
+        [
+          "for",
+          4820
+        ],
+        [
+          "a",
+          5040
+        ],
+        [
+          "show",
+          5160
+        ],
+        [
+          "about",
+          5360
+        ],
+        [
+          "a",
+          5700
+        ],
+        [
+          "chemistry",
+          5800
+        ],
+        [
+          "teacher",
+          6060
+        ],
+        [
+          "with",
+          6580
+        ],
+        [
+          "cancer",
+          6800
+        ]
+      ],
+      "speech_ms": [
+        75820,
+        82640
+      ],
+      "image_files": [
+        {
+          "file": "assets/mitte/scene-10/img-02.jpg",
+          "query": "chemistry teacher classroom",
+          "title": "High School Chemistry Classroom",
+          "source_page": "https://ar.inspiredpencil.com/pictures-2023/high-school-chemistry-classroom",
+          "image_url": "https://img.freepik.com/premium-photo/group-students-laboratory-lab-science-classroom_53876-18561.jpg?w=2000",
+          "width": 2000,
+          "height": 1334
+        }
+      ],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/mitte/scene-10/stock-01.mp4",
+          "url": "https://www.pexels.com/video/bottles-on-shelf-in-laboratory-10598760/",
+          "start_ms": 0,
+          "end_ms": 15000,
+          "title": "Pexels video 10598760 ('chemistry lab')",
+          "channel": "Vincuk Konan",
+          "source_page": "https://www.pexels.com/video/bottles-on-shelf-in-laboratory-10598760/",
+          "license": "Pexels License"
+        }
+      ]
+    },
+    {
+      "index": 11,
+      "title": "Pilot 1",
+      "line": 69,
+      "keywords": [
+        "Bryan Cranston",
+        "RJ",
+        "February",
+        "bit",
+        "pretty",
+        "raw",
+        "shot",
+        "pilot"
+      ],
+      "clips": [],
+      "transition": "fade",
+      "duration_ms": 10770,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": "The pilot",
+      "mood": "calm",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [],
+      "sfx_queries": [],
+      "onscreen": null,
+      "narration": "Bryan Cranston said RJ was pretty raw when they shot the pilot in February 2007. Cranston said they watched him get better bit by bit, until he was a really fine actor.",
+      "entities": [
+        "Bryan Cranston",
+        "RJ",
+        "February"
+      ],
+      "image_queries": [
+        "Bryan Cranston actor",
+        "Breaking Bad AMC TV show"
+      ],
+      "start_ms": 83010,
+      "end_ms": 93780,
+      "words": [
+        [
+          "cranston",
+          550
+        ],
+        [
+          "said",
+          1110
+        ],
+        [
+          "rj",
+          1410
+        ],
+        [
+          "was",
+          1590
+        ],
+        [
+          "pretty",
+          1930
+        ],
+        [
+          "raw",
+          2230
+        ],
+        [
+          "when",
+          2650
+        ],
+        [
+          "they",
+          2890
+        ],
+        [
+          "shot",
+          3010
+        ],
+        [
+          "the",
+          3190
+        ],
+        [
+          "pilot",
+          3370
+        ],
+        [
+          "in",
+          3650
+        ],
+        [
+          "february",
+          3910
+        ],
+        [
+          "2007",
+          4130
+        ],
+        [
+          "cranston",
+          5750
+        ],
+        [
+          "said",
+          6170
+        ],
+        [
+          "they",
+          6470
+        ],
+        [
+          "watched",
+          6610
+        ],
+        [
+          "him",
+          6830
+        ],
+        [
+          "get",
+          7070
+        ],
+        [
+          "better",
+          7230
+        ],
+        [
+          "bit",
+          7590
+        ],
+        [
+          "by",
+          7890
+        ],
+        [
+          "bit",
+          8150
+        ],
+        [
+          "until",
+          8450
+        ],
+        [
+          "he",
+          8850
+        ],
+        [
+          "was",
+          9090
+        ],
+        [
+          "a",
+          9210
+        ],
+        [
+          "really",
+          9310
+        ],
+        [
+          "fine",
+          9630
+        ],
+        [
+          "actor",
+          10030
+        ]
+      ],
+      "speech_ms": [
+        83210,
+        93400
+      ],
+      "image_files": [
+        {
+          "file": "assets/mitte/scene-11/img-01.jpg",
+          "query": "Bryan Cranston actor",
+          "title": "Así luce en la actualidad Bryan Cranston, el actor que interpretó a ...",
+          "source_page": "https://as.com/us/tikitakas/asi-luce-en-la-actualidad-bryan-cranston-el-actor-que-interpreto-a-walter-white-en-breaking-bad-n/",
+          "image_url": "https://img.asmedia.epimg.net/resizer/v2/7KONNEML6RDETDPQIWTTUFGMOM.jpg?auth=34ca5109d2d72c053b310bd093541f1901cc30fa94510c5bd122924411bff551&width=1440",
+          "width": 1440,
+          "height": 827
+        },
+        {
+          "file": "assets/mitte/scene-11/img-02.jpg",
+          "query": "Breaking Bad AMC TV show",
+          "title": "The Most Interesting TV Shows That Broke World Records",
+          "source_page": "https://movieweb.com/tv-shows-that-broke-world-records/",
+          "image_url": "https://static1.moviewebimages.com/wordpress/wp-content/uploads/2023/06/breaking-bad-amc.jpg",
+          "width": 1200,
+          "height": 630
+        },
+        {
+          "file": "assets/mitte/scene-11/img-03.jpg",
+          "query": "Bryan Cranston actor",
+          "title": "Bryan Cranston Wallpapers - Wallpaper Cave",
+          "source_page": "https://wallpapercave.com/bryan-cranston-wallpapers",
+          "image_url": "https://wallpapercave.com/wp/wp2585952.jpg",
+          "width": 3968,
+          "height": 2251
+        }
+      ],
+      "clip_files": []
+    },
+    {
+      "index": 12,
+      "title": "Pilot 2",
+      "line": 76,
+      "keywords": [
+        "Walter White Jr",
+        "Walt",
+        "Skyler And",
+        "RJ",
+        "role",
+        "teenage",
+        "son",
+        "character"
+      ],
+      "clips": [],
+      "transition": "cut",
+      "duration_ms": 9260,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": null,
+      "mood": "calm",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [],
+      "sfx_queries": [],
+      "onscreen": null,
+      "narration": "The role was Walter White Jr., the teenage son of Walt and Skyler. And the character had cerebral palsy too, a more pronounced version than RJ's own.",
+      "entities": [
+        "Walter White Jr",
+        "Walt",
+        "Skyler And",
+        "RJ"
+      ],
+      "image_queries": [
+        "RJ Mitte Breaking Bad Walt Jr",
+        "Breaking Bad Walt Jr Skyler White"
+      ],
+      "start_ms": 93780,
+      "end_ms": 103040,
+      "words": [
+        [
+          "the",
+          200
+        ],
+        [
+          "role",
+          260
+        ],
+        [
+          "was",
+          480
+        ],
+        [
+          "walter",
+          940
+        ],
+        [
+          "white",
+          1220
+        ],
+        [
+          "jr",
+          1620
+        ],
+        [
+          "the",
+          2360
+        ],
+        [
+          "teenage",
+          2500
+        ],
+        [
+          "son",
+          2700
+        ],
+        [
+          "of",
+          3140
+        ],
+        [
+          "walt",
+          3400
+        ],
+        [
+          "and",
+          3620
+        ],
+        [
+          "skyler",
+          3860
+        ],
+        [
+          "and",
+          4780
+        ],
+        [
+          "the",
+          4840
+        ],
+        [
+          "character",
+          4920
+        ],
+        [
+          "had",
+          5140
+        ],
+        [
+          "cerebral",
+          5500
+        ],
+        [
+          "palsy",
+          5740
+        ],
+        [
+          "too",
+          6380
+        ],
+        [
+          "a",
+          6980
+        ],
+        [
+          "more",
+          7060
+        ],
+        [
+          "pronounced",
+          7200
+        ],
+        [
+          "version",
+          7500
+        ],
+        [
+          "than",
+          7920
+        ],
+        [
+          "rj's",
+          8220
+        ],
+        [
+          "own",
+          8680
+        ]
+      ],
+      "speech_ms": [
+        93980,
+        102640
+      ],
+      "image_files": [
+        {
+          "file": "assets/mitte/scene-12/img-01.jpg",
+          "query": "RJ Mitte Breaking Bad Walt Jr",
+          "title": "Breaking Bad: what has become of RJ Mitte, the unforgettable actor who ...",
+          "source_page": "https://3dvf.com/en/breaking-bad-what-has-become-of-rj-mitte-the-unforgettable-actor-who-played-walter-jr/",
+          "image_url": "https://3dvf.com/wp-content/uploads/2025/09/breaking-bad-what-has-become-of-rj-mitte-the-unforgettable-actor-who-played-walter-jr.-.jpg",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "file": "assets/mitte/scene-12/img-02.jpg",
+          "query": "Breaking Bad Walt Jr Skyler White",
+          "title": "Download Walter White Jr. RJ Mitte Skyler White Anna Gunn Walter White ...",
+          "source_page": "https://wall.alphacoders.com/big.php?i=675492",
+          "image_url": "https://images.alphacoders.com/675/675492.jpg",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "file": "assets/mitte/scene-12/img-03.jpg",
+          "query": "RJ Mitte Breaking Bad Walt Jr",
+          "title": "Breaking Bad’s Walt Jr actor RJ Mitte looks unrecognisable 9 years on ...",
+          "source_page": "https://www.the-sun.com/entertainment/4473640/breaking-bads-walt-jr-rj-mitte-looks-very-different/",
+          "image_url": "https://www.the-sun.com/wp-content/uploads/sites/6/2022/01/MT-BREAKING-BAD-COMP-2.jpg?strip=all&quality=100&w=1500&h=1000&crop=1",
+          "width": 1500,
+          "height": 1000
+        }
+      ],
+      "clip_files": []
+    },
+    {
+      "index": 13,
+      "title": "Pilot 3",
+      "line": 82,
+      "keywords": [
+        "Breaking Bad",
+        "TV",
+        "ran",
+        "five",
+        "seasons",
+        "lot",
+        "lists"
+      ],
+      "clips": [],
+      "transition": "cut",
+      "duration_ms": 11320,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": null,
+      "mood": "calm",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [],
+      "sfx_queries": [],
+      "onscreen": null,
+      "narration": "Breaking Bad ran five seasons, from 2008 to 2013. It's on a lot of lists of the best TV ever made. For a teenager, that is a strange thing to grow up inside.",
+      "entities": [
+        "Breaking Bad",
+        "TV"
+      ],
+      "image_queries": [
+        "AMC Breaking Bad poster 2008",
+        "Breaking Bad cast"
+      ],
+      "start_ms": 103040,
+      "end_ms": 114360,
+      "words": [
+        [
+          "breaking",
+          200
+        ],
+        [
+          "bad",
+          420
+        ],
+        [
+          "ran",
+          700
+        ],
+        [
+          "five",
+          980
+        ],
+        [
+          "seasons",
+          1420
+        ],
+        [
+          "from",
+          1820
+        ],
+        [
+          "2008",
+          2320
+        ],
+        [
+          "to",
+          2780
+        ],
+        [
+          "2013",
+          3260
+        ],
+        [
+          "it's",
+          4500
+        ],
+        [
+          "on",
+          4640
+        ],
+        [
+          "a",
+          4740
+        ],
+        [
+          "lot",
+          4860
+        ],
+        [
+          "of",
+          5120
+        ],
+        [
+          "lists",
+          5260
+        ],
+        [
+          "of",
+          5560
+        ],
+        [
+          "the",
+          5760
+        ],
+        [
+          "best",
+          5860
+        ],
+        [
+          "tv",
+          6120
+        ],
+        [
+          "ever",
+          6480
+        ],
+        [
+          "made",
+          6940
+        ],
+        [
+          "for",
+          7720
+        ],
+        [
+          "a",
+          7960
+        ],
+        [
+          "teenager",
+          8080
+        ],
+        [
+          "that",
+          8940
+        ],
+        [
+          "is",
+          9020
+        ],
+        [
+          "a",
+          9160
+        ],
+        [
+          "strange",
+          9300
+        ],
+        [
+          "thing",
+          9620
+        ],
+        [
+          "to",
+          10100
+        ],
+        [
+          "grow",
+          10260
+        ],
+        [
+          "up",
+          10460
+        ],
+        [
+          "inside",
+          10600
+        ]
+      ],
+      "speech_ms": [
+        103240,
+        113820
+      ],
+      "image_files": [
+        {
+          "file": "assets/mitte/scene-13/img-02.jpg",
+          "query": "Breaking Bad cast",
+          "title": "Breaking Bad Cast Season 1 Domingo at Madeline Thomas blog",
+          "source_page": "https://storage.googleapis.com/dfiljskoovczoe/breaking-bad-cast-season-1-domingo.html",
+          "image_url": "https://i.pinimg.com/originals/d5/2a/a6/d52aa6aac4afa9d6e797add4332b0fcc.jpg",
+          "width": 1280,
+          "height": 856
+        },
+        {
+          "file": "assets/mitte/scene-13/img-03.jpg",
+          "query": "Breaking Bad cast",
+          "title": "Actors Of Breaking Bad 60 Photos - Moonagedaydream.film",
+          "source_page": "https://moonagedaydream.film/actors/actors-of-breaking-bad",
+          "image_url": "https://static1.srcdn.com/wordpress/wp-content/uploads/2020/08/Better-Call-Saul-Every-Major-Breaking-Bad-Character-Still-Missing.jpg",
+          "width": 1400,
+          "height": 700
+        }
+      ],
+      "clip_files": []
+    },
+    {
+      "index": 14,
+      "title": "Microphone",
+      "line": 88,
+      "keywords": [
+        "look",
+        "didn't",
+        "treat",
+        "role",
+        "lucky"
+      ],
+      "clips": [],
+      "transition": "cut",
+      "duration_ms": 6740,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": null,
+      "mood": "calm",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [],
+      "sfx_queries": [],
+      "onscreen": null,
+      "narration": "But look at what he did with it. He didn't treat the role as a lucky break and move on. He treated it as a microphone.",
+      "entities": [],
+      "image_queries": [
+        "RJ Mitte Breaking Bad",
+        "RJ Mitte speaking microphone"
+      ],
+      "start_ms": 114360,
+      "end_ms": 121100,
+      "words": [
+        [
+          "but",
+          200
+        ],
+        [
+          "look",
+          320
+        ],
+        [
+          "at",
+          520
+        ],
+        [
+          "what",
+          660
+        ],
+        [
+          "he",
+          780
+        ],
+        [
+          "did",
+          900
+        ],
+        [
+          "with",
+          1080
+        ],
+        [
+          "it",
+          1260
+        ],
+        [
+          "he",
+          1840
+        ],
+        [
+          "didn't",
+          1920
+        ],
+        [
+          "treat",
+          2100
+        ],
+        [
+          "the",
+          2320
+        ],
+        [
+          "role",
+          2500
+        ],
+        [
+          "as",
+          2700
+        ],
+        [
+          "a",
+          2920
+        ],
+        [
+          "lucky",
+          3000
+        ],
+        [
+          "break",
+          3200
+        ],
+        [
+          "and",
+          3620
+        ],
+        [
+          "move",
+          3820
+        ],
+        [
+          "on",
+          4000
+        ],
+        [
+          "he",
+          4760
+        ],
+        [
+          "treated",
+          4860
+        ],
+        [
+          "it",
+          5140
+        ],
+        [
+          "as",
+          5400
+        ],
+        [
+          "a",
+          5700
+        ],
+        [
+          "microphone",
+          5800
+        ]
+      ],
+      "speech_ms": [
+        114560,
+        120500
+      ],
+      "image_files": [
+        {
+          "file": "assets/mitte/scene-14/img-01.webp",
+          "query": "RJ Mitte Breaking Bad",
+          "title": "'Breaking Bad' Stars Bryan Cranston, Dean Norris React to Death of RJ ...",
+          "source_page": "https://www.cheatsheet.com/news/breaking-bad-cast-reacts-rj-mitte-death.html/",
+          "image_url": "https://www.cheatsheet.com/wp-content/uploads/2026/10/RJ-Mitte-in-Breaking-Bad.webp?w=1200",
+          "width": 4290,
+          "height": 2850
+        },
+        {
+          "file": "assets/mitte/scene-14/img-02.webp",
+          "query": "RJ Mitte Breaking Bad",
+          "title": "RJ Mitte, Who Played Walter White's Son on 'Breaking Bad' and Became a ...",
+          "source_page": "https://news.ssbcrack.com/rj-mitte-who-played-walter-whites-son-on-breaking-bad-and-became-a-leading-voice-for-actors-with-cerebral-palsy-dies-at-34/",
+          "image_url": "https://news.ssbcrack.com/wp-content/uploads/2026/10/rj-mitte-breaking-bad-dies-at-34.webp",
+          "width": 1024,
+          "height": 768
+        },
+        {
+          "file": "assets/mitte/scene-14/img-03.jpg",
+          "query": "RJ Mitte speaking microphone",
+          "title": "RJ Mitte | RJ Mitte speaking at the 2012 San Diego Comic-Con… | Flickr",
+          "source_page": "https://www.flickr.com/photos/gageskidmore/7598822900",
+          "image_url": "https://live.staticflickr.com/7267/7598822900_53c43584ff_b.jpg",
+          "width": 1024,
+          "height": 683
+        }
+      ],
+      "clip_files": []
+    },
+    {
+      "index": 15,
+      "title": "Nobody clips 1",
+      "line": 94,
+      "keywords": [
+        "RJ",
+        "famous",
+        "role",
+        "actors",
+        "land",
+        "chase"
+      ],
+      "clips": [],
+      "transition": "fade",
+      "duration_ms": 6860,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": "The part nobody clips",
+      "mood": "calm",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [],
+      "sfx_queries": [],
+      "onscreen": null,
+      "narration": "Most actors who land a famous role chase the next famous role. RJ started talking about who gets cast in them.",
+      "entities": [
+        "RJ"
+      ],
+      "image_queries": [
+        "disabled actor Hollywood",
+        "RJ Mitte disability advocate"
+      ],
+      "start_ms": 121100,
+      "end_ms": 127960,
+      "words": [
+        [
+          "most",
+          200
+        ],
+        [
+          "actors",
+          380
+        ],
+        [
+          "who",
+          620
+        ],
+        [
+          "land",
+          940
+        ],
+        [
+          "a",
+          1120
+        ],
+        [
+          "famous",
+          1260
+        ],
+        [
+          "role",
+          1580
+        ],
+        [
+          "chase",
+          1860
+        ],
+        [
+          "the",
+          2240
+        ],
+        [
+          "next",
+          2560
+        ],
+        [
+          "famous",
+          2740
+        ],
+        [
+          "role",
+          3180
+        ],
+        [
+          "rj",
+          4060
+        ],
+        [
+          "started",
+          4160
+        ],
+        [
+          "talking",
+          4600
+        ],
+        [
+          "about",
+          4980
+        ],
+        [
+          "who",
+          5280
+        ],
+        [
+          "gets",
+          5540
+        ],
+        [
+          "cast",
+          5740
+        ],
+        [
+          "in",
+          6120
+        ],
+        [
+          "them",
+          6360
+        ]
+      ],
+      "speech_ms": [
+        121300,
+        127620
+      ],
+      "image_files": [
+        {
+          "file": "assets/mitte/scene-15/img-01.jpg",
+          "query": "disabled actor Hollywood",
+          "title": "Movies & TV Shows That Cast Disabled Actors as Disabled Characters",
+          "source_page": "https://www.sheknows.com/entertainment/slideshow/2507670/disabled-actors-movies-tv/",
+          "image_url": "https://www.sheknows.com/wp-content/uploads/2021/11/movies-tv-shows-actors-with-disabilities02.jpg",
+          "width": 1023,
+          "height": 682
+        },
+        {
+          "file": "assets/mitte/scene-15/img-03.jpg",
+          "query": "RJ Mitte disability advocate",
+          "title": "Actor and disability advocate RJ Mitte pays visit to New Hope | Local ...",
+          "source_page": "https://www.hometownsource.com/sun_sailor/news/local/actor-and-disability-advocate-rj-mitte-pays-visit-to-new-hope/article_86b19f5b-80f1-4a99-949d-138d36b8d4e3.html",
+          "image_url": "https://bloximages.chicago2.vip.townnews.com/hometownsource.com/content/tncms/assets/v3/editorial/c/db/cdba1189-8a32-414b-826f-7dc0a29a92b1/68f979998fd6d.image.jpg?crop=1755,921,8,167&resize=1200,630&order=crop,resize",
+          "width": 1200,
+          "height": 630
+        }
+      ],
+      "clip_files": []
+    },
+    {
+      "index": 16,
+      "title": "Nobody clips 2",
+      "line": 101,
+      "keywords": [
+        "disabled",
+        "point",
+        "simple",
+        "characters",
+        "written"
+      ],
+      "clips": [],
+      "transition": "cut",
+      "duration_ms": 12800,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": null,
+      "mood": "calm",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "film set camera"
+      ],
+      "sfx_queries": [],
+      "onscreen": null,
+      "narration": "His point was simple. Disabled characters get written all the time. Disabled actors rarely get hired to play them. He had a disabled character's job and a disabled person's perspective, and he used both.",
+      "entities": [],
+      "image_queries": [
+        "disabled actor Hollywood"
+      ],
+      "start_ms": 127960,
+      "end_ms": 140760,
+      "words": [
+        [
+          "his",
+          200
+        ],
+        [
+          "point",
+          220
+        ],
+        [
+          "was",
+          480
+        ],
+        [
+          "simple",
+          679
+        ],
+        [
+          "disabled",
+          1519
+        ],
+        [
+          "characters",
+          1660
+        ],
+        [
+          "get",
+          2280
+        ],
+        [
+          "written",
+          2600
+        ],
+        [
+          "all",
+          2820
+        ],
+        [
+          "the",
+          3240
+        ],
+        [
+          "time",
+          3400
+        ],
+        [
+          "disabled",
+          4460
+        ],
+        [
+          "actors",
+          4460
+        ],
+        [
+          "rarely",
+          5100
+        ],
+        [
+          "get",
+          5520
+        ],
+        [
+          "hired",
+          5900
+        ],
+        [
+          "to",
+          6160
+        ],
+        [
+          "play",
+          6360
+        ],
+        [
+          "them",
+          6540
+        ],
+        [
+          "he",
+          6740
+        ],
+        [
+          "had",
+          7320
+        ],
+        [
+          "a",
+          7560
+        ],
+        [
+          "disabled",
+          7640
+        ],
+        [
+          "job",
+          8380
+        ],
+        [
+          "and",
+          8900
+        ],
+        [
+          "a",
+          9420
+        ],
+        [
+          "disabled",
+          9420
+        ],
+        [
+          "person's",
+          9880
+        ],
+        [
+          "perspective",
+          10340
+        ],
+        [
+          "and",
+          11500
+        ],
+        [
+          "he",
+          11540
+        ],
+        [
+          "used",
+          11660
+        ],
+        [
+          "both",
+          11960
+        ]
+      ],
+      "speech_ms": [
+        128160,
+        140280
+      ],
+      "image_files": [
+        {
+          "file": "assets/mitte/scene-16/img-01.jpg",
+          "query": "disabled actor Hollywood",
+          "title": "Hey Hollywood, here’s how to be a decent ally to disabled actors - nj.com",
+          "source_page": "https://www.nj.com/reckon/2024/01/hey-hollywood-heres-how-to-be-a-decent-ally-to-disabled-actors.html",
+          "image_url": "https://www.nj.com/resizer/v2/3GC32NMIENHVTFBFTSR6PGBYDI.jpg?auth=e5d8204b9557776f0f3930dfbf8bca82d3c7cd23f043bc812873c93f5e238553&width=1280&quality=90",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "file": "assets/mitte/scene-16/img-02.jpg",
+          "query": "disabled actor Hollywood",
+          "title": "Movies & TV Shows That Cast Disabled Actors as Disabled Characters",
+          "source_page": "https://www.sheknows.com/entertainment/slideshow/2507670/disabled-actors-movies-tv/",
+          "image_url": "https://www.sheknows.com/wp-content/uploads/2021/11/movies-tv-shows-actors-with-disabilities02.jpg",
+          "width": 1023,
+          "height": 682
+        }
+      ],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/mitte/scene-16/stock-01.mp4",
+          "url": "https://www.pexels.com/video/professional-video-cameras-in-studio-setup-39402053/",
+          "start_ms": 0,
+          "end_ms": 7000,
+          "title": "Pexels video 39402053 ('film set camera')",
+          "channel": "Kuiyibo Campos",
+          "source_page": "https://www.pexels.com/video/professional-video-cameras-in-studio-setup-39402053/",
+          "license": "Pexels License"
+        }
+      ]
+    },
+    {
+      "index": 17,
+      "title": "SAG",
+      "line": 107,
+      "keywords": [
+        "Screen Actors Guild",
+        "named",
+        "spokesman",
+        "disabilities",
+        "represented",
+        "organization"
+      ],
+      "clips": [],
+      "transition": "cut",
+      "duration_ms": 12680,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": null,
+      "mood": "calm",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [],
+      "sfx_queries": [],
+      "onscreen": null,
+      "narration": "The Screen Actors Guild named him a spokesman for actors with disabilities. He also represented an organization that works to get disabled artists hired.",
+      "entities": [
+        "Screen Actors Guild"
+      ],
+      "image_queries": [
+        "Screen Actors Guild",
+        "SAG-AFTRA building"
+      ],
+      "start_ms": 140760,
+      "end_ms": 153440,
+      "words": [
+        [
+          "the",
+          200
+        ],
+        [
+          "screen",
+          260
+        ],
+        [
+          "actors",
+          480
+        ],
+        [
+          "guild",
+          840
+        ],
+        [
+          "named",
+          1120
+        ],
+        [
+          "him",
+          1420
+        ],
+        [
+          "a",
+          1600
+        ],
+        [
+          "spokesman",
+          1680
+        ],
+        [
+          "for",
+          1960
+        ],
+        [
+          "actors",
+          2400
+        ],
+        [
+          "with",
+          2680
+        ],
+        [
+          "disabilities",
+          2960
+        ],
+        [
+          "he",
+          4180
+        ],
+        [
+          "also",
+          4300
+        ],
+        [
+          "represented",
+          4520
+        ],
+        [
+          "an",
+          5040
+        ],
+        [
+          "organization",
+          5360
+        ],
+        [
+          "works",
+          10500
+        ],
+        [
+          "to",
+          10700
+        ],
+        [
+          "get",
+          10940
+        ],
+        [
+          "disabled",
+          11080
+        ],
+        [
+          "artists",
+          11400
+        ],
+        [
+          "hired",
+          11880
+        ]
+      ],
+      "speech_ms": [
+        140960,
+        153080
+      ],
+      "image_files": [
+        {
+          "file": "assets/mitte/scene-17/img-01.jpg",
+          "query": "Screen Actors Guild",
+          "title": "Screen Actors Guild Award Statue SAG Awards 101: Everything To Know",
+          "source_page": "https://fity.club/lists/suggestions/Screen-Actors-Guild-Award-Statue/",
+          "image_url": "https://www.filmofilia.com/wp-content/uploads/2025/02/SAG-Awards.jpg",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "file": "assets/mitte/scene-17/img-02.jpg",
+          "query": "SAG-AFTRA building",
+          "title": "Sag Aftra Dues",
+          "source_page": "https://ar.inspiredpencil.com/pictures-2023/sag-aftra-dues",
+          "image_url": "https://deadline.com/wp-content/uploads/2022/08/SAG-AFTRA-building.jpg",
+          "width": 5898,
+          "height": 3932
+        },
+        {
+          "file": "assets/mitte/scene-17/img-03.jpg",
+          "query": "Screen Actors Guild",
+          "title": "Disney Nominated for 19 Screen Actors Guild Awards - MickeyBlog.com",
+          "source_page": "https://mickeyblog.com/2023/01/12/disney-nominated-for-19-screen-actors-guild-awards/",
+          "image_url": "https://mickeyblog.com/wp-content/uploads/2023/01/29th-award-show-scaled.jpg",
+          "width": 2560,
+          "height": 1488
+        }
+      ],
+      "clip_files": []
+    },
+    {
+      "index": 18,
+      "title": "Harold Russell",
+      "line": 113,
+      "keywords": [
+        "SAG-AFTRA Harold Russell Award",
+        "Media Access Awards It",
+        "Harold Russell",
+        "Oscar Same",
+        "RJ",
+        "received",
+        "named",
+        "actor"
+      ],
+      "clips": [],
+      "transition": "cut",
+      "duration_ms": 14500,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": null,
+      "mood": "calm",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [],
+      "sfx_queries": [],
+      "onscreen": null,
+      "narration": "In 2013, he received the SAG-AFTRA Harold Russell Award at the Media Access Awards. It's named after Harold Russell, the first actor with a disability to win an Oscar. Same year the show ended. Same year RJ turned 21.",
+      "entities": [
+        "SAG-AFTRA Harold Russell Award",
+        "Media Access Awards It",
+        "Harold Russell",
+        "Oscar Same",
+        "RJ"
+      ],
+      "image_queries": [
+        "Media Access Awards ceremony",
+        "Harold Russell actor WWII",
+        "RJ Mitte Media Access Awards"
+      ],
+      "start_ms": 153440,
+      "end_ms": 167940,
+      "words": [
+        [
+          "in",
+          200
+        ],
+        [
+          "2013",
+          280
+        ],
+        [
+          "he",
+          1340
+        ],
+        [
+          "received",
+          1440
+        ],
+        [
+          "the",
+          1680
+        ],
+        [
+          "sag",
+          1980
+        ],
+        [
+          "aftra",
+          2320
+        ],
+        [
+          "russell",
+          3080
+        ],
+        [
+          "award",
+          3480
+        ],
+        [
+          "at",
+          3960
+        ],
+        [
+          "the",
+          4160
+        ],
+        [
+          "media",
+          4280
+        ],
+        [
+          "access",
+          4480
+        ],
+        [
+          "awards",
+          4920
+        ],
+        [
+          "it's",
+          5900
+        ],
+        [
+          "named",
+          6040
+        ],
+        [
+          "after",
+          6220
+        ],
+        [
+          "russell",
+          6860
+        ],
+        [
+          "the",
+          7580
+        ],
+        [
+          "first",
+          7680
+        ],
+        [
+          "actor",
+          7900
+        ],
+        [
+          "with",
+          8180
+        ],
+        [
+          "a",
+          8480
+        ],
+        [
+          "disability",
+          8580
+        ],
+        [
+          "to",
+          8860
+        ],
+        [
+          "win",
+          9380
+        ],
+        [
+          "an",
+          9540
+        ],
+        [
+          "oscar",
+          9660
+        ],
+        [
+          "same",
+          9900
+        ],
+        [
+          "year",
+          10760
+        ],
+        [
+          "the",
+          11040
+        ],
+        [
+          "show",
+          11180
+        ],
+        [
+          "ended",
+          11420
+        ],
+        [
+          "same",
+          12320
+        ],
+        [
+          "year",
+          12420
+        ],
+        [
+          "rj",
+          12740
+        ],
+        [
+          "turned",
+          13060
+        ],
+        [
+          "21",
+          13540
+        ]
+      ],
+      "speech_ms": [
+        153640,
+        167380
+      ],
+      "image_files": [
+        {
+          "file": "assets/mitte/scene-18/img-01.jpg",
+          "query": "Harold Russell actor WWII",
+          "title": "The Powerful Story of the Only Actor to Win Two Oscars for the Same ...",
+          "source_page": "https://movieweb.com/actor-won-oscars-same-performance/",
+          "image_url": "https://static1.moviewebimages.com/wordpress/wp-content/uploads/2023/01/harold-russell-in-diary-of-a-sergeant.jpg",
+          "width": 1200,
+          "height": 630
+        },
+        {
+          "file": "assets/mitte/scene-18/img-02.jpg",
+          "query": "Media Access Awards ceremony",
+          "title": "2024 Media Access Awards (2024)",
+          "source_page": "https://www.imdb.com/title/tt34704112/mediaviewer/rm3283654658/",
+          "image_url": "https://m.media-amazon.com/images/M/MV5BYjg3ZGNkMDEtMDhiOS00ZjU5LWE0YzMtZjNmMzQxOWQ0OTkxXkEyXkFqcGc@._V1_FMjpg_UX1000_.jpg",
+          "width": 1000,
+          "height": 667
+        },
+        {
+          "file": "assets/mitte/scene-18/img-03.jpg",
+          "query": "Media Access Awards ceremony",
+          "title": "Media Access Awards 2023: Marlee Matlin, Troy Kotsur Historic Co-Hosting",
+          "source_page": "https://www.hollywoodreporter.com/news/general-news/media-access-awards-marlee-matlin-troy-kotsur-1235708140/",
+          "image_url": "https://www.hollywoodreporter.com/wp-content/uploads/2023/12/TBAS8069_1HQjoFh0_20231107105544.jpg?w=1440&h=810&crop=1",
+          "width": 1440,
+          "height": 810
+        }
+      ],
+      "clip_files": []
+    },
+    {
+      "index": 19,
+      "title": "Ambassador",
+      "line": 120,
+      "keywords": [
+        "United Cerebral Palsy",
+        "Shriners Children's Hospitals",
+        "served",
+        "ambassador",
+        "children"
+      ],
+      "clips": [],
+      "transition": "cut",
+      "duration_ms": 5720,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": null,
+      "mood": "calm",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [],
+      "sfx_queries": [],
+      "onscreen": null,
+      "narration": "He also served as an ambassador for United Cerebral Palsy and for Shriners Children's Hospitals.",
+      "entities": [
+        "United Cerebral Palsy",
+        "Shriners Children's Hospitals"
+      ],
+      "image_queries": [
+        "United Cerebral Palsy organization",
+        "Shriners Children's Hospital"
+      ],
+      "start_ms": 167940,
+      "end_ms": 173660,
+      "words": [
+        [
+          "he",
+          200
+        ],
+        [
+          "also",
+          300
+        ],
+        [
+          "served",
+          520
+        ],
+        [
+          "as",
+          920
+        ],
+        [
+          "an",
+          1120
+        ],
+        [
+          "ambassador",
+          1180
+        ],
+        [
+          "for",
+          1600
+        ],
+        [
+          "united",
+          2000
+        ],
+        [
+          "cerebral",
+          2280
+        ],
+        [
+          "palsy",
+          2880
+        ],
+        [
+          "and",
+          3460
+        ],
+        [
+          "for",
+          3720
+        ],
+        [
+          "children's",
+          4460
+        ],
+        [
+          "hospitals",
+          4900
+        ]
+      ],
+      "speech_ms": [
+        168140,
+        173260
+      ],
+      "image_files": [
+        {
+          "file": "assets/mitte/scene-19/img-01.jpg",
+          "query": "Shriners Children's Hospital",
+          "title": "Shriners Hospital for Children – Portland | catena consulting engineers",
+          "source_page": "https://www.catenaengineers.com/work/shriners-hospital-for-children/",
+          "image_url": "https://www.catenaengineers.com/img/2018/07/LS20100511_shrinersOR_003.jpg",
+          "width": 2560,
+          "height": 1707
+        },
+        {
+          "file": "assets/mitte/scene-19/img-02.jpg",
+          "query": "United Cerebral Palsy organization",
+          "title": "#cerebralpalsyawareness #disabilityadvocacy #unitedcerebralpalsy # ...",
+          "source_page": "https://www.linkedin.com/posts/united-cerebral-palsy_cerebralpalsyawareness-disabilityadvocacy-activity-7442604782470643712-v39p",
+          "image_url": "https://media.licdn.com/dms/image/v2/D5610AQEWtvK9zVWwKg/image-shrink_1280/B56Z0lxl5iKYAc-/0/1774455251047?e=2147483647&v=beta&t=nSR58DBXSodaY14xP9dwtclpzP-OGP87NJ8JqK1MIRo",
+          "width": 1080,
+          "height": 1080
+        },
+        {
+          "file": "assets/mitte/scene-19/img-03.jpg",
+          "query": "Shriners Children's Hospital",
+          "title": "Kaleb Shriners Hospital Mother",
+          "source_page": "https://acaciaanimalhospital.blogspot.com/2021/11/kaleb-shriners-hospital-mother.html",
+          "image_url": "https://lovetotherescue.org/wp-content/uploads/2019/06/meet-hadley-shriners-hospitals-for-children-welcome-series.jpg",
+          "width": 1050,
+          "height": 700
+        }
+      ],
+      "clip_files": []
+    },
+    {
+      "index": 20,
+      "title": "Date 1",
+      "line": 126,
+      "keywords": [
+        "date",
+        "promised"
+      ],
+      "clips": [],
+      "transition": "fade",
+      "duration_ms": 2060,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": "The date that doesn't add up",
+      "mood": "calm",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "calendar pages"
+      ],
+      "sfx_queries": [],
+      "onscreen": null,
+      "narration": "Now back to that date I promised.",
+      "entities": [],
+      "image_queries": [
+        "Texas nonprofit charity"
+      ],
+      "start_ms": 173660,
+      "end_ms": 175720,
+      "words": [
+        [
+          "now",
+          200
+        ],
+        [
+          "back",
+          420
+        ],
+        [
+          "to",
+          660
+        ],
+        [
+          "that",
+          800
+        ],
+        [
+          "date",
+          940
+        ],
+        [
+          "i",
+          1160
+        ],
+        [
+          "promised",
+          1300
+        ]
+      ],
+      "speech_ms": [
+        173860,
+        175300
+      ],
+      "image_files": [
+        {
+          "file": "assets/mitte/scene-20/img-02.jpg",
+          "query": "Texas nonprofit charity",
+          "title": "Texas Nonprofit Works to Get Donations Directly to Flood-impacted Families",
+          "source_page": "https://www.scrippsnews.com/science-and-tech/natural-disasters/texas-nonprofit-works-to-get-donations-directly-to-flood-impacted-families",
+          "image_url": "https://cf.cdn.uplynk.com/ause1/slices/d0a/e63aadb6928b4cd6ab0dec6fb3cddabd/d0a1bf4e7bee4856a92e74291f4c6351/poster_2a1afa1f06b349bbb9a5e234ecd02526.jpeg",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/mitte/scene-20/stock-01.mp4",
+          "url": "https://www.pexels.com/video/a-person-writing-day-off-on-a-calendar-9057574/",
+          "start_ms": 0,
+          "end_ms": 13000,
+          "title": "Pexels video 9057574 ('calendar pages')",
+          "channel": "SHVETS production",
+          "source_page": "https://www.pexels.com/video/a-person-writing-day-off-on-a-calendar-9057574/",
+          "license": "Pexels License"
+        }
+      ]
+    },
+    {
+      "index": 21,
+      "title": "Foundation",
+      "line": 133,
+      "keywords": [
+        "Mitte Foundation",
+        "Texas-based",
+        "nonprofit",
+        "variety",
+        "reports",
+        "family",
+        "founded"
+      ],
+      "clips": [],
+      "transition": "cut",
+      "duration_ms": 6940,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": null,
+      "mood": "calm",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "charity volunteers"
+      ],
+      "sfx_queries": [],
+      "onscreen": null,
+      "narration": "The Mitte Foundation is a Texas-based nonprofit. Variety reports that his family founded it in 1994.",
+      "entities": [
+        "Mitte Foundation",
+        "Texas-based"
+      ],
+      "image_queries": [
+        "Mitte Foundation Texas"
+      ],
+      "start_ms": 175720,
+      "end_ms": 182660,
+      "words": [
+        [
+          "the",
+          200
+        ],
+        [
+          "foundation",
+          420
+        ],
+        [
+          "is",
+          820
+        ],
+        [
+          "a",
+          1360
+        ],
+        [
+          "texas",
+          1460
+        ],
+        [
+          "based",
+          1740
+        ],
+        [
+          "variety",
+          3260
+        ],
+        [
+          "reports",
+          3520
+        ],
+        [
+          "that",
+          4020
+        ],
+        [
+          "his",
+          4380
+        ],
+        [
+          "family",
+          4500
+        ],
+        [
+          "founded",
+          4800
+        ],
+        [
+          "it",
+          5300
+        ],
+        [
+          "in",
+          5480
+        ],
+        [
+          "1994",
+          5660
+        ]
+      ],
+      "speech_ms": [
+        175920,
+        182040
+      ],
+      "image_files": [
+        {
+          "file": "assets/mitte/scene-21/img-01.jpg",
+          "query": "Mitte Foundation Texas",
+          "title": "Founders – The Mitte Foundation",
+          "source_page": "https://www.mittefoundation.org/foundation/founders/",
+          "image_url": "https://mittefoundation.org/wp-content/uploads/2017/11/Library-04-1.jpg",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "file": "assets/mitte/scene-21/img-02.jpg",
+          "query": "Mitte Foundation Texas",
+          "title": "Founders – The Mitte Foundation",
+          "source_page": "https://www.mittefoundation.org/foundation/founders/",
+          "image_url": "https://www.mittefoundation.org/wp-content/uploads/2017/11/Library-01-1-1024x683.jpg",
+          "width": 1024,
+          "height": 683
+        },
+        {
+          "file": "assets/mitte/scene-21/img-03.jpg",
+          "query": "Mitte Foundation Texas",
+          "title": "Founders – The Mitte Foundation",
+          "source_page": "https://www.mittefoundation.org/foundation/founders/",
+          "image_url": "https://www.mittefoundation.org/wp-content/uploads/2022/10/Buena-Vida-Art-and-Cultural-Park-1-scaled.jpg",
+          "width": 2560,
+          "height": 1920
+        }
+      ],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/mitte/scene-21/stock-01.mp4",
+          "url": "https://www.pexels.com/video/a-woman-hugging-a-volunteer-while-looking-at-the-camera-7475147/",
+          "start_ms": 0,
+          "end_ms": 15000,
+          "title": "Pexels video 7475147 ('charity volunteers')",
+          "channel": "Mikhail Nilov",
+          "source_page": "https://www.pexels.com/video/a-woman-hugging-a-volunteer-while-looking-at-the-camera-7475147/",
+          "license": "Pexels License"
+        }
+      ]
+    },
+    {
+      "index": 22,
+      "title": "Born 1992",
+      "line": 139,
+      "keywords": [
+        "RJ",
+        "born"
+      ],
+      "clips": [],
+      "transition": "cut",
+      "duration_ms": 2400,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": null,
+      "mood": "calm",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [],
+      "sfx_queries": [],
+      "onscreen": null,
+      "narration": "RJ was born in 1992.",
+      "entities": [
+        "RJ"
+      ],
+      "image_queries": [
+        "toddler child 1994 family"
+      ],
+      "start_ms": 182660,
+      "end_ms": 185060,
+      "words": [
+        [
+          "rj",
+          200
+        ],
+        [
+          "was",
+          400
+        ],
+        [
+          "born",
+          700
+        ],
+        [
+          "in",
+          1000
+        ],
+        [
+          "1992",
+          1280
+        ]
+      ],
+      "speech_ms": [
+        182860,
+        184500
+      ],
+      "image_files": [],
+      "clip_files": []
+    },
+    {
+      "index": 23,
+      "title": "Toddler",
+      "line": 144,
+      "keywords": [
+        "TV",
+        "wasn't",
+        "foundation",
+        "started",
+        "toddler",
+        "two"
+      ],
+      "clips": [],
+      "transition": "cut",
+      "duration_ms": 11820,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": null,
+      "mood": "calm",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [],
+      "sfx_queries": [],
+      "onscreen": null,
+      "narration": "So when that foundation started, he was a toddler. A year or two old. He wasn't a TV star. He wasn't anyone. His family built something to help people, years before a camera ever pointed at him.",
+      "entities": [
+        "TV"
+      ],
+      "image_queries": [
+        "toddler child 1994 family",
+        "family foundation charity work"
+      ],
+      "start_ms": 185060,
+      "end_ms": 196880,
+      "words": [
+        [
+          "so",
+          200
+        ],
+        [
+          "when",
+          420
+        ],
+        [
+          "that",
+          560
+        ],
+        [
+          "foundation",
+          680
+        ],
+        [
+          "started",
+          1020
+        ],
+        [
+          "he",
+          2040
+        ],
+        [
+          "was",
+          2080
+        ],
+        [
+          "a",
+          2180
+        ],
+        [
+          "toddler",
+          2300
+        ],
+        [
+          "a",
+          3080
+        ],
+        [
+          "year",
+          3180
+        ],
+        [
+          "or",
+          3380
+        ],
+        [
+          "two",
+          3520
+        ],
+        [
+          "old",
+          3680
+        ],
+        [
+          "he",
+          4360
+        ],
+        [
+          "wasn't",
+          4480
+        ],
+        [
+          "a",
+          4740
+        ],
+        [
+          "tv",
+          4840
+        ],
+        [
+          "star",
+          5060
+        ],
+        [
+          "he",
+          6000
+        ],
+        [
+          "wasn't",
+          6060
+        ],
+        [
+          "anyone",
+          6320
+        ],
+        [
+          "his",
+          6620
+        ],
+        [
+          "family",
+          7240
+        ],
+        [
+          "built",
+          7620
+        ],
+        [
+          "something",
+          7920
+        ],
+        [
+          "to",
+          8180
+        ],
+        [
+          "help",
+          8480
+        ],
+        [
+          "people",
+          8700
+        ],
+        [
+          "years",
+          9000
+        ],
+        [
+          "before",
+          9520
+        ],
+        [
+          "a",
+          10040
+        ],
+        [
+          "camera",
+          10200
+        ],
+        [
+          "ever",
+          10520
+        ],
+        [
+          "pointed",
+          10840
+        ],
+        [
+          "at",
+          11200
+        ],
+        [
+          "him",
+          11440
+        ]
+      ],
+      "speech_ms": [
+        185260,
+        196680
+      ],
+      "image_files": [],
+      "clip_files": []
+    },
+    {
+      "index": 24,
+      "title": "President",
+      "line": 150,
+      "keywords": [
+        "later",
+        "became",
+        "president",
+        "cranston",
+        "described"
+      ],
+      "clips": [],
+      "transition": "cut",
+      "duration_ms": 7120,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": null,
+      "mood": "calm",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [],
+      "sfx_queries": [],
+      "onscreen": null,
+      "narration": "He later became its president. Cranston described him as the head of a philanthropic organization focused on the disabled community.",
+      "entities": [],
+      "image_queries": [
+        "RJ Mitte philanthropist",
+        "RJ Mitte foundation president"
+      ],
+      "start_ms": 196880,
+      "end_ms": 204000,
+      "words": [
+        [
+          "he",
+          200
+        ],
+        [
+          "later",
+          260
+        ],
+        [
+          "became",
+          460
+        ],
+        [
+          "its",
+          800
+        ],
+        [
+          "president",
+          1060
+        ],
+        [
+          "cranston",
+          1960
+        ],
+        [
+          "described",
+          2360
+        ],
+        [
+          "him",
+          2660
+        ],
+        [
+          "as",
+          3060
+        ],
+        [
+          "the",
+          3220
+        ],
+        [
+          "head",
+          3360
+        ],
+        [
+          "of",
+          3620
+        ],
+        [
+          "a",
+          3760
+        ],
+        [
+          "philanthropic",
+          3820
+        ],
+        [
+          "organization",
+          4580
+        ],
+        [
+          "focused",
+          5020
+        ],
+        [
+          "on",
+          5560
+        ],
+        [
+          "the",
+          5940
+        ],
+        [
+          "disabled",
+          6020
+        ],
+        [
+          "community",
+          6280
+        ]
+      ],
+      "speech_ms": [
+        197080,
+        203600
+      ],
+      "image_files": [
+        {
+          "file": "assets/mitte/scene-24/img-01.jpg",
+          "query": "RJ Mitte philanthropist",
+          "title": "RJ Mitte celebrates a theater redefining inclusion - Upworthy",
+          "source_page": "https://www.upworthy.com/from-breaking-bad-to-breaking-barriers-rj-mitte-celebrates-theater-redefining-inclusion/",
+          "image_url": "https://www.upworthy.com/wp-content/uploads/sites/2/2024/11/origin-48.jpg?w=1024",
+          "width": 1024,
+          "height": 682
+        },
+        {
+          "file": "assets/mitte/scene-24/img-02.jpg",
+          "query": "RJ Mitte philanthropist",
+          "title": "‘Never quit’: ‘Breaking Bad’ star RJ Mitte talks cerebral palsy, making ...",
+          "source_page": "https://badgerherald.com/news/campus/2015/10/01/distinguished-lecture-series-welcomes-rj-mitte-for-first-lecture/",
+          "image_url": "https://badgerherald.com/wp-content/uploads/2015/09/RJ-Mitte-3.jpg",
+          "width": 4351,
+          "height": 3411
+        }
+      ],
+      "clip_files": []
+    },
+    {
+      "index": 25,
+      "title": "In the house",
+      "line": 156,
+      "keywords": [
+        "advocacy",
+        "wasn't",
+        "character",
+        "picked",
+        "set"
+      ],
+      "clips": [],
+      "transition": "cut",
+      "duration_ms": 4940,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": null,
+      "mood": "calm",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "family home living room"
+      ],
+      "sfx_queries": [],
+      "onscreen": null,
+      "narration": "So the advocacy wasn't a character he picked up on set. It was already in the house.",
+      "entities": [],
+      "image_queries": [
+        "RJ Mitte philanthropist"
+      ],
+      "start_ms": 204000,
+      "end_ms": 208940,
+      "words": [
+        [
+          "so",
+          200
+        ],
+        [
+          "the",
+          340
+        ],
+        [
+          "advocacy",
+          460
+        ],
+        [
+          "wasn't",
+          840
+        ],
+        [
+          "a",
+          1400
+        ],
+        [
+          "character",
+          1480
+        ],
+        [
+          "he",
+          1780
+        ],
+        [
+          "picked",
+          2040
+        ],
+        [
+          "up",
+          2220
+        ],
+        [
+          "on",
+          2420
+        ],
+        [
+          "set",
+          2600
+        ],
+        [
+          "it",
+          3380
+        ],
+        [
+          "was",
+          3440
+        ],
+        [
+          "already",
+          3540
+        ],
+        [
+          "in",
+          3920
+        ],
+        [
+          "the",
+          4140
+        ],
+        [
+          "house",
+          4240
+        ]
+      ],
+      "speech_ms": [
+        204200,
+        208460
+      ],
+      "image_files": [
+        {
+          "file": "assets/mitte/scene-25/img-02.jpg",
+          "query": "RJ Mitte philanthropist",
+          "title": "RJ Mitte celebrates a theater redefining inclusion - Upworthy",
+          "source_page": "https://www.upworthy.com/from-breaking-bad-to-breaking-barriers-rj-mitte-celebrates-theater-redefining-inclusion/",
+          "image_url": "https://www.upworthy.com/wp-content/uploads/sites/2/2024/11/origin-48.jpg?w=1024",
+          "width": 1024,
+          "height": 682
+        },
+        {
+          "file": "assets/mitte/scene-25/img-03.jpg",
+          "query": "RJ Mitte philanthropist",
+          "title": "‘Never quit’: ‘Breaking Bad’ star RJ Mitte talks cerebral palsy, making ...",
+          "source_page": "https://badgerherald.com/news/campus/2015/10/01/distinguished-lecture-series-welcomes-rj-mitte-for-first-lecture/",
+          "image_url": "https://badgerherald.com/wp-content/uploads/2015/09/RJ-Mitte-3.jpg",
+          "width": 4351,
+          "height": 3411
+        }
+      ],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/mitte/scene-25/stock-01.mp4",
+          "url": "https://www.pexels.com/video/mather-and-father-talking-together-7415436/",
+          "start_ms": 0,
+          "end_ms": 15000,
+          "title": "Pexels video 7415436 ('family home living room')",
+          "channel": "Kampus Production",
+          "source_page": "https://www.pexels.com/video/mather-and-father-talking-together-7415436/",
+          "license": "Pexels License"
+        }
+      ]
+    },
+    {
+      "index": 26,
+      "title": "After 1",
+      "line": 162,
+      "keywords": [
+        "life",
+        "show",
+        "hard",
+        "you're",
+        "old"
+      ],
+      "clips": [],
+      "transition": "fade",
+      "duration_ms": 7080,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": "After Walt Jr.",
+      "mood": "calm",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [],
+      "sfx_queries": [],
+      "onscreen": null,
+      "narration": "Life after a show like that is hard. You're 21 years old, and half the planet still calls you by your character's name.",
+      "entities": [],
+      "image_queries": [
+        "RJ Mitte actor interview",
+        "RJ Mitte red carpet"
+      ],
+      "start_ms": 208940,
+      "end_ms": 216020,
+      "words": [
+        [
+          "life",
+          200
+        ],
+        [
+          "after",
+          420
+        ],
+        [
+          "a",
+          780
+        ],
+        [
+          "show",
+          920
+        ],
+        [
+          "like",
+          1100
+        ],
+        [
+          "that",
+          1320
+        ],
+        [
+          "is",
+          1540
+        ],
+        [
+          "hard",
+          1780
+        ],
+        [
+          "you're",
+          2680
+        ],
+        [
+          "21",
+          2740
+        ],
+        [
+          "years",
+          3100
+        ],
+        [
+          "old",
+          3460
+        ],
+        [
+          "and",
+          3760
+        ],
+        [
+          "half",
+          4100
+        ],
+        [
+          "the",
+          4320
+        ],
+        [
+          "planet",
+          4520
+        ],
+        [
+          "still",
+          4860
+        ],
+        [
+          "calls",
+          5200
+        ],
+        [
+          "you",
+          5520
+        ],
+        [
+          "by",
+          5700
+        ],
+        [
+          "your",
+          5840
+        ],
+        [
+          "character's",
+          5960
+        ],
+        [
+          "name",
+          6500
+        ]
+      ],
+      "speech_ms": [
+        209140,
+        215680
+      ],
+      "image_files": [
+        {
+          "file": "assets/mitte/scene-26/img-01.jpg",
+          "query": "RJ Mitte red carpet",
+          "title": "RJ Mitte - DSC_0144 | Red Carpet Report on Mingle Media TV | Flickr",
+          "source_page": "https://www.flickr.com/photos/minglemediatv/8078868389",
+          "image_url": "https://live.staticflickr.com/8470/8078868389_91d5900df7_b.jpg",
+          "width": 1024,
+          "height": 678
+        },
+        {
+          "file": "assets/mitte/scene-26/img-02.jpg",
+          "query": "RJ Mitte actor interview",
+          "title": "SuzeeBehindTheScenes: Feel Good Interview Series: RJ Mitte of 'Breaking ...",
+          "source_page": "https://www.suzeebehindthescenes.com/2025/07/feel-good-interview-series-rj-mitte-of.html",
+          "image_url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgahs-fvMdUKjo2V3GQrScbfAxRynV2uk14xe_pE4ZbyiMTygPuMuqn7cuoR8X8a-csuq7T_3LRyMp8sM6xiCinuyG_ITQLb0amRjVp8IfqBN1-rc8B2HCblrWP_pa1nGUfaK4bv4g3AzqIXIsbzeIZQyzNDZLvf6jXSTWUooggnhGfk_D55oTe_C5FJFt/s2048/RJ+Mitte.jpg",
+          "width": 2048,
+          "height": 2048
+        }
+      ],
+      "clip_files": []
+    },
+    {
+      "index": 27,
+      "title": "After 2",
+      "line": 169,
+      "keywords": [
+        "RJ",
+        "Gap",
+        "Neurology Now",
+        "kept",
+        "working",
+        "modeled",
+        "spring",
+        "campaign"
+      ],
+      "clips": [],
+      "transition": "cut",
+      "duration_ms": 12800,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": null,
+      "mood": "calm",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [],
+      "sfx_queries": [],
+      "onscreen": null,
+      "narration": "RJ kept working. In 2014, he modeled for a spring Gap campaign, and he walked runways. In 2015, he was on the cover of Neurology Now, a magazine published for people living with neurological conditions.",
+      "entities": [
+        "RJ",
+        "Gap",
+        "Neurology Now"
+      ],
+      "image_queries": [
+        "Gap campaign 2014 model",
+        "RJ Mitte model fashion",
+        "Neurology Now magazine cover"
+      ],
+      "start_ms": 216020,
+      "end_ms": 228820,
+      "words": [
+        [
+          "rj",
+          200
+        ],
+        [
+          "kept",
+          380
+        ],
+        [
+          "working",
+          700
+        ],
+        [
+          "in",
+          1100
+        ],
+        [
+          "2014",
+          1580
+        ],
+        [
+          "he",
+          2800
+        ],
+        [
+          "modeled",
+          2880
+        ],
+        [
+          "for",
+          3120
+        ],
+        [
+          "a",
+          3420
+        ],
+        [
+          "spring",
+          3520
+        ],
+        [
+          "gap",
+          3740
+        ],
+        [
+          "campaign",
+          4080
+        ],
+        [
+          "and",
+          4580
+        ],
+        [
+          "he",
+          5020
+        ],
+        [
+          "walked",
+          5180
+        ],
+        [
+          "runways",
+          5380
+        ],
+        [
+          "in",
+          6340
+        ],
+        [
+          "2015",
+          6480
+        ],
+        [
+          "he",
+          7480
+        ],
+        [
+          "was",
+          7520
+        ],
+        [
+          "on",
+          7640
+        ],
+        [
+          "the",
+          7780
+        ],
+        [
+          "cover",
+          7860
+        ],
+        [
+          "of",
+          8120
+        ],
+        [
+          "neurology",
+          8360
+        ],
+        [
+          "now",
+          8980
+        ],
+        [
+          "a",
+          9560
+        ],
+        [
+          "magazine",
+          9680
+        ],
+        [
+          "published",
+          9980
+        ],
+        [
+          "for",
+          10460
+        ],
+        [
+          "people",
+          10700
+        ],
+        [
+          "living",
+          10960
+        ],
+        [
+          "with",
+          11240
+        ],
+        [
+          "neurological",
+          11460
+        ],
+        [
+          "conditions",
+          11660
+        ]
+      ],
+      "speech_ms": [
+        216220,
+        228500
+      ],
+      "image_files": [
+        {
+          "file": "assets/mitte/scene-27/img-01.jpg",
+          "query": "Neurology Now magazine cover",
+          "title": "Neurology Now Magazine 5 Issues 2001-2010 Excellent Condition - Etsy",
+          "source_page": "https://www.etsy.com/listing/1207762054/neurology-now-magazine-5-issues-2001",
+          "image_url": "https://i.etsystatic.com/11792303/r/il/bac65b/3834122196/il_1080xN.3834122196_3g2b.jpg",
+          "width": 1080,
+          "height": 632
+        },
+        {
+          "file": "assets/mitte/scene-27/img-02.jpg",
+          "query": "Neurology Now magazine cover",
+          "title": "Lot of 8 Neurology Now Magazine 2012 to 2017 various issues Good ...",
+          "source_page": "https://www.ebay.com/itm/176813828349",
+          "image_url": "https://i.ebayimg.com/images/g/XB4AAOSwauhnmnqs/s-l1600.jpg",
+          "width": 1600,
+          "height": 1378
+        }
+      ],
+      "clip_files": []
+    },
+    {
+      "index": 28,
+      "title": "After 3",
+      "line": 176,
+      "keywords": [
+        "Westhampton",
+        "Tribeca Film Festival",
+        "picked",
+        "roles",
+        "including",
+        "movie",
+        "called"
+      ],
+      "clips": [],
+      "transition": "cut",
+      "duration_ms": 7000,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": null,
+      "mood": "calm",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [],
+      "sfx_queries": [],
+      "onscreen": null,
+      "narration": "He picked up film roles too, including a movie called Westhampton, which premiered at the Tribeca Film Festival in 2025.",
+      "entities": [
+        "Westhampton",
+        "Tribeca Film Festival"
+      ],
+      "image_queries": [
+        "Tribeca Film Festival red carpet 2025",
+        "Westhampton movie 2025"
+      ],
+      "start_ms": 228820,
+      "end_ms": 235820,
+      "words": [
+        [
+          "he",
+          200
+        ],
+        [
+          "picked",
+          340
+        ],
+        [
+          "up",
+          460
+        ],
+        [
+          "film",
+          660
+        ],
+        [
+          "roles",
+          880
+        ],
+        [
+          "too",
+          1380
+        ],
+        [
+          "including",
+          1820
+        ],
+        [
+          "a",
+          1960
+        ],
+        [
+          "movie",
+          2280
+        ],
+        [
+          "called",
+          2500
+        ],
+        [
+          "which",
+          3780
+        ],
+        [
+          "premiered",
+          3840
+        ],
+        [
+          "at",
+          4060
+        ],
+        [
+          "the",
+          4360
+        ],
+        [
+          "tribeca",
+          4440
+        ],
+        [
+          "film",
+          4880
+        ],
+        [
+          "festival",
+          5140
+        ],
+        [
+          "in",
+          5460
+        ],
+        [
+          "2025",
+          6780
+        ]
+      ],
+      "speech_ms": [
+        229020,
+        235600
+      ],
+      "image_files": [
+        {
+          "file": "assets/mitte/scene-28/img-01.png",
+          "query": "Tribeca Film Festival red carpet 2025",
+          "title": "Tribeca Festival 2025 Announces Feature Film Lineup | Tribeca",
+          "source_page": "https://www.tribecafilm.com/press-center/festival/press-releases/tribeca-festival-2025-announces-feature-film-lineup",
+          "image_url": "https://d13jj08vfqimqg.cloudfront.net/uploads/image/gallery_image/28692/TF25_KeyArt_Wide2_Spon_0414.png",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "file": "assets/mitte/scene-28/img-03.jpg",
+          "query": "Tribeca Film Festival red carpet 2025",
+          "title": "Tribeca Festival 2024 Red Carpets Arrivals, Live Updates [PHOTOS]",
+          "source_page": "https://wwd.com/fashion-news/fashion-scoops/gallery/tribeca-film-festival-2024-red-carpet-photos-1236426595/",
+          "image_url": "https://wwd.com/wp-content/uploads/2024/06/tribeca-photos-p.jpg?resize=300",
+          "width": 1300,
+          "height": 867
+        }
+      ],
+      "clip_files": []
+    },
+    {
+      "index": 29,
+      "title": "After 4",
+      "line": 182,
+      "keywords": [
+        "Vanished",
+        "Tara Calico Story",
+        "Tara Calico",
+        "moved",
+        "behind",
+        "camera",
+        "executive",
+        "producer"
+      ],
+      "clips": [],
+      "transition": "cut",
+      "duration_ms": 9780,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": null,
+      "mood": "calm",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [],
+      "sfx_queries": [],
+      "onscreen": null,
+      "narration": "And he moved behind the camera. In 2011, he was an executive producer on a documentary called Vanished: The Tara Calico Story, about the disappearance of Tara Calico.",
+      "entities": [
+        "Vanished",
+        "Tara Calico Story",
+        "Tara Calico"
+      ],
+      "image_queries": [
+        "documentary film executive producer",
+        "Vanished Tara Calico Story documentary"
+      ],
+      "start_ms": 235820,
+      "end_ms": 245600,
+      "words": [
+        [
+          "and",
+          200
+        ],
+        [
+          "he",
+          420
+        ],
+        [
+          "moved",
+          600
+        ],
+        [
+          "behind",
+          760
+        ],
+        [
+          "the",
+          1060
+        ],
+        [
+          "camera",
+          1420
+        ],
+        [
+          "in",
+          2220
+        ],
+        [
+          "2011",
+          2280
+        ],
+        [
+          "he",
+          3140
+        ],
+        [
+          "was",
+          3220
+        ],
+        [
+          "an",
+          3320
+        ],
+        [
+          "executive",
+          3440
+        ],
+        [
+          "producer",
+          3760
+        ],
+        [
+          "on",
+          4140
+        ],
+        [
+          "a",
+          4580
+        ],
+        [
+          "documentary",
+          4660
+        ],
+        [
+          "called",
+          5000
+        ],
+        [
+          "vanished",
+          5600
+        ],
+        [
+          "the",
+          6520
+        ],
+        [
+          "calico",
+          7000
+        ],
+        [
+          "story",
+          7420
+        ],
+        [
+          "about",
+          8060
+        ],
+        [
+          "the",
+          8320
+        ],
+        [
+          "disappearance",
+          8460
+        ],
+        [
+          "of",
+          8820
+        ],
+        [
+          "calico",
+          9600
+        ]
+      ],
+      "speech_ms": [
+        236020,
+        245800
+      ],
+      "image_files": [
+        {
+          "file": "assets/mitte/scene-29/img-01.jpg",
+          "query": "Vanished Tara Calico Story documentary",
+          "title": "Vanished The Tara Calico Story",
+          "source_page": "https://ar.inspiredpencil.com/pictures-2023/vanished-the-tara-calico-story",
+          "image_url": "https://images.squarespace-cdn.com/content/v1/592eb19f1e5b6ce22af8e3d7/1509391672104-CVPH3NPJ59HFGCA7VMKM/Nancy+Grace.jpg",
+          "width": 1284,
+          "height": 1016
+        },
+        {
+          "file": "assets/mitte/scene-29/img-03.jpg",
+          "query": "documentary film executive producer",
+          "title": "Executive Producer | Filmlexikon | Filmproduktion Frankfurt",
+          "source_page": "https://film-lexikon.org/executive-producer/",
+          "image_url": "https://film-lexikon.org/wp-content/uploads/2024/02/executive-producer-am-set-filmlexikon.jpg",
+          "width": 1500,
+          "height": 1001
+        }
+      ],
+      "clip_files": []
+    },
+    {
+      "index": 30,
+      "title": "After 5",
+      "line": 188,
+      "keywords": [
+        "long",
+        "son",
+        "breakfast",
+        "table"
+      ],
+      "clips": [],
+      "transition": "cut",
+      "duration_ms": 3860,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": null,
+      "mood": "calm",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "breakfast table morning"
+      ],
+      "sfx_queries": [],
+      "onscreen": null,
+      "narration": "That's a long way from \"the son at the breakfast table.\"",
+      "entities": [],
+      "image_queries": [
+        "RJ Mitte Breaking Bad Walt Jr"
+      ],
+      "start_ms": 245600,
+      "end_ms": 249460,
+      "words": [
+        [
+          "that's",
+          200
+        ],
+        [
+          "a",
+          920
+        ],
+        [
+          "long",
+          980
+        ],
+        [
+          "way",
+          1240
+        ],
+        [
+          "from",
+          1620
+        ],
+        [
+          "the",
+          1940
+        ],
+        [
+          "at",
+          2520
+        ],
+        [
+          "the",
+          2700
+        ],
+        [
+          "breakfast",
+          2760
+        ],
+        [
+          "table",
+          3040
+        ]
+      ],
+      "speech_ms": [
+        245800,
+        249020
+      ],
+      "image_files": [
+        {
+          "file": "assets/mitte/scene-30/img-01.jpg",
+          "query": "RJ Mitte Breaking Bad Walt Jr",
+          "title": "Where Are They Now: The Cast of Breaking Bad",
+          "source_page": "https://screenrant.com/where-are-they-now-breaking-bad-cast/",
+          "image_url": "https://static1.srcdn.com/wordpress/wp-content/uploads/2019/06/Breaking-Bad-Walt-Jr-RJ-Mitte.jpg",
+          "width": 1800,
+          "height": 900
+        },
+        {
+          "file": "assets/mitte/scene-30/img-02.jpg",
+          "query": "RJ Mitte Breaking Bad Walt Jr",
+          "title": "Rj Mitte Breaking Bad",
+          "source_page": "https://ar.inspiredpencil.com/pictures-2023/rj-mitte-breaking-bad",
+          "image_url": "https://images.footballfanatics.com/breaking-bad/rj-mitte-breaking-bad-walter-white-jr-signed-8x10-photo-w/coa-number-18_ss1_p-100900551+u-qlgslrnmhvhucqobqvro+v-leypnxcecbajizdrnqmu.jpg?_hv=2",
+          "width": 1600,
+          "height": 1600
+        },
+        {
+          "file": "assets/mitte/scene-30/img-03.jpg",
+          "query": "RJ Mitte Breaking Bad Walt Jr",
+          "title": "Download RJ Mitte Walter White Jr. TV Show Breaking Bad HD Wallpaper",
+          "source_page": "https://wall.alphacoders.com/big.php?i=638469",
+          "image_url": "https://images8.alphacoders.com/638/638469.jpg",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/mitte/scene-30/stock-01.mp4",
+          "url": "https://www.pexels.com/video/person-eating-breakfast-7077216/",
+          "start_ms": 0,
+          "end_ms": 10000,
+          "title": "Pexels video 7077216 ('breakfast table morning')",
+          "channel": "Kampus Production",
+          "source_page": "https://www.pexels.com/video/person-eating-breakfast-7077216/",
+          "license": "Pexels License"
+        }
+      ]
+    },
+    {
+      "index": 31,
+      "title": "After 6",
+      "line": 194,
+      "keywords": [
+        "Kennedy Suarez",
+        "engaged",
+        "together",
+        "profile",
+        "proposed",
+        "birthday"
+      ],
+      "clips": [],
+      "transition": "cut",
+      "duration_ms": 8100,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": null,
+      "mood": "calm",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [],
+      "sfx_queries": [],
+      "onscreen": null,
+      "narration": "He was also engaged. He and Kennedy Suarez had been together since 2018. A profile says he proposed on her 30th birthday.",
+      "entities": [
+        "Kennedy Suarez"
+      ],
+      "image_queries": [
+        "engagement proposal couple",
+        "RJ Mitte Kennedy Suarez"
+      ],
+      "start_ms": 249460,
+      "end_ms": 257560,
+      "words": [
+        [
+          "he",
+          200
+        ],
+        [
+          "was",
+          280
+        ],
+        [
+          "also",
+          380
+        ],
+        [
+          "engaged",
+          660
+        ],
+        [
+          "and",
+          1800
+        ],
+        [
+          "kennedy",
+          2000
+        ],
+        [
+          "suarez",
+          2280
+        ],
+        [
+          "been",
+          3020
+        ],
+        [
+          "together",
+          3160
+        ],
+        [
+          "since",
+          3340
+        ],
+        [
+          "2018",
+          3740
+        ],
+        [
+          "a",
+          5060
+        ],
+        [
+          "profile",
+          5080
+        ],
+        [
+          "says",
+          5340
+        ],
+        [
+          "he",
+          5780
+        ],
+        [
+          "proposed",
+          5980
+        ],
+        [
+          "on",
+          6140
+        ],
+        [
+          "her",
+          6640
+        ],
+        [
+          "30th",
+          6740
+        ],
+        [
+          "birthday",
+          7580
+        ]
+      ],
+      "speech_ms": [
+        249660,
+        257140
+      ],
+      "image_files": [
+        {
+          "file": "assets/mitte/scene-31/img-01.jpg",
+          "query": "engagement proposal couple",
+          "title": "Premium Photo | Engagement beach and a couple with a marriage proposal ...",
+          "source_page": "https://www.freepik.com/premium-photo/engagement-beach-couple-with-marriage-proposal-with-ring-while-romantic-vacation-love-romance-happy-couple-getting-engaged-while-summer-holiday-nature-by-ocean_32608419.htm",
+          "image_url": "https://img.freepik.com/premium-photo/engagement-beach-couple-with-marriage-proposal-with-ring-while-romantic-vacation-love-romance-happy-couple-getting-engaged-while-summer-holiday-nature-by-ocean_590464-86263.jpg?w=2000",
+          "width": 2000,
+          "height": 1334
+        },
+        {
+          "file": "assets/mitte/scene-31/img-02.jpg",
+          "query": "RJ Mitte Kennedy Suarez",
+          "title": "Who Is RJ Mitte’s Fiancée? What to Know About Kennedy Suarez - Men's ...",
+          "source_page": "https://www.mensjournal.com/news/who-is-rj-mittes-fiancee-what-to-know-about-kennedy-suarez",
+          "image_url": "https://www.mensjournal.com/.image/NDI6MDAwMDAwMDAxNDEwNTc4/rj-mitte-and-kennedy-suarez-at-a-red-carpet-event-cropped.jpg?profile=share16-9",
+          "width": 1200,
+          "height": 675
+        },
+        {
+          "file": "assets/mitte/scene-31/img-03.jpg",
+          "query": "engagement proposal couple",
+          "title": "Engagement Rings Proposal Ideas at Angel Rickey blog",
+          "source_page": "https://storage.googleapis.com/dvvsvhxwwcafne/engagement-rings-proposal-ideas.html",
+          "image_url": "https://i.pinimg.com/originals/e6/a1/0b/e6a10b64573fd9415fcea75babb4537c.jpg",
+          "width": 1080,
+          "height": 1080
+        },
+        {
+          "file": "assets/mitte/scene-31/img-04.jpg",
+          "query": "RJ Mitte Kennedy Suarez",
+          "title": "Who Is RJ Mitte’s Fiancée? What to Know About Kennedy Suarez - Men's ...",
+          "source_page": "https://www.mensjournal.com/news/who-is-rj-mittes-fiancee-what-to-know-about-kennedy-suarez",
+          "image_url": "https://www.mensjournal.com/.image/NDI6MDAwMDAwMDAxNDEwNTc4/rj-mitte-and-kennedy-suarez-at-a-red-carpet-event-cropped.jpg?profile=w1536&ar=16-9",
+          "width": 1536,
+          "height": 864
+        },
+        {
+          "file": "assets/mitte/scene-31/img-06.jpg",
+          "query": "engagement proposal couple",
+          "title": "Download A Couple Celebrating their Engagement | Wallpapers.com",
+          "source_page": "https://wallpapers.com/picture/proposal-pictures-gv3c9qvbi3bfeow6.html",
+          "image_url": "https://wallpapers.com/images/hd/proposal-pictures-gv3c9qvbi3bfeow6.jpg",
+          "width": 1200,
+          "height": 1200
+        },
+        {
+          "file": "assets/mitte/scene-31/img-07.jpg",
+          "query": "RJ Mitte Kennedy Suarez",
+          "title": "'Breaking Bad's RJ Mitte's Fiancée Kennedy Suarez: All About Their ...",
+          "source_page": "https://www.tvinsider.com/swooon/1306231/breaking-bad-rj-mitte-fiancee-kennedy-suarez-relationship-death/",
+          "image_url": "https://www.tvinsider.com/wp-content/uploads/2026/10/rj-mitte-girlfirend-kennedy-suarez-1420x798.jpg",
+          "width": 1420,
+          "height": 798
+        }
+      ],
+      "clip_files": []
+    },
+    {
+      "index": 32,
+      "title": "Monday 1",
+      "line": 200,
+      "keywords": [
+        "RJ",
+        "Monday",
+        "October",
+        "Brownsville",
+        "Texas He",
+        "died"
+      ],
+      "clips": [],
+      "transition": "fade",
+      "duration_ms": 5260,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": "What we know about Monday",
+      "mood": "calm",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "quiet empty street"
+      ],
+      "sfx_queries": [],
+      "onscreen": null,
+      "narration": "RJ died Monday, October 12, in Brownsville, Texas. He was 34.",
+      "entities": [
+        "RJ",
+        "Monday",
+        "October",
+        "Brownsville",
+        "Texas He"
+      ],
+      "image_queries": [
+        "Brownsville Texas"
+      ],
+      "start_ms": 257560,
+      "end_ms": 262820,
+      "words": [
+        [
+          "rj",
+          200
+        ],
+        [
+          "died",
+          360
+        ],
+        [
+          "monday",
+          860
+        ],
+        [
+          "october",
+          1519
+        ],
+        [
+          "in",
+          2480
+        ],
+        [
+          "brownsville",
+          2540
+        ],
+        [
+          "texas",
+          3260
+        ],
+        [
+          "he",
+          4080
+        ],
+        [
+          "was",
+          4140
+        ],
+        [
+          "34",
+          4240
+        ]
+      ],
+      "speech_ms": [
+        257760,
+        262100
+      ],
+      "image_files": [
+        {
+          "file": "assets/mitte/scene-32/img-01.jpg",
+          "query": "Brownsville Texas",
+          "title": "Visitor's Guide to Brownsville, Texas",
+          "source_page": "https://www.tripsavvy.com/guide-to-brownsville-texas-1657312",
+          "image_url": "https://www.tripsavvy.com/thmb/21SoVZ1nxlVtjZtmT-wvxd5fDdg=/960x0/filters:no_upscale():max_bytes(150000):strip_icc()/brownsville-56a4287e5f9b58b7d0d5a5cf.jpg",
+          "width": 960,
+          "height": 638
+        },
+        {
+          "file": "assets/mitte/scene-32/img-02.jpg",
+          "query": "Brownsville Texas",
+          "title": "Brownsville Undercurrents - The Architectural League of New York",
+          "source_page": "https://archleague.org/article/brownsville-texas-intro/",
+          "image_url": "https://archleague.org/wp-content/uploads/2021/03/AMRT_TX00_01_Downtown_1300x975.jpg",
+          "width": 1300,
+          "height": 975
+        },
+        {
+          "file": "assets/mitte/scene-32/img-03.jpg",
+          "query": "Brownsville Texas",
+          "title": "15 of The Best Things to do in Brownsville, Texas - a Weekend Guide",
+          "source_page": "https://www.oursweetadventures.com/best-things-to-do-in-brownsville-texas/",
+          "image_url": "https://www.oursweetadventures.com/wp-content/uploads/2019/08/Brownsville-Market-Square-1024x683.jpg",
+          "width": 1024,
+          "height": 683
+        }
+      ],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/mitte/scene-32/stock-01.mp4",
+          "url": "https://www.pexels.com/video/a-shot-of-an-empty-street-in-the-neighborhood-4203565/",
+          "start_ms": 0,
+          "end_ms": 15000,
+          "title": "Pexels video 4203565 ('quiet empty street')",
+          "channel": "Luis Quintero",
+          "source_page": "https://www.pexels.com/video/a-shot-of-an-empty-street-in-the-neighborhood-4203565/",
+          "license": "Pexels License"
+        }
+      ]
+    },
+    {
+      "index": 33,
+      "title": "Monday 2",
+      "line": 207,
+      "keywords": [
+        "representatives",
+        "called",
+        "beloved",
+        "actor",
+        "philanthropist"
+      ],
+      "clips": [],
+      "transition": "fade",
+      "duration_ms": 9700,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": null,
+      "mood": "calm",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "candle flame dark"
+      ],
+      "sfx_queries": [],
+      "onscreen": null,
+      "narration": "His representatives called him a beloved actor, philanthropist, and passionate disability rights advocate. They asked people to respect the privacy of his family and the people close to him.",
+      "entities": [],
+      "image_queries": [
+        "flowers tribute memorial"
+      ],
+      "start_ms": 262820,
+      "end_ms": 272520,
+      "words": [
+        [
+          "his",
+          200
+        ],
+        [
+          "representatives",
+          220
+        ],
+        [
+          "called",
+          640
+        ],
+        [
+          "him",
+          1140
+        ],
+        [
+          "a",
+          1400
+        ],
+        [
+          "beloved",
+          1520
+        ],
+        [
+          "actor",
+          1860
+        ],
+        [
+          "philanthropist",
+          2240
+        ],
+        [
+          "and",
+          3660
+        ],
+        [
+          "passionate",
+          3720
+        ],
+        [
+          "disability",
+          4100
+        ],
+        [
+          "rights",
+          4760
+        ],
+        [
+          "advocate",
+          5120
+        ],
+        [
+          "they",
+          6060
+        ],
+        [
+          "asked",
+          6180
+        ],
+        [
+          "people",
+          6360
+        ],
+        [
+          "to",
+          6680
+        ],
+        [
+          "respect",
+          6880
+        ],
+        [
+          "the",
+          7180
+        ],
+        [
+          "privacy",
+          7420
+        ],
+        [
+          "of",
+          7600
+        ],
+        [
+          "his",
+          8000
+        ],
+        [
+          "family",
+          8140
+        ],
+        [
+          "and",
+          8480
+        ],
+        [
+          "the",
+          8900
+        ],
+        [
+          "people",
+          9040
+        ],
+        [
+          "close",
+          9260
+        ],
+        [
+          "to",
+          9480
+        ],
+        [
+          "him",
+          9740
+        ]
+      ],
+      "speech_ms": [
+        263020,
+        272720
+      ],
+      "image_files": [
+        {
+          "file": "assets/mitte/scene-33/img-02.jpg",
+          "query": "flowers tribute memorial",
+          "title": "Sammy’s Flowers: Floral tributes",
+          "source_page": "https://sammysflowers.blogspot.com/2013/04/floral-tributes.html",
+          "image_url": "https://3.bp.blogspot.com/-4JcPcKl-7u0/UUOCSF7-tTI/AAAAAAAAAy0/j3OlGq9jKuo/s1600/tribute.jpg",
+          "width": 1280,
+          "height": 1170
+        },
+        {
+          "file": "assets/mitte/scene-33/img-03.jpg",
+          "query": "flowers tribute memorial",
+          "title": "Memorial Tribute Flowers/ Shigs Flowers/ Sherwood Park Flower Shop ...",
+          "source_page": "https://www.shigsflowers.com/our-flowers/memorial-tribute-flowers/",
+          "image_url": "https://www.shigsflowers.com/images/galleries/memorial-tribute-flowers-2403190527521.JPG",
+          "width": 1920,
+          "height": 1655
+        }
+      ],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/mitte/scene-33/stock-01.mp4",
+          "url": "https://www.pexels.com/video/flames-in-darkness-14090582/",
+          "start_ms": 0,
+          "end_ms": 15000,
+          "title": "Pexels video 14090582 ('candle flame dark')",
+          "channel": "Orsys _tography",
+          "source_page": "https://www.pexels.com/video/flames-in-darkness-14090582/",
+          "license": "Pexels License"
+        }
+      ]
+    },
+    {
+      "index": 34,
+      "title": "Monday 3",
+      "line": 213,
+      "keywords": [
+        "Brownsville",
+        "police",
+        "cause",
+        "manner",
+        "death",
+        "investigation"
+      ],
+      "clips": [],
+      "transition": "fade",
+      "duration_ms": 9660,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": null,
+      "mood": "calm",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "empty road dusk"
+      ],
+      "sfx_queries": [],
+      "onscreen": null,
+      "narration": "At first, Brownsville police said the cause and manner of death were still under investigation. Since then, a representative confirmed to People that he died by suicide.",
+      "entities": [
+        "Brownsville"
+      ],
+      "image_queries": [
+        "Brownsville Texas skyline"
+      ],
+      "start_ms": 272520,
+      "end_ms": 282180,
+      "words": [
+        [
+          "at",
+          200
+        ],
+        [
+          "first",
+          720
+        ],
+        [
+          "brownsville",
+          1340
+        ],
+        [
+          "police",
+          1800
+        ],
+        [
+          "said",
+          2180
+        ],
+        [
+          "the",
+          2400
+        ],
+        [
+          "cause",
+          2520
+        ],
+        [
+          "and",
+          2780
+        ],
+        [
+          "manner",
+          3040
+        ],
+        [
+          "of",
+          3240
+        ],
+        [
+          "death",
+          3480
+        ],
+        [
+          "were",
+          3700
+        ],
+        [
+          "still",
+          3940
+        ],
+        [
+          "under",
+          4180
+        ],
+        [
+          "investigation",
+          4440
+        ],
+        [
+          "since",
+          5660
+        ],
+        [
+          "then",
+          5820
+        ],
+        [
+          "a",
+          6400
+        ],
+        [
+          "representative",
+          6480
+        ],
+        [
+          "confirmed",
+          6840
+        ],
+        [
+          "to",
+          7440
+        ],
+        [
+          "people",
+          7720
+        ],
+        [
+          "that",
+          8020
+        ],
+        [
+          "he",
+          8320
+        ],
+        [
+          "died",
+          8440
+        ],
+        [
+          "by",
+          8660
+        ],
+        [
+          "suicide",
+          8880
+        ]
+      ],
+      "speech_ms": [
+        272720,
+        281600
+      ],
+      "image_files": [
+        {
+          "file": "assets/mitte/scene-34/img-03.jpg",
+          "query": "Brownsville Texas skyline",
+          "title": "histórica plaza del mercado brownsville texas 9371344 Foto de stock en ...",
+          "source_page": "https://es.vecteezy.com/foto/9371344-historic-market-square-brownsville-texas",
+          "image_url": "https://static.vecteezy.com/system/resources/previews/009/371/344/non_2x/historic-market-square-brownsville-texas-free-photo.jpg",
+          "width": 1833,
+          "height": 980
+        }
+      ],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/mitte/scene-34/stock-01.mp4",
+          "url": "https://www.pexels.com/video/evening-view-of-cars-on-a-uk-motorway-39143144/",
+          "start_ms": 0,
+          "end_ms": 9000,
+          "title": "Pexels video 39143144 ('empty road dusk')",
+          "channel": "Joao Lazaro",
+          "source_page": "https://www.pexels.com/video/evening-view-of-cars-on-a-uk-motorway-39143144/",
+          "license": "Pexels License"
+        }
+      ]
+    },
+    {
+      "index": 35,
+      "title": "Monday 4",
+      "line": 219,
+      "keywords": [
+        "I'm",
+        "I'd",
+        "going",
+        "confirmed",
+        "guess",
+        "ask",
+        "comments"
+      ],
+      "clips": [],
+      "transition": "fade",
+      "duration_ms": 8660,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": null,
+      "mood": "calm",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "candle memorial"
+      ],
+      "sfx_queries": [],
+      "onscreen": null,
+      "narration": "That's all I'm going to say about that, because that's all that's been confirmed. I'm not going to guess about the why, and I'd ask you not to in the comments either.",
+      "entities": [
+        "I'm",
+        "I'd"
+      ],
+      "image_queries": [
+        "candle memorial tribute"
+      ],
+      "start_ms": 282180,
+      "end_ms": 290840,
+      "words": [
+        [
+          "that's",
+          200
+        ],
+        [
+          "all",
+          500
+        ],
+        [
+          "i'm",
+          740
+        ],
+        [
+          "going",
+          860
+        ],
+        [
+          "to",
+          1000
+        ],
+        [
+          "say",
+          1140
+        ],
+        [
+          "about",
+          1300
+        ],
+        [
+          "that",
+          1500
+        ],
+        [
+          "because",
+          2060
+        ],
+        [
+          "that's",
+          2280
+        ],
+        [
+          "all",
+          2740
+        ],
+        [
+          "that's",
+          2940
+        ],
+        [
+          "been",
+          3140
+        ],
+        [
+          "confirmed",
+          3260
+        ],
+        [
+          "i'm",
+          4140
+        ],
+        [
+          "not",
+          4300
+        ],
+        [
+          "going",
+          4420
+        ],
+        [
+          "to",
+          4640
+        ],
+        [
+          "guess",
+          4780
+        ],
+        [
+          "about",
+          4960
+        ],
+        [
+          "the",
+          5260
+        ],
+        [
+          "why",
+          5440
+        ],
+        [
+          "and",
+          6040
+        ],
+        [
+          "i'd",
+          6380
+        ],
+        [
+          "ask",
+          6680
+        ],
+        [
+          "you",
+          6840
+        ],
+        [
+          "not",
+          7040
+        ],
+        [
+          "to",
+          7240
+        ],
+        [
+          "in",
+          7440
+        ],
+        [
+          "the",
+          7540
+        ],
+        [
+          "comments",
+          7620
+        ],
+        [
+          "either",
+          7900
+        ]
+      ],
+      "speech_ms": [
+        282380,
+        290400
+      ],
+      "image_files": [],
+      "clip_files": []
+    },
+    {
+      "index": 36,
+      "title": "Lunch 1",
+      "line": 225,
+      "keywords": [
+        "I'd",
+        "line",
+        "come"
+      ],
+      "clips": [],
+      "transition": "fade",
+      "duration_ms": 1990,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": "The lunch",
+      "mood": "calm",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "empty restaurant table"
+      ],
+      "sfx_queries": [],
+      "onscreen": null,
+      "narration": "Here's the line I said I'd come back to.",
+      "entities": [
+        "I'd"
+      ],
+      "image_queries": [
+        "Bryan Cranston"
+      ],
+      "start_ms": 290840,
+      "end_ms": 292830,
+      "words": [
+        [
+          "here's",
+          200
+        ],
+        [
+          "the",
+          380
+        ],
+        [
+          "line",
+          480
+        ],
+        [
+          "i",
+          700
+        ],
+        [
+          "said",
+          860
+        ],
+        [
+          "i'd",
+          1020
+        ],
+        [
+          "come",
+          1180
+        ],
+        [
+          "back",
+          1340
+        ],
+        [
+          "to",
+          1520
+        ]
+      ],
+      "speech_ms": [
+        291040,
+        292580
+      ],
+      "image_files": [
+        {
+          "file": "assets/mitte/scene-36/img-01.jpg",
+          "query": "Bryan Cranston",
+          "title": "\"Breaking Bad\": Bryan Cranston wird für Super Bowl zu Walter White ...",
+          "source_page": "https://www.gala.de/stars/news/-breaking-bad---bryan-cranston-wird-fuer-super-bowl-zu-walter-white-22991776.html",
+          "image_url": "https://image.gala.de/23014838/t/dZ/v3/w1440/r1.5/-/bryan-cranston.jpg",
+          "width": 1440,
+          "height": 960
+        },
+        {
+          "file": "assets/mitte/scene-36/img-03.jpg",
+          "query": "Bryan Cranston",
+          "title": "Bryan Cranston Reprises Breaking Bad Role for New Mexico Advertisement",
+          "source_page": "https://movieweb.com/bryan-cranston-walter-white-new-mexico-advert/",
+          "image_url": "https://static1.moviewebimages.com/wordpress/wp-content/uploads/2024/10/img_0164.jpeg",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/mitte/scene-36/stock-01.mp4",
+          "url": "https://www.pexels.com/video/a-restaurant-or-other-place-to-eat-at-the-hotel-20697248/",
+          "start_ms": 0,
+          "end_ms": 7000,
+          "title": "Pexels video 20697248 ('empty restaurant table')",
+          "channel": "Ammad Rasool",
+          "source_page": "https://www.pexels.com/video/a-restaurant-or-other-place-to-eat-at-the-hotel-20697248/",
+          "license": "Pexels License"
+        }
+      ]
+    },
+    {
+      "index": 37,
+      "title": "Lunch 2",
+      "line": 232,
+      "keywords": [
+        "Bryan Cranston",
+        "RJ",
+        "wrote",
+        "deep",
+        "despair",
+        "called",
+        "sweet"
+      ],
+      "clips": [],
+      "transition": "cut",
+      "duration_ms": 7730,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": null,
+      "mood": "calm",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [],
+      "sfx_queries": [],
+      "onscreen": null,
+      "narration": "Bryan Cranston wrote that he's in deep despair. He called RJ his sweet son. He said he texted with RJ just a few weeks ago.",
+      "entities": [
+        "Bryan Cranston",
+        "RJ"
+      ],
+      "image_queries": [
+        "Bryan Cranston actor portrait",
+        "phone text message unanswered"
+      ],
+      "start_ms": 292830,
+      "end_ms": 300560,
+      "words": [
+        [
+          "cranston",
+          550
+        ],
+        [
+          "wrote",
+          1050
+        ],
+        [
+          "that",
+          1290
+        ],
+        [
+          "he's",
+          1490
+        ],
+        [
+          "in",
+          1750
+        ],
+        [
+          "deep",
+          1850
+        ],
+        [
+          "despair",
+          2110
+        ],
+        [
+          "he",
+          3270
+        ],
+        [
+          "called",
+          3350
+        ],
+        [
+          "rj",
+          3550
+        ],
+        [
+          "his",
+          3790
+        ],
+        [
+          "sweet",
+          4310
+        ],
+        [
+          "son",
+          4610
+        ],
+        [
+          "he",
+          5470
+        ],
+        [
+          "said",
+          5670
+        ],
+        [
+          "he",
+          5830
+        ],
+        [
+          "texted",
+          5950
+        ],
+        [
+          "with",
+          6170
+        ],
+        [
+          "rj",
+          6510
+        ],
+        [
+          "just",
+          6710
+        ],
+        [
+          "a",
+          7150
+        ],
+        [
+          "few",
+          7290
+        ],
+        [
+          "weeks",
+          7450
+        ],
+        [
+          "ago",
+          7650
+        ]
+      ],
+      "speech_ms": [
+        293030,
+        300760
+      ],
+      "image_files": [
+        {
+          "file": "assets/mitte/scene-37/img-01.png",
+          "query": "phone text message unanswered",
+          "title": "Why Did My Text Messages Disappear on Android Phone? How to Fix It ...",
+          "source_page": "https://techcult.com/why-did-my-text-messages-disappear-on-android-phone-how-to-fix-it/",
+          "image_url": "https://techcult.com/wp-content/uploads/2024/03/why-did-my-text-messages-disappear-android.png",
+          "width": 1200,
+          "height": 800
+        }
+      ],
+      "clip_files": []
+    },
+    {
+      "index": 38,
+      "title": "Lunch 3",
+      "line": 238,
+      "keywords": [
+        "around",
+        "loved",
+        "wrote",
+        "something",
+        "hard"
+      ],
+      "clips": [],
+      "transition": "cut",
+      "duration_ms": 13900,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": null,
+      "mood": "calm",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "restaurant empty table"
+      ],
+      "sfx_queries": [],
+      "onscreen": null,
+      "narration": "Then he wrote something that's hard to read. He said he doesn't know whether a lunch they never got around to would have changed anything. But he knows he loved him, and he loved being around him, on the show and after the spotlight on it dimmed.",
+      "entities": [],
+      "image_queries": [
+        "empty restaurant table two chairs"
+      ],
+      "start_ms": 300560,
+      "end_ms": 314460,
+      "words": [
+        [
+          "then",
+          200
+        ],
+        [
+          "he",
+          960
+        ],
+        [
+          "wrote",
+          1100
+        ],
+        [
+          "something",
+          1240
+        ],
+        [
+          "that's",
+          1500
+        ],
+        [
+          "hard",
+          1980
+        ],
+        [
+          "to",
+          2220
+        ],
+        [
+          "read",
+          2380
+        ],
+        [
+          "he",
+          3240
+        ],
+        [
+          "said",
+          3280
+        ],
+        [
+          "he",
+          3460
+        ],
+        [
+          "doesn't",
+          3600
+        ],
+        [
+          "know",
+          3960
+        ],
+        [
+          "whether",
+          4140
+        ],
+        [
+          "a",
+          4440
+        ],
+        [
+          "lunch",
+          4620
+        ],
+        [
+          "they",
+          4840
+        ],
+        [
+          "never",
+          5080
+        ],
+        [
+          "got",
+          5300
+        ],
+        [
+          "around",
+          5540
+        ],
+        [
+          "to",
+          5760
+        ],
+        [
+          "would",
+          6140
+        ],
+        [
+          "have",
+          6380
+        ],
+        [
+          "changed",
+          6480
+        ],
+        [
+          "anything",
+          6760
+        ],
+        [
+          "but",
+          7700
+        ],
+        [
+          "he",
+          7900
+        ],
+        [
+          "knows",
+          8000
+        ],
+        [
+          "he",
+          8240
+        ],
+        [
+          "loved",
+          8500
+        ],
+        [
+          "him",
+          8760
+        ],
+        [
+          "and",
+          9240
+        ],
+        [
+          "he",
+          9440
+        ],
+        [
+          "loved",
+          9540
+        ],
+        [
+          "being",
+          9820
+        ],
+        [
+          "around",
+          10100
+        ],
+        [
+          "him",
+          10420
+        ],
+        [
+          "on",
+          10940
+        ],
+        [
+          "the",
+          11140
+        ],
+        [
+          "show",
+          11280
+        ],
+        [
+          "and",
+          11920
+        ],
+        [
+          "after",
+          12020
+        ],
+        [
+          "the",
+          12380
+        ],
+        [
+          "spotlight",
+          12500
+        ],
+        [
+          "on",
+          12820
+        ],
+        [
+          "it",
+          13120
+        ]
+      ],
+      "speech_ms": [
+        300760,
+        313800
+      ],
+      "image_files": [],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/mitte/scene-38/stock-01.mp4",
+          "url": "https://www.pexels.com/video/cozy-modern-restaurant-interior-at-night-31631562/",
+          "start_ms": 0,
+          "end_ms": 12000,
+          "title": "Pexels video 31631562 ('restaurant empty table')",
+          "channel": "gusat silviu",
+          "source_page": "https://www.pexels.com/video/cozy-modern-restaurant-interior-at-night-31631562/",
+          "license": "Pexels License"
+        }
+      ]
+    },
+    {
+      "index": 39,
+      "title": "Lunch 4",
+      "line": 244,
+      "keywords": [
+        "stuck",
+        "scandal",
+        "man",
+        "wishing",
+        "he'd"
+      ],
+      "clips": [],
+      "transition": "cut",
+      "duration_ms": 5900,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": null,
+      "mood": "calm",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "phone on table"
+      ],
+      "sfx_queries": [],
+      "onscreen": null,
+      "narration": "That's what's stuck with me. It's not a scandal. It's a man wishing he'd made one more plan.",
+      "entities": [],
+      "image_queries": [
+        "Bryan Cranston RJ Mitte together"
+      ],
+      "start_ms": 314460,
+      "end_ms": 320360,
+      "words": [
+        [
+          "that's",
+          200
+        ],
+        [
+          "stuck",
+          700
+        ],
+        [
+          "with",
+          920
+        ],
+        [
+          "me",
+          1180
+        ],
+        [
+          "it's",
+          1860
+        ],
+        [
+          "not",
+          2020
+        ],
+        [
+          "a",
+          2160
+        ],
+        [
+          "scandal",
+          2240
+        ],
+        [
+          "it's",
+          3180
+        ],
+        [
+          "a",
+          3360
+        ],
+        [
+          "man",
+          3420
+        ],
+        [
+          "wishing",
+          3680
+        ],
+        [
+          "he'd",
+          3960
+        ],
+        [
+          "made",
+          4340
+        ],
+        [
+          "one",
+          4480
+        ],
+        [
+          "more",
+          4800
+        ],
+        [
+          "plan",
+          5060
+        ]
+      ],
+      "speech_ms": [
+        314660,
+        319820
+      ],
+      "image_files": [
+        {
+          "file": "assets/mitte/scene-39/img-01.jpg",
+          "query": "Bryan Cranston RJ Mitte together",
+          "title": "Rj Mitte And Bryan Cranston",
+          "source_page": "https://ar.inspiredpencil.com/pictures-2023/rj-mitte-and-bryan-cranston",
+          "image_url": "https://pbs.twimg.com/media/C6XdqQWVAAAbAU_.jpg",
+          "width": 1200,
+          "height": 797
+        }
+      ],
+      "clip_files": []
+    },
+    {
+      "index": 40,
+      "title": "Lunch 5",
+      "line": 250,
+      "keywords": [
+        "Aaron Paul",
+        "RJ",
+        "Dean Norris",
+        "Hank",
+        "wrote",
+        "love",
+        "friend",
+        "played"
+      ],
+      "clips": [],
+      "transition": "cut",
+      "duration_ms": 9140,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": null,
+      "mood": "calm",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [],
+      "sfx_queries": [],
+      "onscreen": null,
+      "narration": "Aaron Paul wrote, \"RJ, I love you my friend.\" Dean Norris, who played Hank, said he was heartbroken. He said he looked out for RJ when he was a kid on set.",
+      "entities": [
+        "Aaron Paul",
+        "RJ",
+        "Dean Norris",
+        "Hank"
+      ],
+      "image_queries": [
+        "Aaron Paul actor",
+        "Dean Norris actor Breaking Bad",
+        "Breaking Bad cast together"
+      ],
+      "start_ms": 320360,
+      "end_ms": 329500,
+      "words": [
+        [
+          "aaron",
+          200
+        ],
+        [
+          "paul",
+          340
+        ],
+        [
+          "wrote",
+          600
+        ],
+        [
+          "rj",
+          1600
+        ],
+        [
+          "i",
+          2240
+        ],
+        [
+          "love",
+          2260
+        ],
+        [
+          "you",
+          2440
+        ],
+        [
+          "my",
+          2620
+        ],
+        [
+          "friend",
+          2740
+        ],
+        [
+          "dean",
+          3600
+        ],
+        [
+          "norris",
+          3760
+        ],
+        [
+          "who",
+          4180
+        ],
+        [
+          "played",
+          4460
+        ],
+        [
+          "hank",
+          4680
+        ],
+        [
+          "said",
+          5340
+        ],
+        [
+          "he",
+          5420
+        ],
+        [
+          "was",
+          5560
+        ],
+        [
+          "heartbroken",
+          5660
+        ],
+        [
+          "he",
+          6820
+        ],
+        [
+          "said",
+          6920
+        ],
+        [
+          "he",
+          7060
+        ],
+        [
+          "looked",
+          7220
+        ],
+        [
+          "out",
+          7400
+        ],
+        [
+          "for",
+          7620
+        ],
+        [
+          "rj",
+          7820
+        ],
+        [
+          "when",
+          8020
+        ],
+        [
+          "he",
+          8340
+        ],
+        [
+          "was",
+          8480
+        ],
+        [
+          "a",
+          8580
+        ],
+        [
+          "kid",
+          8680
+        ],
+        [
+          "on",
+          8920
+        ],
+        [
+          "set",
+          9060
+        ]
+      ],
+      "speech_ms": [
+        320560,
+        329700
+      ],
+      "image_files": [
+        {
+          "file": "assets/mitte/scene-40/img-01.jpg",
+          "query": "Aaron Paul actor",
+          "title": "Breaking Bad Jesse Actor at Crystal Twyman blog",
+          "source_page": "https://storage.googleapis.com/dzxlekijfvowae/breaking-bad-jesse-actor.html",
+          "image_url": "https://www.dmarge.com/wp-content/uploads/2022/08/aaron-paul-jesse-pinkman.jpg",
+          "width": 1600,
+          "height": 900
+        },
+        {
+          "file": "assets/mitte/scene-40/img-02.jpg",
+          "query": "Dean Norris actor Breaking Bad",
+          "title": "Breaking Bad: Hank Schrader actor Dean Norris reveals storyline secrets ...",
+          "source_page": "https://www.mirror.co.uk/tv/tv-news/breaking-bad-hank-schrader-actor-2279626",
+          "image_url": "https://i2-prod.mirror.co.uk/incoming/article2279669.ece/ALTERNATES/s1200/Dean-Norris-from-Breaking-Bad.jpg",
+          "width": 1200,
+          "height": 630
+        },
+        {
+          "file": "assets/mitte/scene-40/img-03.jpg",
+          "query": "Dean Norris actor Breaking Bad",
+          "title": "Dean Norris Shares Breaking Bad Deleted Scene to Celebrate Birthday",
+          "source_page": "https://screenrant.com/breaking-bad-deleted-scene-dean-norris-schrader-video/",
+          "image_url": "https://static1.srcdn.com/wordpress/wp-content/uploads/2020/03/Dean-Norris-as-Hank-Schrader-in-Better-Call-Saul.jpg",
+          "width": 1400,
+          "height": 700
+        }
+      ],
+      "clip_files": []
+    },
+    {
+      "index": 41,
+      "title": "Close 1",
+      "line": 257,
+      "keywords": [
+        "Flynn",
+        "started",
+        "breakfast",
+        "table",
+        "crutches"
+      ],
+      "clips": [],
+      "transition": "fade",
+      "duration_ms": 5720,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": "The close",
+      "mood": "calm",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [],
+      "sfx_queries": [],
+      "onscreen": null,
+      "narration": "So go back to where we started. The breakfast table, the crutches, \"Flynn.\"",
+      "entities": [
+        "Flynn"
+      ],
+      "image_queries": [
+        "Breaking Bad breakfast scene Walt Jr",
+        "RJ Mitte"
+      ],
+      "start_ms": 329500,
+      "end_ms": 335220,
+      "words": [
+        [
+          "so",
+          200
+        ],
+        [
+          "go",
+          900
+        ],
+        [
+          "back",
+          1240
+        ],
+        [
+          "to",
+          1440
+        ],
+        [
+          "where",
+          1620
+        ],
+        [
+          "we",
+          1760
+        ],
+        [
+          "started",
+          1860
+        ],
+        [
+          "the",
+          2820
+        ],
+        [
+          "breakfast",
+          2820
+        ],
+        [
+          "table",
+          3040
+        ],
+        [
+          "the",
+          3900
+        ],
+        [
+          "crutches",
+          4000
+        ],
+        [
+          "flynn",
+          5020
+        ]
+      ],
+      "speech_ms": [
+        329700,
+        334780
+      ],
+      "image_files": [
+        {
+          "file": "assets/mitte/scene-41/img-01.jpg",
+          "query": "RJ Mitte",
+          "title": "Breaking Bad star RJ Mitte dies aged 34 | Ents & Arts News | Sky News",
+          "source_page": "https://news.sky.com/story/breaking-bad-star-rj-mitte-dies-aged-34-13598332?dcmp=snt-sf-twitter",
+          "image_url": "https://e3.365dm.com/26/10/2048x1152/skynews-rj-mitte-mitte_7375444.jpg?20261012215914",
+          "width": 2048,
+          "height": 1152
+        },
+        {
+          "file": "assets/mitte/scene-41/img-02.jpg",
+          "query": "RJ Mitte",
+          "title": "RJ Mitte, 'Breaking Bad' actor and disability rights…",
+          "source_page": "https://www.inkl.com/news/rj-mitte-breaking-bad-actor-and-disability-rights-champion-dies-at-34",
+          "image_url": "https://images.inkl.com/s3/article/lead_image/23934120/RJ_Mitte_96967.jpg",
+          "width": 1200,
+          "height": 800
+        },
+        {
+          "file": "assets/mitte/scene-41/img-03.webp",
+          "query": "RJ Mitte",
+          "title": "\"Breaking Bad\" Star RJ Mitte Dies at 34 - That Hollywood Show",
+          "source_page": "https://thathollywoodshow.com/tv-news/breaking-bad-star-rj-mitte-dies-at-34/",
+          "image_url": "https://thathollywoodshow.com/wp-content/uploads/2026/10/RJ-Mitte.webp",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "clip_files": []
+    },
+    {
+      "index": 42,
+      "title": "Close 2",
+      "line": 264,
+      "keywords": [
+        "RJ",
+        "character",
+        "gave",
+        "spend",
+        "almost",
+        "two"
+      ],
+      "clips": [],
+      "transition": "cut",
+      "duration_ms": 9800,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": null,
+      "mood": "calm",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "community people together"
+      ],
+      "sfx_queries": [],
+      "onscreen": null,
+      "narration": "That's what the character gave him. What RJ did with it was spend almost two decades arguing that disabled people belong in front of the camera, not just inside the script.",
+      "entities": [
+        "RJ"
+      ],
+      "image_queries": [
+        "disability rights advocacy",
+        "RJ Mitte advocate"
+      ],
+      "start_ms": 335220,
+      "end_ms": 345020,
+      "words": [
+        [
+          "that's",
+          200
+        ],
+        [
+          "what",
+          560
+        ],
+        [
+          "the",
+          640
+        ],
+        [
+          "character",
+          760
+        ],
+        [
+          "gave",
+          960
+        ],
+        [
+          "him",
+          1360
+        ],
+        [
+          "what",
+          2080
+        ],
+        [
+          "rj",
+          2180
+        ],
+        [
+          "did",
+          2380
+        ],
+        [
+          "with",
+          2780
+        ],
+        [
+          "it",
+          2980
+        ],
+        [
+          "was",
+          3140
+        ],
+        [
+          "spend",
+          3380
+        ],
+        [
+          "almost",
+          3600
+        ],
+        [
+          "two",
+          3980
+        ],
+        [
+          "decades",
+          4320
+        ],
+        [
+          "arguing",
+          4800
+        ],
+        [
+          "that",
+          5320
+        ],
+        [
+          "disabled",
+          5580
+        ],
+        [
+          "people",
+          5880
+        ],
+        [
+          "belong",
+          6300
+        ],
+        [
+          "in",
+          6720
+        ],
+        [
+          "front",
+          6960
+        ],
+        [
+          "of",
+          7240
+        ],
+        [
+          "the",
+          7400
+        ],
+        [
+          "camera",
+          7500
+        ],
+        [
+          "not",
+          8100
+        ],
+        [
+          "just",
+          8300
+        ],
+        [
+          "inside",
+          8480
+        ],
+        [
+          "the",
+          8740
+        ],
+        [
+          "script",
+          9080
+        ]
+      ],
+      "speech_ms": [
+        335420,
+        344540
+      ],
+      "image_files": [
+        {
+          "file": "assets/mitte/scene-42/img-03.jpg",
+          "query": "disability rights advocacy",
+          "title": "Non-Profit Disability Rights Advocacy Agency | DRI",
+          "source_page": "https://disabilityrightsiowa.org/who-we-are/",
+          "image_url": "https://disabilityrightsiowa.org/wp-content/uploads/2021/10/Mural-by-Jill-Wells-Art-1.jpg",
+          "width": 1920,
+          "height": 977
+        }
+      ],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/mitte/scene-42/stock-01.mp4",
+          "url": "https://www.pexels.com/video/lively-crowd-gathering-outdoors-38979151/",
+          "start_ms": 0,
+          "end_ms": 5000,
+          "title": "Pexels video 38979151 ('community people together')",
+          "channel": "Kuiyibo Campos",
+          "source_page": "https://www.pexels.com/video/lively-crowd-gathering-outdoors-38979151/",
+          "license": "Pexels License"
+        }
+      ]
+    },
+    {
+      "index": 43,
+      "title": "Close 3",
+      "line": 271,
+      "keywords": [],
+      "clips": [],
+      "transition": "fade",
+      "duration_ms": 1720,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": null,
+      "mood": "calm",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [],
+      "sfx_queries": [],
+      "onscreen": null,
+      "narration": "He was 34.",
+      "entities": [],
+      "image_queries": [
+        "RJ Mitte smiling"
+      ],
+      "start_ms": 345020,
+      "end_ms": 346740,
+      "words": [
+        [
+          "he",
+          200
+        ],
+        [
+          "was",
+          400
+        ],
+        [
+          "34",
+          540
+        ]
+      ],
+      "speech_ms": [
+        345220,
+        345880
+      ],
+      "image_files": [
+        {
+          "file": "assets/mitte/scene-43/img-01.jpg",
+          "query": "RJ Mitte smiling",
+          "title": "RJ Mitte: The Truth About The Former 'Breaking Bad' Star",
+          "source_page": "https://www.suggest.com/who-is-rj-mitte-breaking-bad/414/",
+          "image_url": "https://www.suggest.com/wp-content/uploads/2021/01/rj-mitte-at-elton-john-aids-fd45f50-scaled.jpg?w=2000",
+          "width": 2000,
+          "height": 1318
+        },
+        {
+          "file": "assets/mitte/scene-43/img-02.jpg",
+          "query": "RJ Mitte smiling",
+          "title": "Rj Mitte",
+          "source_page": "https://ar.inspiredpencil.com/pictures-2023/rj-mitte",
+          "image_url": "https://www.looper.com/img/gallery/rj-mitte-felt-breaking-bad-was-a-double-edged-sword-for-his-career/l-intro-1674111627.jpg",
+          "width": 1600,
+          "height": 899
+        }
+      ],
+      "clip_files": []
+    },
+    {
+      "index": 44,
+      "title": "Close 4",
+      "line": 276,
+      "keywords": [
+        "U.S",
+        "Suicide",
+        "Crisis Lifeline That",
+        "you're",
+        "hit",
+        "close",
+        "home",
+        "call"
+      ],
+      "clips": [],
+      "transition": "fade",
+      "duration_ms": 9060,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": null,
+      "mood": "calm",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "community people together"
+      ],
+      "sfx_queries": [],
+      "onscreen": null,
+      "narration": "If you're in the U.S. and any of this hit close to home, you can call or text 988 to reach the Suicide and Crisis Lifeline. That number's in the description too.",
+      "entities": [
+        "U.S",
+        "Suicide",
+        "Crisis Lifeline That"
+      ],
+      "image_queries": [],
+      "start_ms": 346740,
+      "end_ms": 355800,
+      "words": [
+        [
+          "if",
+          200
+        ],
+        [
+          "you're",
+          380
+        ],
+        [
+          "in",
+          560
+        ],
+        [
+          "the",
+          680
+        ],
+        [
+          "and",
+          1060
+        ],
+        [
+          "any",
+          1440
+        ],
+        [
+          "of",
+          1720
+        ],
+        [
+          "this",
+          1880
+        ],
+        [
+          "hit",
+          2040
+        ],
+        [
+          "close",
+          2200
+        ],
+        [
+          "to",
+          2460
+        ],
+        [
+          "home",
+          2660
+        ],
+        [
+          "you",
+          3200
+        ],
+        [
+          "can",
+          3320
+        ],
+        [
+          "call",
+          3440
+        ],
+        [
+          "or",
+          3720
+        ],
+        [
+          "text",
+          3960
+        ],
+        [
+          "988",
+          4200
+        ],
+        [
+          "to",
+          5040
+        ],
+        [
+          "reach",
+          5500
+        ],
+        [
+          "the",
+          5640
+        ],
+        [
+          "suicide",
+          5860
+        ],
+        [
+          "and",
+          6200
+        ],
+        [
+          "crisis",
+          6540
+        ],
+        [
+          "lifeline",
+          6820
+        ],
+        [
+          "that",
+          7880
+        ],
+        [
+          "in",
+          8420
+        ],
+        [
+          "the",
+          8520
+        ],
+        [
+          "description",
+          8600
+        ],
+        [
+          "too",
+          8840
+        ]
+      ],
+      "speech_ms": [
+        346940,
+        356000
+      ],
+      "image_files": [],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/mitte/scene-44/stock-01.mp4",
+          "url": "https://www.pexels.com/video/community-gathering-at-night-with-diverse-group-34555957/",
+          "start_ms": 0,
+          "end_ms": 15000,
+          "title": "Pexels video 34555957 ('community people together')",
+          "channel": "Caleb Oquendo",
+          "source_page": "https://www.pexels.com/video/community-gathering-at-night-with-diverse-group-34555957/",
+          "license": "Pexels License"
+        }
+      ]
+    },
+    {
+      "index": 45,
+      "title": "Close 5",
+      "line": 281,
+      "keywords": [
+        "RJ",
+        "favorite",
+        "moment",
+        "show",
+        "anything",
+        "leave"
+      ],
+      "clips": [],
+      "transition": "cut",
+      "duration_ms": 6960,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": null,
+      "mood": "calm",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [
+        "people together sunset"
+      ],
+      "sfx_queries": [],
+      "onscreen": null,
+      "narration": "If you have a favorite RJ moment, from the show or from anything he did after it, leave it below. I'll read them.",
+      "entities": [
+        "RJ"
+      ],
+      "image_queries": [
+        "RJ Mitte"
+      ],
+      "start_ms": 355800,
+      "end_ms": 362760,
+      "words": [
+        [
+          "if",
+          200
+        ],
+        [
+          "you",
+          880
+        ],
+        [
+          "have",
+          1040
+        ],
+        [
+          "a",
+          1180
+        ],
+        [
+          "favorite",
+          1260
+        ],
+        [
+          "rj",
+          1620
+        ],
+        [
+          "moment",
+          1840
+        ],
+        [
+          "from",
+          2280
+        ],
+        [
+          "the",
+          2740
+        ],
+        [
+          "show",
+          2880
+        ],
+        [
+          "or",
+          3120
+        ],
+        [
+          "from",
+          3500
+        ],
+        [
+          "anything",
+          3720
+        ],
+        [
+          "he",
+          3940
+        ],
+        [
+          "did",
+          4220
+        ],
+        [
+          "after",
+          4360
+        ],
+        [
+          "it",
+          4660
+        ],
+        [
+          "leave",
+          5060
+        ],
+        [
+          "it",
+          5240
+        ],
+        [
+          "below",
+          5380
+        ],
+        [
+          "i'll",
+          6120
+        ],
+        [
+          "read",
+          6220
+        ],
+        [
+          "them",
+          6360
+        ]
+      ],
+      "speech_ms": [
+        356000,
+        362360
+      ],
+      "image_files": [
+        {
+          "file": "assets/mitte/scene-45/img-02.jpg",
+          "query": "RJ Mitte",
+          "title": "RJ Mitte Dead: Hollywood Reacts To Death Of Breaking Bad Star",
+          "source_page": "https://www.tvline.com/2284746/rj-mitte-dead-breaking-bad-reactions/",
+          "image_url": "https://www.tvline.com/img/gallery/rj-mitte-dead-breaking-bad-reactions/l-intro-1791846239.jpg",
+          "width": 1600,
+          "height": 897
+        }
+      ],
+      "clip_files": [
+        {
+          "source": "pexels",
+          "file": "assets/mitte/scene-45/stock-01.mp4",
+          "url": "https://www.pexels.com/video/a-woman-leaning-on-a-man-s-shoulder-10220214/",
+          "start_ms": 0,
+          "end_ms": 15000,
+          "title": "Pexels video 10220214 ('people together sunset')",
+          "channel": "Ron Lach",
+          "source_page": "https://www.pexels.com/video/a-woman-leaning-on-a-man-s-shoulder-10220214/",
+          "license": "Pexels License"
+        }
+      ]
+    },
+    {
+      "index": 46,
+      "title": "Close 6",
+      "line": 287,
+      "keywords": [
+        "Senpai Take",
+        "care"
+      ],
+      "clips": [],
+      "transition": "fade",
+      "duration_ms": 2000,
+      "lower_thirds": [],
+      "callouts": [],
+      "chapter": null,
+      "mood": "calm",
+      "fx": [],
+      "fx_at": {},
+      "title_card": false,
+      "stock_queries": [],
+      "sfx_queries": [],
+      "onscreen": null,
+      "narration": "This is Senpai. Take care of each other.",
+      "entities": [
+        "Senpai Take"
+      ],
+      "image_queries": [
+        "RJ Mitte smiling"
+      ],
+      "start_ms": 362760,
+      "end_ms": 364760,
+      "words": [
+        [
+          "this",
+          200
+        ],
+        [
+          "is",
+          240
+        ],
+        [
+          "senpai",
+          340
+        ],
+        [
+          "take",
+          1280
+        ],
+        [
+          "care",
+          1380
+        ],
+        [
+          "of",
+          1540
+        ],
+        [
+          "each",
+          1720
+        ],
+        [
+          "other",
+          1780
+        ]
+      ],
+      "speech_ms": [
+        362960,
+        364760
+      ],
+      "image_files": [
+        {
+          "file": "assets/mitte/scene-46/img-01.jpg",
+          "query": "RJ Mitte smiling",
+          "title": "RJ Mitte: The Truth About The Former 'Breaking Bad' Star",
+          "source_page": "https://www.suggest.com/who-is-rj-mitte-breaking-bad/414/",
+          "image_url": "https://www.suggest.com/wp-content/uploads/2021/01/rj-mitte-at-elton-john-aids-fd45f50-scaled.jpg?w=2000",
+          "width": 2000,
+          "height": 1318
+        },
+        {
+          "file": "assets/mitte/scene-46/img-02.jpg",
+          "query": "RJ Mitte smiling",
+          "title": "Rj Mitte",
+          "source_page": "https://ar.inspiredpencil.com/pictures-2023/rj-mitte",
+          "image_url": "https://www.looper.com/img/gallery/rj-mitte-felt-breaking-bad-was-a-double-edged-sword-for-his-career/l-intro-1674111627.jpg",
+          "width": 1600,
+          "height": 899
+        }
+      ],
+      "clip_files": []
+    }
+  ],
+  "voiceover": {
+    "file": "audio/v1_clean.mp3",
+    "duration_ms": 365166,
+    "speech_ms": [
+      [
+        0,
+        3160
+      ],
+      [
+        3800,
+        5000
+      ],
+      [
+        5940,
+        9940
+      ],
+      [
+        10620,
+        24680
+      ],
+      [
+        25320,
+        33840
+      ],
+      [
+        34580,
+        37020
+      ],
+      [
+        38000,
+        49460
+      ],
+      [
+        50080,
+        54780
+      ],
+      [
+        55420,
+        67320
+      ],
+      [
+        67940,
+        69300
+      ],
+      [
+        69920,
+        75180
+      ],
+      [
+        75820,
+        82640
+      ],
+      [
+        83260,
+        87860
+      ],
+      [
+        88760,
+        113820
+      ],
+      [
+        114560,
+        120500
+      ],
+      [
+        121300,
+        131700
+      ],
+      [
+        132420,
+        140280
+      ],
+      [
+        140960,
+        143940
+      ],
+      [
+        144940,
+        167380
+      ],
+      [
+        168140,
+        175300
+      ],
+      [
+        175920,
+        182040
+      ],
+      [
+        182860,
+        184500
+      ],
+      [
+        185260,
+        208460
+      ],
+      [
+        209140,
+        218120
+      ],
+      [
+        218820,
+        249020
+      ],
+      [
+        249660,
+        253740
+      ],
+      [
+        254520,
+        257140
+      ],
+      [
+        257760,
+        260940
+      ],
+      [
+        261640,
+        262100
+      ],
+      [
+        263020,
+        277500
+      ],
+      [
+        278180,
+        281600
+      ],
+      [
+        282380,
+        290400
+      ],
+      [
+        291040,
+        292580
+      ],
+      [
+        293240,
+        295380
+      ],
+      [
+        296100,
+        303160
+      ],
+      [
+        303800,
+        319820
+      ],
+      [
+        320560,
+        321220
+      ],
+      [
+        321960,
+        321960
+      ],
+      [
+        322600,
+        331620
+      ],
+      [
+        332320,
+        334780
+      ],
+      [
+        335420,
+        344540
+      ],
+      [
+        345220,
+        345880
+      ],
+      [
+        346940,
+        364760
+      ]
+    ]
+  }
+}

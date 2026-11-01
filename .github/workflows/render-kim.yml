@@ -1,0 +1,63 @@
+name: Render Kim Video
+
+# "Lewis Hamilton Called Kim His Girlfriend. Then Her Book Dropped"
+# All media (voice, music, public/clips, images, sfx) is committed under public/.
+# NOTHING here touches YouTube: clips were downloaded and cut locally.
+# Renders as a single job; MP4 published as a GitHub Release asset (repo is private).
+on:
+  workflow_dispatch:
+    inputs:
+      frame_limit:
+        description: "Render only the first N frames (0 = full video)"
+        required: false
+        default: "0"
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          lfs: true
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install ffmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Render the video
+        env:
+          LIMIT: ${{ inputs.frame_limit }}
+        run: |
+          mkdir -p out
+          FRAMES=""
+          if [ "${LIMIT:-0}" -gt 0 ]; then FRAMES="--frames=0-$((LIMIT - 1))"; fi
+          npx remotion render src/kim/index.js KimVideo out/kim.mp4 \
+            --props=renders/kim.json --crf=18 --codec=h264 $FRAMES
+          ffprobe -v error -show_entries format=duration -of csv=p=0 out/kim.mp4
+          ls -la out/kim.mp4
+
+      - name: Publish MP4 as release asset
+        env:
+          GH_TOKEN: ${{ github.token }}
+          LIMIT: ${{ inputs.frame_limit }}
+        run: |
+          TAG=kim-v1
+          if [ "${LIMIT:-0}" -gt 0 ]; then TAG=kim-test; fi
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" out/kim.mp4 --clobber
+          else
+            gh release create "$TAG" out/kim.mp4 \
+              --title "$TAG" \
+              --notes "Kim video render (run ${{ github.run_id }})"
+          fi

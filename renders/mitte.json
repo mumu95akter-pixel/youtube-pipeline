@@ -1,0 +1,2111 @@
+{
+ "title": "RJ Mitte's Story Beyond Breaking Bad — The Life Behind Walt Jr.",
+ "channel": "Senpai",
+ "fps": 30,
+ "total_ms": 391766,
+ "voice": {
+  "file": "audio/v1_clean.mp3",
+  "segments": [
+   {
+    "src_start": 0,
+    "src_end": 34210,
+    "out_start": 0
+   },
+   {
+    "src_start": 34210,
+    "src_end": 82950,
+    "out_start": 36410
+   },
+   {
+    "src_start": 82950,
+    "src_end": 120900,
+    "out_start": 87350
+   },
+   {
+    "src_start": 120900,
+    "src_end": 173560,
+    "out_start": 127500
+   },
+   {
+    "src_start": 173560,
+    "src_end": 182450,
+    "out_start": 182360
+   },
+   {
+    "src_start": 182450,
+    "src_end": 208800,
+    "out_start": 194650
+   },
+   {
+    "src_start": 208800,
+    "src_end": 257450,
+    "out_start": 223200
+   },
+   {
+    "src_start": 257450,
+    "src_end": 290720,
+    "out_start": 274050
+   },
+   {
+    "src_start": 290720,
+    "src_end": 346410,
+    "out_start": 309520
+   },
+   {
+    "src_start": 346410,
+    "src_end": 365166,
+    "out_start": 368210
+   }
+  ],
+  "speech": [
+   [
+    0,
+    3160
+   ],
+   [
+    3800,
+    5000
+   ],
+   [
+    5940,
+    9940
+   ],
+   [
+    10620,
+    24680
+   ],
+   [
+    25320,
+    33840
+   ],
+   [
+    36780,
+    39220
+   ],
+   [
+    40200,
+    51660
+   ],
+   [
+    52280,
+    56980
+   ],
+   [
+    57620,
+    69520
+   ],
+   [
+    70140,
+    71500
+   ],
+   [
+    72120,
+    77380
+   ],
+   [
+    78020,
+    84840
+   ],
+   [
+    87660,
+    92260
+   ],
+   [
+    93160,
+    118220
+   ],
+   [
+    118960,
+    124900
+   ],
+   [
+    127900,
+    138300
+   ],
+   [
+    139020,
+    146880
+   ],
+   [
+    147560,
+    150540
+   ],
+   [
+    151540,
+    173980
+   ],
+   [
+    174740,
+    184100
+   ],
+   [
+    184720,
+    190840
+   ],
+   [
+    195060,
+    196700
+   ],
+   [
+    197460,
+    220660
+   ],
+   [
+    223540,
+    232520
+   ],
+   [
+    233220,
+    263420
+   ],
+   [
+    264060,
+    268140
+   ],
+   [
+    268920,
+    271540
+   ],
+   [
+    274360,
+    277540
+   ],
+   [
+    278240,
+    278700
+   ],
+   [
+    279620,
+    294100
+   ],
+   [
+    294780,
+    298200
+   ],
+   [
+    298980,
+    307000
+   ],
+   [
+    309840,
+    311380
+   ],
+   [
+    312040,
+    314180
+   ],
+   [
+    314900,
+    321960
+   ],
+   [
+    322600,
+    338620
+   ],
+   [
+    339360,
+    340020
+   ],
+   [
+    340760,
+    340760
+   ],
+   [
+    341400,
+    350420
+   ],
+   [
+    351120,
+    353580
+   ],
+   [
+    354220,
+    363340
+   ],
+   [
+    364020,
+    364680
+   ],
+   [
+    368740,
+    386560
+   ]
+  ]
+ },
+ "chapters": [
+  {
+   "ch": 0,
+   "start": 0,
+   "end": 34210,
+   "cut": 2.5,
+   "grade": "cool",
+   "vignette": 0.62,
+   "grain": 0.11,
+   "scan": 0.0,
+   "fade": 0
+  },
+  {
+   "ch": 1,
+   "start": 34210,
+   "end": 85150,
+   "cut": 5.0,
+   "grade": "warm",
+   "vignette": 0.5,
+   "grain": 0.08,
+   "scan": 0.0,
+   "fade": 10
+  },
+  {
+   "ch": 2,
+   "start": 85150,
+   "end": 125300,
+   "cut": 4.0,
+   "grade": "warm",
+   "vignette": 0.52,
+   "grain": 0.09,
+   "scan": 0.07,
+   "fade": 8
+  },
+  {
+   "ch": 3,
+   "start": 125300,
+   "end": 180160,
+   "cut": 4.5,
+   "grade": "warm",
+   "vignette": 0.46,
+   "grain": 0.07,
+   "scan": 0.0,
+   "fade": 8
+  },
+  {
+   "ch": 4,
+   "start": 180160,
+   "end": 221000,
+   "cut": 3.5,
+   "grade": "warm",
+   "vignette": 0.55,
+   "grain": 0.09,
+   "scan": 0.0,
+   "fade": 6
+  },
+  {
+   "ch": 5,
+   "start": 221000,
+   "end": 271850,
+   "cut": 5.0,
+   "grade": "warm",
+   "vignette": 0.48,
+   "grain": 0.08,
+   "scan": 0.0,
+   "fade": 10
+  },
+  {
+   "ch": 6,
+   "start": 271850,
+   "end": 307320,
+   "cut": 7.0,
+   "grade": "cool",
+   "vignette": 0.85,
+   "grain": 0.09,
+   "scan": 0.0,
+   "fade": 16
+  },
+  {
+   "ch": 7,
+   "start": 307320,
+   "end": 348300,
+   "cut": 7.0,
+   "grade": "warm",
+   "vignette": 0.62,
+   "grain": 0.08,
+   "scan": 0.0,
+   "fade": 16
+  },
+  {
+   "ch": 8,
+   "start": 348300,
+   "end": 386966,
+   "cut": 6.0,
+   "grade": "warm",
+   "vignette": 0.55,
+   "grain": 0.08,
+   "scan": 0.0,
+   "fade": 14
+  }
+ ],
+ "blocks": [
+  {
+   "ch": 0,
+   "start": 0,
+   "end": 5740,
+   "scenes": [
+    "Hook 1"
+   ],
+   "slots": [
+    {
+     "type": "image",
+     "file": "assets/mitte/scene-01/img-01.jpg",
+     "w": 1200,
+     "h": 900,
+     "query": "RJ Mitte actor",
+     "source": null,
+     "start": 0,
+     "end": 2870
+    },
+    {
+     "type": "image",
+     "file": "assets/mitte/scene-01/img-03.jpg",
+     "w": 1600,
+     "h": 900,
+     "query": "RJ Mitte Breaking Bad",
+     "source": null,
+     "start": 2870,
+     "end": 5740
+    }
+   ],
+   "grade": "cool"
+  },
+  {
+   "ch": 0,
+   "start": 5740,
+   "end": 13300,
+   "scenes": [
+    "Hook 2"
+   ],
+   "slots": [
+    {
+     "type": "image",
+     "file": "assets/mitte/scene-02/img-01.jpg",
+     "w": 2048,
+     "h": 1152,
+     "query": "Walter White Jr Breaking Bad",
+     "source": null,
+     "start": 5740,
+     "end": 8260
+    },
+    {
+     "type": "image",
+     "file": "assets/mitte/scene-02/img-02.jpg",
+     "w": 1920,
+     "h": 1080,
+     "query": "Walt Jr breakfast Breaking Bad",
+     "source": null,
+     "start": 8260,
+     "end": 10780
+    },
+    {
+     "type": "image",
+     "file": "assets/mitte/scene-02/img-03.jpg",
+     "w": 1400,
+     "h": 700,
+     "query": "Walt Jr breakfast Breaking Bad",
+     "source": null,
+     "start": 10780,
+     "end": 13300
+    }
+   ],
+   "grade": "cool"
+  },
+  {
+   "ch": 0,
+   "start": 13300,
+   "end": 19040,
+   "scenes": [
+    "Hook 3"
+   ],
+   "slots": [
+    {
+     "type": "image",
+     "file": "assets/mitte/scene-03/img-01.jpg",
+     "w": 1248,
+     "h": 650,
+     "query": "RJ Mitte cerebral palsy",
+     "source": null,
+     "start": 13300,
+     "end": 16170
+    },
+    {
+     "type": "image",
+     "file": "assets/mitte/scene-03/img-02.jpg",
+     "w": 1200,
+     "h": 1200,
+     "query": "RJ Mitte portrait",
+     "source": null,
+     "start": 16170,
+     "end": 19040
+    }
+   ],
+   "grade": "cool"
+  },
+  {
+   "ch": 0,
+   "start": 19040,
+   "end": 29540,
+   "scenes": [
+    "Hook 4"
+   ],
+   "slots": [
+    {
+     "type": "image",
+     "file": "assets/mitte/scene-04/img-01.jpg",
+     "w": 1024,
+     "h": 683,
+     "query": "RJ Mitte advocate speaking",
+     "source": null,
+     "start": 19040,
+     "end": 21665
+    },
+    {
+     "type": "image",
+     "file": "assets/mitte/scene-04/img-02.jpg",
+     "w": 2048,
+     "h": 2048,
+     "query": "RJ Mitte actor interview",
+     "source": null,
+     "start": 21665,
+     "end": 24290
+    },
+    {
+     "type": "image",
+     "file": "assets/mitte/scene-04/img-03.jpg",
+     "w": 1024,
+     "h": 683,
+     "query": "RJ Mitte advocate speaking",
+     "source": null,
+     "start": 24290,
+     "end": 26915
+    },
+    {
+     "type": "image",
+     "file": "assets/mitte/scene-04/img-01.jpg",
+     "w": 1024,
+     "h": 683,
+     "query": "RJ Mitte advocate speaking",
+     "source": null,
+     "start": 26915,
+     "end": 29540
+    }
+   ],
+   "grade": "cool"
+  },
+  {
+   "ch": 0,
+   "start": 29540,
+   "end": 34210,
+   "scenes": [
+    "Hook 5"
+   ],
+   "slots": [
+    {
+     "type": "image",
+     "file": "assets/mitte/scene-05/img-01.jpg",
+     "w": 2000,
+     "h": 1318,
+     "query": "RJ Mitte smiling",
+     "source": null,
+     "start": 29540,
+     "end": 31875
+    },
+    {
+     "type": "image",
+     "file": "assets/mitte/scene-05/img-02.jpg",
+     "w": 1600,
+     "h": 899,
+     "query": "RJ Mitte smiling",
+     "source": null,
+     "start": 31875,
+     "end": 34210
+    }
+   ],
+   "grade": "cool"
+  },
+  {
+   "ch": 1,
+   "start": 34210,
+   "end": 47340,
+   "scenes": [
+    "Born"
+   ],
+   "slots": [
+    {
+     "type": "image",
+     "file": "assets/mitte/scene-06/img-01.jpg",
+     "w": 1330,
+     "h": 1018,
+     "query": "cerebral palsy child crutches",
+     "source": null,
+     "start": 34210,
+     "end": 38586
+    },
+    {
+     "type": "image",
+     "file": "assets/mitte/scene-06/img-02.jpg",
+     "w": 1200,
+     "h": 800,
+     "query": "cerebral palsy child crutches",
+     "source": null,
+     "start": 38586,
+     "end": 42963
+    },
+    {
+     "type": "image",
+     "file": "assets/mitte/scene-06/img-01.jpg",
+     "w": 1330,
+     "h": 1018,
+     "query": "cerebral palsy child crutches",
+     "source": null,
+     "start": 42963,
+     "end": 47340
+    }
+   ],
+   "grade": "warm"
+  },
+  {
+   "ch": 1,
+   "start": 47340,
+   "end": 57420,
+   "scenes": [
+    "Diagnosis"
+   ],
+   "slots": [
+    {
+     "type": "image",
+     "file": "assets/mitte/scene-07/img-01.jpg",
+     "w": 1330,
+     "h": 1018,
+     "query": "cerebral palsy child crutches",
+     "source": null,
+     "start": 47340,
+     "end": 52380
+    },
+    {
+     "type": "video",
+     "file": "assets/mitte/scene-07/stock-01.mp4",
+     "clipMs": 12000,
+     "query": null,
+     "start": 52380,
+     "end": 57420
+    }
+   ],
+   "grade": "warm"
+  },
+  {
+   "ch": 1,
+   "start": 57420,
+   "end": 62660,
+   "scenes": [
+    "Not chasing it"
+   ],
+   "slots": [
+    {
+     "type": "video",
+     "file": "assets/mitte/scene-08/stock-01.mp4",
+     "clipMs": 15000,
+     "query": null,
+     "start": 57420,
+     "end": 62660
+    }
+   ],
+   "grade": "warm"
+  },
+  {
+   "ch": 1,
+   "start": 62660,
+   "end": 77820,
+   "scenes": [
+    "Los Angeles"
+   ],
+   "slots": [
+    {
+     "type": "image",
+     "file": "assets/mitte/scene-09/img-01.jpg",
+     "w": 1024,
+     "h": 1024,
+     "query": "Los Angeles 2006 street",
+     "source": null,
+     "start": 62660,
+     "end": 67713
+    },
+    {
+     "type": "video",
+     "file": "assets/mitte/scene-09/stock-01.mp4",
+     "clipMs": 15000,
+     "query": null,
+     "start": 67713,
+     "end": 72766
+    },
+    {
+     "type": "image",
+     "file": "assets/mitte/scene-09/img-02.jpg",
+     "w": 1280,
+     "h": 720,
+     "query": "Hannah Montana TV show set",
+     "source": null,
+     "start": 72766,
+     "end": 77820
+    }
+   ],
+   "grade": "warm"
+  },
+  {
+   "ch": 1,
+   "start": 77820,
+   "end": 85150,
+   "scenes": [
+    "The call"
+   ],
+   "slots": [
+    {
+     "type": "image",
+     "file": "assets/mitte/scene-10/img-02.jpg",
+     "w": 2000,
+     "h": 1334,
+     "query": "chemistry teacher classroom",
+     "source": null,
+     "start": 77820,
+     "end": 85150
+    }
+   ],
+   "grade": "warm"
+  },
+  {
+   "ch": 2,
+   "start": 85150,
+   "end": 98180,
+   "scenes": [
+    "Pilot 1"
+   ],
+   "slots": [
+    {
+     "type": "image",
+     "file": "assets/mitte/scene-11/img-01.jpg",
+     "w": 1440,
+     "h": 827,
+     "query": "Bryan Cranston actor",
+     "source": null,
+     "start": 85150,
+     "end": 89493
+    },
+    {
+     "type": "image",
+     "file": "assets/mitte/scene-11/img-02.jpg",
+     "w": 1200,
+     "h": 630,
+     "query": "Breaking Bad AMC TV show",
+     "source": null,
+     "start": 89493,
+     "end": 93836
+    },
+    {
+     "type": "image",
+     "file": "assets/mitte/scene-11/img-03.jpg",
+     "w": 3968,
+     "h": 2251,
+     "query": "Bryan Cranston actor",
+     "source": null,
+     "start": 93836,
+     "end": 98180
+    }
+   ],
+   "grade": "warm"
+  },
+  {
+   "ch": 2,
+   "start": 98180,
+   "end": 107440,
+   "scenes": [
+    "Pilot 2"
+   ],
+   "slots": [
+    {
+     "type": "image",
+     "file": "assets/mitte/scene-12/img-01.jpg",
+     "w": 1200,
+     "h": 800,
+     "query": "RJ Mitte Breaking Bad Walt Jr",
+     "source": null,
+     "start": 98180,
+     "end": 102810
+    },
+    {
+     "type": "image",
+     "file": "assets/mitte/scene-12/img-02.jpg",
+     "w": 1920,
+     "h": 1080,
+     "query": "Breaking Bad Walt Jr Skyler White",
+     "source": null,
+     "start": 102810,
+     "end": 107440
+    }
+   ],
+   "grade": "warm"
+  },
+  {
+   "ch": 2,
+   "start": 107440,
+   "end": 118760,
+   "scenes": [
+    "Pilot 3"
+   ],
+   "slots": [
+    {
+     "type": "image",
+     "file": "assets/mitte/scene-13/img-02.jpg",
+     "w": 1280,
+     "h": 856,
+     "query": "Breaking Bad cast",
+     "source": null,
+     "start": 107440,
+     "end": 111213
+    },
+    {
+     "type": "image",
+     "file": "assets/mitte/scene-13/img-03.jpg",
+     "w": 1400,
+     "h": 700,
+     "query": "Breaking Bad cast",
+     "source": null,
+     "start": 111213,
+     "end": 114986
+    },
+    {
+     "type": "image",
+     "file": "assets/mitte/scene-13/img-02.jpg",
+     "w": 1280,
+     "h": 856,
+     "query": "Breaking Bad cast",
+     "source": null,
+     "start": 114986,
+     "end": 118760
+    }
+   ],
+   "grade": "warm"
+  },
+  {
+   "ch": 2,
+   "start": 118760,
+   "end": 125300,
+   "scenes": [
+    "Microphone"
+   ],
+   "slots": [
+    {
+     "type": "image",
+     "file": "assets/mitte/scene-14/img-01.webp",
+     "w": 4290,
+     "h": 2850,
+     "query": "RJ Mitte Breaking Bad",
+     "source": null,
+     "start": 118760,
+     "end": 122030
+    },
+    {
+     "type": "image",
+     "file": "assets/mitte/scene-14/img-02.webp",
+     "w": 1024,
+     "h": 768,
+     "query": "RJ Mitte Breaking Bad",
+     "source": null,
+     "start": 122030,
+     "end": 125300
+    }
+   ],
+   "grade": "warm"
+  },
+  {
+   "ch": 3,
+   "start": 125300,
+   "end": 134560,
+   "scenes": [
+    "Nobody clips 1"
+   ],
+   "slots": [
+    {
+     "type": "image",
+     "file": "assets/mitte/scene-15/img-01.jpg",
+     "w": 1023,
+     "h": 682,
+     "query": "disabled actor Hollywood",
+     "source": null,
+     "start": 125300,
+     "end": 129930
+    },
+    {
+     "type": "image",
+     "file": "assets/mitte/scene-15/img-03.jpg",
+     "w": 1200,
+     "h": 630,
+     "query": "RJ Mitte disability advocate",
+     "source": null,
+     "start": 129930,
+     "end": 134560
+    }
+   ],
+   "grade": "warm"
+  },
+  {
+   "ch": 3,
+   "start": 134560,
+   "end": 147360,
+   "scenes": [
+    "Nobody clips 2"
+   ],
+   "slots": [
+    {
+     "type": "image",
+     "file": "assets/mitte/scene-16/img-01.jpg",
+     "w": 1280,
+     "h": 720,
+     "query": "disabled actor Hollywood",
+     "source": null,
+     "start": 134560,
+     "end": 138826
+    },
+    {
+     "type": "video",
+     "file": "assets/mitte/scene-16/stock-01.mp4",
+     "clipMs": 7000,
+     "query": null,
+     "start": 138826,
+     "end": 143093
+    },
+    {
+     "type": "image",
+     "file": "assets/mitte/scene-16/img-02.jpg",
+     "w": 1023,
+     "h": 682,
+     "query": "disabled actor Hollywood",
+     "source": null,
+     "start": 143093,
+     "end": 147360
+    }
+   ],
+   "grade": "warm"
+  },
+  {
+   "ch": 3,
+   "start": 147360,
+   "end": 160040,
+   "scenes": [
+    "SAG"
+   ],
+   "slots": [
+    {
+     "type": "image",
+     "file": "assets/mitte/scene-17/img-01.jpg",
+     "w": 1920,
+     "h": 1080,
+     "query": "Screen Actors Guild",
+     "source": null,
+     "start": 147360,
+     "end": 151586
+    },
+    {
+     "type": "image",
+     "file": "assets/mitte/scene-17/img-02.jpg",
+     "w": 5898,
+     "h": 3932,
+     "query": "SAG-AFTRA building",
+     "source": null,
+     "start": 151586,
+     "end": 155813
+    },
+    {
+     "type": "image",
+     "file": "assets/mitte/scene-17/img-03.jpg",
+     "w": 2560,
+     "h": 1488,
+     "query": "Screen Actors Guild",
+     "source": null,
+     "start": 155813,
+     "end": 160040
+    }
+   ],
+   "grade": "warm"
+  },
+  {
+   "ch": 3,
+   "start": 160040,
+   "end": 174540,
+   "scenes": [
+    "Harold Russell"
+   ],
+   "slots": [
+    {
+     "type": "image",
+     "file": "assets/mitte/scene-18/img-01.jpg",
+     "w": 1200,
+     "h": 630,
+     "query": "Harold Russell actor WWII",
+     "source": null,
+     "start": 160040,
+     "end": 164873
+    },
+    {
+     "type": "image",
+     "file": "assets/mitte/scene-18/img-02.jpg",
+     "w": 1000,
+     "h": 667,
+     "query": "Media Access Awards ceremony",
+     "source": null,
+     "start": 164873,
+     "end": 169706
+    },
+    {
+     "type": "image",
+     "file": "assets/mitte/scene-18/img-03.jpg",
+     "w": 1440,
+     "h": 810,
+     "query": "Media Access Awards ceremony",
+     "source": null,
+     "start": 169706,
+     "end": 174540
+    }
+   ],
+   "grade": "warm"
+  },
+  {
+   "ch": 3,
+   "start": 174540,
+   "end": 180160,
+   "scenes": [
+    "Ambassador"
+   ],
+   "slots": [
+    {
+     "type": "image",
+     "file": "assets/mitte/scene-19/img-01.jpg",
+     "w": 2560,
+     "h": 1707,
+     "query": "Shriners Children's Hospital",
+     "source": null,
+     "start": 174540,
+     "end": 180160
+    }
+   ],
+   "grade": "warm"
+  },
+  {
+   "ch": 4,
+   "start": 180160,
+   "end": 184520,
+   "scenes": [
+    "Date 1"
+   ],
+   "slots": [
+    {
+     "type": "image",
+     "file": "assets/mitte/scene-20/img-02.jpg",
+     "w": 1920,
+     "h": 1080,
+     "query": "Texas nonprofit charity",
+     "source": null,
+     "start": 180160,
+     "end": 184520
+    }
+   ],
+   "grade": "warm"
+  },
+  {
+   "ch": 4,
+   "start": 184520,
+   "end": 194860,
+   "scenes": [
+    "Foundation"
+   ],
+   "slots": [
+    {
+     "type": "image",
+     "file": "assets/mitte/scene-21/img-01.jpg",
+     "w": 1200,
+     "h": 800,
+     "query": "Mitte Foundation Texas",
+     "source": null,
+     "start": 184520,
+     "end": 187966
+    },
+    {
+     "type": "video",
+     "file": "assets/mitte/scene-21/stock-01.mp4",
+     "clipMs": 15000,
+     "query": null,
+     "start": 187966,
+     "end": 191413
+    },
+    {
+     "type": "image",
+     "file": "assets/mitte/scene-21/img-02.jpg",
+     "w": 1024,
+     "h": 683,
+     "query": "Mitte Foundation Texas",
+     "source": null,
+     "start": 191413,
+     "end": 194860
+    }
+   ],
+   "grade": "warm"
+  },
+  {
+   "ch": 4,
+   "start": 194860,
+   "end": 209080,
+   "scenes": [
+    "Born 1992",
+    "Toddler"
+   ],
+   "slots": [
+    {
+     "type": "video",
+     "file": "assets/mitte/scene-20/stock-01.mp4",
+     "clipMs": 13000,
+     "query": null,
+     "start": 194860,
+     "end": 198415
+    },
+    {
+     "type": "image",
+     "file": "assets/mitte/scene-21/img-03.jpg",
+     "w": 2560,
+     "h": 1920,
+     "query": "Mitte Foundation Texas",
+     "source": null,
+     "start": 198415,
+     "end": 201970
+    },
+    {
+     "type": "image",
+     "file": "assets/mitte/scene-24/img-01.jpg",
+     "w": 1024,
+     "h": 682,
+     "query": "RJ Mitte philanthropist",
+     "source": null,
+     "start": 201970,
+     "end": 205525
+    },
+    {
+     "type": "image",
+     "file": "assets/mitte/scene-24/img-02.jpg",
+     "w": 4351,
+     "h": 3411,
+     "query": "RJ Mitte philanthropist",
+     "source": null,
+     "start": 205525,
+     "end": 209080
+    }
+   ],
+   "grade": "warm"
+  },
+  {
+   "ch": 4,
+   "start": 209080,
+   "end": 216200,
+   "scenes": [
+    "President"
+   ],
+   "slots": [
+    {
+     "type": "image",
+     "file": "assets/mitte/scene-24/img-01.jpg",
+     "w": 1024,
+     "h": 682,
+     "query": "RJ Mitte philanthropist",
+     "source": null,
+     "start": 209080,
+     "end": 212640
+    },
+    {
+     "type": "image",
+     "file": "assets/mitte/scene-24/img-02.jpg",
+     "w": 4351,
+     "h": 3411,
+     "query": "RJ Mitte philanthropist",
+     "source": null,
+     "start": 212640,
+     "end": 216200
+    }
+   ],
+   "grade": "warm"
+  },
+  {
+   "ch": 4,
+   "start": 216200,
+   "end": 221000,
+   "scenes": [
+    "In the house"
+   ],
+   "slots": [
+    {
+     "type": "image",
+     "file": "assets/mitte/scene-25/img-02.jpg",
+     "w": 1024,
+     "h": 682,
+     "query": "RJ Mitte philanthropist",
+     "source": null,
+     "start": 216200,
+     "end": 221000
+    }
+   ],
+   "grade": "warm"
+  },
+  {
+   "ch": 5,
+   "start": 221000,
+   "end": 230420,
+   "scenes": [
+    "After 1"
+   ],
+   "slots": [
+    {
+     "type": "image",
+     "file": "assets/mitte/scene-26/img-01.jpg",
+     "w": 1024,
+     "h": 678,
+     "query": "RJ Mitte red carpet",
+     "source": null,
+     "start": 221000,
+     "end": 225710
+    },
+    {
+     "type": "image",
+     "file": "assets/mitte/scene-26/img-02.jpg",
+     "w": 2048,
+     "h": 2048,
+     "query": "RJ Mitte actor interview",
+     "source": null,
+     "start": 225710,
+     "end": 230420
+    }
+   ],
+   "grade": "warm"
+  },
+  {
+   "ch": 5,
+   "start": 230420,
+   "end": 243220,
+   "scenes": [
+    "After 2"
+   ],
+   "slots": [
+    {
+     "type": "image",
+     "file": "assets/mitte/scene-27/img-01.jpg",
+     "w": 1080,
+     "h": 632,
+     "query": "Neurology Now magazine cover",
+     "source": null,
+     "start": 230420,
+     "end": 234686
+    },
+    {
+     "type": "image",
+     "file": "assets/mitte/scene-27/img-02.jpg",
+     "w": 1600,
+     "h": 1378,
+     "query": "Neurology Now magazine cover",
+     "source": null,
+     "start": 234686,
+     "end": 238953
+    },
+    {
+     "type": "image",
+     "file": "assets/mitte/scene-27/img-01.jpg",
+     "w": 1080,
+     "h": 632,
+     "query": "Neurology Now magazine cover",
+     "source": null,
+     "start": 238953,
+     "end": 243220
+    }
+   ],
+   "grade": "warm"
+  },
+  {
+   "ch": 5,
+   "start": 243220,
+   "end": 250220,
+   "scenes": [
+    "After 3"
+   ],
+   "slots": [
+    {
+     "type": "image",
+     "file": "assets/mitte/scene-28/img-01.png",
+     "w": 1920,
+     "h": 1080,
+     "query": "Tribeca Film Festival red carpet 2025",
+     "source": null,
+     "start": 243220,
+     "end": 250220
+    }
+   ],
+   "grade": "warm"
+  },
+  {
+   "ch": 5,
+   "start": 250220,
+   "end": 260000,
+   "scenes": [
+    "After 4"
+   ],
+   "slots": [
+    {
+     "type": "image",
+     "file": "assets/mitte/scene-29/img-01.jpg",
+     "w": 1284,
+     "h": 1016,
+     "query": "Vanished Tara Calico Story documentary",
+     "source": null,
+     "start": 250220,
+     "end": 255110
+    },
+    {
+     "type": "image",
+     "file": "assets/mitte/scene-29/img-03.jpg",
+     "w": 1500,
+     "h": 1001,
+     "query": "documentary film executive producer",
+     "source": null,
+     "start": 255110,
+     "end": 260000
+    }
+   ],
+   "grade": "warm"
+  },
+  {
+   "ch": 5,
+   "start": 260000,
+   "end": 271850,
+   "scenes": [
+    "After 5",
+    "After 6"
+   ],
+   "slots": [
+    {
+     "type": "image",
+     "file": "assets/mitte/scene-30/img-01.jpg",
+     "w": 1800,
+     "h": 900,
+     "query": "RJ Mitte Breaking Bad Walt Jr",
+     "source": null,
+     "start": 260000,
+     "end": 265925
+    },
+    {
+     "type": "video",
+     "file": "assets/mitte/scene-30/stock-01.mp4",
+     "clipMs": 10000,
+     "query": null,
+     "start": 265925,
+     "end": 271850
+    }
+   ],
+   "grade": "warm"
+  },
+  {
+   "ch": 6,
+   "start": 271850,
+   "end": 279420,
+   "scenes": [
+    "Monday 1"
+   ],
+   "slots": [
+    {
+     "type": "image",
+     "file": "assets/mitte/scene-32/img-01.jpg",
+     "w": 960,
+     "h": 638,
+     "query": "Brownsville Texas",
+     "source": null,
+     "start": 271850,
+     "end": 279420
+    }
+   ],
+   "grade": "cool"
+  },
+  {
+   "ch": 6,
+   "start": 279420,
+   "end": 289120,
+   "scenes": [
+    "Monday 2"
+   ],
+   "slots": [
+    {
+     "type": "image",
+     "file": "assets/mitte/scene-33/img-02.jpg",
+     "w": 1280,
+     "h": 1170,
+     "query": "flowers tribute memorial",
+     "source": null,
+     "start": 279420,
+     "end": 289120
+    }
+   ],
+   "grade": "cool"
+  },
+  {
+   "ch": 6,
+   "start": 289120,
+   "end": 298780,
+   "scenes": [
+    "Monday 3"
+   ],
+   "slots": [
+    {
+     "type": "image",
+     "file": "assets/mitte/scene-34/img-03.jpg",
+     "w": 1833,
+     "h": 980,
+     "query": "Brownsville Texas skyline",
+     "source": null,
+     "start": 289120,
+     "end": 298780
+    }
+   ],
+   "grade": "cool"
+  },
+  {
+   "ch": 6,
+   "start": 298780,
+   "end": 307320,
+   "scenes": [
+    "Monday 4"
+   ],
+   "slots": [
+    {
+     "type": "video",
+     "file": "assets/mitte/scene-32/stock-01.mp4",
+     "clipMs": 15000,
+     "query": null,
+     "start": 298780,
+     "end": 307320
+    }
+   ],
+   "grade": "cool"
+  },
+  {
+   "ch": 7,
+   "start": 307320,
+   "end": 319360,
+   "scenes": [
+    "Lunch 1",
+    "Lunch 2"
+   ],
+   "slots": [
+    {
+     "type": "image",
+     "file": "assets/mitte/scene-36/img-01.jpg",
+     "w": 1440,
+     "h": 960,
+     "query": "Bryan Cranston",
+     "source": null,
+     "start": 307320,
+     "end": 313340
+    },
+    {
+     "type": "video",
+     "file": "assets/mitte/scene-36/stock-01.mp4",
+     "clipMs": 7000,
+     "query": null,
+     "start": 313340,
+     "end": 319360
+    }
+   ],
+   "grade": "warm"
+  },
+  {
+   "ch": 7,
+   "start": 319360,
+   "end": 333260,
+   "scenes": [
+    "Lunch 3"
+   ],
+   "slots": [
+    {
+     "type": "video",
+     "file": "assets/mitte/scene-38/stock-01.mp4",
+     "clipMs": 12000,
+     "query": null,
+     "start": 319360,
+     "end": 326310
+    },
+    {
+     "type": "video",
+     "file": "assets/mitte/scene-38/stock-01.mp4",
+     "clipMs": 12000,
+     "query": null,
+     "start": 326310,
+     "end": 333260
+    }
+   ],
+   "grade": "warm"
+  },
+  {
+   "ch": 7,
+   "start": 333260,
+   "end": 348300,
+   "scenes": [
+    "Lunch 4",
+    "Lunch 5"
+   ],
+   "slots": [
+    {
+     "type": "image",
+     "file": "assets/mitte/scene-39/img-01.jpg",
+     "w": 1200,
+     "h": 797,
+     "query": "Bryan Cranston RJ Mitte together",
+     "source": null,
+     "start": 333260,
+     "end": 340780
+    },
+    {
+     "type": "image",
+     "file": "assets/mitte/scene-40/img-01.jpg",
+     "w": 1600,
+     "h": 900,
+     "query": "Aaron Paul actor",
+     "source": null,
+     "start": 340780,
+     "end": 348300
+    }
+   ],
+   "grade": "warm"
+  },
+  {
+   "ch": 8,
+   "start": 348300,
+   "end": 354020,
+   "scenes": [
+    "Close 1"
+   ],
+   "slots": [
+    {
+     "type": "image",
+     "file": "assets/mitte/scene-41/img-01.jpg",
+     "w": 2048,
+     "h": 1152,
+     "query": "RJ Mitte",
+     "source": null,
+     "start": 348300,
+     "end": 354020
+    }
+   ],
+   "grade": "warm"
+  },
+  {
+   "ch": 8,
+   "start": 354020,
+   "end": 363820,
+   "scenes": [
+    "Close 2"
+   ],
+   "slots": [
+    {
+     "type": "image",
+     "file": "assets/mitte/scene-42/img-03.jpg",
+     "w": 1920,
+     "h": 977,
+     "query": "disability rights advocacy",
+     "source": null,
+     "start": 354020,
+     "end": 358920
+    },
+    {
+     "type": "video",
+     "file": "assets/mitte/scene-42/stock-01.mp4",
+     "clipMs": 5000,
+     "query": null,
+     "start": 358920,
+     "end": 363820
+    }
+   ],
+   "grade": "warm"
+  },
+  {
+   "ch": 8,
+   "start": 363820,
+   "end": 377600,
+   "scenes": [
+    "Close 3",
+    "Close 4"
+   ],
+   "slots": [
+    {
+     "type": "image",
+     "file": "assets/mitte/scene-43/img-01.jpg",
+     "w": 2000,
+     "h": 1318,
+     "query": "RJ Mitte smiling",
+     "source": null,
+     "start": 363820,
+     "end": 370710
+    },
+    {
+     "type": "image",
+     "file": "assets/mitte/scene-43/img-02.jpg",
+     "w": 1600,
+     "h": 899,
+     "query": "RJ Mitte smiling",
+     "source": null,
+     "start": 370710,
+     "end": 377600
+    }
+   ],
+   "grade": "warm"
+  },
+  {
+   "ch": 8,
+   "start": 377600,
+   "end": 384560,
+   "scenes": [
+    "Close 5"
+   ],
+   "slots": [
+    {
+     "type": "image",
+     "file": "assets/mitte/scene-45/img-02.jpg",
+     "w": 1600,
+     "h": 897,
+     "query": "RJ Mitte",
+     "source": null,
+     "start": 377600,
+     "end": 384560
+    }
+   ],
+   "grade": "warm"
+  },
+  {
+   "ch": 8,
+   "start": 384560,
+   "end": 391766,
+   "scenes": [
+    "Close 6"
+   ],
+   "slots": [
+    {
+     "type": "image",
+     "file": "assets/mitte/scene-46/img-01.jpg",
+     "w": 2000,
+     "h": 1318,
+     "query": "RJ Mitte smiling",
+     "source": null,
+     "start": 384560,
+     "end": 391766
+    }
+   ],
+   "grade": "warm"
+  }
+ ],
+ "overlays": [
+  {
+   "kind": "hooktitle",
+   "start": 500,
+   "dur": 4700,
+   "name": "RJ MITTE",
+   "years": "1992 — 2026"
+  },
+  {
+   "kind": "black34",
+   "start": 5200,
+   "dur": 2500,
+   "text": "34"
+  },
+  {
+   "kind": "showlogo",
+   "start": 7600,
+   "dur": 2400
+  },
+  {
+   "kind": "chapter",
+   "start": 34210,
+   "dur": 2200,
+   "text": "A kid along for his sister's ride",
+   "fadeIn": 550
+  },
+  {
+   "kind": "timeline",
+   "start": 37240,
+   "dur": 47310,
+   "items": [
+    {
+     "year": "1992",
+     "label": "Born",
+     "at": 0
+    },
+    {
+     "year": "1995",
+     "label": "Diagnosis",
+     "at": 10640
+    },
+    {
+     "year": "2006",
+     "label": "Moves to LA",
+     "at": 25700
+    },
+    {
+     "year": "2007",
+     "label": "The call",
+     "at": 44900
+    }
+   ]
+  },
+  {
+   "kind": "location",
+   "start": 64880,
+   "dur": 4200,
+   "text": "Los Angeles, 2006"
+  },
+  {
+   "kind": "name",
+   "start": 66799,
+   "dur": 4300,
+   "name": "Lacianne Mitte (Dixie)"
+  },
+  {
+   "kind": "name",
+   "start": 78720,
+   "dur": 4300,
+   "name": "Addison Witt, Manager"
+  },
+  {
+   "kind": "chapter",
+   "start": 85150,
+   "dur": 2200,
+   "text": "The pilot",
+   "fadeIn": 550
+  },
+  {
+   "kind": "name",
+   "start": 87610,
+   "dur": 4000,
+   "name": "Bryan Cranston"
+  },
+  {
+   "kind": "stat",
+   "start": 108420,
+   "dur": 4600,
+   "text": "5 seasons · 2008–2013"
+  },
+  {
+   "kind": "quote",
+   "start": 123520,
+   "dur": 3600,
+   "text": "He treated it as a microphone.",
+   "style": "swell"
+  },
+  {
+   "kind": "chapter",
+   "start": 125300,
+   "dur": 2200,
+   "text": "The part nobody clips",
+   "fadeIn": 550
+  },
+  {
+   "kind": "stat",
+   "start": 162020,
+   "dur": 4200,
+   "text": "SAG-AFTRA Harold Russell Award",
+   "sub": "2013"
+  },
+  {
+   "kind": "document",
+   "start": 164320,
+   "dur": 6500
+  },
+  {
+   "kind": "name",
+   "start": 166580,
+   "dur": 4500,
+   "name": "Harold Russell",
+   "role": "first disabled Oscar winner"
+  },
+  {
+   "kind": "chapter",
+   "start": 180160,
+   "dur": 2200,
+   "text": "The date that doesn't add up",
+   "fadeIn": 550
+  },
+  {
+   "kind": "countup",
+   "start": 189980,
+   "dur": 4980,
+   "to": 1994,
+   "sub": "RJ was a year or two old"
+  },
+  {
+   "kind": "split",
+   "start": 195060,
+   "dur": 6300,
+   "left": [
+    "Born",
+    "1992"
+   ],
+   "right": [
+    "Foundation",
+    "1994"
+   ]
+  },
+  {
+   "kind": "quote",
+   "start": 216400,
+   "dur": 5200,
+   "text": "The advocacy wasn't a character he picked up on set.\nIt was already in the house.",
+   "style": "push"
+  },
+  {
+   "kind": "chapter",
+   "start": 221000,
+   "dur": 2200,
+   "text": "After Walt Jr.",
+   "fadeIn": 550
+  },
+  {
+   "kind": "timeline",
+   "start": 232000,
+   "dur": 41760,
+   "items": [
+    {
+     "year": "2011",
+     "label": "Producer",
+     "at": 20500
+    },
+    {
+     "year": "2014",
+     "label": "Gap campaign",
+     "at": 0
+    },
+    {
+     "year": "2015",
+     "label": "Magazine cover",
+     "at": 4900
+    },
+    {
+     "year": "2018",
+     "label": "Engaged",
+     "at": 35600
+    },
+    {
+     "year": "2025",
+     "label": "Tribeca",
+     "at": 18000
+    }
+   ]
+  },
+  {
+   "kind": "name",
+   "start": 265860,
+   "dur": 4300,
+   "name": "Kennedy Suarez, fiancée"
+  },
+  {
+   "kind": "chapter",
+   "start": 271850,
+   "dur": 2200,
+   "text": "What we know about Monday",
+   "fadeIn": 1100
+  },
+  {
+   "kind": "location",
+   "start": 274520,
+   "dur": 4600,
+   "text": "Brownsville, Texas"
+  },
+  {
+   "kind": "location",
+   "start": 275220,
+   "dur": 3900,
+   "text": "October 12, 2026",
+   "row": 1
+  },
+  {
+   "kind": "line988",
+   "start": 298980,
+   "dur": 5000,
+   "l1": "If you need support:",
+   "l2": "Call or text 988"
+  },
+  {
+   "kind": "chapter",
+   "start": 307320,
+   "dur": 2200,
+   "text": "The lunch",
+   "fadeIn": 550
+  },
+  {
+   "kind": "name",
+   "start": 311830,
+   "dur": 3800,
+   "name": "Bryan Cranston"
+  },
+  {
+   "kind": "quote",
+   "start": 322750,
+   "dur": 5600,
+   "text": "He doesn't know whether a lunch they never got around to\nwould have changed anything.",
+   "style": "long"
+  },
+  {
+   "kind": "name",
+   "start": 339360,
+   "dur": 3500,
+   "name": "Aaron Paul"
+  },
+  {
+   "kind": "name",
+   "start": 342760,
+   "dur": 3800,
+   "name": "Dean Norris (Hank)"
+  },
+  {
+   "kind": "quote",
+   "start": 364020,
+   "dur": 4600,
+   "text": "He was 34.",
+   "style": "plain"
+  },
+  {
+   "kind": "line988",
+   "start": 368740,
+   "dur": 5000,
+   "l1": "Call or text 988 —",
+   "l2": "Suicide and Crisis Lifeline"
+  },
+  {
+   "kind": "final",
+   "start": 384560,
+   "dur": 7206,
+   "words": [
+    {
+     "w": "this",
+     "at": 200
+    },
+    {
+     "w": "is",
+     "at": 240
+    },
+    {
+     "w": "senpai",
+     "at": 340
+    },
+    {
+     "w": "take",
+     "at": 1280
+    },
+    {
+     "w": "care",
+     "at": 1380
+    },
+    {
+     "w": "of",
+     "at": 1540
+    },
+    {
+     "w": "each",
+     "at": 1720
+    },
+    {
+     "w": "other",
+     "at": 1780
+    }
+   ],
+   "text": "This is Senpai.|Take care of each other.",
+   "channel": "SENPAI"
+  }
+ ],
+ "music": [
+  {
+   "file": "audio/mitte-music2.mp3",
+   "gain": 1.0,
+   "duration_ms": 60000,
+   "keys": [
+    [
+     0,
+     0.0
+    ],
+    [
+     1200,
+     0.2
+    ],
+    [
+     33810,
+     0.2
+    ],
+    [
+     37010,
+     0.0
+    ]
+   ]
+  },
+  {
+   "file": "audio/mitte-music.mp3",
+   "gain": 1.0,
+   "duration_ms": 143896,
+   "keys": [
+    [
+     33810,
+     0.0
+    ],
+    [
+     37010,
+     0.15
+    ],
+    [
+     122420,
+     0.15
+    ],
+    [
+     123820,
+     0.4
+    ],
+    [
+     125620,
+     0.4
+    ],
+    [
+     127820,
+     0.15
+    ],
+    [
+     214800,
+     0.15
+    ],
+    [
+     216600,
+     0.5
+    ],
+    [
+     219000,
+     0.5
+    ],
+    [
+     221500,
+     0.15
+    ],
+    [
+     271050,
+     0.15
+    ],
+    [
+     273350,
+     0.08
+    ],
+    [
+     305820,
+     0.08
+    ],
+    [
+     309820,
+     0.15
+    ],
+    [
+     320750,
+     0.15
+    ],
+    [
+     323150,
+     0.55
+    ],
+    [
+     325950,
+     0.55
+    ],
+    [
+     328550,
+     0.15
+    ],
+    [
+     362320,
+     0.22
+    ],
+    [
+     364120,
+     0.6
+    ],
+    [
+     366120,
+     0.6
+    ],
+    [
+     368520,
+     0.22
+    ],
+    [
+     381766,
+     0.22
+    ],
+    [
+     391766,
+     0.0
+    ]
+   ]
+  }
+ ],
+ "sfx": [
+  {
+   "file": "assets/mitte/sfx/room-tone.wav",
+   "start": 0,
+   "dur": 34210,
+   "volume": 0.12,
+   "loop": true,
+   "fade": 1500
+  },
+  {
+   "file": "assets/mitte/sfx/city-ambience.mp3",
+   "start": 34210,
+   "dur": 50940,
+   "volume": 0.1,
+   "loop": true,
+   "fade": 1500
+  },
+  {
+   "file": "assets/mitte/sfx/room-tone.wav",
+   "start": 85150,
+   "dur": 40150,
+   "volume": 0.1,
+   "loop": true,
+   "fade": 1000
+  },
+  {
+   "file": "assets/mitte/sfx/tv-static.wav",
+   "start": 87650,
+   "dur": 1400,
+   "volume": 0.16,
+   "loop": false,
+   "fade": 300
+  },
+  {
+   "file": "assets/mitte/sfx/applause.mp3",
+   "start": 165220,
+   "dur": 4200,
+   "volume": 0.18,
+   "loop": false,
+   "fade": 1500
+  },
+  {
+   "file": "assets/mitte/sfx/discovery-sting.wav",
+   "start": 191680,
+   "dur": 3200,
+   "volume": 0.3,
+   "loop": false,
+   "fade": 1200
+  },
+  {
+   "file": "assets/mitte/sfx/room-tone.wav",
+   "start": 221000,
+   "dur": 50850,
+   "volume": 0.09,
+   "loop": true,
+   "fade": 1000
+  },
+  {
+   "file": "assets/mitte/sfx/page-turn.wav",
+   "start": 236900,
+   "dur": 600,
+   "volume": 0.22,
+   "loop": false,
+   "fade": 100
+  }
+ ]
+}
