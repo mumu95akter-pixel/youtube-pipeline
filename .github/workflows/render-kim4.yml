@@ -1,0 +1,81 @@
+name: Render Kim V4
+
+# "Lewis Hamilton Called Kim His Girlfriend. Then Her Book Dropped" (V4)
+# All media is committed locally under public/ (pre-transcoded 30fps CFR clips in public/clips + public/stock).
+# NOTHING in this workflow touches YouTube or yt-dlp.
+# Output: MP4 + B8 QC report (freezedetect, mpdecimate, ffprobe, per-slot frames) as workflow artifacts.
+on:
+  workflow_dispatch:
+    inputs:
+      frame_limit:
+        description: "Render only the first N frames (0 = full video)"
+        required: false
+        default: "0"
+
+permissions:
+  contents: read
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Install ffmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Guard - no YouTube / yt-dlp anywhere in what this job runs
+        run: |
+          if grep -rIn -e 'yt-d[l]p' -e 'youtube[.]com' -e 'youtu[.]be' src/kim4 renders/kim4.json .github/workflows/render-kim4.yml; then
+            echo "YouTube reference found"; exit 1
+          fi
+          echo "clean"
+
+      - name: Check media files are CFR 30fps h264 yuv420p
+        run: |
+          bad=0
+          for f in public/stock/v4_*.mp4 public/clips/v4_*.mp4; do
+            r=$(ffprobe -v error -select_streams v:0 -show_entries stream=codec_name,pix_fmt,r_frame_rate,avg_frame_rate -of csv=p=0 "$f")
+            [ "$r" = "h264,yuv420p,30/1,30/1" ] || { echo "BAD $f $r"; bad=1; }
+          done
+          exit $bad
+
+      - name: Render the video (1920x1080, 30fps, yuv420p, PNG frames)
+        env:
+          LIMIT: ${{ inputs.frame_limit }}
+        run: |
+          mkdir -p out
+          FRAMES=""
+          if [ "${LIMIT:-0}" -gt 0 ]; then FRAMES="--frames=0-$((LIMIT - 1))"; fi
+          npx remotion render src/kim4/index.js Kim4 out/kim4.mp4 \
+            --props=renders/kim4.json --concurrency=2 --gl=angle --crf=18 --codec=h264 \
+            --pixel-format=yuv420p --image-format=png $FRAMES
+          ffprobe -v error -show_entries format=duration -of csv=p=0 out/kim4.mp4
+          ls -la out/kim4.mp4
+
+      - name: B8 QC (freezedetect, mpdecimate, ffprobe, slot frames)
+        run: python3 v4/qc.py out/kim4.mp4 renders/kim4.json out/qc
+
+      - name: Upload video
+        uses: actions/upload-artifact@v4
+        with:
+          name: kim4-video
+          path: out/kim4.mp4
+          retention-days: 14
+
+      - name: Upload QC report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: kim4-qc
+          path: out/qc
+          retention-days: 14

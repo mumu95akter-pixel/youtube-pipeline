@@ -1,0 +1,57 @@
+{
+ "scene_01": {
+  "before_lufs": -19.39,
+  "after_lufs": -16.25,
+  "after_tp": -1.5
+ },
+ "music_calm": {
+  "before_lufs": -25.66,
+  "after_lufs": -16.16,
+  "after_tp": -1.75
+ },
+ "scene_02": {
+  "before_lufs": -20.8,
+  "after_lufs": -16.6,
+  "after_tp": -1.49
+ },
+ "scene_03": {
+  "before_lufs": -19.77,
+  "after_lufs": -16.38,
+  "after_tp": -1.5
+ },
+ "scene_04": {
+  "before_lufs": -19.97,
+  "after_lufs": -16.33,
+  "after_tp": -1.49
+ },
+ "scene_05": {
+  "before_lufs": -19.87,
+  "after_lufs": -16.29,
+  "after_tp": -1.49
+ },
+ "scene_06": {
+  "before_lufs": -19.61,
+  "after_lufs": -16.45,
+  "after_tp": -1.49
+ },
+ "scene_07": {
+  "before_lufs": -19.14,
+  "after_lufs": -16.49,
+  "after_tp": -1.49
+ },
+ "music_groove": {
+  "before_lufs": -10.11,
+  "after_lufs": -16.27,
+  "after_tp": -6.56
+ },
+ "music_sly": {
+  "before_lufs": -14.49,
+  "after_lufs": -16.2,
+  "after_tp": -1.04
+ },
+ "sting": {
+  "before_lufs": -10.26,
+  "after_lufs": -16.25,
+  "after_tp": -5.19
+ }
+}

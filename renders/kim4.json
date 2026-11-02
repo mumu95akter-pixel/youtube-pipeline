@@ -1,0 +1,2709 @@
+{
+ "totalFrames": 12468,
+ "slots": [
+  {
+   "id": "1",
+   "scene": 1,
+   "startS": 0.0,
+   "text": "Kanye West is out there recording music.",
+   "grade": "warm",
+   "type": "video",
+   "file": "stock/v4_1.mp4",
+   "startF": 0,
+   "durF": 97,
+   "push": false
+  },
+  {
+   "id": "2",
+   "scene": 1,
+   "startS": 3.22,
+   "text": "He gets convinced that someone is trying to drug him.",
+   "grade": "warm",
+   "type": "video",
+   "file": "stock/v4_2.mp4",
+   "startF": 97,
+   "durF": 91,
+   "push": true
+  },
+  {
+   "id": "3",
+   "scene": 1,
+   "startS": 6.26,
+   "text": "The local police believe him.",
+   "grade": "warm",
+   "type": "card",
+   "card": {
+    "text": "The local police believe him.",
+    "accent": [
+     3
+    ],
+    "size": 104
+   },
+   "startF": 188,
+   "durF": 53,
+   "push": false
+  },
+  {
+   "id": "4",
+   "scene": 1,
+   "startS": 8.04,
+   "text": "They show up with guns out.",
+   "grade": "warm",
+   "type": "card",
+   "card": {
+    "text": "They show up with guns out.",
+    "accent": [
+     4
+    ],
+    "size": 104
+   },
+   "startF": 241,
+   "durF": 70,
+   "push": false
+  },
+  {
+   "id": "5",
+   "scene": 1,
+   "startS": 10.36,
+   "text": "And one of those officers, the book says, ends up holding a gun to Kim Kardashian's head.",
+   "grade": "warm",
+   "type": "card",
+   "card": {
+    "text": "\u201cEnds up holding a gun to Kim Kardashian\u2019s head.\u201d",
+    "accent": [
+     4
+    ],
+    "size": 84
+   },
+   "startF": 311,
+   "durF": 180,
+   "push": false
+  },
+  {
+   "id": "6",
+   "scene": 1,
+   "startS": 16.36,
+   "text": "Kim didn't tell that story.",
+   "grade": "warm",
+   "type": "video",
+   "file": "clips/v4_6.mp4",
+   "startF": 491,
+   "durF": 56,
+   "push": false
+  },
+  {
+   "id": "7",
+   "scene": 1,
+   "startS": 18.24,
+   "text": "Someone else did.",
+   "grade": "warm",
+   "type": "video",
+   "file": "stock/v4_7.mp4",
+   "startF": 547,
+   "durF": 37,
+   "push": true
+  },
+  {
+   "id": "8",
+   "scene": 1,
+   "startS": 19.46,
+   "text": "And that's the strange part of this whole week.",
+   "grade": "warm",
+   "type": "video",
+   "file": "stock/v4_8.mp4",
+   "startF": 584,
+   "durF": 89,
+   "push": true
+  },
+  {
+   "id": "9",
+   "scene": 1,
+   "startS": 22.44,
+   "text": "Kim helped make this book.",
+   "grade": "warm",
+   "type": "photo",
+   "file": "assets/kim/scene-01/img-01.jpg",
+   "w": 1843,
+   "h": 2835,
+   "move": "panR",
+   "startF": 673,
+   "durF": 57,
+   "push": false
+  },
+  {
+   "id": "10",
+   "scene": 1,
+   "startS": 24.32,
+   "text": "She sat for years of interviews.",
+   "grade": "warm",
+   "type": "video",
+   "file": "stock/v4_10.mp4",
+   "startF": 730,
+   "durF": 44,
+   "push": false
+  },
+  {
+   "id": "11",
+   "scene": 1,
+   "startS": 25.8,
+   "text": "Then, she went on TV and called it, Not My Book.",
+   "grade": "warm",
+   "type": "video",
+   "file": "clips/v4_11.mp4",
+   "startF": 774,
+   "durF": 128,
+   "push": false
+  },
+  {
+   "id": "12a",
+   "scene": 1,
+   "startS": 30.08,
+   "text": "Three days before it came out, Lewis Hamilton walked up to a",
+   "grade": "warm",
+   "type": "photo",
+   "file": "assets/kim/scene-01/img-02.webp",
+   "w": 1320,
+   "h": 742,
+   "move": "panR",
+   "startF": 902,
+   "durF": 103,
+   "push": false
+  },
+  {
+   "id": "12b",
+   "scene": 1,
+   "startS": 33.5,
+   "text": "microphone and said the one",
+   "grade": "warm",
+   "type": "video",
+   "file": "stock/v4_12b.mp4",
+   "startF": 1005,
+   "durF": 45,
+   "push": false
+  },
+  {
+   "id": "13",
+   "scene": 1,
+   "startS": 35.0,
+   "text": "word nobody had said all year.",
+   "grade": "warm",
+   "type": "video",
+   "file": "stock/v4_13.mp4",
+   "startF": 1050,
+   "durF": 95,
+   "push": false
+  },
+  {
+   "id": "14",
+   "scene": 1,
+   "startS": 38.16,
+   "text": "I'm Amuse.",
+   "grade": "warm",
+   "type": "card",
+   "card": {
+    "text": "I\u2019m Amuse.",
+    "accent": [],
+    "size": 130
+   },
+   "startF": 1145,
+   "durF": 39,
+   "push": false
+  },
+  {
+   "id": "15",
+   "scene": 1,
+   "startS": 39.46,
+   "text": "This is Senpai.",
+   "grade": "warm",
+   "type": "card",
+   "card": {
+    "text": "This is Senpai.",
+    "accent": [
+     2
+    ],
+    "size": 130
+   },
+   "startF": 1184,
+   "durF": 56,
+   "push": false
+  },
+  {
+   "id": "16",
+   "scene": 1,
+   "startS": 41.34,
+   "text": "Three people told Kim's story this week.",
+   "grade": "warm",
+   "type": "card",
+   "card": {
+    "text": "Three people told Kim\u2019s story this week.",
+    "accent": [
+     0
+    ],
+    "size": 88
+   },
+   "startF": 1240,
+   "durF": 73,
+   "push": false
+  },
+  {
+   "id": "17",
+   "scene": 1,
+   "startS": 43.78,
+   "text": "Let's sort out who said what.",
+   "grade": "warm",
+   "type": "card",
+   "card": {
+    "text": "Lewis Hamilton Called Kim His Girlfriend. Then Her Book Dropped",
+    "accent": [],
+    "size": 76
+   },
+   "endS": 45.77,
+   "startF": 1313,
+   "durF": 60,
+   "push": false
+  },
+  {
+   "id": "chapter2",
+   "scene": 2,
+   "startS": 45.77,
+   "type": "card",
+   "text": "Not My Book",
+   "card": {
+    "text": "Not My Book",
+    "accent": [],
+    "size": 120,
+    "enter": 0.25
+   },
+   "endS": 47.32,
+   "grade": "warm",
+   "startF": 1373,
+   "durF": 47,
+   "push": false
+  },
+  {
+   "id": "18",
+   "scene": 2,
+   "startS": 47.32,
+   "text": "The book is Citizen Kim, The Woman Who Created the Future by journalist Jonathan",
+   "grade": "warm",
+   "type": "photo",
+   "file": "assets/kim/scene-02/img-04.jpg",
+   "w": 1333,
+   "h": 2013,
+   "move": "in",
+   "startF": 1420,
+   "durF": 142,
+   "push": false
+  },
+  {
+   "id": "19",
+   "scene": 2,
+   "startS": 52.080000000000005,
+   "text": "Van Meter.",
+   "grade": "warm",
+   "type": "photo",
+   "file": "stills4/vanmeter2_0.jpg",
+   "w": 3000,
+   "h": 3000,
+   "move": "panL",
+   "startF": 1562,
+   "durF": 35,
+   "push": false
+  },
+  {
+   "id": "20",
+   "scene": 2,
+   "startS": 53.24,
+   "text": "Viking put it out on Tuesday, 352 pages.",
+   "grade": "warm",
+   "type": "video",
+   "file": "stock/v4_20.mp4",
+   "startF": 1597,
+   "durF": 116,
+   "push": false
+  },
+  {
+   "id": "21",
+   "scene": 2,
+   "startS": 57.1,
+   "text": "It started with a magazine piece.",
+   "grade": "warm",
+   "type": "video",
+   "file": "stock/v4_21.mp4",
+   "startF": 1713,
+   "durF": 58,
+   "push": false
+  },
+  {
+   "id": "22",
+   "scene": 2,
+   "startS": 59.040000000000006,
+   "text": "In 2019, Van Meter profiled Kim for Vogue and New York magazine.",
+   "grade": "warm",
+   "type": "video",
+   "file": "stock/v4_22.mp4",
+   "startF": 1771,
+   "durF": 139,
+   "push": false
+  },
+  {
+   "id": "23",
+   "scene": 2,
+   "startS": 63.68,
+   "text": "When it ran, he called her and said, I'm going to write a book about you.",
+   "grade": "warm",
+   "type": "video",
+   "file": "stock/v4_23.mp4",
+   "startF": 1910,
+   "durF": 128,
+   "push": false
+  },
+  {
+   "id": "24",
+   "scene": 2,
+   "startS": 67.94,
+   "text": "Then he spent about five years inside her circle.",
+   "grade": "warm",
+   "type": "video",
+   "file": "clips/v4_24.mp4",
+   "startF": 2038,
+   "durF": 89,
+   "push": false
+  },
+  {
+   "id": "25",
+   "scene": 2,
+   "startS": 70.9,
+   "text": "So Kim cooperated, and most outlets call it her Authorized Biography.",
+   "grade": "warm",
+   "type": "video",
+   "file": "clips/v4_25.mp4",
+   "startF": 2127,
+   "durF": 120,
+   "push": false
+  },
+  {
+   "id": "26",
+   "scene": 2,
+   "startS": 74.9,
+   "text": "(ASR garble) but authorized doesn't mean she wrote it.",
+   "grade": "warm",
+   "type": "video",
+   "file": "stock/v4_26.mp4",
+   "startF": 2247,
+   "durF": 91,
+   "push": false
+  },
+  {
+   "id": "27",
+   "scene": 2,
+   "startS": 77.94,
+   "text": "It doesn't mean she got the last word.",
+   "grade": "warm",
+   "type": "video",
+   "file": "stock/v4_27.mp4",
+   "startF": 2338,
+   "durF": 67,
+   "push": true
+  },
+  {
+   "id": "28",
+   "scene": 2,
+   "startS": 80.18,
+   "text": "On Jimmy Kimmel, she said, It's a little scary because it's not my book.",
+   "grade": "warm",
+   "type": "video",
+   "file": "clips/v4_28.mp4",
+   "startF": 2405,
+   "durF": 132,
+   "push": false
+  },
+  {
+   "id": "29",
+   "scene": 2,
+   "startS": 84.58,
+   "text": "Then, I know, probably a bad decision.",
+   "grade": "warm",
+   "type": "video",
+   "file": "clips/v4_29.mp4",
+   "startF": 2537,
+   "durF": 99,
+   "push": false
+  },
+  {
+   "id": "30",
+   "scene": 2,
+   "startS": 87.88000000000001,
+   "text": "And Kris?",
+   "grade": "warm",
+   "type": "photo",
+   "file": "assets/kim/scene-02/img-03.jpg",
+   "w": 976,
+   "h": 1464,
+   "move": "in",
+   "startF": 2636,
+   "durF": 36,
+   "push": false
+  },
+  {
+   "id": "31",
+   "scene": 2,
+   "startS": 89.08,
+   "text": "Kim says her mom is wary of it, and that Kris wants her big I told you so moment.",
+   "grade": "warm",
+   "type": "video",
+   "file": "clips/v4_31.mp4",
+   "startF": 2672,
+   "durF": 168,
+   "push": false
+  },
+  {
+   "id": "32",
+   "scene": 2,
+   "startS": 94.66,
+   "text": "Sit with that for a second.",
+   "grade": "warm",
+   "type": "video",
+   "file": "stock/v4_32.mp4",
+   "startF": 2840,
+   "durF": 36,
+   "push": true
+  },
+  {
+   "id": "33",
+   "scene": 2,
+   "startS": 95.86,
+   "text": "This is a woman who has written her own story for 20 years.",
+   "grade": "warm",
+   "type": "video",
+   "file": "stock/v4_33.mp4",
+   "startF": 2876,
+   "durF": 114,
+   "push": false
+  },
+  {
+   "id": "34a",
+   "scene": 2,
+   "startS": 99.68,
+   "text": "Her show, her posts, her timing, and she",
+   "grade": "warm",
+   "type": "video",
+   "file": "stock/v4_34a.mp4",
+   "startF": 2990,
+   "durF": 86,
+   "push": false
+  },
+  {
+   "id": "34b",
+   "scene": 2,
+   "startS": 102.54,
+   "text": "handed the pen to someone else.",
+   "grade": "warm",
+   "type": "video",
+   "file": "stock/v4_34b.mp4",
+   "startF": 3076,
+   "durF": 56,
+   "push": false
+  },
+  {
+   "id": "35",
+   "scene": 2,
+   "startS": 104.4,
+   "text": "So, what did he write?",
+   "grade": "warm",
+   "type": "video",
+   "file": "stock/v4_35.mp4",
+   "endS": 106.77,
+   "startF": 3132,
+   "durF": 71,
+   "push": false
+  },
+  {
+   "id": "black3",
+   "scene": 3,
+   "startS": 106.77,
+   "type": "card",
+   "text": "",
+   "card": {
+    "text": "",
+    "black": true
+   },
+   "endS": 107.77,
+   "grade": "warm",
+   "startF": 3203,
+   "durF": 30,
+   "push": false
+  },
+  {
+   "id": "chapter3",
+   "scene": 3,
+   "startS": 107.77,
+   "type": "card",
+   "text": "Uganda, 2018",
+   "card": {
+    "text": "Uganda, 2018",
+    "accent": [],
+    "size": 120,
+    "enter": 0.25
+   },
+   "endS": 109.32000000000001,
+   "grade": "warm",
+   "startF": 3233,
+   "durF": 47,
+   "push": false
+  },
+  {
+   "id": "36",
+   "scene": 3,
+   "startS": 109.32000000000001,
+   "text": "Start with the story everyone's quoting because the most important detail isn't the gun.",
+   "grade": "cool",
+   "type": "card",
+   "card": {
+    "text": "It\u2019s not the gun.",
+    "accent": [
+     3
+    ],
+    "size": 120
+   },
+   "startF": 3280,
+   "durF": 150,
+   "push": false
+  },
+  {
+   "id": "37a",
+   "scene": 3,
+   "startS": 114.32000000000001,
+   "text": "It's who's talking It's Farnaz Farjam, an",
+   "grade": "cool",
+   "type": "card",
+   "card": {
+    "text": "It\u2019s who\u2019s talking.",
+    "accent": [
+     2
+    ],
+    "size": 110
+   },
+   "startF": 3430,
+   "durF": 95,
+   "push": false
+  },
+  {
+   "id": "37b",
+   "scene": 3,
+   "startS": 117.5,
+   "text": "executive producer on keeping up",
+   "grade": "cool",
+   "type": "photo",
+   "file": "stills4/farjam2_0.jpg",
+   "w": 2048,
+   "h": 1366,
+   "move": "in",
+   "startF": 3525,
+   "durF": 48,
+   "push": false
+  },
+  {
+   "id": "38a",
+   "scene": 3,
+   "startS": 119.10000000000001,
+   "text": "with the Kardashians Here's her account as the book tells it",
+   "grade": "cool",
+   "type": "video",
+   "file": "stock/v4_38a.mp4",
+   "startF": 3573,
+   "durF": 108,
+   "push": false
+  },
+  {
+   "id": "38b",
+   "scene": 3,
+   "startS": 122.7,
+   "text": "Kanye was in Uganda",
+   "grade": "cool",
+   "type": "video",
+   "file": "clips/v4_38b.mp4",
+   "startF": 3681,
+   "durF": 40,
+   "push": false
+  },
+  {
+   "id": "39",
+   "scene": 3,
+   "startS": 124.04,
+   "text": "recording He became convinced people were trying to drug him and he got the local police",
+   "grade": "cool",
+   "type": "video",
+   "file": "stock/v4_39.mp4",
+   "startF": 3721,
+   "durF": 147,
+   "push": true
+  },
+  {
+   "id": "40",
+   "scene": 3,
+   "startS": 128.92,
+   "text": "to believe it Officers came in with guns out and searched the group's rooms",
+   "grade": "cool",
+   "type": "video",
+   "file": "stock/v4_40.mp4",
+   "startF": 3868,
+   "durF": 145,
+   "push": false
+  },
+  {
+   "id": "41+42",
+   "scene": 3,
+   "startS": 133.78,
+   "text": "Then the line that made every headline one of the policemen had a gun to Kim's head it. it.",
+   "grade": "cool",
+   "type": "card",
+   "card": {
+    "text": "\u201cOne of the policemen had a gun to Kim\u2019s head.\u201d",
+    "accent": [
+     6
+    ],
+    "size": 84
+   },
+   "startF": 4013,
+   "durF": 166,
+   "push": false
+  },
+  {
+   "id": "43",
+   "scene": 3,
+   "startS": 139.3,
+   "text": "Farjam says she ended up getting a private jet to fly her crew out.",
+   "grade": "cool",
+   "type": "video",
+   "file": "stock/v4_43.mp4",
+   "startF": 4179,
+   "durF": 134,
+   "push": false
+  },
+  {
+   "id": "44",
+   "scene": 3,
+   "startS": 143.76000000000002,
+   "text": "Coverage of the book calls that trip the point of no return for the marriage.",
+   "grade": "cool",
+   "type": "photo",
+   "file": "assets/kim/scene-04/img-01.jpg",
+   "w": 550,
+   "h": 751,
+   "move": "panL",
+   "startF": 4313,
+   "durF": 105,
+   "push": false
+  },
+  {
+   "id": "45",
+   "scene": 3,
+   "startS": 147.28,
+   "text": "They divorced in 2022.",
+   "grade": "cool",
+   "type": "card",
+   "card": {
+    "text": "2018 \u2192 2022",
+    "accent": [
+     2
+    ],
+    "size": 150
+   },
+   "startF": 4418,
+   "durF": 68,
+   "push": false
+  },
+  {
+   "id": "46",
+   "scene": 3,
+   "startS": 149.54,
+   "text": "Now the label because it matters here.",
+   "grade": "cool",
+   "type": "video",
+   "file": "stock/v4_46.mp4",
+   "startF": 4486,
+   "durF": 63,
+   "push": false
+  },
+  {
+   "id": "47",
+   "scene": 3,
+   "startS": 151.64000000000001,
+   "text": "This is one producer's memory retold in a biography.",
+   "grade": "cool",
+   "type": "video",
+   "file": "stock/v4_47.mp4",
+   "startF": 4549,
+   "durF": 118,
+   "push": false
+  },
+  {
+   "id": "48",
+   "scene": 3,
+   "startS": 155.58,
+   "text": "Kim hasn't confirmed it.",
+   "grade": "cool",
+   "type": "card",
+   "card": {
+    "text": "Kim hasn\u2019t confirmed it.",
+    "accent": [],
+    "size": 96
+   },
+   "startF": 4667,
+   "durF": 45,
+   "push": false
+  },
+  {
+   "id": "49",
+   "scene": 3,
+   "startS": 157.06,
+   "text": "Kanye hasn't either.",
+   "grade": "cool",
+   "type": "card",
+   "card": {
+    "text": "Kanye hasn\u2019t either.",
+    "accent": [],
+    "size": 96
+   },
+   "startF": 4712,
+   "durF": 39,
+   "push": false
+  },
+  {
+   "id": "50",
+   "scene": 3,
+   "startS": 158.38,
+   "text": "Neither of them has said a word about it in public.",
+   "grade": "cool",
+   "type": "video",
+   "file": "stock/v4_50.mp4",
+   "startF": 4751,
+   "durF": 93,
+   "push": false
+  },
+  {
+   "id": "51",
+   "scene": 3,
+   "startS": 161.48000000000002,
+   "text": "So what does Kim actually say in this book?",
+   "grade": "cool",
+   "type": "video",
+   "file": "stock/v4_51.mp4",
+   "endS": 164.41,
+   "startF": 4844,
+   "durF": 88,
+   "push": false
+  },
+  {
+   "id": "chapter4",
+   "scene": 4,
+   "startS": 164.41,
+   "type": "card",
+   "text": "In Her Own Words",
+   "card": {
+    "text": "In Her Own Words",
+    "accent": [],
+    "size": 120,
+    "enter": 0.25
+   },
+   "endS": 165.96,
+   "grade": "warm",
+   "startF": 4932,
+   "durF": 47,
+   "push": false
+  },
+  {
+   "id": "52",
+   "scene": 4,
+   "startS": 165.96,
+   "text": "A lot, it turns out, and these parts are in her own words.",
+   "grade": "warm",
+   "type": "video",
+   "file": "stock/v4_52.mp4",
+   "startF": 4979,
+   "durF": 128,
+   "push": false
+  },
+  {
+   "id": "53",
+   "scene": 4,
+   "startS": 170.22,
+   "text": "The famous makeover when Kanye's stylists emptied her closet,",
+   "grade": "warm",
+   "type": "video",
+   "file": "stock/v4_53.mp4",
+   "startF": 5107,
+   "durF": 114,
+   "push": false
+  },
+  {
+   "id": "54",
+   "scene": 4,
+   "startS": 174.04,
+   "text": "I almost started to cry, but I spent years collecting them.",
+   "grade": "warm",
+   "type": "video",
+   "file": "stock/v4_54.mp4",
+   "startF": 5221,
+   "durF": 121,
+   "push": false
+  },
+  {
+   "id": "55",
+   "scene": 4,
+   "startS": 178.07999999999998,
+   "text": "She says she was left with two pairs of shoes.",
+   "grade": "warm",
+   "type": "video",
+   "file": "stock/v4_55.mp4",
+   "startF": 5342,
+   "durF": 89,
+   "push": false
+  },
+  {
+   "id": "56",
+   "scene": 4,
+   "startS": 181.01999999999998,
+   "text": "Two.",
+   "grade": "warm",
+   "type": "card",
+   "card": {
+    "text": "Two.",
+    "accent": [
+     0
+    ],
+    "size": 300
+   },
+   "startF": 5431,
+   "durF": 28,
+   "push": false
+  },
+  {
+   "id": "57",
+   "scene": 4,
+   "startS": 181.98,
+   "text": "Kanye's mother, Donda, Kim met her once at the 2007 VMAs.",
+   "grade": "warm",
+   "type": "photo",
+   "file": "assets/kim/scene-04/img-02.webp",
+   "w": 1024,
+   "h": 630,
+   "move": "panR",
+   "startF": 5459,
+   "durF": 141,
+   "push": false
+  },
+  {
+   "id": "58+59",
+   "scene": 4,
+   "startS": 186.68,
+   "text": "She was so nice. She was everything to him.",
+   "grade": "warm",
+   "type": "video",
+   "file": "stock/v4_58_59.mp4",
+   "startF": 5600,
+   "durF": 101,
+   "push": false
+  },
+  {
+   "id": "60",
+   "scene": 4,
+   "startS": 190.04,
+   "text": "Co -parenting today runs through other people.",
+   "grade": "warm",
+   "type": "video",
+   "file": "stock/v4_60.mp4",
+   "startF": 5701,
+   "durF": 55,
+   "push": false
+  },
+  {
+   "id": "61",
+   "scene": 4,
+   "startS": 191.85999999999999,
+   "text": "Well, she says she reaches Kanye through his wife, Bianca Censori,",
+   "grade": "warm",
+   "type": "photo",
+   "file": "assets/kim/scene-04/img-03.jpg",
+   "w": 1200,
+   "h": 601,
+   "move": "panR",
+   "startF": 5756,
+   "durF": 110,
+   "push": false
+  },
+  {
+   "id": "62",
+   "scene": 4,
+   "startS": 195.54,
+   "text": "or through his manager.",
+   "grade": "warm",
+   "type": "video",
+   "file": "stock/v4_62.mp4",
+   "startF": 5866,
+   "durF": 45,
+   "push": false
+  },
+  {
+   "id": "63a",
+   "scene": 4,
+   "startS": 197.01999999999998,
+   "text": "She worries about him all day, and she says,",
+   "grade": "warm",
+   "type": "video",
+   "file": "clips/v4_63a.mp4",
+   "startF": 5911,
+   "durF": 78,
+   "push": false
+  },
+  {
+   "id": "63b",
+   "scene": 4,
+   "startS": 199.62,
+   "text": "I really just want him to win.",
+   "grade": "warm",
+   "type": "card",
+   "card": {
+    "text": "\u201cI really just want him to win.\u201d",
+    "accent": [],
+    "size": 86
+   },
+   "startF": 5989,
+   "durF": 72,
+   "push": false
+  },
+  {
+   "id": "64",
+   "scene": 4,
+   "startS": 202.01999999999998,
+   "text": "Then there's the line that explains a lot about her.",
+   "grade": "warm",
+   "type": "video",
+   "file": "stock/v4_64.mp4",
+   "startF": 6061,
+   "durF": 84,
+   "push": true
+  },
+  {
+   "id": "65",
+   "scene": 4,
+   "startS": 204.84,
+   "text": "Her way of handling trauma, she says, is to deal with it and move on.",
+   "grade": "warm",
+   "type": "video",
+   "file": "stock/v4_65.mp4",
+   "startF": 6145,
+   "durF": 133,
+   "push": false
+  },
+  {
+   "id": "66+67",
+   "scene": 4,
+   "startS": 209.26,
+   "text": "Or in her more honest version, sweeping it away under the carpet.",
+   "grade": "warm",
+   "type": "video",
+   "file": "stock/v4_66_67.mp4",
+   "startF": 6278,
+   "durF": 126,
+   "push": false
+  },
+  {
+   "id": "68",
+   "scene": 4,
+   "startS": 213.46,
+   "text": "Hold onto that phrase.",
+   "grade": "warm",
+   "type": "video",
+   "file": "stock/v4_68.mp4",
+   "startF": 6404,
+   "durF": 42,
+   "push": false
+  },
+  {
+   "id": "69+70",
+   "scene": 4,
+   "startS": 214.85999999999999,
+   "text": "A woman who sweeps things under the carpet just let her writer spend five years lifting it up.",
+   "grade": "warm",
+   "type": "video",
+   "file": "stock/v4_69_70.mp4",
+   "endS": 220.37,
+   "startF": 6446,
+   "durF": 165,
+   "push": false
+  },
+  {
+   "id": "chapter5",
+   "scene": 5,
+   "startS": 220.37,
+   "type": "card",
+   "text": "What's Left Out",
+   "card": {
+    "text": "What's Left Out",
+    "accent": [],
+    "size": 120,
+    "enter": 0.25
+   },
+   "endS": 221.92000000000002,
+   "grade": "warm",
+   "startF": 6611,
+   "durF": 47,
+   "push": false
+  },
+  {
+   "id": "71",
+   "scene": 5,
+   "startS": 221.92000000000002,
+   "text": "Except, some critics say he only lifted one corner.",
+   "grade": "warm",
+   "type": "video",
+   "file": "stock/v4_71.mp4",
+   "startF": 6658,
+   "durF": 113,
+   "push": false
+  },
+  {
+   "id": "72a",
+   "scene": 5,
+   "startS": 225.70000000000002,
+   "text": "The Los Angeles Review of Books called it a sympathetic new biography",
+   "grade": "warm",
+   "type": "photo",
+   "file": "assets/kim/scene-05/img-01.png",
+   "w": 720,
+   "h": 582,
+   "move": "in",
+   "startF": 6771,
+   "durF": 116,
+   "push": false
+  },
+  {
+   "id": "72b",
+   "scene": 5,
+   "startS": 229.56,
+   "text": "built to",
+   "grade": "warm",
+   "type": "video",
+   "file": "stock/v4_72b.mp4",
+   "startF": 6887,
+   "durF": 24,
+   "push": false
+  },
+  {
+   "id": "73",
+   "scene": 5,
+   "startS": 230.36,
+   "text": "make us take Kim more seriously.",
+   "grade": "warm",
+   "type": "video",
+   "file": "stock/v4_73.mp4",
+   "startF": 6911,
+   "durF": 64,
+   "push": false
+  },
+  {
+   "id": "74",
+   "scene": 5,
+   "startS": 232.5,
+   "text": "The sharpest line in the review?",
+   "grade": "warm",
+   "type": "video",
+   "file": "stock/v4_74.mp4",
+   "startF": 6975,
+   "durF": 62,
+   "push": false
+  },
+  {
+   "id": "75",
+   "scene": 5,
+   "startS": 234.58,
+   "text": "Kardashian's audacity is kept, but its costs are carefully snipped out.",
+   "grade": "warm",
+   "type": "video",
+   "file": "stock/v4_75.mp4",
+   "startF": 7037,
+   "durF": 155,
+   "push": false
+  },
+  {
+   "id": "76",
+   "scene": 5,
+   "startS": 239.72,
+   "text": "Its example is the Marilyn Monroe dress at the 2022 Met Gala.",
+   "grade": "warm",
+   "type": "video",
+   "file": "clips/v4_76.mp4",
+   "startF": 7192,
+   "durF": 112,
+   "push": false
+  },
+  {
+   "id": "77",
+   "scene": 5,
+   "startS": 243.48000000000002,
+   "text": "The backlash over that dress isn't in the book at all.",
+   "grade": "warm",
+   "type": "video",
+   "file": "clips/v4_77.mp4",
+   "startF": 7304,
+   "durF": 83,
+   "push": false
+  },
+  {
+   "id": "78",
+   "scene": 5,
+   "startS": 246.24,
+   "text": "To be fair to the book, that reviewer, MJ Corey,",
+   "grade": "warm",
+   "type": "photo",
+   "file": "stills4/mjcorey_4.jpg",
+   "w": 1000,
+   "h": 1075,
+   "move": "panL",
+   "startF": 7387,
+   "durF": 107,
+   "push": false
+  },
+  {
+   "id": "79",
+   "scene": 5,
+   "startS": 249.8,
+   "text": "wrote a competing Kardashian book, and she still says this one maps out the family's network more",
+   "grade": "warm",
+   "type": "video",
+   "file": "stock/v4_79.mp4",
+   "startF": 7494,
+   "durF": 147,
+   "push": false
+  },
+  {
+   "id": "80",
+   "scene": 5,
+   "startS": 254.70000000000002,
+   "text": "clearly than anything else she's read.",
+   "grade": "warm",
+   "type": "video",
+   "file": "stock/v4_80.mp4",
+   "startF": 7641,
+   "durF": 77,
+   "push": false
+  },
+  {
+   "id": "81",
+   "scene": 5,
+   "startS": 257.28,
+   "text": "And the friendly book still has teeth.",
+   "grade": "warm",
+   "type": "video",
+   "file": "stock/v4_81.mp4",
+   "startF": 7718,
+   "durF": 54,
+   "push": true
+  },
+  {
+   "id": "82+83a",
+   "scene": 5,
+   "startS": 259.08,
+   "text": "Kim says Kris made all of her mistakes on me and",
+   "grade": "warm",
+   "type": "photo",
+   "file": "assets/kim/scene-05/img-03.jpg",
+   "w": 2000,
+   "h": 3006,
+   "move": "panR",
+   "startF": 7772,
+   "durF": 83,
+   "push": false
+  },
+  {
+   "id": "82+83b",
+   "scene": 5,
+   "startS": 261.82,
+   "text": "then perfected it by the time she got to Kylie.",
+   "grade": "warm",
+   "type": "video",
+   "file": "stock/v4_82_83b.mp4",
+   "startF": 7855,
+   "durF": 84,
+   "push": true
+  },
+  {
+   "id": "84",
+   "scene": 5,
+   "startS": 264.62,
+   "text": "The book also says Kim only started therapy in 2024.",
+   "grade": "warm",
+   "type": "video",
+   "file": "stock/v4_84.mp4",
+   "startF": 7939,
+   "durF": 116,
+   "push": false
+  },
+  {
+   "id": "85",
+   "scene": 5,
+   "startS": 268.5,
+   "text": "Her therapists read, she may be frozen in fight-or-flight.",
+   "grade": "warm",
+   "type": "video",
+   "file": "stock/v4_85.mp4",
+   "startF": 8055,
+   "durF": 119,
+   "push": false
+  },
+  {
+   "id": "86+87",
+   "scene": 5,
+   "startS": 272.48,
+   "text": "So yes, it's gentle. It's also revealing.",
+   "grade": "warm",
+   "type": "video",
+   "file": "stock/v4_86_87.mp4",
+   "startF": 8174,
+   "durF": 89,
+   "push": false
+  },
+  {
+   "id": "88",
+   "scene": 5,
+   "startS": 275.42,
+   "text": "And then, that same week, Lewis took the pen too.",
+   "grade": "warm",
+   "type": "video",
+   "file": "stock/v4_88.mp4",
+   "endS": 278.93,
+   "startF": 8263,
+   "durF": 105,
+   "push": false
+  },
+  {
+   "id": "chapter6",
+   "scene": 6,
+   "startS": 278.93,
+   "type": "card",
+   "text": "The Word",
+   "card": {
+    "text": "The Word",
+    "accent": [],
+    "size": 120,
+    "enter": 0.25
+   },
+   "endS": 280.48,
+   "grade": "warm",
+   "startF": 8368,
+   "durF": 46,
+   "push": false
+  },
+  {
+   "id": "89+90",
+   "scene": 6,
+   "startS": 280.48,
+   "text": "Three days before the book came out, Lewis Hamilton said the word.",
+   "grade": "bright",
+   "type": "video",
+   "file": "clips/v4_89_90.mp4",
+   "startF": 8414,
+   "durF": 180,
+   "push": false
+  },
+  {
+   "id": "91",
+   "scene": 6,
+   "startS": 286.52,
+   "text": "Fast recap.",
+   "grade": "bright",
+   "type": "card",
+   "card": {
+    "text": "Fast recap.",
+    "accent": [],
+    "size": 120
+   },
+   "startF": 8594,
+   "durF": 39,
+   "push": false
+  },
+  {
+   "id": "92a",
+   "scene": 6,
+   "startS": 287.78,
+   "text": "Linked at a New Year's Eve party in Aspen, together at the",
+   "grade": "bright",
+   "type": "photo",
+   "file": "stills4/aspen_0.jpg",
+   "w": 1200,
+   "h": 800,
+   "move": "panL",
+   "startF": 8633,
+   "durF": 90,
+   "push": false
+  },
+  {
+   "id": "92b",
+   "scene": 6,
+   "startS": 290.78,
+   "text": "Super Bowl in February,",
+   "grade": "bright",
+   "type": "video",
+   "file": "clips/v4_92b.mp4",
+   "startF": 8723,
+   "durF": 54,
+   "push": false
+  },
+  {
+   "id": "93",
+   "scene": 6,
+   "startS": 292.56,
+   "text": "Kim in the passenger seat of his Ferrari in Tokyo,",
+   "grade": "bright",
+   "type": "photo",
+   "file": "stills4/tokyo_0.jpg",
+   "w": 1600,
+   "h": 900,
+   "move": "in",
+   "startF": 8777,
+   "durF": 104,
+   "push": false
+  },
+  {
+   "id": "94a",
+   "scene": 6,
+   "startS": 296.04,
+   "text": "Monaco in June, where he",
+   "grade": "bright",
+   "type": "video",
+   "file": "stock/v4_94a.mp4",
+   "startF": 8881,
+   "durF": 45,
+   "push": false
+  },
+  {
+   "id": "94b",
+   "scene": 6,
+   "startS": 297.54,
+   "text": "finished second and said it was amazing to have her come,",
+   "grade": "bright",
+   "type": "photo",
+   "file": "stills4/monaco_6.jpg",
+   "w": 2560,
+   "h": 1861,
+   "move": "panR",
+   "startF": 8926,
+   "durF": 117,
+   "push": false
+  },
+  {
+   "id": "95a",
+   "scene": 6,
+   "startS": 301.42,
+   "text": "a summer trip to Idaho with her kids,",
+   "grade": "bright",
+   "type": "video",
+   "file": "stock/v4_95a.mp4",
+   "startF": 9043,
+   "durF": 64,
+   "push": false
+  },
+  {
+   "id": "95b",
+   "scene": 6,
+   "startS": 303.58,
+   "text": "the Ferrari garage in Singapore,",
+   "grade": "bright",
+   "type": "video",
+   "file": "clips/v4_95b.mp4",
+   "startF": 9107,
+   "durF": 66,
+   "push": false
+  },
+  {
+   "id": "96",
+   "scene": 6,
+   "startS": 305.78,
+   "text": "photos on Instagram from both of them.",
+   "grade": "bright",
+   "type": "video",
+   "file": "stock/v4_96.mp4",
+   "startF": 9173,
+   "durF": 70,
+   "push": false
+  },
+  {
+   "id": "97",
+   "scene": 6,
+   "startS": 308.1,
+   "text": "But watch how Kim handles it.",
+   "grade": "bright",
+   "type": "video",
+   "file": "stock/v4_97.mp4",
+   "startF": 9243,
+   "durF": 46,
+   "push": true
+  },
+  {
+   "id": "98",
+   "scene": 6,
+   "startS": 309.62,
+   "text": "On the grid in Monaco,",
+   "grade": "bright",
+   "type": "video",
+   "file": "stock/v4_98.mp4",
+   "startF": 9289,
+   "durF": 57,
+   "push": false
+  },
+  {
+   "id": "99",
+   "scene": 6,
+   "startS": 311.54,
+   "text": "Sky's Martin Brundle asked her if she was enjoying F1.",
+   "grade": "bright",
+   "type": "photo",
+   "file": "stills4/brundle_7.jpg",
+   "w": 1200,
+   "h": 800,
+   "move": "panR",
+   "startF": 9346,
+   "durF": 93,
+   "push": false
+  },
+  {
+   "id": "100",
+   "scene": 6,
+   "startS": 314.64,
+   "text": "She didn't answer.",
+   "grade": "bright",
+   "type": "video",
+   "file": "stock/v4_100.mp4",
+   "startF": 9439,
+   "durF": 45,
+   "push": true
+  },
+  {
+   "id": "101",
+   "scene": 6,
+   "startS": 316.12,
+   "text": "Brundle just said, okay, so we're not talking today.",
+   "grade": "bright",
+   "type": "photo",
+   "file": "stills4/brundle_2.jpg",
+   "w": 1600,
+   "h": 1045,
+   "move": "panL",
+   "startF": 9484,
+   "durF": 89,
+   "push": false
+  },
+  {
+   "id": "102",
+   "scene": 6,
+   "startS": 319.1,
+   "text": "The closest she came was on her own show last week.",
+   "grade": "bright",
+   "type": "photo",
+   "file": "assets/kim/scene-06/img-01.jpg",
+   "w": 1280,
+   "h": 1920,
+   "move": "panR",
+   "startF": 9573,
+   "durF": 91,
+   "push": false
+  },
+  {
+   "id": "103",
+   "scene": 6,
+   "startS": 322.14,
+   "text": "I'm 44 % British, if you know what I mean.",
+   "grade": "bright",
+   "type": "video",
+   "file": "stock/v4_103.mp4",
+   "startF": 9664,
+   "durF": 114,
+   "push": false
+  },
+  {
+   "id": "104",
+   "scene": 6,
+   "startS": 325.92,
+   "text": "44 is Lewis's car number.",
+   "grade": "bright",
+   "type": "photo",
+   "file": "assets/kim/scene-06/img-02.jpg",
+   "w": 2560,
+   "h": 1440,
+   "move": "panL",
+   "startF": 9778,
+   "durF": 78,
+   "push": false
+  },
+  {
+   "id": "105",
+   "scene": 6,
+   "startS": 328.52,
+   "text": "Hints, photos, never the word.",
+   "grade": "bright",
+   "type": "video",
+   "file": "stock/v4_105.mp4",
+   "startF": 9856,
+   "durF": 84,
+   "push": false
+  },
+  {
+   "id": "106",
+   "scene": 6,
+   "startS": 331.34,
+   "text": "Then, at a press event in Austin on Saturday the 24th,",
+   "grade": "bright",
+   "type": "video",
+   "file": "stock/v4_106.mp4",
+   "startF": 9940,
+   "durF": 124,
+   "push": false
+  },
+  {
+   "id": "107",
+   "scene": 6,
+   "startS": 335.46,
+   "text": "Lewis said this.",
+   "grade": "bright",
+   "type": "video",
+   "file": "stock/v4_107.mp4",
+   "startF": 10064,
+   "durF": 30,
+   "push": false
+  },
+  {
+   "id": "108",
+   "scene": 6,
+   "startS": 336.46,
+   "text": "My girlfriend's kids, I love spending time with them.\" He said he got them a dog this",
+   "grade": "bright",
+   "type": "video",
+   "file": "clips/v4_108.mp4",
+   "startF": 10094,
+   "durF": 140,
+   "push": false
+  },
+  {
+   "id": "109",
+   "scene": 6,
+   "startS": 341.14,
+   "text": "year, a golden retriever named Halo.",
+   "grade": "bright",
+   "type": "video",
+   "file": "stock/v4_109.mp4",
+   "startF": 10234,
+   "durF": 100,
+   "push": false
+  },
+  {
+   "id": "110",
+   "scene": 6,
+   "startS": 344.48,
+   "text": "Three days later, Kim posted her daughter, Chicago,",
+   "grade": "bright",
+   "type": "photo",
+   "file": "assets/kim/scene-06/img-04.jpg",
+   "w": 653,
+   "h": 762,
+   "move": "panL",
+   "startF": 10334,
+   "durF": 98,
+   "push": false
+  },
+  {
+   "id": "111",
+   "scene": 6,
+   "startS": 347.74,
+   "text": "cuddling Halo.",
+   "grade": "bright",
+   "type": "video",
+   "file": "clips/v4_111.mp4",
+   "startF": 10432,
+   "durF": 42,
+   "push": false
+  },
+  {
+   "id": "112",
+   "scene": 6,
+   "startS": 349.14,
+   "text": "He said the word.",
+   "grade": "bright",
+   "type": "video",
+   "file": "clips/v4_112.mp4",
+   "startF": 10474,
+   "durF": 43,
+   "push": false
+  },
+  {
+   "id": "113",
+   "scene": 6,
+   "startS": 350.56,
+   "text": "Her reply was the dog.",
+   "grade": "bright",
+   "type": "card",
+   "card": {
+    "text": "Her reply was the dog.",
+    "accent": [
+     4
+    ],
+    "size": 110
+   },
+   "startF": 10517,
+   "durF": 73,
+   "push": false
+  },
+  {
+   "id": "114",
+   "scene": 7,
+   "startS": 353.0,
+   "text": "Right now, they're both in Mexico City.",
+   "grade": "warm",
+   "type": "video",
+   "file": "stock/v4_114.mp4",
+   "startF": 10590,
+   "durF": 95,
+   "push": false
+  },
+  {
+   "id": "115a",
+   "scene": 7,
+   "startS": 356.18,
+   "text": "Kim is promoting season 2 of All's Fair,",
+   "grade": "warm",
+   "type": "video",
+   "file": "clips/v4_115a.mp4",
+   "startF": 10685,
+   "durF": 74,
+   "push": false
+  },
+  {
+   "id": "115b",
+   "scene": 7,
+   "startS": 358.62,
+   "text": "and Lewis races there this weekend.",
+   "grade": "warm",
+   "type": "video",
+   "file": "stock/v4_115b.mp4",
+   "startF": 10759,
+   "durF": 79,
+   "push": false
+  },
+  {
+   "id": "116a",
+   "scene": 7,
+   "startS": 361.26,
+   "text": "TMZ says there's no confirmation they're meeting up, so",
+   "grade": "warm",
+   "type": "photo",
+   "file": "stills4/tmz_7.jpg",
+   "w": 2048,
+   "h": 1152,
+   "move": "panR",
+   "startF": 10838,
+   "durF": 83,
+   "push": false
+  },
+  {
+   "id": "116b",
+   "scene": 7,
+   "startS": 364.04,
+   "text": "keep an eye on the Ferrari garage.",
+   "grade": "warm",
+   "type": "video",
+   "file": "stock/v4_116b.mp4",
+   "startF": 10921,
+   "durF": 73,
+   "push": false
+  },
+  {
+   "id": "117",
+   "scene": 7,
+   "startS": 366.46,
+   "text": "Now, step back and look at the whole week.",
+   "grade": "warm",
+   "type": "video",
+   "file": "stock/v4_117.mp4",
+   "startF": 10994,
+   "durF": 72,
+   "push": true
+  },
+  {
+   "id": "118",
+   "scene": 7,
+   "startS": 368.88,
+   "text": "For 20 years, Kim Kardashian has held the pen on her own story.",
+   "grade": "warm",
+   "type": "video",
+   "file": "stock/v4_118.mp4",
+   "startF": 11066,
+   "durF": 129,
+   "push": false
+  },
+  {
+   "id": "119",
+   "scene": 7,
+   "startS": 373.16,
+   "text": "Every season, every post, every reveal on her schedule.",
+   "grade": "warm",
+   "type": "video",
+   "file": "stock/v4_119.mp4",
+   "startF": 11195,
+   "durF": 122,
+   "push": false
+  },
+  {
+   "id": "120",
+   "scene": 7,
+   "startS": 377.24,
+   "text": "This week, two other people picked it up.",
+   "grade": "warm",
+   "type": "video",
+   "file": "stock/v4_120.mp4",
+   "startF": 11317,
+   "durF": 61,
+   "push": false
+  },
+  {
+   "id": "121",
+   "scene": 7,
+   "startS": 379.26,
+   "text": "One was a biographer, and Kim calls that a little scary.",
+   "grade": "warm",
+   "type": "video",
+   "file": "stock/v4_121.mp4",
+   "startF": 11378,
+   "durF": 123,
+   "push": false
+  },
+  {
+   "id": "122+123",
+   "scene": 7,
+   "startS": 383.36,
+   "text": "The other was Lewis, and that one, by every sign, she's happy about.",
+   "grade": "warm",
+   "type": "video",
+   "file": "stock/v4_122_123.mp4",
+   "startF": 11501,
+   "durF": 132,
+   "push": false
+  },
+  {
+   "id": "124",
+   "scene": 7,
+   "startS": 387.78,
+   "text": "The book is about a woman who sweeps things under the carpet,",
+   "grade": "warm",
+   "type": "video",
+   "file": "stock/v4_124.mp4",
+   "startF": 11633,
+   "durF": 98,
+   "push": false
+  },
+  {
+   "id": "125+126",
+   "scene": 7,
+   "startS": 391.02,
+   "text": "and the same week it came out, the man she's been so careful about pulled one thing out from under it himself.",
+   "grade": "warm",
+   "type": "video",
+   "file": "stock/v4_125_126.mp4",
+   "startF": 11731,
+   "durF": 187,
+   "push": false
+  },
+  {
+   "id": "127",
+   "scene": 7,
+   "startS": 397.28,
+   "text": "One word.",
+   "grade": "warm",
+   "type": "card",
+   "card": {
+    "text": "One word.",
+    "accent": [],
+    "size": 110,
+    "black": true
+   },
+   "startF": 11918,
+   "durF": 35,
+   "push": false
+  },
+  {
+   "id": "128",
+   "scene": 7,
+   "startS": 398.42,
+   "text": "Girlfriend.",
+   "grade": "warm",
+   "type": "card",
+   "card": {
+    "text": "GIRLFRIEND.",
+    "accent": [
+     0
+    ],
+    "size": 230
+   },
+   "startF": 11953,
+   "durF": 36,
+   "push": false
+  },
+  {
+   "id": "129",
+   "scene": 7,
+   "startS": 399.64,
+   "text": "So are you reading Citizen Kim, and will they show up together in Mexico City?",
+   "grade": "warm",
+   "type": "video",
+   "file": "stock/v4_129.mp4",
+   "startF": 11989,
+   "durF": 123,
+   "push": false
+  },
+  {
+   "id": "130",
+   "scene": 7,
+   "startS": 403.72,
+   "text": "Tell me in the comments.",
+   "grade": "warm",
+   "type": "card",
+   "card": {
+    "text": "Tell me in the comments.",
+    "accent": [],
+    "size": 96
+   },
+   "startF": 12112,
+   "durF": 37,
+   "push": false
+  },
+  {
+   "id": "131+132",
+   "scene": 7,
+   "startS": 404.96,
+   "text": "I'm Amuse. This has been Senpai.",
+   "grade": "warm",
+   "type": "card",
+   "card": {
+    "text": "SENPAI",
+    "accent": [
+     0
+    ],
+    "size": 220
+   },
+   "startF": 12149,
+   "durF": 319,
+   "push": false
+  }
+ ],
+ "overlays": [
+  {
+   "kind": "location",
+   "scene": 1,
+   "startF": 12,
+   "durF": 78,
+   "text": "Uganda \u00b7 October 2018"
+  },
+  {
+   "kind": "location",
+   "scene": 3,
+   "startF": 3681,
+   "durF": 60,
+   "text": "Uganda \u00b7 October 2018"
+  },
+  {
+   "kind": "source",
+   "scene": 1,
+   "startF": 335,
+   "durF": 90,
+   "text": "Citizen Kim (Viking, 2026)"
+  },
+  {
+   "kind": "source",
+   "scene": 3,
+   "startF": 4031,
+   "durF": 108,
+   "text": "Account: Farnaz Farjam, per the book"
+  },
+  {
+   "kind": "source",
+   "scene": 2,
+   "startF": 1609,
+   "durF": 102,
+   "text": "Citizen Kim (Viking, 2026)"
+  },
+  {
+   "kind": "source",
+   "scene": 1,
+   "startF": 780,
+   "durF": 84,
+   "text": "Jimmy Kimmel Live"
+  },
+  {
+   "kind": "source",
+   "scene": 2,
+   "startF": 2411,
+   "durF": 84,
+   "text": "Jimmy Kimmel Live"
+  },
+  {
+   "kind": "source",
+   "scene": 2,
+   "startF": 2543,
+   "durF": 84,
+   "text": "Jimmy Kimmel Live"
+  },
+  {
+   "kind": "source",
+   "scene": 5,
+   "startF": 6780,
+   "durF": 102,
+   "text": "LA Review of Books"
+  },
+  {
+   "kind": "source",
+   "scene": 6,
+   "startF": 9487,
+   "durF": 84,
+   "text": "Sky Sports F1"
+  },
+  {
+   "kind": "source",
+   "scene": 6,
+   "startF": 10340,
+   "durF": 90,
+   "text": "Kim Kardashian / Instagram"
+  },
+  {
+   "kind": "source",
+   "scene": 7,
+   "startF": 10841,
+   "durF": 78,
+   "text": "TMZ"
+  },
+  {
+   "kind": "source",
+   "scene": 3,
+   "startF": 4489,
+   "durF": 352,
+   "text": "Unconfirmed \u00b7 one producer\u2019s memory, retold in a biography"
+  },
+  {
+   "kind": "location",
+   "scene": 6,
+   "startF": 10243,
+   "durF": 84,
+   "text": "Halo \u2014 the golden retriever"
+  },
+  {
+   "kind": "location",
+   "scene": 6,
+   "startF": 8636,
+   "durF": 84,
+   "text": "Aspen"
+  },
+  {
+   "kind": "location",
+   "scene": 6,
+   "startF": 8726,
+   "durF": 54,
+   "text": "Super Bowl"
+  },
+  {
+   "kind": "location",
+   "scene": 6,
+   "startF": 8780,
+   "durF": 84,
+   "text": "Tokyo"
+  },
+  {
+   "kind": "location",
+   "scene": 6,
+   "startF": 8884,
+   "durF": 45,
+   "text": "Monaco"
+  },
+  {
+   "kind": "location",
+   "scene": 6,
+   "startF": 9046,
+   "durF": 64,
+   "text": "Idaho"
+  },
+  {
+   "kind": "location",
+   "scene": 6,
+   "startF": 9110,
+   "durF": 66,
+   "text": "Singapore"
+  },
+  {
+   "kind": "location",
+   "scene": 6,
+   "startF": 9176,
+   "durF": 70,
+   "text": "Instagram"
+  },
+  {
+   "kind": "location",
+   "scene": 6,
+   "startF": 9943,
+   "durF": 84,
+   "text": "Austin"
+  },
+  {
+   "kind": "location",
+   "scene": 7,
+   "startF": 10593,
+   "durF": 84,
+   "text": "Mexico City"
+  },
+  {
+   "kind": "name",
+   "scene": 2,
+   "startF": 1562,
+   "durF": 78,
+   "text": "Jonathan Van Meter",
+   "role": "Journalist, author"
+  },
+  {
+   "kind": "name",
+   "scene": 3,
+   "startF": 3525,
+   "durF": 78,
+   "text": "Farnaz Farjam",
+   "role": "Executive Producer, Keeping Up With the Kardashians"
+  },
+  {
+   "kind": "name",
+   "scene": 4,
+   "startF": 5756,
+   "durF": 110,
+   "text": "Bianca Censori",
+   "role": "Kanye West\u2019s wife"
+  },
+  {
+   "kind": "name",
+   "scene": 5,
+   "startF": 7387,
+   "durF": 107,
+   "text": "MJ Corey",
+   "role": "Critic, wrote a competing Kardashian book"
+  },
+  {
+   "kind": "name",
+   "scene": 6,
+   "startF": 9346,
+   "durF": 93,
+   "text": "Martin Brundle",
+   "role": "Sky Sports F1"
+  },
+  {
+   "kind": "stat",
+   "scene": 2,
+   "startF": 1603,
+   "durF": 105,
+   "value": 352,
+   "suffix": "",
+   "label": "Pages \u00b7 Viking \u00b7 Tuesday"
+  },
+  {
+   "kind": "stat",
+   "scene": 6,
+   "startF": 9670,
+   "durF": 102,
+   "value": 44,
+   "suffix": "%",
+   "label": "British"
+  },
+  {
+   "kind": "quote",
+   "scene": 1,
+   "startF": 810,
+   "durF": 89,
+   "text": "\u201cNot my book.\u201d",
+   "accent": [
+    2
+   ],
+   "size": 110
+  },
+  {
+   "kind": "quote",
+   "scene": 2,
+   "startF": 2411,
+   "durF": 123,
+   "text": "\u201cIt\u2019s a little scary, because it\u2019s not my book.\u201d",
+   "accent": [
+    3
+   ],
+   "size": 72
+  },
+  {
+   "kind": "quote",
+   "scene": 2,
+   "startF": 2543,
+   "durF": 90,
+   "text": "\u201cI know, probably a bad decision.\u201d",
+   "accent": [
+    4
+   ],
+   "size": 78
+  },
+  {
+   "kind": "quote",
+   "scene": 2,
+   "startF": 2993,
+   "durF": 80,
+   "text": "Her show. Her posts. Her timing.",
+   "accent": [],
+   "size": 96
+  },
+  {
+   "kind": "quote",
+   "scene": 4,
+   "startF": 5227,
+   "durF": 112,
+   "text": "\u201cI almost started to cry. But I spent years collecting them!\u201d",
+   "accent": [],
+   "size": 72
+  },
+  {
+   "kind": "quote",
+   "scene": 4,
+   "startF": 5606,
+   "durF": 92,
+   "text": "\u201cShe was so nice. She was everything to him.\u201d",
+   "accent": [],
+   "size": 78
+  },
+  {
+   "kind": "quote",
+   "scene": 4,
+   "startF": 6290,
+   "durF": 111,
+   "text": "\u201cSweeping it away, under the carpet.\u201d",
+   "accent": [
+    5
+   ],
+   "size": 84
+  },
+  {
+   "kind": "quote",
+   "scene": 5,
+   "startF": 7043,
+   "durF": 146,
+   "text": "\u201cKardashian\u2019s audacity is kept, but its costs are carefully snipped out.\u201d",
+   "accent": [
+    9
+   ],
+   "size": 72
+  },
+  {
+   "kind": "quote",
+   "scene": 5,
+   "startF": 7858,
+   "durF": 78,
+   "text": "\u201cPerfected it by the time she got to Kylie.\u201d",
+   "accent": [
+    1
+   ],
+   "size": 74
+  },
+  {
+   "kind": "quote",
+   "scene": 5,
+   "startF": 8064,
+   "durF": 107,
+   "text": "\u201cFrozen in fight-or-flight.\u201d",
+   "accent": [
+    2
+   ],
+   "size": 92
+  },
+  {
+   "kind": "quote",
+   "scene": 6,
+   "startF": 9490,
+   "durF": 80,
+   "text": "\u201cOK, so we\u2019re not talking today.\u201d",
+   "accent": [],
+   "size": 76
+  },
+  {
+   "kind": "quote",
+   "scene": 6,
+   "startF": 9859,
+   "durF": 78,
+   "text": "Hints. Photos. Never the word.",
+   "accent": [
+    4
+   ],
+   "size": 96
+  },
+  {
+   "kind": "quote",
+   "scene": 6,
+   "startF": 10100,
+   "durF": 131,
+   "text": "\u201cMy girlfriend\u2019s kids, I love spending time with them.\u201d",
+   "accent": [
+    1
+   ],
+   "size": 70
+  },
+  {
+   "kind": "quote",
+   "scene": 7,
+   "startF": 11387,
+   "durF": 111,
+   "text": "\u201cA little scary.\u201d",
+   "accent": [],
+   "size": 100
+  },
+  {
+   "kind": "inset",
+   "scene": 2,
+   "startF": 1774,
+   "durF": 66,
+   "file": "stills4/vogue2019_0.jpg"
+  },
+  {
+   "kind": "inset",
+   "scene": 2,
+   "startF": 1841,
+   "durF": 66,
+   "file": "stills4/nymag_0.jpg"
+  },
+  {
+   "kind": "inset",
+   "scene": 5,
+   "startF": 7500,
+   "durF": 138,
+   "file": "assets/kim/scene-05/img-02.jpg"
+  },
+  {
+   "kind": "inset",
+   "scene": 7,
+   "startF": 11507,
+   "durF": 123,
+   "file": "stills4/lewismx_3.jpg"
+  },
+  {
+   "kind": "hook",
+   "scene": 1,
+   "startF": 874,
+   "durF": 45,
+   "text": "but here\u2019s what nobody talks about"
+  },
+  {
+   "kind": "hook",
+   "scene": 2,
+   "startF": 1893,
+   "durF": 45,
+   "text": "this is where it gets interesting"
+  },
+  {
+   "kind": "hook",
+   "scene": 3,
+   "startF": 4160,
+   "durF": 45,
+   "text": "the biggest reveal isn\u2019t in the book"
+  },
+  {
+   "kind": "hook",
+   "scene": 4,
+   "startF": 6597,
+   "durF": 45,
+   "text": "wait for the ending"
+  }
+ ],
+ "voice": [
+  {
+   "file": "audio/v4_scene_01.wav",
+   "startF": 0,
+   "durF": 1366,
+   "gain": 1
+  },
+  {
+   "file": "audio/v4_scene_02.wav",
+   "startF": 1420,
+   "durF": 1776,
+   "gain": 1
+  },
+  {
+   "file": "audio/v4_scene_03.wav",
+   "startF": 3280,
+   "durF": 1646,
+   "gain": 1
+  },
+  {
+   "file": "audio/v4_scene_04.wav",
+   "startF": 4979,
+   "durF": 1625,
+   "gain": 1
+  },
+  {
+   "file": "audio/v4_scene_05.wav",
+   "startF": 6658,
+   "durF": 1703,
+   "gain": 1
+  },
+  {
+   "file": "audio/v4_scene_06.wav",
+   "startF": 8414,
+   "durF": 2158,
+   "gain": 1
+  },
+  {
+   "file": "audio/v4_scene_07.wav",
+   "startF": 10590,
+   "durF": 1641,
+   "gain": 1
+  }
+ ],
+ "music": [
+  {
+   "file": "audio/v4_music_calm.mp3",
+   "startF": 491,
+   "durF": 411,
+   "trimF": 0,
+   "keys": [
+    [
+     16.36,
+     0.08
+    ],
+    [
+     30.08,
+     0.08
+    ]
+   ],
+   "fadeInF": 30,
+   "fadeOutF": 9
+  },
+  {
+   "file": "audio/v4_music_groove.mp3",
+   "startF": 902,
+   "durF": 1941,
+   "trimF": 0,
+   "keys": [
+    [
+     30.08,
+     0.12
+    ],
+    [
+     40.66,
+     0.12
+    ],
+    [
+     40.76,
+     0.35
+    ],
+    [
+     41.24,
+     0.35
+    ],
+    [
+     41.34,
+     0.12
+    ],
+    [
+     79.88,
+     0.12
+    ],
+    [
+     80.18,
+     0
+    ],
+    [
+     86.96,
+     0
+    ],
+    [
+     87.26,
+     0.12
+    ],
+    [
+     94.76,
+     0.12
+    ]
+   ],
+   "fadeInF": 2,
+   "fadeOutF": 24
+  },
+  {
+   "file": "audio/v4_music_calm.mp3",
+   "startF": 2819,
+   "durF": 2166,
+   "trimF": 0,
+   "keys": [
+    [
+     93.96,
+     0.08
+    ],
+    [
+     133.48,
+     0.08
+    ],
+    [
+     133.78,
+     0
+    ],
+    [
+     138.82,
+     0
+    ],
+    [
+     139.32,
+     0.08
+    ],
+    [
+     166.16,
+     0.08
+    ]
+   ],
+   "fadeInF": 24,
+   "fadeOutF": 24
+  },
+  {
+   "file": "audio/v4_music_sly.mp3",
+   "startF": 4961,
+   "durF": 462,
+   "trimF": 0,
+   "keys": [
+    [
+     165.36,
+     0.1
+    ],
+    [
+     180.77,
+     0.1
+    ]
+   ],
+   "fadeInF": 27,
+   "fadeOutF": 8
+  },
+  {
+   "file": "audio/v4_music_calm.mp3",
+   "startF": 5435,
+   "durF": 1217,
+   "trimF": 0,
+   "keys": [
+    [
+     181.18,
+     0.08
+    ],
+    [
+     219.8,
+     0.08
+    ],
+    [
+     219.95,
+     0.18
+    ],
+    [
+     221.72,
+     0.18
+    ]
+   ],
+   "fadeInF": 24,
+   "fadeOutF": 30
+  },
+  {
+   "file": "audio/v4_music_sly.mp3",
+   "startF": 6640,
+   "durF": 1293,
+   "trimF": 0,
+   "keys": [
+    [
+     221.32,
+     0.11
+    ],
+    [
+     258.78,
+     0.11
+    ],
+    [
+     259.08,
+     0.05
+    ],
+    [
+     264.08,
+     0.05
+    ],
+    [
+     264.38,
+     0.11
+    ],
+    [
+     264.42,
+     0.11
+    ]
+   ],
+   "fadeInF": 27,
+   "fadeOutF": 9
+  },
+  {
+   "file": "audio/v4_music_calm.mp3",
+   "startF": 7930,
+   "durF": 244,
+   "trimF": 0,
+   "keys": [
+    [
+     264.32,
+     0.08
+    ],
+    [
+     272.48,
+     0.08
+    ]
+   ],
+   "fadeInF": 12,
+   "fadeOutF": 12
+  },
+  {
+   "file": "audio/v4_music_groove.mp3",
+   "startF": 8263,
+   "durF": 2749,
+   "trimF": 0,
+   "keys": [
+    [
+     275.42,
+     0.15
+    ],
+    [
+     311.24,
+     0.15
+    ],
+    [
+     311.54,
+     0
+    ],
+    [
+     319.1,
+     0
+    ],
+    [
+     319.4,
+     0.15
+    ],
+    [
+     335.46,
+     0.15
+    ],
+    [
+     335.51,
+     0
+    ],
+    [
+     341.34,
+     0
+    ],
+    [
+     341.74,
+     0.15
+    ],
+    [
+     351.94,
+     0.15
+    ],
+    [
+     352.14,
+     0.4
+    ],
+    [
+     352.85,
+     0.4
+    ],
+    [
+     353.0,
+     0.12
+    ],
+    [
+     365.96,
+     0.12
+    ],
+    [
+     367.06,
+     0.12
+    ]
+   ],
+   "fadeInF": 2,
+   "fadeOutF": 30
+  },
+  {
+   "file": "audio/v4_music_calm.mp3",
+   "startF": 10973,
+   "durF": 1028,
+   "trimF": 0,
+   "keys": [
+    [
+     365.76,
+     0.08
+    ],
+    [
+     397.13,
+     0.08
+    ],
+    [
+     397.28,
+     0
+    ],
+    [
+     398.7,
+     0
+    ],
+    [
+     398.85,
+     0.35
+    ],
+    [
+     399.54,
+     0.35
+    ],
+    [
+     399.74,
+     0.15
+    ],
+    [
+     400.04,
+     0.15
+    ]
+   ],
+   "fadeInF": 24,
+   "fadeOutF": 12
+  },
+  {
+   "file": "audio/v4_music_groove.mp3",
+   "startF": 11980,
+   "durF": 488,
+   "trimF": 0,
+   "keys": [
+    [
+     399.34,
+     0.15
+    ],
+    [
+     407.2,
+     0.15
+    ],
+    [
+     407.5,
+     0.4
+    ],
+    [
+     415.6,
+     0.4
+    ]
+   ],
+   "fadeInF": 15,
+   "fadeOutF": 240
+  }
+ ],
+ "sfx": [
+  {
+   "file": "audio/v4_sting.mp3",
+   "startF": 9554,
+   "durF": 75,
+   "vol": 0.12
+  }
+ ]
+}

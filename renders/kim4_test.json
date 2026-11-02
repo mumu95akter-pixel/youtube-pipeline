@@ -1,0 +1,138 @@
+{
+ "totalFrames": 600,
+ "slots": [
+  {
+   "id": "1",
+   "scene": 1,
+   "startF": 0,
+   "text": "Kanye West is out there recording music.",
+   "type": "video",
+   "file": "stock/v4_1.mp4",
+   "grade": "warm",
+   "durF": 97
+  },
+  {
+   "id": "2",
+   "scene": 1,
+   "startF": 97,
+   "text": "He gets convinced that someone is trying to drug him.",
+   "type": "video",
+   "file": "stock/v4_2.mp4",
+   "grade": "warm",
+   "durF": 91
+  },
+  {
+   "id": "3",
+   "scene": 1,
+   "startF": 188,
+   "text": "The local police believe him.",
+   "type": "card",
+   "card": {
+    "text": "The local police believe him.",
+    "accent": [
+     3
+    ],
+    "size": 104
+   },
+   "grade": "warm",
+   "durF": 53
+  },
+  {
+   "id": "4",
+   "scene": 1,
+   "startF": 241,
+   "text": "They show up with guns out.",
+   "type": "card",
+   "card": {
+    "text": "They show up with guns out.",
+    "accent": [
+     4
+    ],
+    "size": 104
+   },
+   "grade": "warm",
+   "durF": 70
+  },
+  {
+   "id": "5",
+   "scene": 1,
+   "startF": 311,
+   "text": "And one of those officers, the book says, ends up holding a gun to Kim Kardashian's head.",
+   "type": "card",
+   "card": {
+    "text": "\u201cEnds up holding a gun to Kim Kardashian\u2019s head.\u201d",
+    "accent": [
+     4
+    ],
+    "size": 84
+   },
+   "grade": "warm",
+   "durF": 180
+  },
+  {
+   "id": "6",
+   "scene": 1,
+   "startF": 491,
+   "text": "Kim didn't tell that story.",
+   "type": "video",
+   "file": "clips/v4_6.mp4",
+   "grade": "warm",
+   "durF": 56
+  },
+  {
+   "id": "7",
+   "scene": 1,
+   "startF": 547,
+   "text": "Someone else did.",
+   "type": "video",
+   "file": "stock/v4_7.mp4",
+   "grade": "warm",
+   "durF": 37
+  },
+  {
+   "id": "8",
+   "scene": 1,
+   "startF": 584,
+   "text": "And that's the strange part of this whole week.",
+   "type": "video",
+   "file": "stock/v4_8.mp4",
+   "grade": "warm",
+   "durF": 16
+  }
+ ],
+ "overlays": [
+  {
+   "kind": "location",
+   "text": "Uganda \u00b7 October 2018",
+   "scene": 1,
+   "startF": 12,
+   "durF": 80
+  },
+  {
+   "kind": "source",
+   "text": "Citizen Kim (Viking, 2026)",
+   "scene": 1,
+   "startF": 336,
+   "durF": 90
+  }
+ ],
+ "voice": [
+  {
+   "file": "audio/v4_scene_01.wav",
+   "startF": 0,
+   "durF": 1366,
+   "gain": 1
+  }
+ ],
+ "music": [
+  {
+   "file": "audio/v4_music_calm.mp3",
+   "startF": 491,
+   "durF": 875,
+   "trimF": 0,
+   "vol": 0.08,
+   "fadeInF": 30,
+   "fadeOutF": 60
+  }
+ ]
+}
