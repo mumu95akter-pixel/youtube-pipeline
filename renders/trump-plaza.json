@@ -1,0 +1,12745 @@
+{
+"fps": 30,
+"total_ms": 821140,
+"totalF": 24634,
+"slots": [
+{
+"id": "01-01",
+"scene": 1,
+"startF": 0,
+"durF": 74,
+"text": "In 1988, Donald Trump bought",
+"see": "the Plaza at dusk (hero)",
+"grade": "warm",
+"type": "photo",
+"file": "assets/trump-plaza/img/plaza_dusk_3.jpg",
+"move": "in",
+"bw": false,
+"flare": true,
+"words": [
+{
+"w": "In",
+"f": 0
+},
+{
+"w": "1988,",
+"f": 12
+},
+{
+"w": "Donald",
+"f": 52
+},
+{
+"w": "Trump",
+"f": 57
+},
+{
+"w": "bought",
+"f": 70
+}
+]
+},
+{
+"id": "01-02",
+"scene": 1,
+"startF": 74,
+"durF": 81,
+"text": "the most famous hotel in America,",
+"see": "the Plaza's roof line, the most famous hotel",
+"grade": "warm",
+"type": "video",
+"pillar": false,
+"file": "stock/trump_01-02.mp4",
+"handleF": 0,
+"scan": false,
+"bw": false,
+"words": [
+{
+"w": "the",
+"f": 4
+},
+{
+"w": "most",
+"f": 9
+},
+{
+"w": "famous",
+"f": 17
+},
+{
+"w": "hotel",
+"f": 33
+},
+{
+"w": "in",
+"f": 48
+},
+{
+"w": "America,",
+"f": 56
+}
+]
+},
+{
+"id": "01-03",
+"scene": 1,
+"startF": 155,
+"durF": 87,
+"text": "and he took out a full-page ad to announce it.",
+"see": "a full-page 1988 newspaper ad (recreated)",
+"grade": "warm",
+"type": "gfx",
+"kind": "ad_page",
+"states": [],
+"words": [
+{
+"w": "and",
+"f": 4
+},
+{
+"w": "he",
+"f": 11
+},
+{
+"w": "took",
+"f": 14
+},
+{
+"w": "out",
+"f": 18
+},
+{
+"w": "a",
+"f": 25
+},
+{
+"w": "full-page",
+"f": 30
+},
+{
+"w": "ad",
+"f": 46
+},
+{
+"w": "to",
+"f": 54
+},
+{
+"w": "announce",
+"f": 59
+},
+{
+"w": "it.",
+"f": 67
+}
+]
+},
+{
+"id": "01-04",
+"scene": 1,
+"startF": 242,
+"durF": 142,
+"text": "\"I haven't purchased a building,\" he wrote. \"I have purchased a masterpiece.",
+"see": "ad text: 'I haven't purchased a building' / ad text: 'I have purchased a masterpiece'",
+"grade": "warm",
+"type": "gfx",
+"kind": "ad_quote1",
+"states": [
+[
+0,
+"ad_quote1"
+],
+[
+74,
+"ad_quote2"
+]
+],
+"words": [
+{
+"w": "\"I",
+"f": 4
+},
+{
+"w": "haven't",
+"f": 6
+},
+{
+"w": "purchased",
+"f": 18
+},
+{
+"w": "a",
+"f": 26
+},
+{
+"w": "building,\"",
+"f": 34
+},
+{
+"w": "he",
+"f": 48
+},
+{
+"w": "wrote.",
+"f": 54
+},
+{
+"w": "\"I",
+"f": 77
+},
+{
+"w": "have",
+"f": 80
+},
+{
+"w": "purchased",
+"f": 85
+},
+{
+"w": "a",
+"f": 95
+},
+{
+"w": "masterpiece.",
+"f": 107
+}
+]
+},
+{
+"id": "01-05",
+"scene": 1,
+"startF": 384,
+"durF": 56,
+"text": "The Mona Lisa.\"",
+"see": "ad text: 'The Mona Lisa.' in gold",
+"grade": "warm",
+"type": "gfx",
+"kind": "ad_quote3",
+"states": [],
+"words": [
+{
+"w": "The",
+"f": 4
+},
+{
+"w": "Mona",
+"f": 7
+},
+{
+"w": "Lisa.\"",
+"f": 23
+}
+]
+},
+{
+"id": "01-06",
+"scene": 1,
+"startF": 440,
+"durF": 147,
+"text": "Then he admitted something no dealmaker ever says out loud.",
+"see": "Donald Trump, 1987 (Donahue)",
+"grade": "warm",
+"type": "video",
+"pillar": true,
+"file": "clips/trump_scene_01_01.mp4",
+"handleF": 15,
+"scan": true,
+"bw": false,
+"words": [
+{
+"w": "Then",
+"f": 3
+},
+{
+"w": "he",
+"f": 14
+},
+{
+"w": "admitted",
+"f": 26
+},
+{
+"w": "something",
+"f": 38
+},
+{
+"w": "no",
+"f": 50
+},
+{
+"w": "dealmaker",
+"f": 64
+},
+{
+"w": "ever",
+"f": 82
+},
+{
+"w": "says",
+"f": 97
+},
+{
+"w": "out",
+"f": 107
+},
+{
+"w": "loud.",
+"f": 114
+}
+]
+},
+{
+"id": "01-07",
+"scene": 1,
+"startF": 587,
+"durF": 75,
+"text": "\"I can never justify the price I paid,",
+"see": "ad text: 'I can never justify the price I paid'",
+"grade": "warm",
+"type": "gfx",
+"kind": "ad_quote4",
+"states": [],
+"words": [
+{
+"w": "\"I",
+"f": 3
+},
+{
+"w": "can",
+"f": 4
+},
+{
+"w": "never",
+"f": 11
+},
+{
+"w": "justify",
+"f": 24
+},
+{
+"w": "the",
+"f": 41
+},
+{
+"w": "price",
+"f": 47
+},
+{
+"w": "I",
+"f": 54
+},
+{
+"w": "paid,",
+"f": 61
+}
+]
+},
+{
+"id": "01-08",
+"scene": 1,
+"startF": 662,
+"durF": 94,
+"text": "no matter how successful the Plaza becomes.\"",
+"see": "ad text continues",
+"grade": "warm",
+"type": "gfx",
+"kind": "ad_quote5",
+"states": [],
+"words": [
+{
+"w": "no",
+"f": 3
+},
+{
+"w": "matter",
+"f": 9
+},
+{
+"w": "how",
+"f": 15
+},
+{
+"w": "successful",
+"f": 26
+},
+{
+"w": "the",
+"f": 42
+},
+{
+"w": "Plaza",
+"f": 51
+},
+{
+"w": "becomes.\"",
+"f": 59
+}
+]
+},
+{
+"id": "01-09",
+"scene": 1,
+"startF": 756,
+"durF": 46,
+"text": "He was right.",
+"see": "the Plaza",
+"grade": "warm",
+"type": "photo",
+"file": "assets/trump-plaza/img/plaza90s_3.jpg",
+"move": "panR",
+"bw": false,
+"words": [
+{
+"w": "He",
+"f": 4
+},
+{
+"w": "was",
+"f": 12
+},
+{
+"w": "right.",
+"f": 20
+}
+]
+},
+{
+"id": "01-10",
+"scene": 1,
+"startF": 802,
+"durF": 92,
+"text": "Four years later, the Plaza was in bankruptcy court.",
+"see": "'1992 - BANKRUPTCY COURT' date card",
+"grade": "warm",
+"type": "gfx",
+"kind": "mini_headline_1992",
+"states": [],
+"words": [
+{
+"w": "Four",
+"f": 3
+},
+{
+"w": "years",
+"f": 12
+},
+{
+"w": "later,",
+"f": 19
+},
+{
+"w": "the",
+"f": 36
+},
+{
+"w": "Plaza",
+"f": 39
+},
+{
+"w": "was",
+"f": 45
+},
+{
+"w": "in",
+"f": 54
+},
+{
+"w": "bankruptcy",
+"f": 58
+},
+{
+"w": "court.",
+"f": 68
+}
+]
+},
+{
+"id": "01-11",
+"scene": 1,
+"startF": 894,
+"durF": 110,
+"text": "Seven years later, it was sold to a Singapore billionaire and a Saudi prince",
+"see": "Singapore skyline (the Singapore billionaire)",
+"grade": "warm",
+"type": "video",
+"pillar": false,
+"file": "stock/trump_01-11.mp4",
+"handleF": 0,
+"scan": false,
+"bw": false,
+"words": [
+{
+"w": "Seven",
+"f": 4
+},
+{
+"w": "years",
+"f": 10
+},
+{
+"w": "later,",
+"f": 17
+},
+{
+"w": "it",
+"f": 29
+},
+{
+"w": "was",
+"f": 32
+},
+{
+"w": "sold",
+"f": 35
+},
+{
+"w": "to",
+"f": 41
+},
+{
+"w": "a",
+"f": 47
+},
+{
+"w": "Singapore",
+"f": 52
+},
+{
+"w": "billionaire",
+"f": 61
+},
+{
+"w": "and",
+"f": 78
+},
+{
+"w": "a",
+"f": 87
+},
+{
+"w": "Saudi",
+"f": 95
+},
+{
+"w": "prince",
+"f": 101
+}
+]
+},
+{
+"id": "01-12",
+"scene": 1,
+"startF": 1004,
+"durF": 119,
+"text": "for eighty-three million dollars less than he'd paid.",
+"see": "-$83,000,000 flashes red",
+"grade": "warm",
+"type": "gfx",
+"kind": "stat_minus83",
+"states": [],
+"words": [
+{
+"w": "for",
+"f": 3
+},
+{
+"w": "eighty-three",
+"f": 12
+},
+{
+"w": "million",
+"f": 35
+},
+{
+"w": "dollars",
+"f": 51
+},
+{
+"w": "less",
+"f": 51
+},
+{
+"w": "than",
+"f": 75
+},
+{
+"w": "he'd",
+"f": 89
+},
+{
+"w": "paid.",
+"f": 96
+}
+]
+},
+{
+"id": "01-13",
+"scene": 1,
+"startF": 1123,
+"durF": 116,
+"text": "Along the way, Trump says he pointed at a man begging on Fifth Avenue",
+"see": "Fifth Avenue street sign and crowds",
+"grade": "warm",
+"type": "video",
+"pillar": false,
+"file": "stock/trump_01-13.mp4",
+"handleF": 0,
+"scan": false,
+"bw": false,
+"words": [
+{
+"w": "Along",
+"f": 4
+},
+{
+"w": "the",
+"f": 11
+},
+{
+"w": "way,",
+"f": 16
+},
+{
+"w": "Trump",
+"f": 31
+},
+{
+"w": "says",
+"f": 32
+},
+{
+"w": "he",
+"f": 37
+},
+{
+"w": "pointed",
+"f": 45
+},
+{
+"w": "at",
+"f": 52
+},
+{
+"w": "a",
+"f": 60
+},
+{
+"w": "man",
+"f": 63
+},
+{
+"w": "begging",
+"f": 67
+},
+{
+"w": "on",
+"f": 81
+},
+{
+"w": "Fifth",
+"f": 90
+},
+{
+"w": "Avenue",
+"f": 96
+}
+]
+},
+{
+"id": "01-14",
+"scene": 1,
+"startF": 1239,
+"durF": 97,
+"text": "and said that man was worth more than he was.",
+"see": "silhouette of a man on a sidewalk (no real face)",
+"grade": "warm",
+"type": "gfx",
+"kind": "silhouette",
+"states": [],
+"words": [
+{
+"w": "and",
+"f": 4
+},
+{
+"w": "said",
+"f": 6
+},
+{
+"w": "that",
+"f": 10
+},
+{
+"w": "man",
+"f": 20
+},
+{
+"w": "was",
+"f": 30
+},
+{
+"w": "worth",
+"f": 37
+},
+{
+"w": "more",
+"f": 44
+},
+{
+"w": "than",
+"f": 56
+},
+{
+"w": "he",
+"f": 63
+},
+{
+"w": "was.",
+"f": 68
+}
+]
+},
+{
+"id": "01-15",
+"scene": 1,
+"startF": 1336,
+"durF": 114,
+"text": "And when the buyers finally sat down to negotiate inside the Plaza,",
+"see": "a negotiating table",
+"grade": "warm",
+"type": "video",
+"pillar": false,
+"file": "stock/trump_01-15.mp4",
+"handleF": 0,
+"scan": false,
+"bw": false,
+"words": [
+{
+"w": "And",
+"f": 3
+},
+{
+"w": "when",
+"f": 6
+},
+{
+"w": "the",
+"f": 9
+},
+{
+"w": "buyers",
+"f": 13
+},
+{
+"w": "finally",
+"f": 21
+},
+{
+"w": "sat",
+"f": 37
+},
+{
+"w": "down",
+"f": 48
+},
+{
+"w": "to",
+"f": 55
+},
+{
+"w": "negotiate",
+"f": 60
+},
+{
+"w": "inside",
+"f": 73
+},
+{
+"w": "the",
+"f": 90
+},
+{
+"w": "Plaza,",
+"f": 96
+}
+]
+},
+{
+"id": "01-16",
+"scene": 1,
+"startF": 1450,
+"durF": 155,
+"text": "one of Trump's own people was reportedly hiding behind a fake wall, listening.",
+"see": "a wall with a keyhole / someone listening behind it",
+"grade": "warm",
+"type": "gfx",
+"kind": "fake_wall",
+"states": [],
+"words": [
+{
+"w": "one",
+"f": 3
+},
+{
+"w": "of",
+"f": 7
+},
+{
+"w": "Trump's",
+"f": 12
+},
+{
+"w": "own",
+"f": 21
+},
+{
+"w": "people",
+"f": 30
+},
+{
+"w": "was",
+"f": 42
+},
+{
+"w": "reportedly",
+"f": 48
+},
+{
+"w": "hiding",
+"f": 62
+},
+{
+"w": "behind",
+"f": 75
+},
+{
+"w": "a",
+"f": 90
+},
+{
+"w": "fake",
+"f": 95
+},
+{
+"w": "wall,",
+"f": 105
+},
+{
+"w": "listening.",
+"f": 117
+}
+]
+},
+{
+"id": "01-17",
+"scene": 1,
+"startF": 1605,
+"durF": 101,
+"text": "So how does the most famous dealmaker in New York lose",
+"see": "Trump in 1988 (the dealmaker)",
+"grade": "warm",
+"type": "video",
+"pillar": true,
+"file": "clips/trump_scene_01_02.mp4",
+"handleF": 15,
+"scan": true,
+"bw": false,
+"words": [
+{
+"w": "So",
+"f": 4
+},
+{
+"w": "how",
+"f": 22
+},
+{
+"w": "does",
+"f": 34
+},
+{
+"w": "the",
+"f": 38
+},
+{
+"w": "most",
+"f": 41
+},
+{
+"w": "famous",
+"f": 47
+},
+{
+"w": "dealmaker",
+"f": 59
+},
+{
+"w": "in",
+"f": 75
+},
+{
+"w": "New",
+"f": 80
+},
+{
+"w": "York",
+"f": 83
+},
+{
+"w": "lose",
+"f": 91
+}
+]
+},
+{
+"id": "01-18",
+"scene": 1,
+"startF": 1706,
+"durF": 77,
+"text": "the most famous hotel in New York?",
+"see": "the Plaza lit at dusk over Central Park",
+"grade": "warm",
+"type": "photo",
+"file": "assets/trump-plaza/img/plaza_dusk_0.jpg",
+"move": "in",
+"bw": false,
+"words": [
+{
+"w": "the",
+"f": 3
+},
+{
+"w": "most",
+"f": 13
+},
+{
+"w": "famous",
+"f": 18
+},
+{
+"w": "hotel",
+"f": 27
+},
+{
+"w": "in",
+"f": 41
+},
+{
+"w": "New",
+"f": 48
+},
+{
+"w": "York?",
+"f": 53
+}
+]
+},
+{
+"id": "01-19",
+"scene": 1,
+"startF": 1783,
+"durF": 177,
+"text": "It comes down to one number. And by the end, you'll see exactly why that number could never work.",
+"see": "'ONE NUMBER' (blurred digits) / occupancy math teaser, blurred",
+"grade": "warm",
+"type": "gfx",
+"kind": "number_tease",
+"states": [
+[
+0,
+"one_number"
+],
+[
+61,
+"number_tease"
+]
+],
+"words": [
+{
+"w": "It",
+"f": 3
+},
+{
+"w": "comes",
+"f": 7
+},
+{
+"w": "down",
+"f": 13
+},
+{
+"w": "to",
+"f": 20
+},
+{
+"w": "one",
+"f": 26
+},
+{
+"w": "number.",
+"f": 37
+},
+{
+"w": "And",
+"f": 65
+},
+{
+"w": "by",
+"f": 67
+},
+{
+"w": "the",
+"f": 72
+},
+{
+"w": "end,",
+"f": 77
+},
+{
+"w": "you'll",
+"f": 91
+},
+{
+"w": "see",
+"f": 96
+},
+{
+"w": "exactly",
+"f": 101
+},
+{
+"w": "why",
+"f": 117
+},
+{
+"w": "that",
+"f": 130
+},
+{
+"w": "number",
+"f": 137
+},
+{
+"w": "could",
+"f": 147
+},
+{
+"w": "never",
+"f": 155
+},
+{
+"w": "work.",
+"f": 168
+}
+]
+},
+{
+"id": "01-20",
+"scene": 1,
+"startF": 1960,
+"durF": 30,
+"text": "",
+"see": "1s black",
+"grade": "warm",
+"type": "black",
+"words": []
+},
+{
+"id": "01-21",
+"scene": 1,
+"startF": 1990,
+"durF": 91,
+"text": "I'm Amuse, this is Senpai.",
+"see": "SENPAI channel card",
+"grade": "warm",
+"type": "gfx",
+"kind": "senpai_card",
+"states": [],
+"words": [
+{
+"w": "I'm",
+"f": 4
+},
+{
+"w": "Amuse,",
+"f": 13
+},
+{
+"w": "this",
+"f": 45
+},
+{
+"w": "is",
+"f": 49
+},
+{
+"w": "Senpai.",
+"f": 58
+}
+]
+},
+{
+"id": "01-22",
+"scene": 1,
+"startF": 2081,
+"durF": 95,
+"text": "This is how Donald Trump lost the Plaza.",
+"see": "the Plaza from above at dusk",
+"grade": "warm",
+"type": "photo",
+"file": "assets/trump-plaza/img/palm_court_6.jpg",
+"move": "panL",
+"bw": false,
+"words": [
+{
+"w": "This",
+"f": 4
+},
+{
+"w": "is",
+"f": 8
+},
+{
+"w": "how",
+"f": 11
+},
+{
+"w": "Donald",
+"f": 16
+},
+{
+"w": "Trump",
+"f": 24
+},
+{
+"w": "lost",
+"f": 35
+},
+{
+"w": "the",
+"f": 48
+},
+{
+"w": "Plaza.",
+"f": 56
+}
+]
+},
+{
+"id": "card-73",
+"scene": 0,
+"startF": 2176,
+"durF": 78,
+"text": "",
+"see": "How Donald Trump Lost His $407 Million Plaza Hotel",
+"grade": "warm",
+"type": "card",
+"kind": "video_title",
+"title": "How Donald Trump Lost His $407 Million Plaza Hotel",
+"words": []
+},
+{
+"id": "card-76",
+"scene": 2,
+"startF": 2272,
+"durF": 54,
+"text": "",
+"see": "The Most Famous Hotel in America",
+"grade": "vintage",
+"type": "card",
+"kind": "chapter",
+"title": "The Most Famous Hotel in America",
+"words": []
+},
+{
+"id": "02-02",
+"scene": 2,
+"startF": 2326,
+"durF": 101,
+"text": "First, understand what he was buying.",
+"see": "the Plaza at dusk (hero, opens 02 on purpose)",
+"grade": "vintage",
+"type": "photo",
+"file": "assets/trump-plaza/img/plaza_dusk_3.jpg",
+"move": "in",
+"bw": false,
+"words": [
+{
+"w": "First,",
+"f": 18
+},
+{
+"w": "understand",
+"f": 58
+},
+{
+"w": "what",
+"f": 58
+},
+{
+"w": "he",
+"f": 73
+},
+{
+"w": "was",
+"f": 81
+},
+{
+"w": "buying.",
+"f": 86
+}
+]
+},
+{
+"id": "02-03",
+"scene": 2,
+"startF": 2427,
+"durF": 133,
+"text": "Because the Plaza isn't just a hotel. It's a character.",
+"see": "a Central Park carriage (New York character)",
+"grade": "vintage",
+"type": "video",
+"pillar": false,
+"file": "stock/trump_02-03.mp4",
+"handleF": 0,
+"scan": false,
+"bw": false,
+"words": [
+{
+"w": "Because",
+"f": 4
+},
+{
+"w": "the",
+"f": 13
+},
+{
+"w": "Plaza",
+"f": 18
+},
+{
+"w": "isn't",
+"f": 26
+},
+{
+"w": "just",
+"f": 43
+},
+{
+"w": "a",
+"f": 49
+},
+{
+"w": "hotel.",
+"f": 53
+},
+{
+"w": "It's",
+"f": 76
+},
+{
+"w": "a",
+"f": 85
+},
+{
+"w": "character.",
+"f": 97
+}
+]
+},
+{
+"id": "02-04",
+"scene": 2,
+"startF": 2560,
+"durF": 132,
+"text": "It opened in 1907, at the corner of Fifth Avenue and Central Park South.",
+"see": "the Plaza around 1907 (B&W) / Grand Army Plaza, Fifth Avenue at Central Park South",
+"grade": "vintage",
+"type": "video",
+"pillar": false,
+"file": "stock/trump_02-04.mp4",
+"handleF": 0,
+"scan": false,
+"bw": false,
+"words": [
+{
+"w": "It",
+"f": 4
+},
+{
+"w": "opened",
+"f": 9
+},
+{
+"w": "in",
+"f": 17
+},
+{
+"w": "1907,",
+"f": 22
+},
+{
+"w": "at",
+"f": 44
+},
+{
+"w": "the",
+"f": 55
+},
+{
+"w": "corner",
+"f": 58
+},
+{
+"w": "of",
+"f": 64
+},
+{
+"w": "Fifth",
+"f": 69
+},
+{
+"w": "Avenue",
+"f": 75
+},
+{
+"w": "and",
+"f": 87
+},
+{
+"w": "Central",
+"f": 93
+},
+{
+"w": "Park",
+"f": 104
+},
+{
+"w": "South.",
+"f": 111
+}
+]
+},
+{
+"id": "02-05",
+"scene": 2,
+"startF": 2692,
+"durF": 105,
+"text": "A French ch\u00e2teau, eighteen stories tall.",
+"see": "the chateau-style building, 18 stories",
+"grade": "vintage",
+"type": "photo",
+"file": "assets/trump-plaza/img/plaza1907_1.jpg",
+"move": "panR",
+"bw": true,
+"words": [
+{
+"w": "A",
+"f": 4
+},
+{
+"w": "French",
+"f": 7
+},
+{
+"w": "ch\u00e2teau,",
+"f": 19
+},
+{
+"w": "eighteen",
+"f": 40
+},
+{
+"w": "stories",
+"f": 60
+},
+{
+"w": "tall.",
+"f": 74
+}
+]
+},
+{
+"id": "02-06",
+"scene": 2,
+"startF": 2797,
+"durF": 141,
+"text": "F. Scott Fitzgerald put it in The Great Gatsby. Eloise lived on the top floor.",
+"see": "The Great Gatsby's Plaza suite scene / Eloise book cover",
+"grade": "vintage",
+"type": "video",
+"pillar": false,
+"file": "clips/trump_scene_02_01.mp4",
+"handleF": 15,
+"scan": false,
+"bw": false,
+"words": [
+{
+"w": "F.",
+"f": 3
+},
+{
+"w": "Scott",
+"f": 8
+},
+{
+"w": "Fitzgerald",
+"f": 13
+},
+{
+"w": "put",
+"f": 29
+},
+{
+"w": "it",
+"f": 42
+},
+{
+"w": "in",
+"f": 45
+},
+{
+"w": "The",
+"f": 47
+},
+{
+"w": "Great",
+"f": 49
+},
+{
+"w": "Gatsby.",
+"f": 57
+},
+{
+"w": "Eloise",
+"f": 90
+},
+{
+"w": "lived",
+"f": 99
+},
+{
+"w": "on",
+"f": 108
+},
+{
+"w": "the",
+"f": 112
+},
+{
+"w": "top",
+"f": 116
+},
+{
+"w": "floor.",
+"f": 121
+}
+]
+},
+{
+"id": "02-07",
+"scene": 2,
+"startF": 2938,
+"durF": 96,
+"text": "The Beatles stayed there on their first trip to America.",
+"see": "the Beatles in their Plaza suite, 1964",
+"grade": "vintage",
+"type": "video",
+"pillar": true,
+"file": "clips/trump_scene_02_02.mp4",
+"handleF": 0,
+"scan": false,
+"bw": true,
+"words": [
+{
+"w": "The",
+"f": 3
+},
+{
+"w": "Beatles",
+"f": 7
+},
+{
+"w": "stayed",
+"f": 19
+},
+{
+"w": "there",
+"f": 30
+},
+{
+"w": "on",
+"f": 37
+},
+{
+"w": "their",
+"f": 41
+},
+{
+"w": "first",
+"f": 46
+},
+{
+"w": "trip",
+"f": 52
+},
+{
+"w": "to",
+"f": 58
+},
+{
+"w": "America.",
+"f": 63
+}
+]
+},
+{
+"id": "02-08",
+"scene": 2,
+"startF": 3034,
+"durF": 102,
+"text": "Truman Capote threw his Black and White Ball in the ballroom.",
+"see": "masked guests at the Black and White Ball, 1966",
+"grade": "vintage",
+"type": "video",
+"pillar": false,
+"file": "clips/trump_scene_02_03.mp4",
+"handleF": 15,
+"scan": false,
+"bw": true,
+"words": [
+{
+"w": "Truman",
+"f": 3
+},
+{
+"w": "Capote",
+"f": 6
+},
+{
+"w": "threw",
+"f": 19
+},
+{
+"w": "his",
+"f": 28
+},
+{
+"w": "Black",
+"f": 34
+},
+{
+"w": "and",
+"f": 46
+},
+{
+"w": "White",
+"f": 51
+},
+{
+"w": "Ball",
+"f": 58
+},
+{
+"w": "in",
+"f": 69
+},
+{
+"w": "the",
+"f": 76
+},
+{
+"w": "ballroom.",
+"f": 79
+}
+]
+},
+{
+"id": "02-09",
+"scene": 2,
+"startF": 3136,
+"durF": 92,
+"text": "In 1985, the world's finance ministers even",
+"see": "finance ministers meeting in 1985",
+"grade": "vintage",
+"type": "photo",
+"file": "assets/trump-plaza/img/plaza_accord_3.jpg",
+"move": "in",
+"bw": false,
+"words": [
+{
+"w": "In",
+"f": 4
+},
+{
+"w": "1985,",
+"f": 13
+},
+{
+"w": "the",
+"f": 48
+},
+{
+"w": "world's",
+"f": 49
+},
+{
+"w": "finance",
+"f": 60
+},
+{
+"w": "ministers",
+"f": 72
+},
+{
+"w": "even",
+"f": 86
+}
+]
+},
+{
+"id": "02-10",
+"scene": 2,
+"startF": 3228,
+"durF": 191,
+"text": "signed a deal there to push down the dollar. They named it after the building. The Plaza Accord.",
+"see": "dollar sign pushed down -> 'THE PLAZA ACCORD - 1985'",
+"grade": "vintage",
+"type": "gfx",
+"kind": "plaza_accord",
+"states": [],
+"words": [
+{
+"w": "signed",
+"f": 4
+},
+{
+"w": "a",
+"f": 13
+},
+{
+"w": "deal",
+"f": 17
+},
+{
+"w": "there",
+"f": 26
+},
+{
+"w": "to",
+"f": 35
+},
+{
+"w": "push",
+"f": 39
+},
+{
+"w": "down",
+"f": 44
+},
+{
+"w": "the",
+"f": 51
+},
+{
+"w": "dollar.",
+"f": 55
+},
+{
+"w": "They",
+"f": 79
+},
+{
+"w": "named",
+"f": 80
+},
+{
+"w": "it",
+"f": 85
+},
+{
+"w": "after",
+"f": 91
+},
+{
+"w": "the",
+"f": 102
+},
+{
+"w": "building.",
+"f": 109
+},
+{
+"w": "The",
+"f": 130
+},
+{
+"w": "Plaza",
+"f": 134
+},
+{
+"w": "Accord.",
+"f": 152
+}
+]
+},
+{
+"id": "02-11",
+"scene": 2,
+"startF": 3419,
+"durF": 110,
+"text": "A year later, it became a National Historic Landmark.",
+"see": "timeline 1907 -> 1964 -> 1966 -> 1985 -> 1986 Landmark",
+"grade": "vintage",
+"type": "gfx",
+"kind": "timeline_02",
+"states": [],
+"words": [
+{
+"w": "A",
+"f": 4
+},
+{
+"w": "year",
+"f": 8
+},
+{
+"w": "later,",
+"f": 12
+},
+{
+"w": "it",
+"f": 24
+},
+{
+"w": "became",
+"f": 30
+},
+{
+"w": "a",
+"f": 36
+},
+{
+"w": "National",
+"f": 42
+},
+{
+"w": "Historic",
+"f": 53
+},
+{
+"w": "Landmark.",
+"f": 69
+}
+]
+},
+{
+"id": "02-12",
+"scene": 2,
+"startF": 3529,
+"durF": 127,
+"text": "Trump grew up across the river in Queens. He'd wanted it for years.",
+"see": "New York from the air, 1988 / young Trump with a building model",
+"grade": "vintage",
+"type": "video",
+"pillar": true,
+"file": "clips/trump_scene_02_04.mp4",
+"handleF": 15,
+"scan": true,
+"bw": false,
+"words": [
+{
+"w": "Trump",
+"f": 4
+},
+{
+"w": "grew",
+"f": 7
+},
+{
+"w": "up",
+"f": 16
+},
+{
+"w": "across",
+"f": 22
+},
+{
+"w": "the",
+"f": 30
+},
+{
+"w": "river",
+"f": 36
+},
+{
+"w": "in",
+"f": 40
+},
+{
+"w": "Queens.",
+"f": 47
+},
+{
+"w": "He'd",
+"f": 69
+},
+{
+"w": "wanted",
+"f": 76
+},
+{
+"w": "it",
+"f": 87
+},
+{
+"w": "for",
+"f": 92
+},
+{
+"w": "years.",
+"f": 98
+}
+]
+},
+{
+"id": "02-13",
+"scene": 2,
+"startF": 3656,
+"durF": 177,
+"text": "The problem? It wasn't for sale. Until suddenly, it was.",
+"see": "the Plaza (sepia) / 'FOR SALE - 1987' tag",
+"grade": "vintage",
+"type": "gfx",
+"kind": "for_sale",
+"states": [],
+"words": [
+{
+"w": "The",
+"f": 3
+},
+{
+"w": "problem?",
+"f": 8
+},
+{
+"w": "It",
+"f": 30
+},
+{
+"w": "wasn't",
+"f": 34
+},
+{
+"w": "for",
+"f": 40
+},
+{
+"w": "sale.",
+"f": 44
+},
+{
+"w": "Until",
+"f": 72
+},
+{
+"w": "suddenly,",
+"f": 80
+},
+{
+"w": "it",
+"f": 107
+},
+{
+"w": "was.",
+"f": 114
+}
+]
+},
+{
+"id": "card-128",
+"scene": 3,
+"startF": 3833,
+"durF": 54,
+"text": "",
+"see": "Thirty Minutes",
+"grade": "warm",
+"type": "card",
+"kind": "chapter",
+"title": "Thirty Minutes",
+"words": []
+},
+{
+"id": "03-02",
+"scene": 3,
+"startF": 3887,
+"durF": 159,
+"text": "In 1987, the Plaza's owners sold their entire hotel chain",
+"see": "Westin Hotels logo card (the old owners), uses img westin_0",
+"grade": "warm",
+"type": "gfx",
+"kind": "logo_westin",
+"states": [],
+"words": [
+{
+"w": "In",
+"f": 18
+},
+{
+"w": "1987,",
+"f": 31
+},
+{
+"w": "the",
+"f": 71
+},
+{
+"w": "Plaza's",
+"f": 75
+},
+{
+"w": "owners",
+"f": 93
+},
+{
+"w": "sold",
+"f": 99
+},
+{
+"w": "their",
+"f": 110
+},
+{
+"w": "entire",
+"f": 118
+},
+{
+"w": "hotel",
+"f": 137
+},
+{
+"w": "chain",
+"f": 153
+}
+]
+},
+{
+"id": "03-03",
+"scene": 3,
+"startF": 4046,
+"durF": 125,
+"text": "to a group led by the Texas billionaire Robert M. Bass.",
+"see": "Robert M. Bass",
+"grade": "warm",
+"type": "photo",
+"file": "assets/trump-plaza/img/bass_3.jpg",
+"move": "panL",
+"bw": false,
+"words": [
+{
+"w": "to",
+"f": 4
+},
+{
+"w": "a",
+"f": 9
+},
+{
+"w": "group",
+"f": 13
+},
+{
+"w": "led",
+"f": 18
+},
+{
+"w": "by",
+"f": 27
+},
+{
+"w": "the",
+"f": 33
+},
+{
+"w": "Texas",
+"f": 38
+},
+{
+"w": "billionaire",
+"f": 48
+},
+{
+"w": "Robert",
+"f": 65
+},
+{
+"w": "M.",
+"f": 88
+},
+{
+"w": "Bass.",
+"f": 113
+}
+]
+},
+{
+"id": "03-04",
+"scene": 3,
+"startF": 4171,
+"durF": 145,
+"text": "And Bass wasn't sentimental. He was a dealmaker.",
+"see": "Robert M. Bass (second photo) / 'DEAL' tiles and a handshake",
+"grade": "warm",
+"type": "video",
+"pillar": false,
+"file": "stock/trump_03-04.mp4",
+"handleF": 0,
+"scan": false,
+"bw": false,
+"words": [
+{
+"w": "And",
+"f": 3
+},
+{
+"w": "Bass",
+"f": 17
+},
+{
+"w": "wasn't",
+"f": 28
+},
+{
+"w": "sentimental.",
+"f": 41
+},
+{
+"w": "He",
+"f": 66
+},
+{
+"w": "was",
+"f": 75
+},
+{
+"w": "a",
+"f": 87
+},
+{
+"w": "dealmaker.",
+"f": 97
+}
+]
+},
+{
+"id": "03-05",
+"scene": 3,
+"startF": 4316,
+"durF": 115,
+"text": "According to The Real Deal, Trump negotiated with Bass's representative,",
+"see": "Trump, 1988",
+"grade": "warm",
+"type": "video",
+"pillar": true,
+"file": "clips/trump_scene_03_01.mp4",
+"handleF": 15,
+"scan": true,
+"bw": false,
+"words": [
+{
+"w": "According",
+"f": 4
+},
+{
+"w": "to",
+"f": 5
+},
+{
+"w": "The",
+"f": 14
+},
+{
+"w": "Real",
+"f": 21
+},
+{
+"w": "Deal,",
+"f": 29
+},
+{
+"w": "Trump",
+"f": 53
+},
+{
+"w": "negotiated",
+"f": 56
+},
+{
+"w": "with",
+"f": 72
+},
+{
+"w": "Bass's",
+"f": 81
+},
+{
+"w": "representative,",
+"f": 95
+}
+]
+},
+{
+"id": "03-06",
+"scene": 3,
+"startF": 4431,
+"durF": 85,
+"text": "Tom Barrack, in about thirty minutes.",
+"see": "Tom Barrack",
+"grade": "warm",
+"type": "photo",
+"file": "assets/trump-plaza/img/barrack_3.jpg",
+"move": "in",
+"bw": false,
+"words": [
+{
+"w": "Tom",
+"f": 4
+},
+{
+"w": "Barrack,",
+"f": 9
+},
+{
+"w": "in",
+"f": 28
+},
+{
+"w": "about",
+"f": 33
+},
+{
+"w": "thirty",
+"f": 40
+},
+{
+"w": "minutes.",
+"f": 55
+}
+]
+},
+{
+"id": "03-07",
+"scene": 3,
+"startF": 4516,
+"durF": 205,
+"text": "Forbes reports that Trump opened at three hundred and fifty million. Bass came back at four hundred and fifty. They met near the middle.",
+"see": "$350M (Trump) <-> $450M (Bass), slider meets near the middle",
+"grade": "warm",
+"type": "gfx",
+"kind": "nego_bar",
+"states": [],
+"words": [
+{
+"w": "Forbes",
+"f": 4
+},
+{
+"w": "reports",
+"f": 4
+},
+{
+"w": "that",
+"f": 17
+},
+{
+"w": "Trump",
+"f": 27
+},
+{
+"w": "opened",
+"f": 34
+},
+{
+"w": "at",
+"f": 46
+},
+{
+"w": "three",
+"f": 52
+},
+{
+"w": "hundred",
+"f": 58
+},
+{
+"w": "and",
+"f": 64
+},
+{
+"w": "fifty",
+"f": 69
+},
+{
+"w": "million.",
+"f": 75
+},
+{
+"w": "Bass",
+"f": 104
+},
+{
+"w": "came",
+"f": 112
+},
+{
+"w": "back",
+"f": 119
+},
+{
+"w": "at",
+"f": 127
+},
+{
+"w": "four",
+"f": 133
+},
+{
+"w": "hundred",
+"f": 137
+},
+{
+"w": "and",
+"f": 140
+},
+{
+"w": "fifty.",
+"f": 144
+},
+{
+"w": "They",
+"f": 169
+},
+{
+"w": "met",
+"f": 184
+},
+{
+"w": "near",
+"f": 190
+},
+{
+"w": "the",
+"f": 197
+},
+{
+"w": "middle.",
+"f": 202
+}
+]
+},
+{
+"id": "03-08",
+"scene": 3,
+"startF": 4721,
+"durF": 88,
+"text": "And Trump did something unusual.",
+"see": "pen signing a contract",
+"grade": "warm",
+"type": "video",
+"pillar": false,
+"file": "stock/trump_03-08.mp4",
+"handleF": 0,
+"scan": false,
+"bw": false,
+"words": [
+{
+"w": "And",
+"f": 3
+},
+{
+"w": "Trump",
+"f": 24
+},
+{
+"w": "did",
+"f": 32
+},
+{
+"w": "something",
+"f": 39
+},
+{
+"w": "unusual.",
+"f": 51
+}
+]
+},
+{
+"id": "03-09",
+"scene": 3,
+"startF": 4809,
+"durF": 98,
+"text": "He agreed to the deal with no contingencies.",
+"see": "'NO CONTINGENCIES' stamp",
+"grade": "warm",
+"type": "gfx",
+"kind": "stamp_nocont",
+"states": [],
+"words": [
+{
+"w": "He",
+"f": 4
+},
+{
+"w": "agreed",
+"f": 8
+},
+{
+"w": "to",
+"f": 20
+},
+{
+"w": "the",
+"f": 25
+},
+{
+"w": "deal",
+"f": 29
+},
+{
+"w": "with",
+"f": 34
+},
+{
+"w": "no",
+"f": 41
+},
+{
+"w": "contingencies.",
+"f": 59
+}
+]
+},
+{
+"id": "03-10",
+"scene": 3,
+"startF": 4907,
+"durF": 144,
+"text": "No escape hatches. If the numbers didn't work later, there was no way out.",
+"see": "a locked door, no way out",
+"grade": "warm",
+"type": "video",
+"pillar": false,
+"file": "stock/trump_03-10.mp4",
+"handleF": 0,
+"scan": false,
+"bw": false,
+"words": [
+{
+"w": "No",
+"f": 4
+},
+{
+"w": "escape",
+"f": 12
+},
+{
+"w": "hatches.",
+"f": 23
+},
+{
+"w": "If",
+"f": 45
+},
+{
+"w": "the",
+"f": 50
+},
+{
+"w": "numbers",
+"f": 54
+},
+{
+"w": "didn't",
+"f": 60
+},
+{
+"w": "work",
+"f": 67
+},
+{
+"w": "later,",
+"f": 73
+},
+{
+"w": "there",
+"f": 93
+},
+{
+"w": "was",
+"f": 95
+},
+{
+"w": "no",
+"f": 101
+},
+{
+"w": "way",
+"f": 113
+},
+{
+"w": "out.",
+"f": 120
+}
+]
+},
+{
+"id": "03-11",
+"scene": 3,
+"startF": 5051,
+"durF": 126,
+"text": "The hotel itself was reported at around three hundred and ninety million dollars.",
+"see": "'$390M hotel'",
+"grade": "warm",
+"type": "gfx",
+"kind": "price_card_1",
+"states": [],
+"words": [
+{
+"w": "The",
+"f": 4
+},
+{
+"w": "hotel",
+"f": 8
+},
+{
+"w": "itself",
+"f": 15
+},
+{
+"w": "was",
+"f": 24
+},
+{
+"w": "reported",
+"f": 35
+},
+{
+"w": "at",
+"f": 46
+},
+{
+"w": "around",
+"f": 53
+},
+{
+"w": "three",
+"f": 60
+},
+{
+"w": "hundred",
+"f": 67
+},
+{
+"w": "and",
+"f": 74
+},
+{
+"w": "ninety",
+"f": 81
+},
+{
+"w": "million",
+"f": 88
+},
+{
+"w": "dollars.",
+"f": 124
+}
+]
+},
+{
+"id": "03-12",
+"scene": 3,
+"startF": 5177,
+"durF": 225,
+"text": "Add a neighbouring building and the costs of the deal, and the package came to about four hundred and seven million. Reporters at the time called it",
+"see": "'+ building + costs = ~$407M'",
+"grade": "warm",
+"type": "gfx",
+"kind": "price_card_2",
+"states": [],
+"words": [
+{
+"w": "Add",
+"f": 4
+},
+{
+"w": "a",
+"f": 9
+},
+{
+"w": "neighbouring",
+"f": 15
+},
+{
+"w": "building",
+"f": 23
+},
+{
+"w": "and",
+"f": 36
+},
+{
+"w": "the",
+"f": 48
+},
+{
+"w": "costs",
+"f": 53
+},
+{
+"w": "of",
+"f": 60
+},
+{
+"w": "the",
+"f": 67
+},
+{
+"w": "deal,",
+"f": 71
+},
+{
+"w": "and",
+"f": 86
+},
+{
+"w": "the",
+"f": 90
+},
+{
+"w": "package",
+"f": 93
+},
+{
+"w": "came",
+"f": 102
+},
+{
+"w": "to",
+"f": 110
+},
+{
+"w": "about",
+"f": 116
+},
+{
+"w": "four",
+"f": 122
+},
+{
+"w": "hundred",
+"f": 128
+},
+{
+"w": "and",
+"f": 133
+},
+{
+"w": "seven",
+"f": 139
+},
+{
+"w": "million.",
+"f": 144
+},
+{
+"w": "Reporters",
+"f": 190
+},
+{
+"w": "at",
+"f": 198
+},
+{
+"w": "the",
+"f": 203
+},
+{
+"w": "time",
+"f": 207
+},
+{
+"w": "called",
+"f": 213
+}
+]
+},
+{
+"id": "03-13",
+"scene": 3,
+"startF": 5402,
+"durF": 95,
+"text": "the most anyone had ever paid for a single hotel.",
+"see": "the Plaza (the record-price hotel)",
+"grade": "warm",
+"type": "photo",
+"file": "assets/trump-plaza/img/trump_plaza88_2.jpg",
+"move": "panR",
+"bw": false,
+"words": [
+{
+"w": "it",
+"f": 0
+},
+{
+"w": "the",
+"f": 4
+},
+{
+"w": "most",
+"f": 9
+},
+{
+"w": "anyone",
+"f": 21
+},
+{
+"w": "had",
+"f": 39
+},
+{
+"w": "ever",
+"f": 45
+},
+{
+"w": "paid",
+"f": 54
+},
+{
+"w": "for",
+"f": 63
+},
+{
+"w": "a",
+"f": 71
+},
+{
+"w": "single",
+"f": 77
+},
+{
+"w": "hotel.",
+"f": 85
+}
+]
+},
+{
+"id": "03-14",
+"scene": 3,
+"startF": 5497,
+"durF": 128,
+"text": "Around four hundred and ninety-five thousand dollars a room.",
+"see": "'~$495,000 per room'",
+"grade": "warm",
+"type": "gfx",
+"kind": "per_room",
+"states": [],
+"words": [
+{
+"w": "Around",
+"f": 4
+},
+{
+"w": "four",
+"f": 25
+},
+{
+"w": "hundred",
+"f": 35
+},
+{
+"w": "and",
+"f": 46
+},
+{
+"w": "ninety-five",
+"f": 57
+},
+{
+"w": "thousand",
+"f": 67
+},
+{
+"w": "dollars",
+"f": 78
+},
+{
+"w": "a",
+"f": 88
+},
+{
+"w": "room.",
+"f": 100
+}
+]
+},
+{
+"id": "03-15",
+"scene": 3,
+"startF": 5625,
+"durF": 149,
+"text": "That's the number in the title. But it isn't the number that sank him.",
+"see": "big gold '$407M' / $407M slides away, '?'",
+"grade": "warm",
+"type": "gfx",
+"kind": "big407_out",
+"states": [
+[
+0,
+"big407"
+],
+[
+62,
+"big407_out"
+]
+],
+"words": [
+{
+"w": "That's",
+"f": 4
+},
+{
+"w": "the",
+"f": 22
+},
+{
+"w": "number",
+"f": 31
+},
+{
+"w": "in",
+"f": 37
+},
+{
+"w": "the",
+"f": 43
+},
+{
+"w": "title.",
+"f": 47
+},
+{
+"w": "But",
+"f": 65
+},
+{
+"w": "it",
+"f": 73
+},
+{
+"w": "isn't",
+"f": 87
+},
+{
+"w": "the",
+"f": 97
+},
+{
+"w": "number",
+"f": 100
+},
+{
+"w": "that",
+"f": 105
+},
+{
+"w": "sank",
+"f": 112
+},
+{
+"w": "him.",
+"f": 122
+}
+]
+},
+{
+"id": "card-192",
+"scene": 0,
+"startF": 5774,
+"durF": 30,
+"text": "",
+"see": "black",
+"grade": "warm",
+"type": "card",
+"kind": "black",
+"title": "black",
+"words": []
+},
+{
+"id": "card-193",
+"scene": 4,
+"startF": 5804,
+"durF": 54,
+"text": "",
+"see": "The Number",
+"grade": "warm",
+"type": "card",
+"kind": "chapter",
+"title": "The Number",
+"words": []
+},
+{
+"id": "04-02",
+"scene": 4,
+"startF": 5858,
+"durF": 92,
+"text": "Here's how he paid for it.",
+"see": "hands counting cash",
+"grade": "warm",
+"type": "video",
+"pillar": false,
+"file": "stock/trump_04-02.mp4",
+"handleF": 0,
+"scan": false,
+"bw": false,
+"words": [
+{
+"w": "Here's",
+"f": 18
+},
+{
+"w": "how",
+"f": 48
+},
+{
+"w": "he",
+"f": 54
+},
+{
+"w": "paid",
+"f": 60
+},
+{
+"w": "for",
+"f": 67
+},
+{
+"w": "it.",
+"f": 74
+}
+]
+},
+{
+"id": "04-03",
+"scene": 4,
+"startF": 5950,
+"durF": 93,
+"text": "Almost entirely with borrowed money.",
+"see": "stacks of borrowed money",
+"grade": "warm",
+"type": "video",
+"pillar": false,
+"file": "stock/trump_04-03.mp4",
+"handleF": 0,
+"scan": false,
+"bw": false,
+"words": [
+{
+"w": "Almost",
+"f": 3
+},
+{
+"w": "entirely",
+"f": 10
+},
+{
+"w": "with",
+"f": 34
+},
+{
+"w": "borrowed",
+"f": 51
+},
+{
+"w": "money.",
+"f": 66
+}
+]
+},
+{
+"id": "04-04",
+"scene": 4,
+"startF": 6043,
+"durF": 82,
+"text": "A group of banks led by Citibank lent him",
+"see": "the Citibank logo (1976-era wordmark), uses img citi_logo_1",
+"grade": "warm",
+"type": "gfx",
+"kind": "logo_citi",
+"states": [],
+"words": [
+{
+"w": "A",
+"f": 3
+},
+{
+"w": "group",
+"f": 7
+},
+{
+"w": "of",
+"f": 11
+},
+{
+"w": "banks",
+"f": 16
+},
+{
+"w": "led",
+"f": 28
+},
+{
+"w": "by",
+"f": 37
+},
+{
+"w": "Citibank",
+"f": 46
+},
+{
+"w": "lent",
+"f": 65
+},
+{
+"w": "him",
+"f": 80
+}
+]
+},
+{
+"id": "04-05",
+"scene": 4,
+"startF": 6125,
+"durF": 228,
+"text": "about four hundred and twenty-five million dollars. That's more than the price of the hotel. The extra was for renovations.",
+"see": "'$425M loan' bar longer than '$407M price' / renovation scaffolding",
+"grade": "warm",
+"type": "gfx",
+"kind": "loan_bar",
+"states": [],
+"words": [
+{
+"w": "about",
+"f": 3
+},
+{
+"w": "four",
+"f": 12
+},
+{
+"w": "hundred",
+"f": 21
+},
+{
+"w": "and",
+"f": 30
+},
+{
+"w": "twenty-five",
+"f": 39
+},
+{
+"w": "million",
+"f": 48
+},
+{
+"w": "dollars.",
+"f": 71
+},
+{
+"w": "That's",
+"f": 89
+},
+{
+"w": "more",
+"f": 102
+},
+{
+"w": "than",
+"f": 114
+},
+{
+"w": "the",
+"f": 122
+},
+{
+"w": "price",
+"f": 126
+},
+{
+"w": "of",
+"f": 132
+},
+{
+"w": "the",
+"f": 137
+},
+{
+"w": "hotel.",
+"f": 140
+},
+{
+"w": "The",
+"f": 162
+},
+{
+"w": "extra",
+"f": 168
+},
+{
+"w": "was",
+"f": 180
+},
+{
+"w": "for",
+"f": 188
+},
+{
+"w": "renovations.",
+"f": 194
+}
+]
+},
+{
+"id": "04-06",
+"scene": 4,
+"startF": 6353,
+"durF": 188,
+"text": "And one hundred and twenty-five million of that loan was personally guaranteed by Trump.",
+"see": "'$125M personally guaranteed' segment lights gold, 'TRUMP'",
+"grade": "warm",
+"type": "gfx",
+"kind": "guarantee_bar",
+"states": [],
+"words": [
+{
+"w": "And",
+"f": 4
+},
+{
+"w": "one",
+"f": 8
+},
+{
+"w": "hundred",
+"f": 18
+},
+{
+"w": "and",
+"f": 28
+},
+{
+"w": "twenty-five",
+"f": 38
+},
+{
+"w": "million",
+"f": 48
+},
+{
+"w": "of",
+"f": 69
+},
+{
+"w": "that",
+"f": 84
+},
+{
+"w": "loan",
+"f": 94
+},
+{
+"w": "was",
+"f": 104
+},
+{
+"w": "personally",
+"f": 115
+},
+{
+"w": "guaranteed",
+"f": 140
+},
+{
+"w": "by",
+"f": 157
+},
+{
+"w": "Trump.",
+"f": 171
+}
+]
+},
+{
+"id": "04-07",
+"scene": 4,
+"startF": 6541,
+"durF": 116,
+"text": "So if the Plaza couldn't pay, the banks could come after him.",
+"see": "a bank building",
+"grade": "warm",
+"type": "video",
+"pillar": false,
+"file": "stock/trump_04-07.mp4",
+"handleF": 0,
+"scan": false,
+"bw": false,
+"words": [
+{
+"w": "So",
+"f": 4
+},
+{
+"w": "if",
+"f": 10
+},
+{
+"w": "the",
+"f": 15
+},
+{
+"w": "Plaza",
+"f": 19
+},
+{
+"w": "couldn't",
+"f": 27
+},
+{
+"w": "pay,",
+"f": 42
+},
+{
+"w": "the",
+"f": 61
+},
+{
+"w": "banks",
+"f": 64
+},
+{
+"w": "could",
+"f": 72
+},
+{
+"w": "come",
+"f": 81
+},
+{
+"w": "after",
+"f": 88
+},
+{
+"w": "him.",
+"f": 97
+}
+]
+},
+{
+"id": "04-08",
+"scene": 4,
+"startF": 6657,
+"durF": 154,
+"text": "His other buildings. His cash. His name. Now here's the number.",
+"see": "Trump Tower, 1988 / 'TRUMP TOWER' lettering",
+"grade": "warm",
+"type": "video",
+"pillar": true,
+"file": "clips/trump_scene_04_01.mp4",
+"handleF": 15,
+"scan": true,
+"bw": false,
+"words": [
+{
+"w": "His",
+"f": 4
+},
+{
+"w": "other",
+"f": 8
+},
+{
+"w": "buildings.",
+"f": 20
+},
+{
+"w": "His",
+"f": 38
+},
+{
+"w": "cash.",
+"f": 43
+},
+{
+"w": "His",
+"f": 68
+},
+{
+"w": "name.",
+"f": 74
+},
+{
+"w": "Now",
+"f": 109
+},
+{
+"w": "here's",
+"f": 118
+},
+{
+"w": "the",
+"f": 130
+},
+{
+"w": "number.",
+"f": 134
+}
+]
+},
+{
+"id": "04-09",
+"scene": 4,
+"startF": 6811,
+"durF": 161,
+"text": "According to biographers Michael Kranish and Marc Fisher, to cover the interest on that debt,",
+"see": "'Trump Revealed' (Kranish & Fisher) source card",
+"grade": "warm",
+"type": "gfx",
+"kind": "book_card",
+"states": [],
+"words": [
+{
+"w": "According",
+"f": 4
+},
+{
+"w": "to",
+"f": 4
+},
+{
+"w": "biographers",
+"f": 12
+},
+{
+"w": "Michael",
+"f": 27
+},
+{
+"w": "Kranish",
+"f": 40
+},
+{
+"w": "and",
+"f": 55
+},
+{
+"w": "Marc",
+"f": 63
+},
+{
+"w": "Fisher,",
+"f": 70
+},
+{
+"w": "to",
+"f": 96
+},
+{
+"w": "cover",
+"f": 97
+},
+{
+"w": "the",
+"f": 106
+},
+{
+"w": "interest",
+"f": 112
+},
+{
+"w": "on",
+"f": 125
+},
+{
+"w": "that",
+"f": 137
+},
+{
+"w": "debt,",
+"f": 144
+}
+]
+},
+{
+"id": "04-10",
+"scene": 4,
+"startF": 6972,
+"durF": 122,
+"text": "the Plaza needed to fill every one of its roughly eight hundred rooms,",
+"see": "~800 room icons all lighting up",
+"grade": "warm",
+"type": "gfx",
+"kind": "room_grid",
+"states": [],
+"words": [
+{
+"w": "the",
+"f": 4
+},
+{
+"w": "Plaza",
+"f": 7
+},
+{
+"w": "needed",
+"f": 16
+},
+{
+"w": "to",
+"f": 24
+},
+{
+"w": "fill",
+"f": 31
+},
+{
+"w": "every",
+"f": 38
+},
+{
+"w": "one",
+"f": 57
+},
+{
+"w": "of",
+"f": 68
+},
+{
+"w": "its",
+"f": 76
+},
+{
+"w": "roughly",
+"f": 81
+},
+{
+"w": "eight",
+"f": 92
+},
+{
+"w": "hundred",
+"f": 100
+},
+{
+"w": "rooms,",
+"f": 107
+}
+]
+},
+{
+"id": "04-11",
+"scene": 4,
+"startF": 7094,
+"durF": 137,
+"text": "every single night of the year, at about five hundred dollars a night.",
+"see": "'x 365 nights', 'x $500'",
+"grade": "warm",
+"type": "gfx",
+"kind": "x365",
+"states": [],
+"words": [
+{
+"w": "every",
+"f": 4
+},
+{
+"w": "single",
+"f": 29
+},
+{
+"w": "night",
+"f": 40
+},
+{
+"w": "of",
+"f": 48
+},
+{
+"w": "the",
+"f": 52
+},
+{
+"w": "year,",
+"f": 57
+},
+{
+"w": "at",
+"f": 65
+},
+{
+"w": "about",
+"f": 77
+},
+{
+"w": "five",
+"f": 83
+},
+{
+"w": "hundred",
+"f": 90
+},
+{
+"w": "dollars",
+"f": 98
+},
+{
+"w": "a",
+"f": 105
+},
+{
+"w": "night.",
+"f": 119
+}
+]
+},
+{
+"id": "04-12",
+"scene": 4,
+"startF": 7231,
+"durF": 103,
+"text": "At the time, the Plaza charged less than half that.",
+"see": "'$500' vs 'Plaza's real rate: less than half'",
+"grade": "warm",
+"type": "gfx",
+"kind": "real_rate",
+"states": [],
+"words": [
+{
+"w": "At",
+"f": 3
+},
+{
+"w": "the",
+"f": 9
+},
+{
+"w": "time,",
+"f": 13
+},
+{
+"w": "the",
+"f": 25
+},
+{
+"w": "Plaza",
+"f": 30
+},
+{
+"w": "charged",
+"f": 39
+},
+{
+"w": "less",
+"f": 54
+},
+{
+"w": "than",
+"f": 63
+},
+{
+"w": "half",
+"f": 70
+},
+{
+"w": "that.",
+"f": 78
+}
+]
+},
+{
+"id": "04-13",
+"scene": 4,
+"startF": 7334,
+"durF": 106,
+"text": "Think about what that means. Not ninety percent full.",
+"see": "occupancy meter: 90% crossed out",
+"grade": "warm",
+"type": "gfx",
+"kind": "meter90",
+"states": [],
+"words": [
+{
+"w": "Think",
+"f": 3
+},
+{
+"w": "about",
+"f": 9
+},
+{
+"w": "what",
+"f": 19
+},
+{
+"w": "that",
+"f": 25
+},
+{
+"w": "means.",
+"f": 30
+},
+{
+"w": "Not",
+"f": 54
+},
+{
+"w": "ninety",
+"f": 60
+},
+{
+"w": "percent",
+"f": 74
+},
+{
+"w": "full.",
+"f": 89
+}
+]
+},
+{
+"id": "04-14",
+"scene": 4,
+"startF": 7440,
+"durF": 54,
+"text": "One hundred percent.",
+"see": "meter full: 100%",
+"grade": "warm",
+"type": "gfx",
+"kind": "meter100",
+"states": [],
+"words": [
+{
+"w": "One",
+"f": 4
+},
+{
+"w": "hundred",
+"f": 22
+},
+{
+"w": "percent.",
+"f": 40
+}
+]
+},
+{
+"id": "04-15",
+"scene": 4,
+"startF": 7494,
+"durF": 141,
+"text": "Every night. Christmas, January, a rainy Tuesday in February.",
+"see": "calendar flips: Christmas / January / a rainy Tuesday in February",
+"grade": "warm",
+"type": "gfx",
+"kind": "calendar_flip",
+"states": [],
+"words": [
+{
+"w": "Every",
+"f": 4
+},
+{
+"w": "night.",
+"f": 24
+},
+{
+"w": "Christmas,",
+"f": 51
+},
+{
+"w": "January,",
+"f": 76
+},
+{
+"w": "a",
+"f": 89
+},
+{
+"w": "rainy",
+"f": 100
+},
+{
+"w": "Tuesday",
+"f": 107
+},
+{
+"w": "in",
+"f": 122
+},
+{
+"w": "February.",
+"f": 131
+}
+]
+},
+{
+"id": "04-16",
+"scene": 4,
+"startF": 7635,
+"durF": 73,
+"text": "At double the price.",
+"see": "'x2 the price'",
+"grade": "warm",
+"type": "gfx",
+"kind": "x2",
+"states": [],
+"words": [
+{
+"w": "At",
+"f": 4
+},
+{
+"w": "double",
+"f": 21
+},
+{
+"w": "the",
+"f": 37
+},
+{
+"w": "price.",
+"f": 49
+}
+]
+},
+{
+"id": "04-17",
+"scene": 4,
+"startF": 7708,
+"durF": 70,
+"text": "No hotel on Earth does that.",
+"see": "everything snaps to black, 1s silence",
+"grade": "warm",
+"type": "gfx",
+"kind": "snap_black",
+"states": [],
+"words": [
+{
+"w": "No",
+"f": 4
+},
+{
+"w": "hotel",
+"f": 12
+},
+{
+"w": "on",
+"f": 24
+},
+{
+"w": "Earth",
+"f": 31
+},
+{
+"w": "does",
+"f": 38
+},
+{
+"w": "that.",
+"f": 48
+}
+]
+},
+{
+"id": "04-18",
+"scene": 4,
+"startF": 7778,
+"durF": 206,
+"text": "One later estimate put the price at more than twenty-five times what the hotel was expected to earn in a year.",
+"see": "'25x' expected yearly earnings",
+"grade": "warm",
+"type": "gfx",
+"kind": "stat25x",
+"states": [],
+"words": [
+{
+"w": "One",
+"f": 4
+},
+{
+"w": "later",
+"f": 12
+},
+{
+"w": "estimate",
+"f": 20
+},
+{
+"w": "put",
+"f": 30
+},
+{
+"w": "the",
+"f": 38
+},
+{
+"w": "price",
+"f": 42
+},
+{
+"w": "at",
+"f": 50
+},
+{
+"w": "more",
+"f": 56
+},
+{
+"w": "than",
+"f": 61
+},
+{
+"w": "twenty-five",
+"f": 68
+},
+{
+"w": "times",
+"f": 92
+},
+{
+"w": "what",
+"f": 109
+},
+{
+"w": "the",
+"f": 123
+},
+{
+"w": "hotel",
+"f": 126
+},
+{
+"w": "was",
+"f": 136
+},
+{
+"w": "expected",
+"f": 141
+},
+{
+"w": "to",
+"f": 152
+},
+{
+"w": "earn",
+"f": 160
+},
+{
+"w": "in",
+"f": 167
+},
+{
+"w": "a",
+"f": 176
+},
+{
+"w": "year.",
+"f": 180
+}
+]
+},
+{
+"id": "04-19",
+"scene": 4,
+"startF": 7984,
+"durF": 100,
+"text": "So why buy it at all?",
+"see": "Trump at his desk, 1980s",
+"grade": "warm",
+"type": "photo",
+"file": "assets/trump-plaza/img/trump88b_1.jpg",
+"move": "in",
+"bw": false,
+"words": [
+{
+"w": "So",
+"f": 3
+},
+{
+"w": "why",
+"f": 12
+},
+{
+"w": "buy",
+"f": 27
+},
+{
+"w": "it",
+"f": 36
+},
+{
+"w": "at",
+"f": 41
+},
+{
+"w": "all?",
+"f": 45
+}
+]
+},
+{
+"id": "card-269",
+"scene": 5,
+"startF": 8084,
+"durF": 54,
+"text": "",
+"see": "Why He Bought It",
+"grade": "golden",
+"type": "card",
+"kind": "chapter",
+"title": "Why He Bought It",
+"words": []
+},
+{
+"id": "05-02",
+"scene": 5,
+"startF": 8138,
+"durF": 131,
+"text": "Because to Trump, the Plaza wasn't a spreadsheet.",
+"see": "a spreadsheet",
+"grade": "golden",
+"type": "video",
+"pillar": false,
+"file": "stock/trump_05-02.mp4",
+"handleF": 0,
+"scan": false,
+"bw": false,
+"words": [
+{
+"w": "Because",
+"f": 18
+},
+{
+"w": "to",
+"f": 41
+},
+{
+"w": "Trump,",
+"f": 44
+},
+{
+"w": "the",
+"f": 66
+},
+{
+"w": "Plaza",
+"f": 69
+},
+{
+"w": "wasn't",
+"f": 83
+},
+{
+"w": "a",
+"f": 98
+},
+{
+"w": "spreadsheet.",
+"f": 104
+}
+]
+},
+{
+"id": "05-03",
+"scene": 5,
+"startF": 8269,
+"durF": 82,
+"text": "It was a trophy.",
+"see": "Donald and Ivana Trump, late 1980s (B&W)",
+"grade": "golden",
+"type": "photo",
+"file": "assets/trump-plaza/img/ivana_plaza_0.jpg",
+"move": "panL",
+"bw": false,
+"words": [
+{
+"w": "It",
+"f": 4
+},
+{
+"w": "was",
+"f": 7
+},
+{
+"w": "a",
+"f": 18
+},
+{
+"w": "trophy.",
+"f": 31
+}
+]
+},
+{
+"id": "05-04",
+"scene": 5,
+"startF": 8351,
+"durF": 147,
+"text": "\"I was in love with it,\" he said later. \"I tore myself up to get the Plaza.\"",
+"see": "quote card",
+"grade": "golden",
+"type": "quote",
+"quote": "I was in love with it... I tore myself up to get the Plaza.",
+"words": [
+{
+"w": "\"I",
+"f": 3
+},
+{
+"w": "was",
+"f": 7
+},
+{
+"w": "in",
+"f": 11
+},
+{
+"w": "love",
+"f": 15
+},
+{
+"w": "with",
+"f": 24
+},
+{
+"w": "it,\"",
+"f": 31
+},
+{
+"w": "he",
+"f": 39
+},
+{
+"w": "said",
+"f": 45
+},
+{
+"w": "later.",
+"f": 50
+},
+{
+"w": "\"I",
+"f": 74
+},
+{
+"w": "tore",
+"f": 76
+},
+{
+"w": "myself",
+"f": 84
+},
+{
+"w": "up",
+"f": 97
+},
+{
+"w": "to",
+"f": 105
+},
+{
+"w": "get",
+"f": 110
+},
+{
+"w": "the",
+"f": 114
+},
+{
+"w": "Plaza.\"",
+"f": 119
+}
+]
+},
+{
+"id": "05-05",
+"scene": 5,
+"startF": 8498,
+"durF": 101,
+"text": "And it fit the moment. This was 1988.",
+"see": "Trump on Donahue, 1987",
+"grade": "golden",
+"type": "video",
+"pillar": true,
+"file": "clips/trump_scene_05_01.mp4",
+"handleF": 15,
+"scan": true,
+"bw": false,
+"words": [
+{
+"w": "And",
+"f": 3
+},
+{
+"w": "it",
+"f": 10
+},
+{
+"w": "fit",
+"f": 17
+},
+{
+"w": "the",
+"f": 25
+},
+{
+"w": "moment.",
+"f": 33
+},
+{
+"w": "This",
+"f": 53
+},
+{
+"w": "was",
+"f": 56
+},
+{
+"w": "1988.",
+"f": 62
+}
+]
+},
+{
+"id": "05-06",
+"scene": 5,
+"startF": 8599,
+"durF": 118,
+"text": "The Art of the Deal had come out the year before and become a bestseller.",
+"see": "The Art of the Deal cover, 1987",
+"grade": "golden",
+"type": "photo",
+"file": "assets/trump-plaza/img/art_of_deal_0.jpg",
+"move": "in",
+"bw": false,
+"words": [
+{
+"w": "The",
+"f": 4
+},
+{
+"w": "Art",
+"f": 7
+},
+{
+"w": "of",
+"f": 12
+},
+{
+"w": "the",
+"f": 16
+},
+{
+"w": "Deal",
+"f": 22
+},
+{
+"w": "had",
+"f": 30
+},
+{
+"w": "come",
+"f": 37
+},
+{
+"w": "out",
+"f": 43
+},
+{
+"w": "the",
+"f": 49
+},
+{
+"w": "year",
+"f": 53
+},
+{
+"w": "before",
+"f": 58
+},
+{
+"w": "and",
+"f": 71
+},
+{
+"w": "become",
+"f": 82
+},
+{
+"w": "a",
+"f": 89
+},
+{
+"w": "bestseller.",
+"f": 93
+}
+]
+},
+{
+"id": "05-07",
+"scene": 5,
+"startF": 8717,
+"durF": 84,
+"text": "In about two years, Trump bought the Plaza,",
+"see": "tower: '1988 Plaza' block on a 'debt' block",
+"grade": "golden",
+"type": "gfx",
+"kind": "tower_plaza",
+"states": [],
+"words": [
+{
+"w": "In",
+"f": 4
+},
+{
+"w": "about",
+"f": 8
+},
+{
+"w": "two",
+"f": 12
+},
+{
+"w": "years,",
+"f": 23
+},
+{
+"w": "Trump",
+"f": 45
+},
+{
+"w": "bought",
+"f": 50
+},
+{
+"w": "the",
+"f": 57
+},
+{
+"w": "Plaza,",
+"f": 63
+}
+]
+},
+{
+"id": "05-08",
+"scene": 5,
+"startF": 8801,
+"durF": 107,
+"text": "bought the Eastern Airlines shuttle and renamed it the Trump Shuttle,",
+"see": "a Trump Shuttle 727 taxiing",
+"grade": "golden",
+"type": "video",
+"pillar": true,
+"file": "clips/trump_scene_05_02.mp4",
+"handleF": 15,
+"scan": true,
+"bw": false,
+"words": [
+{
+"w": "bought",
+"f": 3
+},
+{
+"w": "the",
+"f": 7
+},
+{
+"w": "Eastern",
+"f": 14
+},
+{
+"w": "Airlines",
+"f": 27
+},
+{
+"w": "shuttle",
+"f": 44
+},
+{
+"w": "and",
+"f": 52
+},
+{
+"w": "renamed",
+"f": 62
+},
+{
+"w": "it",
+"f": 71
+},
+{
+"w": "the",
+"f": 79
+},
+{
+"w": "Trump",
+"f": 82
+},
+{
+"w": "Shuttle,",
+"f": 91
+}
+]
+},
+{
+"id": "05-09",
+"scene": 5,
+"startF": 8908,
+"durF": 96,
+"text": "and was finishing the Taj Mahal casino in Atlantic City.",
+"see": "Trump Taj Mahal sign, April 1990",
+"grade": "golden",
+"type": "video",
+"pillar": false,
+"file": "clips/trump_scene_05_03.mp4",
+"handleF": 15,
+"scan": true,
+"bw": false,
+"words": [
+{
+"w": "and",
+"f": 4
+},
+{
+"w": "was",
+"f": 14
+},
+{
+"w": "finishing",
+"f": 19
+},
+{
+"w": "the",
+"f": 32
+},
+{
+"w": "Taj",
+"f": 40
+},
+{
+"w": "Mahal",
+"f": 49
+},
+{
+"w": "casino",
+"f": 60
+},
+{
+"w": "in",
+"f": 71
+},
+{
+"w": "Atlantic",
+"f": 81
+},
+{
+"w": "City.",
+"f": 89
+}
+]
+},
+{
+"id": "05-10",
+"scene": 5,
+"startF": 9004,
+"durF": 109,
+"text": "All with heavy borrowing.",
+"see": "tower: book, Plaza, Shuttle, Taj on debt blocks",
+"grade": "golden",
+"type": "gfx",
+"kind": "tower_full",
+"states": [],
+"words": [
+{
+"w": "All",
+"f": 4
+},
+{
+"w": "with",
+"f": 30
+},
+{
+"w": "heavy",
+"f": 46
+},
+{
+"w": "borrowing.",
+"f": 63
+}
+]
+},
+{
+"id": "05-11",
+"scene": 5,
+"startF": 9113,
+"durF": 85,
+"text": "Each move on its own looked bold.",
+"see": "Trump arriving through the Taj opening crowd, 1990",
+"grade": "golden",
+"type": "video",
+"pillar": true,
+"file": "clips/trump_scene_05_04.mp4",
+"handleF": 15,
+"scan": true,
+"bw": false,
+"words": [
+{
+"w": "Each",
+"f": 3
+},
+{
+"w": "move",
+"f": 9
+},
+{
+"w": "on",
+"f": 21
+},
+{
+"w": "its",
+"f": 26
+},
+{
+"w": "own",
+"f": 31
+},
+{
+"w": "looked",
+"f": 47
+},
+{
+"w": "bold.",
+"f": 53
+}
+]
+},
+{
+"id": "05-12",
+"scene": 5,
+"startF": 9198,
+"durF": 167,
+"text": "Together, they all depended on one thing: the good times continuing.",
+"see": "the tower wobbles",
+"grade": "golden",
+"type": "gfx",
+"kind": "tower_wobble",
+"states": [],
+"words": [
+{
+"w": "Together,",
+"f": 4
+},
+{
+"w": "they",
+"f": 14
+},
+{
+"w": "all",
+"f": 21
+},
+{
+"w": "depended",
+"f": 31
+},
+{
+"w": "on",
+"f": 42
+},
+{
+"w": "one",
+"f": 50
+},
+{
+"w": "thing:",
+"f": 61
+},
+{
+"w": "the",
+"f": 88
+},
+{
+"w": "good",
+"f": 91
+},
+{
+"w": "times",
+"f": 101
+},
+{
+"w": "continuing.",
+"f": 113
+}
+]
+},
+{
+"id": "05-13",
+"scene": 5,
+"startF": 9365,
+"durF": 155,
+"text": "And for the Plaza, he had a plan to make it the most glamorous hotel in the world.",
+"see": "the Plaza's Palm Court",
+"grade": "golden",
+"type": "video",
+"pillar": false,
+"file": "clips/trump_scene_05_05.mp4",
+"handleF": 15,
+"scan": false,
+"bw": false,
+"words": [
+{
+"w": "And",
+"f": 3
+},
+{
+"w": "for",
+"f": 10
+},
+{
+"w": "the",
+"f": 17
+},
+{
+"w": "Plaza,",
+"f": 21
+},
+{
+"w": "he",
+"f": 41
+},
+{
+"w": "had",
+"f": 47
+},
+{
+"w": "a",
+"f": 51
+},
+{
+"w": "plan",
+"f": 56
+},
+{
+"w": "to",
+"f": 61
+},
+{
+"w": "make",
+"f": 66
+},
+{
+"w": "it",
+"f": 69
+},
+{
+"w": "the",
+"f": 74
+},
+{
+"w": "most",
+"f": 77
+},
+{
+"w": "glamorous",
+"f": 83
+},
+{
+"w": "hotel",
+"f": 104
+},
+{
+"w": "in",
+"f": 118
+},
+{
+"w": "the",
+"f": 126
+},
+{
+"w": "world.",
+"f": 130
+}
+]
+},
+{
+"id": "05-14",
+"scene": 5,
+"startF": 9520,
+"durF": 95,
+"text": "He put his wife in charge.",
+"see": "Donald and Ivana Trump, 1980s",
+"grade": "golden",
+"type": "photo",
+"file": "assets/trump-plaza/img/ivana88_0.jpg",
+"move": "panR",
+"bw": false,
+"words": [
+{
+"w": "He",
+"f": 4
+},
+{
+"w": "put",
+"f": 8
+},
+{
+"w": "his",
+"f": 13
+},
+{
+"w": "wife",
+"f": 18
+},
+{
+"w": "in",
+"f": 28
+},
+{
+"w": "charge.",
+"f": 35
+}
+]
+},
+{
+"id": "card-320",
+"scene": 6,
+"startF": 9615,
+"durF": 54,
+"text": "",
+"see": "Ivana's Plaza",
+"grade": "golden",
+"type": "card",
+"kind": "chapter",
+"title": "Ivana's Plaza",
+"words": []
+},
+{
+"id": "06-02",
+"scene": 6,
+"startF": 9669,
+"durF": 113,
+"text": "Ivana Trump was named president of the Plaza.",
+"see": "Ivana Trump, c.1990 (generic glamour B-roll)",
+"grade": "golden",
+"type": "video",
+"pillar": true,
+"file": "clips/trump_scene_06_01.mp4",
+"handleF": 15,
+"scan": true,
+"bw": false,
+"words": [
+{
+"w": "Ivana",
+"f": 18
+},
+{
+"w": "Trump",
+"f": 40
+},
+{
+"w": "was",
+"f": 49
+},
+{
+"w": "named",
+"f": 55
+},
+{
+"w": "president",
+"f": 64
+},
+{
+"w": "of",
+"f": 79
+},
+{
+"w": "the",
+"f": 89
+},
+{
+"w": "Plaza.",
+"f": 94
+}
+]
+},
+{
+"id": "06-03",
+"scene": 6,
+"startF": 9782,
+"durF": 198,
+"text": "Her salary, Trump told The New York Times: one dollar a year, \"plus all the dresses she can buy.\"",
+"see": "quote card",
+"grade": "golden",
+"type": "quote",
+"quote": "$1 a year, plus all the dresses she can buy.",
+"words": [
+{
+"w": "Her",
+"f": 3
+},
+{
+"w": "salary,",
+"f": 6
+},
+{
+"w": "Trump",
+"f": 32
+},
+{
+"w": "told",
+"f": 33
+},
+{
+"w": "The",
+"f": 39
+},
+{
+"w": "New",
+"f": 44
+},
+{
+"w": "York",
+"f": 47
+},
+{
+"w": "Times:",
+"f": 52
+},
+{
+"w": "one",
+"f": 68
+},
+{
+"w": "dollar",
+"f": 95
+},
+{
+"w": "a",
+"f": 95
+},
+{
+"w": "year,",
+"f": 106
+},
+{
+"w": "\"plus",
+"f": 123
+},
+{
+"w": "all",
+"f": 130
+},
+{
+"w": "the",
+"f": 145
+},
+{
+"w": "dresses",
+"f": 151
+},
+{
+"w": "she",
+"f": 163
+},
+{
+"w": "can",
+"f": 171
+},
+{
+"w": "buy.\"",
+"f": 176
+}
+]
+},
+{
+"id": "06-04",
+"scene": 6,
+"startF": 9980,
+"durF": 108,
+"text": "She threw herself into it. Gold leaf on the columns.",
+"see": "Ivana Trump, late 1980s / gilded ornament",
+"grade": "golden",
+"type": "video",
+"pillar": false,
+"file": "stock/trump_06-04.mp4",
+"handleF": 0,
+"scan": false,
+"bw": false,
+"words": [
+{
+"w": "She",
+"f": 4
+},
+{
+"w": "threw",
+"f": 8
+},
+{
+"w": "herself",
+"f": 23
+},
+{
+"w": "into",
+"f": 36
+},
+{
+"w": "it.",
+"f": 45
+},
+{
+"w": "Gold",
+"f": 62
+},
+{
+"w": "leaf",
+"f": 68
+},
+{
+"w": "on",
+"f": 81
+},
+{
+"w": "the",
+"f": 86
+},
+{
+"w": "columns.",
+"f": 90
+}
+]
+},
+{
+"id": "06-05",
+"scene": 6,
+"startF": 10088,
+"durF": 85,
+"text": "Heavy crystal chandeliers. Whirlpool tubs",
+"see": "the Plaza's crystal chandelier / a whirlpool tub",
+"grade": "golden",
+"type": "video",
+"pillar": false,
+"file": "clips/trump_scene_06_02.mp4",
+"handleF": 15,
+"scan": false,
+"bw": false,
+"words": [
+{
+"w": "Heavy",
+"f": 4
+},
+{
+"w": "crystal",
+"f": 10
+},
+{
+"w": "chandeliers.",
+"f": 24
+},
+{
+"w": "Whirlpool",
+"f": 58
+},
+{
+"w": "tubs",
+"f": 71
+}
+]
+},
+{
+"id": "06-06",
+"scene": 6,
+"startF": 10173,
+"durF": 76,
+"text": "and swan-shaped faucets in the suites.",
+"see": "a gold swan faucet",
+"grade": "golden",
+"type": "photo",
+"file": "assets/trump-plaza/img/swan_faucet_1.jpg",
+"move": "in",
+"bw": false,
+"words": [
+{
+"w": "and",
+"f": 4
+},
+{
+"w": "swan-shaped",
+"f": 7
+},
+{
+"w": "faucets",
+"f": 28
+},
+{
+"w": "in",
+"f": 46
+},
+{
+"w": "the",
+"f": 51
+},
+{
+"w": "suites.",
+"f": 55
+}
+]
+},
+{
+"id": "06-07",
+"scene": 6,
+"startF": 10249,
+"durF": 133,
+"text": "The Plaza was Trump-gold before Trump-gold was a brand.",
+"see": "gilded ceiling",
+"grade": "golden",
+"type": "video",
+"pillar": false,
+"file": "stock/trump_06-07.mp4",
+"handleF": 0,
+"scan": false,
+"bw": false,
+"words": [
+{
+"w": "The",
+"f": 4
+},
+{
+"w": "Plaza",
+"f": 7
+},
+{
+"w": "was",
+"f": 19
+},
+{
+"w": "Trump-gold",
+"f": 30
+},
+{
+"w": "before",
+"f": 52
+},
+{
+"w": "Trump-gold",
+"f": 64
+},
+{
+"w": "was",
+"f": 88
+},
+{
+"w": "a",
+"f": 97
+},
+{
+"w": "brand.",
+"f": 102
+}
+]
+},
+{
+"id": "06-08",
+"scene": 6,
+"startF": 10382,
+"durF": 116,
+"text": "A few years later, a film crew arrived to shoot Home Alone 2.",
+"see": "Home Alone 2 poster",
+"grade": "golden",
+"type": "photo",
+"file": "assets/trump-plaza/img/ha2_poster_3.jpg",
+"move": "panL",
+"bw": false,
+"words": [
+{
+"w": "A",
+"f": 4
+},
+{
+"w": "few",
+"f": 10
+},
+{
+"w": "years",
+"f": 15
+},
+{
+"w": "later,",
+"f": 22
+},
+{
+"w": "a",
+"f": 36
+},
+{
+"w": "film",
+"f": 40
+},
+{
+"w": "crew",
+"f": 49
+},
+{
+"w": "arrived",
+"f": 56
+},
+{
+"w": "to",
+"f": 66
+},
+{
+"w": "shoot",
+"f": 74
+},
+{
+"w": "Home",
+"f": 79
+},
+{
+"w": "Alone",
+"f": 87
+},
+{
+"w": "2.",
+"f": 94
+}
+]
+},
+{
+"id": "06-09",
+"scene": 6,
+"startF": 10498,
+"durF": 100,
+"text": "Director Chris Columbus says Trump's condition for filming inside was",
+"see": "Chris Columbus on set with Macaulay Culkin, early 90s",
+"grade": "golden",
+"type": "photo",
+"file": "assets/trump-plaza/img/columbus92_0.jpg",
+"move": "in",
+"bw": false,
+"words": [
+{
+"w": "Director",
+"f": 3
+},
+{
+"w": "Chris",
+"f": 12
+},
+{
+"w": "Columbus",
+"f": 22
+},
+{
+"w": "says",
+"f": 34
+},
+{
+"w": "Trump's",
+"f": 43
+},
+{
+"w": "condition",
+"f": 55
+},
+{
+"w": "for",
+"f": 64
+},
+{
+"w": "filming",
+"f": 72
+},
+{
+"w": "inside",
+"f": 81
+},
+{
+"w": "was",
+"f": 97
+}
+]
+},
+{
+"id": "06-10",
+"scene": 6,
+"startF": 10598,
+"durF": 117,
+"text": "that he had to be in the movie. Trump says the opposite:",
+"see": "SPLIT: 'Columbus: it was his condition' | 'Trump: they were begging me'",
+"grade": "golden",
+"type": "gfx",
+"kind": "split_ha2_a",
+"states": [],
+"words": [
+{
+"w": "that",
+"f": 4
+},
+{
+"w": "he",
+"f": 9
+},
+{
+"w": "had",
+"f": 21
+},
+{
+"w": "to",
+"f": 29
+},
+{
+"w": "be",
+"f": 32
+},
+{
+"w": "in",
+"f": 37
+},
+{
+"w": "the",
+"f": 46
+},
+{
+"w": "movie.",
+"f": 51
+},
+{
+"w": "Trump",
+"f": 81
+},
+{
+"w": "says",
+"f": 81
+},
+{
+"w": "the",
+"f": 88
+},
+{
+"w": "opposite:",
+"f": 95
+}
+]
+},
+{
+"id": "06-11",
+"scene": 6,
+"startF": 10715,
+"durF": 192,
+"text": "that Columbus and others \"were begging me\" to do a cameo, and he was too busy and didn't want to. Either way,",
+"see": "split screen, Trump side highlighted",
+"grade": "golden",
+"type": "gfx",
+"kind": "split_ha2_b",
+"states": [],
+"words": [
+{
+"w": "that",
+"f": 3
+},
+{
+"w": "Columbus",
+"f": 3
+},
+{
+"w": "and",
+"f": 17
+},
+{
+"w": "others",
+"f": 24
+},
+{
+"w": "\"were",
+"f": 33
+},
+{
+"w": "begging",
+"f": 43
+},
+{
+"w": "me\"",
+"f": 56
+},
+{
+"w": "to",
+"f": 67
+},
+{
+"w": "do",
+"f": 72
+},
+{
+"w": "a",
+"f": 76
+},
+{
+"w": "cameo,",
+"f": 81
+},
+{
+"w": "and",
+"f": 102
+},
+{
+"w": "he",
+"f": 107
+},
+{
+"w": "was",
+"f": 112
+},
+{
+"w": "too",
+"f": 116
+},
+{
+"w": "busy",
+"f": 121
+},
+{
+"w": "and",
+"f": 129
+},
+{
+"w": "didn't",
+"f": 136
+},
+{
+"w": "want",
+"f": 146
+},
+{
+"w": "to.",
+"f": 151
+},
+{
+"w": "Either",
+"f": 174
+},
+{
+"w": "way,",
+"f": 180
+}
+]
+},
+{
+"id": "06-12",
+"scene": 6,
+"startF": 10907,
+"durF": 134,
+"text": "that's how Trump ended up giving Kevin McCallister directions to the lobby.",
+"see": "the Home Alone 2 cameo: 'Down the hall and to the left'",
+"grade": "golden",
+"type": "video",
+"pillar": false,
+"file": "clips/trump_scene_06_03.mp4",
+"handleF": 15,
+"scan": false,
+"bw": false,
+"words": [
+{
+"w": "that's",
+"f": 4
+},
+{
+"w": "how",
+"f": 12
+},
+{
+"w": "Trump",
+"f": 16
+},
+{
+"w": "ended",
+"f": 24
+},
+{
+"w": "up",
+"f": 32
+},
+{
+"w": "giving",
+"f": 38
+},
+{
+"w": "Kevin",
+"f": 45
+},
+{
+"w": "McCallister",
+"f": 56
+},
+{
+"w": "directions",
+"f": 74
+},
+{
+"w": "to",
+"f": 88
+},
+{
+"w": "the",
+"f": 100
+},
+{
+"w": "lobby.",
+"f": 104
+}
+]
+},
+{
+"id": "06-13",
+"scene": 6,
+"startF": 11041,
+"durF": 88,
+"text": "From the outside, the hotel looked like a triumph.",
+"see": "the Plaza's Fifth Avenue entrance",
+"grade": "golden",
+"type": "video",
+"pillar": false,
+"file": "stock/trump_06-13.mp4",
+"handleF": 0,
+"scan": false,
+"bw": false,
+"words": [
+{
+"w": "From",
+"f": 3
+},
+{
+"w": "the",
+"f": 6
+},
+{
+"w": "outside,",
+"f": 11
+},
+{
+"w": "the",
+"f": 36
+},
+{
+"w": "hotel",
+"f": 38
+},
+{
+"w": "looked",
+"f": 48
+},
+{
+"w": "like",
+"f": 57
+},
+{
+"w": "a",
+"f": 66
+},
+{
+"w": "triumph.",
+"f": 70
+}
+]
+},
+{
+"id": "06-14",
+"scene": 6,
+"startF": 11129,
+"durF": 78,
+"text": "Packed with tourists and famous faces.",
+"see": "a black-tie crowd with the Trumps",
+"grade": "golden",
+"type": "video",
+"pillar": true,
+"file": "clips/trump_scene_06_04.mp4",
+"handleF": 15,
+"scan": true,
+"bw": false,
+"words": [
+{
+"w": "Packed",
+"f": 3
+},
+{
+"w": "with",
+"f": 15
+},
+{
+"w": "tourists",
+"f": 22
+},
+{
+"w": "and",
+"f": 35
+},
+{
+"w": "famous",
+"f": 42
+},
+{
+"w": "faces.",
+"f": 51
+}
+]
+},
+{
+"id": "06-15",
+"scene": 6,
+"startF": 11207,
+"durF": 99,
+"text": "But the debt didn't care how beautiful the lobby was.",
+"see": "the Plaza lobby",
+"grade": "golden",
+"type": "video",
+"pillar": false,
+"file": "clips/trump_scene_06_05.mp4",
+"handleF": 6,
+"scan": false,
+"bw": false,
+"words": [
+{
+"w": "But",
+"f": 4
+},
+{
+"w": "the",
+"f": 11
+},
+{
+"w": "debt",
+"f": 17
+},
+{
+"w": "didn't",
+"f": 26
+},
+{
+"w": "care",
+"f": 44
+},
+{
+"w": "how",
+"f": 50
+},
+{
+"w": "beautiful",
+"f": 62
+},
+{
+"w": "the",
+"f": 73
+},
+{
+"w": "lobby",
+"f": 80
+},
+{
+"w": "was.",
+"f": 87
+}
+]
+},
+{
+"id": "06-16",
+"scene": 6,
+"startF": 11306,
+"durF": 95,
+"text": "And by 1990, the money was running out.",
+"see": "the gold lobby, fading darker",
+"grade": "golden",
+"type": "photo",
+"file": "assets/trump-plaza/img/plaza_lobby_0.jpg",
+"move": "panR",
+"bw": false,
+"words": [
+{
+"w": "And",
+"f": 3
+},
+{
+"w": "by",
+"f": 17
+},
+{
+"w": "1990,",
+"f": 21
+},
+{
+"w": "the",
+"f": 48
+},
+{
+"w": "money",
+"f": 51
+},
+{
+"w": "was",
+"f": 59
+},
+{
+"w": "running",
+"f": 67
+},
+{
+"w": "out.",
+"f": 77
+}
+]
+},
+{
+"id": "06-17",
+"scene": 6,
+"startF": 11401,
+"durF": 82,
+"text": "Not just at the Plaza. Everywhere.",
+"see": "slot machines at the Taj, 1990",
+"grade": "golden",
+"type": "video",
+"pillar": false,
+"file": "clips/trump_scene_06_06.mp4",
+"handleF": 15,
+"scan": true,
+"bw": false,
+"words": [
+{
+"w": "Not",
+"f": 3
+},
+{
+"w": "just",
+"f": 7
+},
+{
+"w": "at",
+"f": 13
+},
+{
+"w": "the",
+"f": 18
+},
+{
+"w": "Plaza.",
+"f": 21
+},
+{
+"w": "Everywhere.",
+"f": 49
+}
+]
+},
+{
+"id": "card-383",
+"scene": 0,
+"startF": 11483,
+"durF": 30,
+"text": "",
+"see": "black",
+"grade": "warm",
+"type": "card",
+"kind": "black",
+"title": "black",
+"words": []
+},
+{
+"id": "card-384",
+"scene": 7,
+"startF": 11513,
+"durF": 54,
+"text": "",
+"see": "1990",
+"grade": "dark",
+"type": "card",
+"kind": "chapter",
+"title": "1990",
+"words": []
+},
+{
+"id": "07-02",
+"scene": 7,
+"startF": 11567,
+"durF": 124,
+"text": "At the end of the eighties, the party stopped.",
+"see": "New York skyline going dark",
+"grade": "dark",
+"type": "video",
+"pillar": false,
+"file": "clips/trump_scene_07_01.mp4",
+"handleF": 15,
+"scan": true,
+"bw": false,
+"words": [
+{
+"w": "At",
+"f": 18
+},
+{
+"w": "the",
+"f": 32
+},
+{
+"w": "end",
+"f": 36
+},
+{
+"w": "of",
+"f": 41
+},
+{
+"w": "the",
+"f": 45
+},
+{
+"w": "eighties,",
+"f": 49
+},
+{
+"w": "the",
+"f": 70
+},
+{
+"w": "party",
+"f": 72
+},
+{
+"w": "stopped.",
+"f": 85
+}
+]
+},
+{
+"id": "07-03",
+"scene": 7,
+"startF": 11691,
+"durF": 74,
+"text": "New York real estate crashed.",
+"see": "recreated headline: NEW YORK REAL ESTATE SLUMPS",
+"grade": "dark",
+"type": "gfx",
+"kind": "headline_re",
+"states": [],
+"words": [
+{
+"w": "New",
+"f": 4
+},
+{
+"w": "York",
+"f": 7
+},
+{
+"w": "real",
+"f": 14
+},
+{
+"w": "estate",
+"f": 23
+},
+{
+"w": "crashed.",
+"f": 32
+}
+]
+},
+{
+"id": "07-04",
+"scene": 7,
+"startF": 11765,
+"durF": 147,
+"text": "Banks that had been throwing money at developers suddenly wanted it back.",
+"see": "derelict building, empty lots",
+"grade": "dark",
+"type": "video",
+"pillar": false,
+"file": "clips/trump_scene_07_02.mp4",
+"handleF": 15,
+"scan": true,
+"bw": false,
+"words": [
+{
+"w": "Banks",
+"f": 4
+},
+{
+"w": "that",
+"f": 9
+},
+{
+"w": "had",
+"f": 16
+},
+{
+"w": "been",
+"f": 20
+},
+{
+"w": "throwing",
+"f": 25
+},
+{
+"w": "money",
+"f": 41
+},
+{
+"w": "at",
+"f": 48
+},
+{
+"w": "developers",
+"f": 54
+},
+{
+"w": "suddenly",
+"f": 69
+},
+{
+"w": "wanted",
+"f": 95
+},
+{
+"w": "it",
+"f": 114
+},
+{
+"w": "back.",
+"f": 120
+}
+]
+},
+{
+"id": "07-05",
+"scene": 7,
+"startF": 11912,
+"durF": 97,
+"text": "Then the Gulf War hit tourism and travel.",
+"see": "recreated headline: GULF WAR KEEPS TOURISTS HOME",
+"grade": "dark",
+"type": "gfx",
+"kind": "headline_gulf",
+"states": [],
+"words": [
+{
+"w": "Then",
+"f": 3
+},
+{
+"w": "the",
+"f": 10
+},
+{
+"w": "Gulf",
+"f": 18
+},
+{
+"w": "War",
+"f": 26
+},
+{
+"w": "hit",
+"f": 36
+},
+{
+"w": "tourism",
+"f": 44
+},
+{
+"w": "and",
+"f": 61
+},
+{
+"w": "travel.",
+"f": 67
+}
+]
+},
+{
+"id": "07-06",
+"scene": 7,
+"startF": 12009,
+"durF": 146,
+"text": "Trump's empire was built on borrowing, and it hit him all at once.",
+"see": "the tower from 05 collapses",
+"grade": "dark",
+"type": "gfx",
+"kind": "tower_fall",
+"states": [],
+"words": [
+{
+"w": "Trump's",
+"f": 4
+},
+{
+"w": "empire",
+"f": 11
+},
+{
+"w": "was",
+"f": 21
+},
+{
+"w": "built",
+"f": 31
+},
+{
+"w": "on",
+"f": 39
+},
+{
+"w": "borrowing,",
+"f": 49
+},
+{
+"w": "and",
+"f": 82
+},
+{
+"w": "it",
+"f": 88
+},
+{
+"w": "hit",
+"f": 91
+},
+{
+"w": "him",
+"f": 98
+},
+{
+"w": "all",
+"f": 105
+},
+{
+"w": "at",
+"f": 118
+},
+{
+"w": "once.",
+"f": 125
+}
+]
+},
+{
+"id": "07-07",
+"scene": 7,
+"startF": 12155,
+"durF": 190,
+"text": "The Shuttle was losing money. The Taj Mahal, opened in April 1990, was struggling to pay its bonds.",
+"see": "a Trump Shuttle 727 / Trump with the press at the Taj, April 1990",
+"grade": "dark",
+"type": "video",
+"pillar": false,
+"file": "clips/trump_scene_07_03.mp4",
+"handleF": 15,
+"scan": true,
+"bw": false,
+"words": [
+{
+"w": "The",
+"f": 4
+},
+{
+"w": "Shuttle",
+"f": 10
+},
+{
+"w": "was",
+"f": 17
+},
+{
+"w": "losing",
+"f": 24
+},
+{
+"w": "money.",
+"f": 33
+},
+{
+"w": "The",
+"f": 57
+},
+{
+"w": "Taj",
+"f": 59
+},
+{
+"w": "Mahal,",
+"f": 66
+},
+{
+"w": "opened",
+"f": 86
+},
+{
+"w": "in",
+"f": 95
+},
+{
+"w": "April",
+"f": 102
+},
+{
+"w": "1990,",
+"f": 113
+},
+{
+"w": "was",
+"f": 147
+},
+{
+"w": "struggling",
+"f": 151
+},
+{
+"w": "to",
+"f": 164
+},
+{
+"w": "pay",
+"f": 172
+},
+{
+"w": "its",
+"f": 177
+},
+{
+"w": "bonds.",
+"f": 182
+}
+]
+},
+{
+"id": "07-08",
+"scene": 7,
+"startF": 12345,
+"durF": 149,
+"text": "Reporting at the time put his total debt at about three point four billion",
+"see": "'$3.4 billion debt'",
+"grade": "dark",
+"type": "gfx",
+"kind": "stat34b",
+"states": [],
+"words": [
+{
+"w": "Reporting",
+"f": 4
+},
+{
+"w": "at",
+"f": 29
+},
+{
+"w": "the",
+"f": 35
+},
+{
+"w": "time",
+"f": 40
+},
+{
+"w": "put",
+"f": 47
+},
+{
+"w": "his",
+"f": 55
+},
+{
+"w": "total",
+"f": 60
+},
+{
+"w": "debt",
+"f": 71
+},
+{
+"w": "at",
+"f": 80
+},
+{
+"w": "about",
+"f": 93
+},
+{
+"w": "three",
+"f": 100
+},
+{
+"w": "point",
+"f": 111
+},
+{
+"w": "four",
+"f": 122
+},
+{
+"w": "billion",
+"f": 134
+}
+]
+},
+{
+"id": "07-09",
+"scene": 7,
+"startF": 12494,
+"durF": 145,
+"text": "dollars, with more than eight hundred million of it personally guaranteed.",
+"see": "'$800M+ personally guaranteed'",
+"grade": "dark",
+"type": "gfx",
+"kind": "stat800",
+"states": [],
+"words": [
+{
+"w": "dollars,",
+"f": 4
+},
+{
+"w": "with",
+"f": 23
+},
+{
+"w": "more",
+"f": 33
+},
+{
+"w": "than",
+"f": 38
+},
+{
+"w": "eight",
+"f": 45
+},
+{
+"w": "hundred",
+"f": 54
+},
+{
+"w": "million",
+"f": 63
+},
+{
+"w": "of",
+"f": 76
+},
+{
+"w": "it",
+"f": 83
+},
+{
+"w": "personally",
+"f": 87
+},
+{
+"w": "guaranteed.",
+"f": 106
+}
+]
+},
+{
+"id": "07-10",
+"scene": 7,
+"startF": 12639,
+"durF": 94,
+"text": "In June 1990, his banks stepped in.",
+"see": "office lights at night",
+"grade": "dark",
+"type": "video",
+"pillar": false,
+"file": "stock/trump_07-10.mp4",
+"handleF": 0,
+"scan": false,
+"bw": false,
+"words": [
+{
+"w": "In",
+"f": 4
+},
+{
+"w": "June",
+"f": 9
+},
+{
+"w": "1990,",
+"f": 17
+},
+{
+"w": "his",
+"f": 49
+},
+{
+"w": "banks",
+"f": 50
+},
+{
+"w": "stepped",
+"f": 60
+},
+{
+"w": "in.",
+"f": 75
+}
+]
+},
+{
+"id": "07-11",
+"scene": 7,
+"startF": 12733,
+"durF": 179,
+"text": "They put new financial controls on his business, and put Trump himself on an allowance:",
+"see": "someone else signing off",
+"grade": "dark",
+"type": "video",
+"pillar": false,
+"file": "stock/trump_07-11.mp4",
+"handleF": 0,
+"scan": false,
+"bw": false,
+"words": [
+{
+"w": "They",
+"f": 3
+},
+{
+"w": "put",
+"f": 8
+},
+{
+"w": "new",
+"f": 13
+},
+{
+"w": "financial",
+"f": 22
+},
+{
+"w": "controls",
+"f": 32
+},
+{
+"w": "on",
+"f": 46
+},
+{
+"w": "his",
+"f": 53
+},
+{
+"w": "business,",
+"f": 57
+},
+{
+"w": "and",
+"f": 66
+},
+{
+"w": "put",
+"f": 80
+},
+{
+"w": "Trump",
+"f": 87
+},
+{
+"w": "himself",
+"f": 94
+},
+{
+"w": "on",
+"f": 111
+},
+{
+"w": "an",
+"f": 133
+},
+{
+"w": "allowance:",
+"f": 141
+}
+]
+},
+{
+"id": "07-12",
+"scene": 7,
+"startF": 12912,
+"durF": 85,
+"text": "four hundred and fifty thousand dollars a month.",
+"see": "allowance quote card",
+"grade": "dark",
+"type": "quote",
+"quote": "$450,000 a month",
+"words": [
+{
+"w": "four",
+"f": 4
+},
+{
+"w": "hundred",
+"f": 13
+},
+{
+"w": "and",
+"f": 22
+},
+{
+"w": "fifty",
+"f": 31
+},
+{
+"w": "thousand",
+"f": 40
+},
+{
+"w": "dollars",
+"f": 49
+},
+{
+"w": "a",
+"f": 58
+},
+{
+"w": "month.",
+"f": 70
+}
+]
+},
+{
+"id": "07-13",
+"scene": 7,
+"startF": 12997,
+"durF": 156,
+"text": "Still a lot of money. But for the first time, someone else was signing off on his spending.",
+"see": "a calculator, spending checked",
+"grade": "dark",
+"type": "video",
+"pillar": false,
+"file": "stock/trump_07-13.mp4",
+"handleF": 0,
+"scan": false,
+"bw": false,
+"words": [
+{
+"w": "Still",
+"f": 4
+},
+{
+"w": "a",
+"f": 10
+},
+{
+"w": "lot",
+"f": 15
+},
+{
+"w": "of",
+"f": 18
+},
+{
+"w": "money.",
+"f": 22
+},
+{
+"w": "But",
+"f": 38
+},
+{
+"w": "for",
+"f": 45
+},
+{
+"w": "the",
+"f": 49
+},
+{
+"w": "first",
+"f": 52
+},
+{
+"w": "time,",
+"f": 58
+},
+{
+"w": "someone",
+"f": 72
+},
+{
+"w": "else",
+"f": 84
+},
+{
+"w": "was",
+"f": 95
+},
+{
+"w": "signing",
+"f": 103
+},
+{
+"w": "off",
+"f": 112
+},
+{
+"w": "on",
+"f": 120
+},
+{
+"w": "his",
+"f": 126
+},
+{
+"w": "spending.",
+"f": 129
+}
+]
+},
+{
+"id": "07-14",
+"scene": 7,
+"startF": 13153,
+"durF": 106,
+"text": "This is when that story from the cold open happened.",
+"see": "the 5 Ave street sign + the 01 silhouette",
+"grade": "dark",
+"type": "video",
+"pillar": false,
+"file": "stock/trump_07-14.mp4",
+"handleF": 0,
+"scan": false,
+"bw": false,
+"words": [
+{
+"w": "This",
+"f": 4
+},
+{
+"w": "is",
+"f": 15
+},
+{
+"w": "when",
+"f": 25
+},
+{
+"w": "that",
+"f": 31
+},
+{
+"w": "story",
+"f": 38
+},
+{
+"w": "from",
+"f": 48
+},
+{
+"w": "the",
+"f": 57
+},
+{
+"w": "cold",
+"f": 61
+},
+{
+"w": "open",
+"f": 70
+},
+{
+"w": "happened.",
+"f": 81
+}
+]
+},
+{
+"id": "07-15",
+"scene": 7,
+"startF": 13259,
+"durF": 76,
+"text": "Trump told it himself, in his own book.",
+"see": "'The Art of the Comeback' (1997) book card",
+"grade": "dark",
+"type": "gfx",
+"kind": "book_comeback",
+"states": [],
+"words": [
+{
+"w": "Trump",
+"f": 3
+},
+{
+"w": "told",
+"f": 5
+},
+{
+"w": "it",
+"f": 11
+},
+{
+"w": "himself,",
+"f": 17
+},
+{
+"w": "in",
+"f": 26
+},
+{
+"w": "his",
+"f": 35
+},
+{
+"w": "own",
+"f": 39
+},
+{
+"w": "book.",
+"f": 47
+}
+]
+},
+{
+"id": "07-16",
+"scene": 7,
+"startF": 13335,
+"durF": 121,
+"text": "Walking on Fifth Avenue, he pointed at a man begging and said,",
+"see": "Fifth Avenue at night",
+"grade": "dark",
+"type": "video",
+"pillar": false,
+"file": "stock/trump_07-16.mp4",
+"handleF": 0,
+"scan": false,
+"bw": false,
+"words": [
+{
+"w": "Walking",
+"f": 4
+},
+{
+"w": "on",
+"f": 8
+},
+{
+"w": "Fifth",
+"f": 15
+},
+{
+"w": "Avenue,",
+"f": 21
+},
+{
+"w": "he",
+"f": 41
+},
+{
+"w": "pointed",
+"f": 46
+},
+{
+"w": "at",
+"f": 55
+},
+{
+"w": "a",
+"f": 63
+},
+{
+"w": "man",
+"f": 67
+},
+{
+"w": "begging",
+"f": 74
+},
+{
+"w": "and",
+"f": 86
+},
+{
+"w": "said,",
+"f": 96
+}
+]
+},
+{
+"id": "07-17",
+"scene": 7,
+"startF": 13456,
+"durF": 129,
+"text": "\"That man is worth nine hundred million dollars more than I am.\"",
+"see": "quote card",
+"grade": "dark",
+"type": "quote",
+"quote": "That man is worth $900 million more than I am.",
+"words": [
+{
+"w": "\"That",
+"f": 4
+},
+{
+"w": "man",
+"f": 4
+},
+{
+"w": "is",
+"f": 13
+},
+{
+"w": "worth",
+"f": 19
+},
+{
+"w": "nine",
+"f": 27
+},
+{
+"w": "hundred",
+"f": 38
+},
+{
+"w": "million",
+"f": 49
+},
+{
+"w": "dollars",
+"f": 73
+},
+{
+"w": "more",
+"f": 73
+},
+{
+"w": "than",
+"f": 96
+},
+{
+"w": "I",
+"f": 103
+},
+{
+"w": "am.\"",
+"f": 110
+}
+]
+},
+{
+"id": "07-18",
+"scene": 7,
+"startF": 13585,
+"durF": 156,
+"text": "With his debts counted against him, on paper, the man on the sidewalk was richer.",
+"see": "same silhouette as 01: '$0' vs '-$900M'",
+"grade": "dark",
+"type": "gfx",
+"kind": "silhouette_callback",
+"states": [],
+"words": [
+{
+"w": "With",
+"f": 4
+},
+{
+"w": "his",
+"f": 7
+},
+{
+"w": "debts",
+"f": 12
+},
+{
+"w": "counted",
+"f": 19
+},
+{
+"w": "against",
+"f": 29
+},
+{
+"w": "him,",
+"f": 37
+},
+{
+"w": "on",
+"f": 52
+},
+{
+"w": "paper,",
+"f": 57
+},
+{
+"w": "the",
+"f": 81
+},
+{
+"w": "man",
+"f": 84
+},
+{
+"w": "on",
+"f": 93
+},
+{
+"w": "the",
+"f": 99
+},
+{
+"w": "sidewalk",
+"f": 102
+},
+{
+"w": "was",
+"f": 118
+},
+{
+"w": "richer.",
+"f": 130
+}
+]
+},
+{
+"id": "07-19",
+"scene": 7,
+"startF": 13741,
+"durF": 145,
+"text": "And the hotel he called the Mona Lisa? It was next.",
+"see": "the 'Mona Lisa' ad, darkened",
+"grade": "dark",
+"type": "gfx",
+"kind": "ad_callback_dark",
+"states": [],
+"words": [
+{
+"w": "And",
+"f": 4
+},
+{
+"w": "the",
+"f": 9
+},
+{
+"w": "hotel",
+"f": 13
+},
+{
+"w": "he",
+"f": 24
+},
+{
+"w": "called",
+"f": 30
+},
+{
+"w": "the",
+"f": 36
+},
+{
+"w": "Mona",
+"f": 41
+},
+{
+"w": "Lisa?",
+"f": 51
+},
+{
+"w": "It",
+"f": 77
+},
+{
+"w": "was",
+"f": 84
+},
+{
+"w": "next.",
+"f": 88
+}
+]
+},
+{
+"id": "card-463",
+"scene": 8,
+"startF": 13886,
+"durF": 54,
+"text": "",
+"see": "Bankruptcy",
+"grade": "dark",
+"type": "card",
+"kind": "chapter",
+"title": "Bankruptcy",
+"words": []
+},
+{
+"id": "08-02",
+"scene": 8,
+"startF": 13940,
+"durF": 96,
+"text": "By 1992, the Plaza",
+"see": "the Plaza",
+"grade": "dark",
+"type": "photo",
+"file": "assets/trump-plaza/img/plaza90s_1.jpg",
+"move": "in",
+"bw": false,
+"words": [
+{
+"w": "By",
+"f": 18
+},
+{
+"w": "1992,",
+"f": 33
+},
+{
+"w": "the",
+"f": 86
+},
+{
+"w": "Plaza",
+"f": 89
+}
+]
+},
+{
+"id": "08-03",
+"scene": 8,
+"startF": 14036,
+"durF": 224,
+"text": "couldn't make its debt payments. The total owed had grown to more than five hundred and fifty million dollars.",
+"see": "ledger: 'PAYMENT MISSED' / '$550M+ owed'",
+"grade": "dark",
+"type": "gfx",
+"kind": "stat550",
+"states": [
+[
+0,
+"missed_payment"
+],
+[
+69,
+"stat550"
+]
+],
+"words": [
+{
+"w": "couldn't",
+"f": 3
+},
+{
+"w": "make",
+"f": 21
+},
+{
+"w": "its",
+"f": 29
+},
+{
+"w": "debt",
+"f": 35
+},
+{
+"w": "payments.",
+"f": 41
+},
+{
+"w": "The",
+"f": 72
+},
+{
+"w": "total",
+"f": 75
+},
+{
+"w": "owed",
+"f": 85
+},
+{
+"w": "had",
+"f": 95
+},
+{
+"w": "grown",
+"f": 105
+},
+{
+"w": "to",
+"f": 113
+},
+{
+"w": "more",
+"f": 120
+},
+{
+"w": "than",
+"f": 126
+},
+{
+"w": "five",
+"f": 132
+},
+{
+"w": "hundred",
+"f": 140
+},
+{
+"w": "and",
+"f": 149
+},
+{
+"w": "fifty",
+"f": 158
+},
+{
+"w": "million",
+"f": 167
+},
+{
+"w": "dollars.",
+"f": 192
+}
+]
+},
+{
+"id": "08-04",
+"scene": 8,
+"startF": 14260,
+"durF": 127,
+"text": "So Trump and the banks agreed a plan before going to court.",
+"see": "a handshake, a deal before court",
+"grade": "dark",
+"type": "video",
+"pillar": false,
+"file": "stock/trump_08-04.mp4",
+"handleF": 0,
+"scan": false,
+"bw": false,
+"words": [
+{
+"w": "So",
+"f": 3
+},
+{
+"w": "Trump",
+"f": 15
+},
+{
+"w": "and",
+"f": 31
+},
+{
+"w": "the",
+"f": 37
+},
+{
+"w": "banks",
+"f": 41
+},
+{
+"w": "agreed",
+"f": 48
+},
+{
+"w": "a",
+"f": 64
+},
+{
+"w": "plan",
+"f": 70
+},
+{
+"w": "before",
+"f": 79
+},
+{
+"w": "going",
+"f": 94
+},
+{
+"w": "to",
+"f": 105
+},
+{
+"w": "court.",
+"f": 111
+}
+]
+},
+{
+"id": "08-05",
+"scene": 8,
+"startF": 14387,
+"durF": 77,
+"text": "It's called a prepackaged bankruptcy:",
+"see": "papers signed in advance",
+"grade": "dark",
+"type": "video",
+"pillar": false,
+"file": "stock/trump_08-05.mp4",
+"handleF": 0,
+"scan": false,
+"bw": false,
+"words": [
+{
+"w": "It's",
+"f": 4
+},
+{
+"w": "called",
+"f": 9
+},
+{
+"w": "a",
+"f": 14
+},
+{
+"w": "prepackaged",
+"f": 20
+},
+{
+"w": "bankruptcy:",
+"f": 48
+}
+]
+},
+{
+"id": "08-06",
+"scene": 8,
+"startF": 14464,
+"durF": 91,
+"text": "everyone signs on first, and the judge approves it.",
+"see": "a judge's gavel",
+"grade": "dark",
+"type": "video",
+"pillar": false,
+"file": "stock/trump_08-06.mp4",
+"handleF": 0,
+"scan": false,
+"bw": false,
+"words": [
+{
+"w": "everyone",
+"f": 4
+},
+{
+"w": "signs",
+"f": 12
+},
+{
+"w": "on",
+"f": 23
+},
+{
+"w": "first,",
+"f": 31
+},
+{
+"w": "and",
+"f": 41
+},
+{
+"w": "the",
+"f": 50
+},
+{
+"w": "judge",
+"f": 53
+},
+{
+"w": "approves",
+"f": 58
+},
+{
+"w": "it.",
+"f": 69
+}
+]
+},
+{
+"id": "08-07",
+"scene": 8,
+"startF": 14555,
+"durF": 143,
+"text": "In November 1992, the Plaza filed for Chapter 11.",
+"see": "recreated: PLAZA FILES FOR CHAPTER 11 - NOV 1992",
+"grade": "dark",
+"type": "gfx",
+"kind": "headline_ch11",
+"states": [],
+"words": [
+{
+"w": "In",
+"f": 4
+},
+{
+"w": "November",
+"f": 8
+},
+{
+"w": "1992,",
+"f": 20
+},
+{
+"w": "the",
+"f": 65
+},
+{
+"w": "Plaza",
+"f": 67
+},
+{
+"w": "filed",
+"f": 77
+},
+{
+"w": "for",
+"f": 89
+},
+{
+"w": "Chapter",
+"f": 101
+},
+{
+"w": "11.",
+"f": 110
+}
+]
+},
+{
+"id": "08-08",
+"scene": 8,
+"startF": 14698,
+"durF": 157,
+"text": "Under the plan, Citibank and the other lenders took forty-nine percent of the hotel.",
+"see": "pie: 49% banks (Citibank) / 51% Trump",
+"grade": "dark",
+"type": "gfx",
+"kind": "pie_49",
+"states": [],
+"words": [
+{
+"w": "Under",
+"f": 3
+},
+{
+"w": "the",
+"f": 13
+},
+{
+"w": "plan,",
+"f": 17
+},
+{
+"w": "Citibank",
+"f": 39
+},
+{
+"w": "and",
+"f": 52
+},
+{
+"w": "the",
+"f": 56
+},
+{
+"w": "other",
+"f": 59
+},
+{
+"w": "lenders",
+"f": 64
+},
+{
+"w": "took",
+"f": 74
+},
+{
+"w": "forty-nine",
+"f": 84
+},
+{
+"w": "percent",
+"f": 101
+},
+{
+"w": "of",
+"f": 118
+},
+{
+"w": "the",
+"f": 123
+},
+{
+"w": "hotel.",
+"f": 126
+}
+]
+},
+{
+"id": "08-09",
+"scene": 8,
+"startF": 14855,
+"durF": 137,
+"text": "Trump got better terms and more time. On paper, he still owned the majority,",
+"see": "an hourglass (more time) / Trump, early 1990s",
+"grade": "dark",
+"type": "video",
+"pillar": false,
+"file": "stock/trump_08-09.mp4",
+"handleF": 0,
+"scan": false,
+"bw": false,
+"words": [
+{
+"w": "Trump",
+"f": 3
+},
+{
+"w": "got",
+"f": 5
+},
+{
+"w": "better",
+"f": 14
+},
+{
+"w": "terms",
+"f": 24
+},
+{
+"w": "and",
+"f": 38
+},
+{
+"w": "more",
+"f": 47
+},
+{
+"w": "time.",
+"f": 54
+},
+{
+"w": "On",
+"f": 82
+},
+{
+"w": "paper,",
+"f": 87
+},
+{
+"w": "he",
+"f": 106
+},
+{
+"w": "still",
+"f": 108
+},
+{
+"w": "owned",
+"f": 117
+},
+{
+"w": "the",
+"f": 126
+},
+{
+"w": "majority,",
+"f": 131
+}
+]
+},
+{
+"id": "08-10",
+"scene": 8,
+"startF": 14992,
+"durF": 85,
+"text": "and kept the title of chief executive.",
+"see": "'CEO' title card",
+"grade": "dark",
+"type": "gfx",
+"kind": "ceo_card_a",
+"states": [],
+"words": [
+{
+"w": "and",
+"f": 4
+},
+{
+"w": "kept",
+"f": 21
+},
+{
+"w": "the",
+"f": 27
+},
+{
+"w": "title",
+"f": 33
+},
+{
+"w": "of",
+"f": 40
+},
+{
+"w": "chief",
+"f": 47
+},
+{
+"w": "executive.",
+"f": 52
+}
+]
+},
+{
+"id": "08-11",
+"scene": 8,
+"startF": 15077,
+"durF": 198,
+"text": "But according to The New York Times, he took no salary, and he no longer ran the hotel day to day.",
+"see": "'CEO - no salary - no day-to-day role'",
+"grade": "dark",
+"type": "gfx",
+"kind": "ceo_card",
+"states": [],
+"words": [
+{
+"w": "But",
+"f": 4
+},
+{
+"w": "according",
+"f": 8
+},
+{
+"w": "to",
+"f": 19
+},
+{
+"w": "The",
+"f": 26
+},
+{
+"w": "New",
+"f": 29
+},
+{
+"w": "York",
+"f": 33
+},
+{
+"w": "Times,",
+"f": 38
+},
+{
+"w": "he",
+"f": 60
+},
+{
+"w": "took",
+"f": 62
+},
+{
+"w": "no",
+"f": 67
+},
+{
+"w": "salary,",
+"f": 79
+},
+{
+"w": "and",
+"f": 94
+},
+{
+"w": "he",
+"f": 108
+},
+{
+"w": "no",
+"f": 113
+},
+{
+"w": "longer",
+"f": 122
+},
+{
+"w": "ran",
+"f": 133
+},
+{
+"w": "the",
+"f": 143
+},
+{
+"w": "hotel",
+"f": 147
+},
+{
+"w": "day",
+"f": 158
+},
+{
+"w": "to",
+"f": 163
+},
+{
+"w": "day.",
+"f": 167
+}
+]
+},
+{
+"id": "08-12",
+"scene": 8,
+"startF": 15275,
+"durF": 98,
+"text": "And here's a detail almost nobody remembers.",
+"see": "a Plaza corridor ceiling",
+"grade": "dark",
+"type": "video",
+"pillar": false,
+"file": "clips/trump_scene_08_01.mp4",
+"handleF": 6,
+"scan": false,
+"bw": false,
+"words": [
+{
+"w": "And",
+"f": 4
+},
+{
+"w": "here's",
+"f": 9
+},
+{
+"w": "a",
+"f": 19
+},
+{
+"w": "detail",
+"f": 24
+},
+{
+"w": "almost",
+"f": 35
+},
+{
+"w": "nobody",
+"f": 48
+},
+{
+"w": "remembers.",
+"f": 68
+}
+]
+},
+{
+"id": "08-13",
+"scene": 8,
+"startF": 15373,
+"durF": 90,
+"text": "A year later, in December 1993,",
+"see": "Trump and Marla Maples, early 1990s",
+"grade": "dark",
+"type": "photo",
+"file": "assets/trump-plaza/img/marla_2.jpg",
+"move": "panL",
+"bw": false,
+"words": [
+{
+"w": "A",
+"f": 3
+},
+{
+"w": "year",
+"f": 7
+},
+{
+"w": "later,",
+"f": 13
+},
+{
+"w": "in",
+"f": 28
+},
+{
+"w": "December",
+"f": 34
+},
+{
+"w": "1993,",
+"f": 43
+}
+]
+},
+{
+"id": "08-14",
+"scene": 8,
+"startF": 15463,
+"durF": 144,
+"text": "Trump married Marla Maples. Where? In the Plaza's ballroom.",
+"see": "the Trump-Maples wedding, Dec 1993 / the Plaza's Grand Ballroom",
+"grade": "dark",
+"type": "video",
+"pillar": false,
+"file": "clips/trump_scene_08_02.mp4",
+"handleF": 15,
+"scan": false,
+"bw": false,
+"words": [
+{
+"w": "Trump",
+"f": 4
+},
+{
+"w": "married",
+"f": 7
+},
+{
+"w": "Marla",
+"f": 25
+},
+{
+"w": "Maples.",
+"f": 39
+},
+{
+"w": "Where?",
+"f": 65
+},
+{
+"w": "In",
+"f": 88
+},
+{
+"w": "the",
+"f": 97
+},
+{
+"w": "Plaza's",
+"f": 101
+},
+{
+"w": "ballroom.",
+"f": 115
+}
+]
+},
+{
+"id": "08-15",
+"scene": 8,
+"startF": 15607,
+"durF": 124,
+"text": "In a hotel that, by then, the banks effectively controlled.",
+"see": "the 49% bank slice highlighted",
+"grade": "dark",
+"type": "gfx",
+"kind": "pie_callback",
+"states": [],
+"words": [
+{
+"w": "In",
+"f": 3
+},
+{
+"w": "a",
+"f": 5
+},
+{
+"w": "hotel",
+"f": 9
+},
+{
+"w": "that,",
+"f": 19
+},
+{
+"w": "by",
+"f": 28
+},
+{
+"w": "then,",
+"f": 36
+},
+{
+"w": "the",
+"f": 54
+},
+{
+"w": "banks",
+"f": 57
+},
+{
+"w": "effectively",
+"f": 66
+},
+{
+"w": "controlled.",
+"f": 84
+}
+]
+},
+{
+"id": "08-16",
+"scene": 8,
+"startF": 15731,
+"durF": 114,
+"text": "He'd kept his name on the door. But the banks had the keys.",
+"see": "the Plaza's front door and doorman / keys",
+"grade": "dark",
+"type": "video",
+"pillar": false,
+"file": "stock/trump_08-16.mp4",
+"handleF": 0,
+"scan": false,
+"bw": false,
+"words": [
+{
+"w": "He'd",
+"f": 4
+},
+{
+"w": "kept",
+"f": 10
+},
+{
+"w": "his",
+"f": 14
+},
+{
+"w": "name",
+"f": 20
+},
+{
+"w": "on",
+"f": 23
+},
+{
+"w": "the",
+"f": 29
+},
+{
+"w": "door.",
+"f": 32
+},
+{
+"w": "But",
+"f": 50
+},
+{
+"w": "the",
+"f": 56
+},
+{
+"w": "banks",
+"f": 61
+},
+{
+"w": "had",
+"f": 70
+},
+{
+"w": "the",
+"f": 84
+},
+{
+"w": "keys.",
+"f": 89
+}
+]
+},
+{
+"id": "08-17",
+"scene": 8,
+"startF": 15845,
+"durF": 167,
+"text": "And they wanted out. They just needed a buyer with cash, and in the early nineties,",
+"see": "cash / an empty street at night",
+"grade": "dark",
+"type": "video",
+"pillar": false,
+"file": "stock/trump_08-17.mp4",
+"handleF": 0,
+"scan": false,
+"bw": false,
+"words": [
+{
+"w": "And",
+"f": 4
+},
+{
+"w": "they",
+"f": 9
+},
+{
+"w": "wanted",
+"f": 17
+},
+{
+"w": "out.",
+"f": 27
+},
+{
+"w": "They",
+"f": 54
+},
+{
+"w": "just",
+"f": 58
+},
+{
+"w": "needed",
+"f": 63
+},
+{
+"w": "a",
+"f": 71
+},
+{
+"w": "buyer",
+"f": 77
+},
+{
+"w": "with",
+"f": 87
+},
+{
+"w": "cash,",
+"f": 96
+},
+{
+"w": "and",
+"f": 122
+},
+{
+"w": "in",
+"f": 126
+},
+{
+"w": "the",
+"f": 129
+},
+{
+"w": "early",
+"f": 132
+},
+{
+"w": "nineties,",
+"f": 138
+}
+]
+},
+{
+"id": "08-18",
+"scene": 8,
+"startF": 16012,
+"durF": 121,
+"text": "almost nobody had any. Almost nobody.",
+"see": "'Almost nobody.' on black",
+"grade": "dark",
+"type": "gfx",
+"kind": "almost_nobody",
+"states": [],
+"words": [
+{
+"w": "almost",
+"f": 4
+},
+{
+"w": "nobody",
+"f": 9
+},
+{
+"w": "had",
+"f": 24
+},
+{
+"w": "any.",
+"f": 33
+},
+{
+"w": "Almost",
+"f": 72
+},
+{
+"w": "nobody.",
+"f": 85
+}
+]
+},
+{
+"id": "card-538",
+"scene": 0,
+"startF": 16133,
+"durF": 30,
+"text": "",
+"see": "black",
+"grade": "warm",
+"type": "card",
+"kind": "black",
+"title": "black",
+"words": []
+},
+{
+"id": "card-539",
+"scene": 9,
+"startF": 16163,
+"durF": 54,
+"text": "",
+"see": "The Man Behind the Wall",
+"grade": "teal",
+"type": "card",
+"kind": "chapter",
+"title": "The Man Behind the Wall",
+"words": []
+},
+{
+"id": "09-02",
+"scene": 9,
+"startF": 16217,
+"durF": 105,
+"text": "Kwek Leng Beng ran City Developments,",
+"see": "Kwek Leng Beng",
+"grade": "teal",
+"type": "photo",
+"file": "assets/trump-plaza/img/kwek_8.jpg",
+"move": "in",
+"bw": false,
+"words": [
+{
+"w": "Kwek",
+"f": 18
+},
+{
+"w": "Leng",
+"f": 30
+},
+{
+"w": "Beng",
+"f": 42
+},
+{
+"w": "ran",
+"f": 54
+},
+{
+"w": "City",
+"f": 67
+},
+{
+"w": "Developments,",
+"f": 80
+}
+]
+},
+{
+"id": "09-03",
+"scene": 9,
+"startF": 16322,
+"durF": 90,
+"text": "one of the biggest property companies in Singapore.",
+"see": "Singapore's skyline (property companies)",
+"grade": "teal",
+"type": "video",
+"pillar": false,
+"file": "stock/trump_09-03.mp4",
+"handleF": 0,
+"scan": false,
+"bw": false,
+"words": [
+{
+"w": "one",
+"f": 4
+},
+{
+"w": "of",
+"f": 5
+},
+{
+"w": "the",
+"f": 8
+},
+{
+"w": "biggest",
+"f": 11
+},
+{
+"w": "property",
+"f": 20
+},
+{
+"w": "companies",
+"f": 33
+},
+{
+"w": "in",
+"f": 44
+},
+{
+"w": "Singapore.",
+"f": 52
+}
+]
+},
+{
+"id": "09-04",
+"scene": 9,
+"startF": 16412,
+"durF": 113,
+"text": "Quiet, careful, and with one simple rule.",
+"see": "Kwek Leng Beng (earlier photo)",
+"grade": "teal",
+"type": "photo",
+"file": "assets/trump-plaza/img/kwek_old_0.jpg",
+"move": "panR",
+"bw": false,
+"words": [
+{
+"w": "Quiet,",
+"f": 4
+},
+{
+"w": "careful,",
+"f": 18
+},
+{
+"w": "and",
+"f": 53
+},
+{
+"w": "with",
+"f": 56
+},
+{
+"w": "one",
+"f": 60
+},
+{
+"w": "simple",
+"f": 72
+},
+{
+"w": "rule.",
+"f": 88
+}
+]
+},
+{
+"id": "09-05",
+"scene": 9,
+"startF": 16525,
+"durF": 200,
+"text": "He told Fortune: \"When the market hits rock bottom and nobody dares to buy, I come in.\"",
+"see": "quote card",
+"grade": "teal",
+"type": "quote",
+"quote": "When the market hits rock bottom and nobody dares to buy, I come in.",
+"words": [
+{
+"w": "He",
+"f": 3
+},
+{
+"w": "told",
+"f": 7
+},
+{
+"w": "Fortune:",
+"f": 13
+},
+{
+"w": "\"When",
+"f": 39
+},
+{
+"w": "the",
+"f": 42
+},
+{
+"w": "market",
+"f": 45
+},
+{
+"w": "hits",
+"f": 54
+},
+{
+"w": "rock",
+"f": 63
+},
+{
+"w": "bottom",
+"f": 72
+},
+{
+"w": "and",
+"f": 91
+},
+{
+"w": "nobody",
+"f": 96
+},
+{
+"w": "dares",
+"f": 111
+},
+{
+"w": "to",
+"f": 124
+},
+{
+"w": "buy,",
+"f": 129
+},
+{
+"w": "I",
+"f": 152
+},
+{
+"w": "come",
+"f": 161
+},
+{
+"w": "in.\"",
+"f": 169
+}
+]
+},
+{
+"id": "09-06",
+"scene": 9,
+"startF": 16725,
+"durF": 197,
+"text": "In 1994, Citibank started talking to him about the Plaza. And he brought a partner:",
+"see": "map: Singapore -> New York arc, pin pops / map: Riyadh -> New York arc",
+"grade": "teal",
+"type": "gfx",
+"kind": "map_sg",
+"states": [
+[
+0,
+"map_sg"
+],
+[
+135,
+"map_riyadh"
+]
+],
+"words": [
+{
+"w": "In",
+"f": 4
+},
+{
+"w": "1994,",
+"f": 8
+},
+{
+"w": "Citibank",
+"f": 52
+},
+{
+"w": "started",
+"f": 62
+},
+{
+"w": "talking",
+"f": 72
+},
+{
+"w": "to",
+"f": 85
+},
+{
+"w": "him",
+"f": 92
+},
+{
+"w": "about",
+"f": 95
+},
+{
+"w": "the",
+"f": 102
+},
+{
+"w": "Plaza.",
+"f": 107
+},
+{
+"w": "And",
+"f": 139
+},
+{
+"w": "he",
+"f": 148
+},
+{
+"w": "brought",
+"f": 160
+},
+{
+"w": "a",
+"f": 166
+},
+{
+"w": "partner:",
+"f": 172
+}
+]
+},
+{
+"id": "09-07",
+"scene": 9,
+"startF": 16922,
+"durF": 162,
+"text": "Prince Alwaleed bin Talal of Saudi Arabia. When Trump heard, he went straight at Kwek.",
+"see": "Prince Alwaleed bin Talal / Trump, close-up",
+"grade": "teal",
+"type": "video",
+"pillar": true,
+"file": "clips/trump_scene_09_01.mp4",
+"handleF": 15,
+"scan": true,
+"bw": false,
+"words": [
+{
+"w": "Prince",
+"f": 3
+},
+{
+"w": "Alwaleed",
+"f": 5
+},
+{
+"w": "bin",
+"f": 26
+},
+{
+"w": "Talal",
+"f": 32
+},
+{
+"w": "of",
+"f": 45
+},
+{
+"w": "Saudi",
+"f": 51
+},
+{
+"w": "Arabia.",
+"f": 59
+},
+{
+"w": "When",
+"f": 93
+},
+{
+"w": "Trump",
+"f": 101
+},
+{
+"w": "heard,",
+"f": 109
+},
+{
+"w": "he",
+"f": 128
+},
+{
+"w": "went",
+"f": 131
+},
+{
+"w": "straight",
+"f": 137
+},
+{
+"w": "at",
+"f": 150
+},
+{
+"w": "Kwek.",
+"f": 157
+}
+]
+},
+{
+"id": "09-08",
+"scene": 9,
+"startF": 17084,
+"durF": 113,
+"text": "Their first meeting, in London, didn't go well.",
+"see": "a London street",
+"grade": "teal",
+"type": "video",
+"pillar": false,
+"file": "stock/trump_09-08.mp4",
+"handleF": 0,
+"scan": false,
+"bw": false,
+"words": [
+{
+"w": "Their",
+"f": 4
+},
+{
+"w": "first",
+"f": 23
+},
+{
+"w": "meeting,",
+"f": 30
+},
+{
+"w": "in",
+"f": 40
+},
+{
+"w": "London,",
+"f": 50
+},
+{
+"w": "didn't",
+"f": 60
+},
+{
+"w": "go",
+"f": 81
+},
+{
+"w": "well.",
+"f": 86
+}
+]
+},
+{
+"id": "09-09",
+"scene": 9,
+"startF": 17197,
+"durF": 110,
+"text": "Kwek's verdict on Trump, later: \"He talks a lot.\"",
+"see": "quote card",
+"grade": "teal",
+"type": "quote",
+"quote": "He talks a lot.",
+"words": [
+{
+"w": "Kwek's",
+"f": 3
+},
+{
+"w": "verdict",
+"f": 8
+},
+{
+"w": "on",
+"f": 14
+},
+{
+"w": "Trump,",
+"f": 21
+},
+{
+"w": "later:",
+"f": 29
+},
+{
+"w": "\"He",
+"f": 46
+},
+{
+"w": "talks",
+"f": 58
+},
+{
+"w": "a",
+"f": 72
+},
+{
+"w": "lot.\"",
+"f": 78
+}
+]
+},
+{
+"id": "09-10",
+"scene": 9,
+"startF": 17307,
+"durF": 133,
+"text": "Then came the negotiations, held in the Plaza's own Vanderbilt Suite.",
+"see": "a grand hotel suite (the Vanderbilt Suite)",
+"grade": "teal",
+"type": "video",
+"pillar": false,
+"file": "stock/trump_09-10.mp4",
+"handleF": 0,
+"scan": false,
+"bw": false,
+"words": [
+{
+"w": "Then",
+"f": 4
+},
+{
+"w": "came",
+"f": 8
+},
+{
+"w": "the",
+"f": 16
+},
+{
+"w": "negotiations,",
+"f": 22
+},
+{
+"w": "held",
+"f": 52
+},
+{
+"w": "in",
+"f": 59
+},
+{
+"w": "the",
+"f": 65
+},
+{
+"w": "Plaza's",
+"f": 71
+},
+{
+"w": "own",
+"f": 82
+},
+{
+"w": "Vanderbilt",
+"f": 90
+},
+{
+"w": "Suite.",
+"f": 103
+}
+]
+},
+{
+"id": "09-11",
+"scene": 9,
+"startF": 17440,
+"durF": 112,
+"text": "And according to the hotel's history, and Kwek's authorized biography,",
+"see": "'Strictly Business' biography cover",
+"grade": "teal",
+"type": "photo",
+"file": "assets/trump-plaza/img/kwek_1.jpg",
+"move": "in",
+"bw": false,
+"words": [
+{
+"w": "And",
+"f": 3
+},
+{
+"w": "according",
+"f": 6
+},
+{
+"w": "to",
+"f": 13
+},
+{
+"w": "the",
+"f": 20
+},
+{
+"w": "hotel's",
+"f": 22
+},
+{
+"w": "history,",
+"f": 36
+},
+{
+"w": "and",
+"f": 58
+},
+{
+"w": "Kwek's",
+"f": 61
+},
+{
+"w": "authorized",
+"f": 72
+},
+{
+"w": "biography,",
+"f": 82
+}
+]
+},
+{
+"id": "09-12",
+"scene": 9,
+"startF": 17552,
+"durF": 168,
+"text": "one of Trump's aides, Abraham Wallach, was in a secret room behind a fake wall.",
+"see": "suite photo, a wall slides away, silhouette labelled Abraham Wallach",
+"grade": "teal",
+"type": "gfx",
+"kind": "wall_reveal",
+"states": [],
+"words": [
+{
+"w": "one",
+"f": 4
+},
+{
+"w": "of",
+"f": 6
+},
+{
+"w": "Trump's",
+"f": 11
+},
+{
+"w": "aides,",
+"f": 22
+},
+{
+"w": "Abraham",
+"f": 44
+},
+{
+"w": "Wallach,",
+"f": 54
+},
+{
+"w": "was",
+"f": 72
+},
+{
+"w": "in",
+"f": 80
+},
+{
+"w": "a",
+"f": 85
+},
+{
+"w": "secret",
+"f": 92
+},
+{
+"w": "room",
+"f": 101
+},
+{
+"w": "behind",
+"f": 114
+},
+{
+"w": "a",
+"f": 124
+},
+{
+"w": "fake",
+"f": 129
+},
+{
+"w": "wall.",
+"f": 136
+}
+]
+},
+{
+"id": "09-13",
+"scene": 9,
+"startF": 17720,
+"durF": 209,
+"text": "Eavesdropping. It didn't change the outcome. In 1995, Kwek and the prince bought the Plaza at a value of",
+"see": "the keyhole from 01 / '$407M -> $325M'",
+"grade": "teal",
+"type": "gfx",
+"kind": "stat_407_325",
+"states": [
+[
+0,
+"keyhole_callback"
+],
+[
+70,
+"stat_407_325"
+]
+],
+"words": [
+{
+"w": "Eavesdropping.",
+"f": 3
+},
+{
+"w": "It",
+"f": 39
+},
+{
+"w": "didn't",
+"f": 45
+},
+{
+"w": "change",
+"f": 53
+},
+{
+"w": "the",
+"f": 58
+},
+{
+"w": "outcome.",
+"f": 63
+},
+{
+"w": "In",
+"f": 74
+},
+{
+"w": "1995,",
+"f": 88
+},
+{
+"w": "Kwek",
+"f": 129
+},
+{
+"w": "and",
+"f": 134
+},
+{
+"w": "the",
+"f": 140
+},
+{
+"w": "prince",
+"f": 143
+},
+{
+"w": "bought",
+"f": 150
+},
+{
+"w": "the",
+"f": 164
+},
+{
+"w": "Plaza",
+"f": 169
+},
+{
+"w": "at",
+"f": 180
+},
+{
+"w": "a",
+"f": 194
+},
+{
+"w": "value",
+"f": 197
+},
+{
+"w": "of",
+"f": 206
+}
+]
+},
+{
+"id": "09-14",
+"scene": 9,
+"startF": 17929,
+"durF": 84,
+"text": "three hundred and twenty-five million dollars.",
+"see": "'$325M' lands",
+"grade": "teal",
+"type": "gfx",
+"kind": "stat_325",
+"states": [],
+"words": [
+{
+"w": "three",
+"f": 3
+},
+{
+"w": "hundred",
+"f": 12
+},
+{
+"w": "and",
+"f": 21
+},
+{
+"w": "twenty-five",
+"f": 29
+},
+{
+"w": "million",
+"f": 38
+},
+{
+"w": "dollars.",
+"f": 67
+}
+]
+},
+{
+"id": "09-15",
+"scene": 9,
+"startF": 18013,
+"durF": 111,
+"text": "That's eighty-three million less than Trump had paid.",
+"see": "'-$83M' red push (same as 01)",
+"grade": "teal",
+"type": "gfx",
+"kind": "minus83_callback",
+"states": [],
+"words": [
+{
+"w": "That's",
+"f": 3
+},
+{
+"w": "eighty-three",
+"f": 16
+},
+{
+"w": "million",
+"f": 33
+},
+{
+"w": "less",
+"f": 47
+},
+{
+"w": "than",
+"f": 63
+},
+{
+"w": "Trump",
+"f": 74
+},
+{
+"w": "had",
+"f": 81
+},
+{
+"w": "paid.",
+"f": 85
+}
+]
+},
+{
+"id": "09-16",
+"scene": 9,
+"startF": 18124,
+"durF": 146,
+"text": "They put in a little over a hundred million in cash for eighty percent of the hotel.",
+"see": "'80% for ~$100M cash'",
+"grade": "teal",
+"type": "gfx",
+"kind": "stat_80pct",
+"states": [],
+"words": [
+{
+"w": "They",
+"f": 4
+},
+{
+"w": "put",
+"f": 11
+},
+{
+"w": "in",
+"f": 17
+},
+{
+"w": "a",
+"f": 21
+},
+{
+"w": "little",
+"f": 25
+},
+{
+"w": "over",
+"f": 28
+},
+{
+"w": "a",
+"f": 37
+},
+{
+"w": "hundred",
+"f": 44
+},
+{
+"w": "million",
+"f": 51
+},
+{
+"w": "in",
+"f": 59
+},
+{
+"w": "cash",
+"f": 67
+},
+{
+"w": "for",
+"f": 78
+},
+{
+"w": "eighty",
+"f": 92
+},
+{
+"w": "percent",
+"f": 103
+},
+{
+"w": "of",
+"f": 114
+},
+{
+"w": "the",
+"f": 118
+},
+{
+"w": "hotel.",
+"f": 121
+}
+]
+},
+{
+"id": "09-17",
+"scene": 9,
+"startF": 18270,
+"durF": 135,
+"text": "The rest went to pay off the banks. Trump kept a small stake.",
+"see": "a bank / pie: a thin Trump slice",
+"grade": "teal",
+"type": "video",
+"pillar": false,
+"file": "stock/trump_09-17.mp4",
+"handleF": 0,
+"scan": false,
+"bw": false,
+"words": [
+{
+"w": "The",
+"f": 4
+},
+{
+"w": "rest",
+"f": 7
+},
+{
+"w": "went",
+"f": 13
+},
+{
+"w": "to",
+"f": 20
+},
+{
+"w": "pay",
+"f": 26
+},
+{
+"w": "off",
+"f": 33
+},
+{
+"w": "the",
+"f": 38
+},
+{
+"w": "banks.",
+"f": 42
+},
+{
+"w": "Trump",
+"f": 74
+},
+{
+"w": "kept",
+"f": 79
+},
+{
+"w": "a",
+"f": 89
+},
+{
+"w": "small",
+"f": 94
+},
+{
+"w": "stake.",
+"f": 102
+}
+]
+},
+{
+"id": "09-18",
+"scene": 9,
+"startF": 18405,
+"durF": 156,
+"text": "And a role. Just not the one he wanted.",
+"see": "Trump, 1990 interview",
+"grade": "teal",
+"type": "video",
+"pillar": false,
+"file": "clips/trump_scene_09_02.mp4",
+"handleF": 15,
+"scan": true,
+"bw": false,
+"words": [
+{
+"w": "And",
+"f": 4
+},
+{
+"w": "a",
+"f": 13
+},
+{
+"w": "role.",
+"f": 22
+},
+{
+"w": "Just",
+"f": 52
+},
+{
+"w": "not",
+"f": 58
+},
+{
+"w": "the",
+"f": 82
+},
+{
+"w": "one",
+"f": 88
+},
+{
+"w": "he",
+"f": 91
+},
+{
+"w": "wanted.",
+"f": 95
+}
+]
+},
+{
+"id": "card-619",
+"scene": 10,
+"startF": 18561,
+"durF": 54,
+"text": "",
+"see": "The Allowance",
+"grade": "teal",
+"type": "card",
+"kind": "chapter",
+"title": "The Allowance",
+"words": []
+},
+{
+"id": "10-02",
+"scene": 10,
+"startF": 18615,
+"durF": 187,
+"text": "Here's how Kwek described Trump's new position, to Fortune, in December 1995.",
+"see": "Fortune, Dec 1995 page (recreated)",
+"grade": "teal",
+"type": "gfx",
+"kind": "fortune_page",
+"states": [],
+"words": [
+{
+"w": "Here's",
+"f": 18
+},
+{
+"w": "how",
+"f": 34
+},
+{
+"w": "Kwek",
+"f": 41
+},
+{
+"w": "described",
+"f": 48
+},
+{
+"w": "Trump's",
+"f": 62
+},
+{
+"w": "new",
+"f": 75
+},
+{
+"w": "position,",
+"f": 80
+},
+{
+"w": "to",
+"f": 92
+},
+{
+"w": "Fortune,",
+"f": 103
+},
+{
+"w": "in",
+"f": 115
+},
+{
+"w": "December",
+"f": 125
+},
+{
+"w": "1995.",
+"f": 134
+}
+]
+},
+{
+"id": "10-03",
+"scene": 10,
+"startF": 18802,
+"durF": 154,
+"text": "\"He wants to manage the hotel. He wants to joint-venture. He wants everything.",
+"see": "quote card, 'everything' in gold",
+"grade": "teal",
+"type": "quote",
+"quote": "He wants to manage the hotel. He wants to joint-venture. He wants everything.",
+"words": [
+{
+"w": "\"He",
+"f": 4
+},
+{
+"w": "wants",
+"f": 4
+},
+{
+"w": "to",
+"f": 10
+},
+{
+"w": "manage",
+"f": 17
+},
+{
+"w": "the",
+"f": 28
+},
+{
+"w": "hotel.",
+"f": 37
+},
+{
+"w": "He",
+"f": 61
+},
+{
+"w": "wants",
+"f": 64
+},
+{
+"w": "to",
+"f": 70
+},
+{
+"w": "joint-venture.",
+"f": 76
+},
+{
+"w": "He",
+"f": 108
+},
+{
+"w": "wants",
+"f": 110
+},
+{
+"w": "everything.",
+"f": 117
+}
+]
+},
+{
+"id": "10-04",
+"scene": 10,
+"startF": 18956,
+"durF": 153,
+"text": "We pay him an entertainment allowance. I think he's happy, although not too happy.\"",
+"see": "quote card, 'allowance' in gold",
+"grade": "teal",
+"type": "quote",
+"quote": "We pay him an entertainment allowance. I think he's happy, although not too happy.",
+"words": [
+{
+"w": "We",
+"f": 3
+},
+{
+"w": "pay",
+"f": 6
+},
+{
+"w": "him",
+"f": 11
+},
+{
+"w": "an",
+"f": 18
+},
+{
+"w": "entertainment",
+"f": 23
+},
+{
+"w": "allowance.",
+"f": 41
+},
+{
+"w": "I",
+"f": 74
+},
+{
+"w": "think",
+"f": 78
+},
+{
+"w": "he's",
+"f": 81
+},
+{
+"w": "happy,",
+"f": 89
+},
+{
+"w": "although",
+"f": 105
+},
+{
+"w": "not",
+"f": 113
+},
+{
+"w": "too",
+"f": 121
+},
+{
+"w": "happy.\"",
+"f": 129
+}
+]
+},
+{
+"id": "10-05",
+"scene": 10,
+"startF": 19109,
+"durF": 170,
+"text": "And then: \"If he is out of the way, the new management has more of a free hand.\"",
+"see": "quote card",
+"grade": "teal",
+"type": "quote",
+"quote": "If he is out of the way, the new management has more of a free hand.",
+"words": [
+{
+"w": "And",
+"f": 3
+},
+{
+"w": "then:",
+"f": 6
+},
+{
+"w": "\"If",
+"f": 23
+},
+{
+"w": "he",
+"f": 34
+},
+{
+"w": "is",
+"f": 39
+},
+{
+"w": "out",
+"f": 43
+},
+{
+"w": "of",
+"f": 51
+},
+{
+"w": "the",
+"f": 54
+},
+{
+"w": "way,",
+"f": 59
+},
+{
+"w": "the",
+"f": 76
+},
+{
+"w": "new",
+"f": 78
+},
+{
+"w": "management",
+"f": 84
+},
+{
+"w": "has",
+"f": 95
+},
+{
+"w": "more",
+"f": 107
+},
+{
+"w": "of",
+"f": 114
+},
+{
+"w": "a",
+"f": 119
+},
+{
+"w": "free",
+"f": 125
+},
+{
+"w": "hand.\"",
+"f": 133
+}
+]
+},
+{
+"id": "10-06",
+"scene": 10,
+"startF": 19279,
+"durF": 112,
+"text": "Kwek later called the advisory role and its yearly fee what it was.",
+"see": "Kwek Leng Beng speaking",
+"grade": "teal",
+"type": "photo",
+"file": "assets/trump-plaza/img/kwek_3.jpg",
+"move": "panL",
+"bw": false,
+"words": [
+{
+"w": "Kwek",
+"f": 3
+},
+{
+"w": "later",
+"f": 10
+},
+{
+"w": "called",
+"f": 16
+},
+{
+"w": "the",
+"f": 24
+},
+{
+"w": "advisory",
+"f": 29
+},
+{
+"w": "role",
+"f": 39
+},
+{
+"w": "and",
+"f": 50
+},
+{
+"w": "its",
+"f": 56
+},
+{
+"w": "yearly",
+"f": 61
+},
+{
+"w": "fee",
+"f": 71
+},
+{
+"w": "what",
+"f": 81
+},
+{
+"w": "it",
+"f": 87
+},
+{
+"w": "was.",
+"f": 91
+}
+]
+},
+{
+"id": "10-07",
+"scene": 10,
+"startF": 19391,
+"durF": 49,
+"text": "\"It was to pacify him.\"",
+"see": "quote card, 'pacify' in gold",
+"grade": "teal",
+"type": "quote",
+"quote": "It was to pacify him.",
+"words": [
+{
+"w": "\"It",
+"f": 3
+},
+{
+"w": "was",
+"f": 9
+},
+{
+"w": "to",
+"f": 17
+},
+{
+"w": "pacify",
+"f": 24
+},
+{
+"w": "him.\"",
+"f": 41
+}
+]
+},
+{
+"id": "10-08",
+"scene": 10,
+"startF": 19440,
+"durF": 128,
+"text": "But Fortune said he also saw real value in keeping Trump around,",
+"see": "Trump in black tie, c.1990",
+"grade": "teal",
+"type": "video",
+"pillar": true,
+"file": "clips/trump_scene_10_01.mp4",
+"handleF": 15,
+"scan": true,
+"bw": false,
+"words": [
+{
+"w": "But",
+"f": 4
+},
+{
+"w": "Fortune",
+"f": 19
+},
+{
+"w": "said",
+"f": 28
+},
+{
+"w": "he",
+"f": 37
+},
+{
+"w": "also",
+"f": 42
+},
+{
+"w": "saw",
+"f": 52
+},
+{
+"w": "real",
+"f": 61
+},
+{
+"w": "value",
+"f": 71
+},
+{
+"w": "in",
+"f": 85
+},
+{
+"w": "keeping",
+"f": 91
+},
+{
+"w": "Trump",
+"f": 100
+},
+{
+"w": "around,",
+"f": 109
+}
+]
+},
+{
+"id": "10-09",
+"scene": 10,
+"startF": 19568,
+"durF": 173,
+"text": "as a super-salesman. The famous face who could sell the Plaza better than anyone.",
+"see": "Trump talking to the camera, 1990",
+"grade": "teal",
+"type": "video",
+"pillar": true,
+"file": "clips/trump_scene_10_02.mp4",
+"handleF": 15,
+"scan": true,
+"bw": false,
+"words": [
+{
+"w": "as",
+"f": 4
+},
+{
+"w": "a",
+"f": 10
+},
+{
+"w": "super-salesman.",
+"f": 15
+},
+{
+"w": "The",
+"f": 54
+},
+{
+"w": "famous",
+"f": 59
+},
+{
+"w": "face",
+"f": 68
+},
+{
+"w": "who",
+"f": 77
+},
+{
+"w": "could",
+"f": 86
+},
+{
+"w": "sell",
+"f": 90
+},
+{
+"w": "the",
+"f": 99
+},
+{
+"w": "Plaza",
+"f": 104
+},
+{
+"w": "better",
+"f": 114
+},
+{
+"w": "than",
+"f": 125
+},
+{
+"w": "anyone.",
+"f": 133
+}
+]
+},
+{
+"id": "10-10",
+"scene": 10,
+"startF": 19741,
+"durF": 102,
+"text": "Seven years earlier, Trump was the owner in the full-page ad.",
+"see": "the full-page ad again",
+"grade": "teal",
+"type": "gfx",
+"kind": "ad_callback",
+"states": [],
+"words": [
+{
+"w": "Seven",
+"f": 4
+},
+{
+"w": "years",
+"f": 10
+},
+{
+"w": "earlier,",
+"f": 16
+},
+{
+"w": "Trump",
+"f": 37
+},
+{
+"w": "was",
+"f": 39
+},
+{
+"w": "the",
+"f": 44
+},
+{
+"w": "owner",
+"f": 49
+},
+{
+"w": "in",
+"f": 59
+},
+{
+"w": "the",
+"f": 69
+},
+{
+"w": "full-page",
+"f": 72
+},
+{
+"w": "ad.",
+"f": 83
+}
+]
+},
+{
+"id": "10-11",
+"scene": 10,
+"startF": 19843,
+"durF": 142,
+"text": "Now he was on an allowance from the new owners. So did Kwek get the better deal?",
+"see": "'OWNER' -> 'ON AN ALLOWANCE' / the Plaza",
+"grade": "teal",
+"type": "gfx",
+"kind": "owner_allowance",
+"states": [],
+"words": [
+{
+"w": "Now",
+"f": 4
+},
+{
+"w": "he",
+"f": 9
+},
+{
+"w": "was",
+"f": 14
+},
+{
+"w": "on",
+"f": 18
+},
+{
+"w": "an",
+"f": 22
+},
+{
+"w": "allowance",
+"f": 25
+},
+{
+"w": "from",
+"f": 39
+},
+{
+"w": "the",
+"f": 48
+},
+{
+"w": "new",
+"f": 52
+},
+{
+"w": "owners.",
+"f": 57
+},
+{
+"w": "So",
+"f": 85
+},
+{
+"w": "did",
+"f": 91
+},
+{
+"w": "Kwek",
+"f": 98
+},
+{
+"w": "get",
+"f": 109
+},
+{
+"w": "the",
+"f": 113
+},
+{
+"w": "better",
+"f": 117
+},
+{
+"w": "deal?",
+"f": 122
+}
+]
+},
+{
+"id": "10-12",
+"scene": 10,
+"startF": 19985,
+"durF": 119,
+"text": "Wait until you see what the Plaza sold for next.",
+"see": "Manhattan from above",
+"grade": "teal",
+"type": "video",
+"pillar": false,
+"file": "stock/trump_10-12.mp4",
+"handleF": 0,
+"scan": false,
+"bw": false,
+"words": [
+{
+"w": "Wait",
+"f": 3
+},
+{
+"w": "until",
+"f": 9
+},
+{
+"w": "you",
+"f": 15
+},
+{
+"w": "see",
+"f": 20
+},
+{
+"w": "what",
+"f": 25
+},
+{
+"w": "the",
+"f": 30
+},
+{
+"w": "Plaza",
+"f": 33
+},
+{
+"w": "sold",
+"f": 42
+},
+{
+"w": "for",
+"f": 51
+},
+{
+"w": "next.",
+"f": 60
+}
+]
+},
+{
+"id": "card-670",
+"scene": 11,
+"startF": 20104,
+"durF": 54,
+"text": "",
+"see": "The Mona Lisa, Resold",
+"grade": "warm",
+"type": "card",
+"kind": "chapter",
+"title": "The Mona Lisa, Resold",
+"words": []
+},
+{
+"id": "11-02",
+"scene": 11,
+"startF": 20158,
+"durF": 156,
+"text": "In 2004, Kwek and the prince agreed to sell the Plaza to",
+"see": "value timeline: 1988 $407M (red) -> 1995 $325M",
+"grade": "warm",
+"type": "gfx",
+"kind": "value_tl_a",
+"states": [],
+"words": [
+{
+"w": "In",
+"f": 18
+},
+{
+"w": "2004,",
+"f": 31
+},
+{
+"w": "Kwek",
+"f": 80
+},
+{
+"w": "and",
+"f": 85
+},
+{
+"w": "the",
+"f": 91
+},
+{
+"w": "prince",
+"f": 96
+},
+{
+"w": "agreed",
+"f": 103
+},
+{
+"w": "to",
+"f": 117
+},
+{
+"w": "sell",
+"f": 124
+},
+{
+"w": "the",
+"f": 136
+},
+{
+"w": "Plaza",
+"f": 142
+},
+{
+"w": "to",
+"f": 151
+}
+]
+},
+{
+"id": "11-03",
+"scene": 11,
+"startF": 20314,
+"durF": 79,
+"text": "the Israeli developer Elad Properties",
+"see": "the Plaza entrance with flags",
+"grade": "warm",
+"type": "photo",
+"file": "assets/trump-plaza/img/elad_2.jpg",
+"move": "in",
+"bw": false,
+"words": [
+{
+"w": "the",
+"f": 4
+},
+{
+"w": "Israeli",
+"f": 9
+},
+{
+"w": "developer",
+"f": 25
+},
+{
+"w": "Elad",
+"f": 45
+},
+{
+"w": "Properties",
+"f": 64
+}
+]
+},
+{
+"id": "11-04",
+"scene": 11,
+"startF": 20393,
+"durF": 186,
+"text": "for six hundred and seventy-five million dollars. More than double what they'd paid nine years earlier.",
+"see": "timeline adds 2004 $675M (green)",
+"grade": "warm",
+"type": "gfx",
+"kind": "value_tl_b",
+"states": [],
+"words": [
+{
+"w": "for",
+"f": 3
+},
+{
+"w": "six",
+"f": 20
+},
+{
+"w": "hundred",
+"f": 26
+},
+{
+"w": "and",
+"f": 32
+},
+{
+"w": "seventy-five",
+"f": 38
+},
+{
+"w": "million",
+"f": 44
+},
+{
+"w": "dollars.",
+"f": 74
+},
+{
+"w": "More",
+"f": 92
+},
+{
+"w": "than",
+"f": 104
+},
+{
+"w": "double",
+"f": 110
+},
+{
+"w": "what",
+"f": 120
+},
+{
+"w": "they'd",
+"f": 129
+},
+{
+"w": "paid",
+"f": 135
+},
+{
+"w": "nine",
+"f": 141
+},
+{
+"w": "years",
+"f": 150
+},
+{
+"w": "earlier.",
+"f": 157
+}
+]
+},
+{
+"id": "11-05",
+"scene": 11,
+"startF": 20579,
+"durF": 128,
+"text": "Elad closed the hotel, spent hundreds of millions renovating it,",
+"see": "the renovated Palm Court skylight (2009)",
+"grade": "warm",
+"type": "video",
+"pillar": true,
+"file": "clips/trump_scene_11_01.mp4",
+"handleF": 15,
+"scan": false,
+"bw": false,
+"words": [
+{
+"w": "Elad",
+"f": 4
+},
+{
+"w": "closed",
+"f": 13
+},
+{
+"w": "the",
+"f": 26
+},
+{
+"w": "hotel,",
+"f": 32
+},
+{
+"w": "spent",
+"f": 56
+},
+{
+"w": "hundreds",
+"f": 63
+},
+{
+"w": "of",
+"f": 82
+},
+{
+"w": "millions",
+"f": 89
+},
+{
+"w": "renovating",
+"f": 101
+},
+{
+"w": "it,",
+"f": 119
+}
+]
+},
+{
+"id": "11-06",
+"scene": 11,
+"startF": 20707,
+"durF": 104,
+"text": "and turned much of the building into luxury condos.",
+"see": "a Plaza Residences condo",
+"grade": "warm",
+"type": "video",
+"pillar": false,
+"file": "clips/trump_scene_11_02.mp4",
+"handleF": 15,
+"scan": false,
+"bw": false,
+"words": [
+{
+"w": "and",
+"f": 3
+},
+{
+"w": "turned",
+"f": 10
+},
+{
+"w": "much",
+"f": 18
+},
+{
+"w": "of",
+"f": 28
+},
+{
+"w": "the",
+"f": 34
+},
+{
+"w": "building",
+"f": 37
+},
+{
+"w": "into",
+"f": 43
+},
+{
+"w": "luxury",
+"f": 54
+},
+{
+"w": "condos.",
+"f": 71
+}
+]
+},
+{
+"id": "11-07",
+"scene": 11,
+"startF": 20811,
+"durF": 89,
+"text": "Today the Plaza is part hotel, part private homes.",
+"see": "the Plaza today",
+"grade": "warm",
+"type": "video",
+"pillar": false,
+"file": "clips/trump_scene_11_03.mp4",
+"handleF": 15,
+"scan": false,
+"bw": false,
+"words": [
+{
+"w": "Today",
+"f": 4
+},
+{
+"w": "the",
+"f": 14
+},
+{
+"w": "Plaza",
+"f": 15
+},
+{
+"w": "is",
+"f": 24
+},
+{
+"w": "part",
+"f": 34
+},
+{
+"w": "hotel,",
+"f": 41
+},
+{
+"w": "part",
+"f": 64
+},
+{
+"w": "private",
+"f": 69
+},
+{
+"w": "homes.",
+"f": 82
+}
+]
+},
+{
+"id": "11-08",
+"scene": 11,
+"startF": 20900,
+"durF": 134,
+"text": "In 2018, it sold again, to Katara Hospitality,",
+"see": "Katara Hospitality logo card, uses img katara_0",
+"grade": "warm",
+"type": "gfx",
+"kind": "logo_katara",
+"states": [],
+"words": [
+{
+"w": "In",
+"f": 3
+},
+{
+"w": "2018,",
+"f": 23
+},
+{
+"w": "it",
+"f": 56
+},
+{
+"w": "sold",
+"f": 56
+},
+{
+"w": "again,",
+"f": 65
+},
+{
+"w": "to",
+"f": 88
+},
+{
+"w": "Katara",
+"f": 95
+},
+{
+"w": "Hospitality,",
+"f": 108
+}
+]
+},
+{
+"id": "11-09",
+"scene": 11,
+"startF": 21034,
+"durF": 205,
+"text": "backed by Qatar's sovereign wealth fund, for about six hundred million. So here's the strange part.",
+"see": "timeline adds 2018 ~$600M",
+"grade": "warm",
+"type": "gfx",
+"kind": "value_tl_c",
+"states": [],
+"words": [
+{
+"w": "backed",
+"f": 4
+},
+{
+"w": "by",
+"f": 18
+},
+{
+"w": "Qatar's",
+"f": 27
+},
+{
+"w": "sovereign",
+"f": 43
+},
+{
+"w": "wealth",
+"f": 52
+},
+{
+"w": "fund,",
+"f": 61
+},
+{
+"w": "for",
+"f": 72
+},
+{
+"w": "about",
+"f": 84
+},
+{
+"w": "six",
+"f": 89
+},
+{
+"w": "hundred",
+"f": 97
+},
+{
+"w": "million.",
+"f": 106
+},
+{
+"w": "So",
+"f": 141
+},
+{
+"w": "here's",
+"f": 144
+},
+{
+"w": "the",
+"f": 163
+},
+{
+"w": "strange",
+"f": 169
+},
+{
+"w": "part.",
+"f": 178
+}
+]
+},
+{
+"id": "11-10",
+"scene": 11,
+"startF": 21239,
+"durF": 132,
+"text": "Trump wasn't wrong about the Plaza. It really was a masterpiece.",
+"see": "Trump, 1980s / the Plaza's Fifth Avenue lobby",
+"grade": "warm",
+"type": "video",
+"pillar": false,
+"file": "clips/trump_scene_11_04.mp4",
+"handleF": 15,
+"scan": false,
+"bw": false,
+"words": [
+{
+"w": "Trump",
+"f": 4
+},
+{
+"w": "wasn't",
+"f": 8
+},
+{
+"w": "wrong",
+"f": 27
+},
+{
+"w": "about",
+"f": 38
+},
+{
+"w": "the",
+"f": 48
+},
+{
+"w": "Plaza.",
+"f": 53
+},
+{
+"w": "It",
+"f": 74
+},
+{
+"w": "really",
+"f": 80
+},
+{
+"w": "was",
+"f": 89
+},
+{
+"w": "a",
+"f": 101
+},
+{
+"w": "masterpiece.",
+"f": 105
+}
+]
+},
+{
+"id": "11-11",
+"scene": 11,
+"startF": 21371,
+"durF": 77,
+"text": "People really would pay a fortune for it.",
+"see": "the Palm Court",
+"grade": "warm",
+"type": "photo",
+"file": "assets/trump-plaza/img/palm_court_3.jpg",
+"move": "panR",
+"bw": false,
+"words": [
+{
+"w": "People",
+"f": 3
+},
+{
+"w": "really",
+"f": 9
+},
+{
+"w": "would",
+"f": 23
+},
+{
+"w": "pay",
+"f": 33
+},
+{
+"w": "a",
+"f": 41
+},
+{
+"w": "fortune",
+"f": 46
+},
+{
+"w": "for",
+"f": 53
+},
+{
+"w": "it.",
+"f": 63
+}
+]
+},
+{
+"id": "11-12",
+"scene": 11,
+"startF": 21448,
+"durF": 192,
+"text": "It just took the right price, the right timing, and someone patient enough to buy at the bottom.",
+"see": "a patient move",
+"grade": "warm",
+"type": "video",
+"pillar": false,
+"file": "stock/trump_11-12.mp4",
+"handleF": 0,
+"scan": false,
+"bw": false,
+"words": [
+{
+"w": "It",
+"f": 3
+},
+{
+"w": "just",
+"f": 9
+},
+{
+"w": "took",
+"f": 15
+},
+{
+"w": "the",
+"f": 21
+},
+{
+"w": "right",
+"f": 27
+},
+{
+"w": "price,",
+"f": 35
+},
+{
+"w": "the",
+"f": 61
+},
+{
+"w": "right",
+"f": 63
+},
+{
+"w": "timing,",
+"f": 72
+},
+{
+"w": "and",
+"f": 96
+},
+{
+"w": "someone",
+"f": 104
+},
+{
+"w": "patient",
+"f": 113
+},
+{
+"w": "enough",
+"f": 127
+},
+{
+"w": "to",
+"f": 138
+},
+{
+"w": "buy",
+"f": 145
+},
+{
+"w": "at",
+"f": 154
+},
+{
+"w": "the",
+"f": 162
+},
+{
+"w": "bottom.",
+"f": 167
+}
+]
+},
+{
+"id": "11-13",
+"scene": 11,
+"startF": 21640,
+"durF": 180,
+"text": "Trump paid a top-of-the-market price, with borrowed money, and signed his own name under the loan.",
+"see": "the $125M guarantee bar, in red",
+"grade": "warm",
+"type": "gfx",
+"kind": "guarantee_callback",
+"states": [],
+"words": [
+{
+"w": "Trump",
+"f": 4
+},
+{
+"w": "paid",
+"f": 9
+},
+{
+"w": "a",
+"f": 17
+},
+{
+"w": "top-of-the-market",
+"f": 25
+},
+{
+"w": "price,",
+"f": 48
+},
+{
+"w": "with",
+"f": 70
+},
+{
+"w": "borrowed",
+"f": 76
+},
+{
+"w": "money,",
+"f": 86
+},
+{
+"w": "and",
+"f": 96
+},
+{
+"w": "signed",
+"f": 111
+},
+{
+"w": "his",
+"f": 121
+},
+{
+"w": "own",
+"f": 127
+},
+{
+"w": "name",
+"f": 136
+},
+{
+"w": "under",
+"f": 146
+},
+{
+"w": "the",
+"f": 156
+},
+{
+"w": "loan.",
+"f": 160
+}
+]
+},
+{
+"id": "11-14",
+"scene": 11,
+"startF": 21820,
+"durF": 96,
+"text": "When the market turned, he didn't have time to wait.",
+"see": "market falling",
+"grade": "warm",
+"type": "video",
+"pillar": false,
+"file": "stock/trump_11-14.mp4",
+"handleF": 0,
+"scan": false,
+"bw": false,
+"words": [
+{
+"w": "When",
+"f": 4
+},
+{
+"w": "the",
+"f": 9
+},
+{
+"w": "market",
+"f": 13
+},
+{
+"w": "turned,",
+"f": 18
+},
+{
+"w": "he",
+"f": 41
+},
+{
+"w": "didn't",
+"f": 48
+},
+{
+"w": "have",
+"f": 56
+},
+{
+"w": "time",
+"f": 60
+},
+{
+"w": "to",
+"f": 67
+},
+{
+"w": "wait.",
+"f": 73
+}
+]
+},
+{
+"id": "11-15",
+"scene": 11,
+"startF": 21916,
+"durF": 54,
+"text": "Remember the line from the ad?",
+"see": "the ad page",
+"grade": "warm",
+"type": "gfx",
+"kind": "ad_callback_final",
+"states": [],
+"words": [
+{
+"w": "Remember",
+"f": 3
+},
+{
+"w": "the",
+"f": 9
+},
+{
+"w": "line",
+"f": 15
+},
+{
+"w": "from",
+"f": 22
+},
+{
+"w": "the",
+"f": 28
+},
+{
+"w": "ad?",
+"f": 33
+}
+]
+},
+{
+"id": "11-16",
+"scene": 11,
+"startF": 21970,
+"durF": 159,
+"text": "\"I can never justify the price I paid, no matter how successful the Plaza becomes.\"",
+"see": "final quote card (holds 1s longer)",
+"grade": "warm",
+"type": "quote",
+"quote": "I can never justify the price I paid, no matter how successful the Plaza becomes.",
+"words": [
+{
+"w": "\"I",
+"f": 3
+},
+{
+"w": "can",
+"f": 3
+},
+{
+"w": "never",
+"f": 9
+},
+{
+"w": "justify",
+"f": 20
+},
+{
+"w": "the",
+"f": 36
+},
+{
+"w": "price",
+"f": 43
+},
+{
+"w": "I",
+"f": 51
+},
+{
+"w": "paid,",
+"f": 57
+},
+{
+"w": "no",
+"f": 73
+},
+{
+"w": "matter",
+"f": 79
+},
+{
+"w": "how",
+"f": 85
+},
+{
+"w": "successful",
+"f": 96
+},
+{
+"w": "the",
+"f": 112
+},
+{
+"w": "Plaza",
+"f": 121
+},
+{
+"w": "becomes.\"",
+"f": 129
+}
+]
+},
+{
+"id": "11-17",
+"scene": 11,
+"startF": 22129,
+"durF": 64,
+"text": "The Plaza did become successful.",
+"see": "the Palm Court today",
+"grade": "warm",
+"type": "photo",
+"file": "assets/trump-plaza/img/palm_court_1.jpg",
+"move": "in",
+"bw": false,
+"words": [
+{
+"w": "The",
+"f": 3
+},
+{
+"w": "Plaza",
+"f": 9
+},
+{
+"w": "did",
+"f": 19
+},
+{
+"w": "become",
+"f": 29
+},
+{
+"w": "successful.",
+"f": 40
+}
+]
+},
+{
+"id": "11-18",
+"scene": 11,
+"startF": 22193,
+"durF": 54,
+"text": "Just for other people.",
+"see": "'Just for other people.' alone",
+"grade": "warm",
+"type": "gfx",
+"kind": "other_people",
+"states": [],
+"words": [
+{
+"w": "Just",
+"f": 4
+},
+{
+"w": "for",
+"f": 13
+},
+{
+"w": "other",
+"f": 19
+},
+{
+"w": "people.",
+"f": 24
+}
+]
+},
+{
+"id": "12-01",
+"scene": 12,
+"startF": 22247,
+"durF": 82,
+"text": "And here's the twist.",
+"see": "Trump, 1980s",
+"grade": "warm",
+"type": "photo",
+"file": "assets/trump-plaza/img/trump88a_3.jpg",
+"move": "panL",
+"bw": false,
+"words": [
+{
+"w": "And",
+"f": 9
+},
+{
+"w": "here's",
+"f": 24
+},
+{
+"w": "the",
+"f": 45
+},
+{
+"w": "twist.",
+"f": 53
+}
+]
+},
+{
+"id": "12-02",
+"scene": 12,
+"startF": 22329,
+"durF": 163,
+"text": "Losing the Plaza didn't end Trump. By the mid-nineties he'd worked out deals with his banks,",
+"see": "Trump, c.1989 / deals with the banks",
+"grade": "warm",
+"type": "video",
+"pillar": false,
+"file": "stock/trump_12-02.mp4",
+"handleF": 0,
+"scan": false,
+"bw": false,
+"words": [
+{
+"w": "Losing",
+"f": 4
+},
+{
+"w": "the",
+"f": 10
+},
+{
+"w": "Plaza",
+"f": 17
+},
+{
+"w": "didn't",
+"f": 28
+},
+{
+"w": "end",
+"f": 44
+},
+{
+"w": "Trump.",
+"f": 53
+},
+{
+"w": "By",
+"f": 77
+},
+{
+"w": "the",
+"f": 82
+},
+{
+"w": "mid-nineties",
+"f": 86
+},
+{
+"w": "he'd",
+"f": 110
+},
+{
+"w": "worked",
+"f": 115
+},
+{
+"w": "out",
+"f": 122
+},
+{
+"w": "deals",
+"f": 130
+},
+{
+"w": "with",
+"f": 138
+},
+{
+"w": "his",
+"f": 145
+},
+{
+"w": "banks,",
+"f": 149
+}
+]
+},
+{
+"id": "12-03",
+"scene": 12,
+"startF": 22492,
+"durF": 99,
+"text": "sold the Shuttle and his yacht, and started rebuilding.",
+"see": "the Trump Princess yacht / construction",
+"grade": "warm",
+"type": "video",
+"pillar": false,
+"file": "stock/trump_12-03.mp4",
+"handleF": 0,
+"scan": false,
+"bw": false,
+"words": [
+{
+"w": "sold",
+"f": 4
+},
+{
+"w": "the",
+"f": 10
+},
+{
+"w": "Shuttle",
+"f": 18
+},
+{
+"w": "and",
+"f": 25
+},
+{
+"w": "his",
+"f": 33
+},
+{
+"w": "yacht,",
+"f": 37
+},
+{
+"w": "and",
+"f": 52
+},
+{
+"w": "started",
+"f": 58
+},
+{
+"w": "rebuilding.",
+"f": 68
+}
+]
+},
+{
+"id": "12-04",
+"scene": 12,
+"startF": 22591,
+"durF": 80,
+"text": "A lawyer who worked on his bankruptcies later said that,",
+"see": "legal papers",
+"grade": "warm",
+"type": "video",
+"pillar": false,
+"file": "stock/trump_12-04.mp4",
+"handleF": 0,
+"scan": false,
+"bw": false,
+"words": [
+{
+"w": "A",
+"f": 3
+},
+{
+"w": "lawyer",
+"f": 8
+},
+{
+"w": "who",
+"f": 14
+},
+{
+"w": "worked",
+"f": 24
+},
+{
+"w": "on",
+"f": 31
+},
+{
+"w": "his",
+"f": 36
+},
+{
+"w": "bankruptcies",
+"f": 40
+},
+{
+"w": "later",
+"f": 57
+},
+{
+"w": "said",
+"f": 66
+},
+{
+"w": "that,",
+"f": 76
+}
+]
+},
+{
+"id": "12-05",
+"scene": 12,
+"startF": 22671,
+"durF": 142,
+"text": "after the early nineties, he stopped giving personal guarantees.",
+"see": "'personally guaranteed' crossed out",
+"grade": "warm",
+"type": "gfx",
+"kind": "no_guarantees",
+"states": [],
+"words": [
+{
+"w": "after",
+"f": 4
+},
+{
+"w": "the",
+"f": 17
+},
+{
+"w": "early",
+"f": 22
+},
+{
+"w": "nineties,",
+"f": 31
+},
+{
+"w": "he",
+"f": 49
+},
+{
+"w": "stopped",
+"f": 59
+},
+{
+"w": "giving",
+"f": 73
+},
+{
+"w": "personal",
+"f": 83
+},
+{
+"w": "guarantees.",
+"f": 99
+}
+]
+},
+{
+"id": "12-06",
+"scene": 12,
+"startF": 22813,
+"durF": 106,
+"text": "That's the real lesson of the Plaza. Not that he bought a bad building.",
+"see": "the Plaza (vintage postcard)",
+"grade": "warm",
+"type": "photo",
+"file": "assets/trump-plaza/img/plaza_postcard_0.jpg",
+"move": "in",
+"bw": false,
+"words": [
+{
+"w": "That's",
+"f": 3
+},
+{
+"w": "the",
+"f": 14
+},
+{
+"w": "real",
+"f": 19
+},
+{
+"w": "lesson",
+"f": 27
+},
+{
+"w": "of",
+"f": 37
+},
+{
+"w": "the",
+"f": 42
+},
+{
+"w": "Plaza.",
+"f": 45
+},
+{
+"w": "Not",
+"f": 66
+},
+{
+"w": "that",
+"f": 72
+},
+{
+"w": "he",
+"f": 76
+},
+{
+"w": "bought",
+"f": 78
+},
+{
+"w": "a",
+"f": 83
+},
+{
+"w": "bad",
+"f": 87
+},
+{
+"w": "building.",
+"f": 93
+}
+]
+},
+{
+"id": "12-07",
+"scene": 12,
+"startF": 22919,
+"durF": 239,
+"text": "The building was great. It's that when you pay a record price, with almost all borrowed money, and put your own name under the loan,",
+"see": "the Plaza's Palm Court / 'Record price / Borrowed money / Your name on the loan'",
+"grade": "warm",
+"type": "gfx",
+"kind": "recap3",
+"states": [],
+"words": [
+{
+"w": "The",
+"f": 3
+},
+{
+"w": "building",
+"f": 10
+},
+{
+"w": "was",
+"f": 19
+},
+{
+"w": "great.",
+"f": 24
+},
+{
+"w": "It's",
+"f": 48
+},
+{
+"w": "that",
+"f": 56
+},
+{
+"w": "when",
+"f": 60
+},
+{
+"w": "you",
+"f": 68
+},
+{
+"w": "pay",
+"f": 74
+},
+{
+"w": "a",
+"f": 80
+},
+{
+"w": "record",
+"f": 87
+},
+{
+"w": "price,",
+"f": 99
+},
+{
+"w": "with",
+"f": 121
+},
+{
+"w": "almost",
+"f": 125
+},
+{
+"w": "all",
+"f": 132
+},
+{
+"w": "borrowed",
+"f": 140
+},
+{
+"w": "money,",
+"f": 152
+},
+{
+"w": "and",
+"f": 173
+},
+{
+"w": "put",
+"f": 177
+},
+{
+"w": "your",
+"f": 182
+},
+{
+"w": "own",
+"f": 188
+},
+{
+"w": "name",
+"f": 199
+},
+{
+"w": "under",
+"f": 210
+},
+{
+"w": "the",
+"f": 217
+},
+{
+"w": "loan,",
+"f": 222
+}
+]
+},
+{
+"id": "12-08",
+"scene": 12,
+"startF": 23158,
+"durF": 155,
+"text": "you're not just betting on the asset. You're betting that nothing goes wrong.",
+"see": "bets on a casino table",
+"grade": "warm",
+"type": "video",
+"pillar": false,
+"file": "stock/trump_12-08.mp4",
+"handleF": 0,
+"scan": false,
+"bw": false,
+"words": [
+{
+"w": "you're",
+"f": 4
+},
+{
+"w": "not",
+"f": 11
+},
+{
+"w": "just",
+"f": 15
+},
+{
+"w": "betting",
+"f": 19
+},
+{
+"w": "on",
+"f": 25
+},
+{
+"w": "the",
+"f": 31
+},
+{
+"w": "asset.",
+"f": 34
+},
+{
+"w": "You're",
+"f": 61
+},
+{
+"w": "betting",
+"f": 66
+},
+{
+"w": "that",
+"f": 73
+},
+{
+"w": "nothing",
+"f": 85
+},
+{
+"w": "goes",
+"f": 99
+},
+{
+"w": "wrong.",
+"f": 109
+}
+]
+},
+{
+"id": "12-09",
+"scene": 12,
+"startF": 23313,
+"durF": 182,
+"text": "Kwek's rule was the opposite. Wait for the bottom. Bring cash. Talk less.",
+"see": "kinetic: 'Wait for the bottom. Bring cash. Talk less.'",
+"grade": "warm",
+"type": "gfx",
+"kind": "kwek_rule",
+"states": [],
+"words": [
+{
+"w": "Kwek's",
+"f": 4
+},
+{
+"w": "rule",
+"f": 13
+},
+{
+"w": "was",
+"f": 17
+},
+{
+"w": "the",
+"f": 28
+},
+{
+"w": "opposite.",
+"f": 35
+},
+{
+"w": "Wait",
+"f": 68
+},
+{
+"w": "for",
+"f": 73
+},
+{
+"w": "the",
+"f": 79
+},
+{
+"w": "bottom.",
+"f": 82
+},
+{
+"w": "Bring",
+"f": 104
+},
+{
+"w": "cash.",
+"f": 108
+},
+{
+"w": "Talk",
+"f": 136
+},
+{
+"w": "less.",
+"f": 142
+}
+]
+},
+{
+"id": "12-10",
+"scene": 12,
+"startF": 23495,
+"durF": 144,
+"text": "One man called it the Mona Lisa. The other man bought it on sale.",
+"see": "SPLIT: Trump 1988 'Called it the Mona Lisa' | Kwek 'Bought it on sale'",
+"grade": "warm",
+"type": "gfx",
+"kind": "split_end",
+"states": [],
+"words": [
+{
+"w": "One",
+"f": 3
+},
+{
+"w": "man",
+"f": 9
+},
+{
+"w": "called",
+"f": 17
+},
+{
+"w": "it",
+"f": 24
+},
+{
+"w": "the",
+"f": 29
+},
+{
+"w": "Mona",
+"f": 33
+},
+{
+"w": "Lisa.",
+"f": 43
+},
+{
+"w": "The",
+"f": 63
+},
+{
+"w": "other",
+"f": 68
+},
+{
+"w": "man",
+"f": 72
+},
+{
+"w": "bought",
+"f": 81
+},
+{
+"w": "it",
+"f": 96
+},
+{
+"w": "on",
+"f": 102
+},
+{
+"w": "sale.",
+"f": 109
+}
+]
+},
+{
+"id": "12-11",
+"scene": 12,
+"startF": 23639,
+"durF": 111,
+"text": "So who really won the Plaza deal? Tell me in the comments.",
+"see": "the same Plaza dusk shot, pulling out",
+"grade": "warm",
+"type": "photo",
+"file": "assets/trump-plaza/img/plaza_dusk_3.jpg",
+"move": "out",
+"bw": false,
+"words": [
+{
+"w": "So",
+"f": 4
+},
+{
+"w": "who",
+"f": 9
+},
+{
+"w": "really",
+"f": 25
+},
+{
+"w": "won",
+"f": 33
+},
+{
+"w": "the",
+"f": 39
+},
+{
+"w": "Plaza",
+"f": 43
+},
+{
+"w": "deal?",
+"f": 50
+},
+{
+"w": "Tell",
+"f": 74
+},
+{
+"w": "me",
+"f": 77
+},
+{
+"w": "in",
+"f": 80
+},
+{
+"w": "the",
+"f": 83
+},
+{
+"w": "comments.",
+"f": 86
+}
+]
+},
+{
+"id": "12-12",
+"scene": 12,
+"startF": 23750,
+"durF": 171,
+"text": "And if you like stories about the biggest deals that went wrong, there's another one waiting for you right here.",
+"see": "New York at dusk",
+"grade": "warm",
+"type": "video",
+"pillar": false,
+"file": "stock/trump_12-12.mp4",
+"handleF": 0,
+"scan": false,
+"bw": false,
+"words": [
+{
+"w": "And",
+"f": 3
+},
+{
+"w": "if",
+"f": 9
+},
+{
+"w": "you",
+"f": 14
+},
+{
+"w": "like",
+"f": 17
+},
+{
+"w": "stories",
+"f": 23
+},
+{
+"w": "about",
+"f": 32
+},
+{
+"w": "the",
+"f": 41
+},
+{
+"w": "biggest",
+"f": 45
+},
+{
+"w": "deals",
+"f": 57
+},
+{
+"w": "that",
+"f": 65
+},
+{
+"w": "went",
+"f": 71
+},
+{
+"w": "wrong,",
+"f": 76
+},
+{
+"w": "there's",
+"f": 93
+},
+{
+"w": "another",
+"f": 101
+},
+{
+"w": "one",
+"f": 109
+},
+{
+"w": "waiting",
+"f": 117
+},
+{
+"w": "for",
+"f": 123
+},
+{
+"w": "you",
+"f": 131
+},
+{
+"w": "right",
+"f": 135
+},
+{
+"w": "here.",
+"f": 143
+}
+]
+},
+{
+"id": "12-13",
+"scene": 12,
+"startF": 23921,
+"durF": 120,
+"text": "I'm Amuse. This is Senpai. See you next time.",
+"see": "SENPAI end card",
+"grade": "warm",
+"type": "gfx",
+"kind": "senpai_end",
+"states": [],
+"words": [
+{
+"w": "I'm",
+"f": 3
+},
+{
+"w": "Amuse.",
+"f": 11
+},
+{
+"w": "This",
+"f": 35
+},
+{
+"w": "is",
+"f": 40
+},
+{
+"w": "Senpai.",
+"f": 50
+},
+{
+"w": "See",
+"f": 66
+},
+{
+"w": "you",
+"f": 86
+},
+{
+"w": "next",
+"f": 88
+},
+{
+"w": "time.",
+"f": 93
+}
+]
+},
+{
+"id": "12-14",
+"scene": 12,
+"startF": 24041,
+"durF": 593,
+"text": "",
+"see": "end screen over New York dusk (20s)",
+"grade": "warm",
+"type": "video",
+"pillar": false,
+"file": "stock/trump_12-14.mp4",
+"handleF": 0,
+"scan": false,
+"bw": false,
+"words": []
+}
+],
+"overlays": [
+{
+"kind": "stat",
+"startF": 79,
+"durF": 75,
+"text": "$407,000,000",
+"scene": 1
+},
+{
+"kind": "name",
+"startF": 449,
+"durF": 96,
+"text": "Donald Trump",
+"role": "Developer, 1988",
+"scene": 1
+},
+{
+"kind": "src",
+"startF": 599,
+"durF": 60,
+"text": "Trump's Plaza ad, 1988",
+"scene": 1
+},
+{
+"kind": "tag",
+"startF": 1245,
+"durF": 88,
+"text": "Illustration",
+"scene": 1
+},
+{
+"kind": "tag",
+"startF": 1456,
+"durF": 146,
+"text": "Illustration",
+"scene": 1
+},
+{
+"kind": "hook",
+"startF": 1912,
+"durF": 45,
+"text": "One number sank him.",
+"scene": 1
+},
+{
+"kind": "inset",
+"startF": 2560,
+"durF": 40,
+"file": "assets/trump-plaza/img/nhl_plaque_2.jpg",
+"scene": 2
+},
+{
+"kind": "loc",
+"startF": 2569,
+"durF": 78,
+"text": "Fifth Avenue & Central Park South, New York",
+"scene": 2
+},
+{
+"kind": "tlmark",
+"startF": 2569,
+"durF": 75,
+"text": "timeline_1907",
+"scene": 2
+},
+{
+"kind": "src",
+"startF": 2809,
+"durF": 66,
+"text": "The Great Gatsby (2013), Warner Bros.",
+"scene": 2
+},
+{
+"kind": "inset",
+"startF": 2884,
+"durF": 54,
+"file": "assets/trump-plaza/img/eloise_5.jpg",
+"scene": 2
+},
+{
+"kind": "src",
+"startF": 2950,
+"durF": 66,
+"text": "NBC News, 1964",
+"scene": 2
+},
+{
+"kind": "src",
+"startF": 3046,
+"durF": 66,
+"text": "AP Archive, 1966",
+"scene": 2
+},
+{
+"kind": "inset",
+"startF": 3595,
+"durF": 61,
+"file": "assets/trump-plaza/img/trump88b_5.jpg",
+"scene": 2
+},
+{
+"kind": "inset",
+"startF": 3656,
+"durF": 69,
+"file": "assets/trump-plaza/img/plaza90s_4.jpg",
+"scene": 2
+},
+{
+"kind": "hook",
+"startF": 3785,
+"durF": 45,
+"text": "And then it went up for sale...",
+"scene": 2
+},
+{
+"kind": "name",
+"startF": 4055,
+"durF": 96,
+"text": "Robert M. Bass",
+"role": "Texas billionaire",
+"scene": 3
+},
+{
+"kind": "inset",
+"startF": 4171,
+"durF": 63,
+"file": "assets/trump-plaza/img/bass_1.jpg",
+"scene": 3
+},
+{
+"kind": "src",
+"startF": 4328,
+"durF": 66,
+"text": "The Real Deal",
+"scene": 3
+},
+{
+"kind": "stat",
+"startF": 4436,
+"durF": 79,
+"text": "~30 minutes",
+"scene": 3
+},
+{
+"kind": "name",
+"startF": 4440,
+"durF": 75,
+"text": "Tom Barrack",
+"role": "Bass's representative",
+"scene": 3
+},
+{
+"kind": "src",
+"startF": 4528,
+"durF": 66,
+"text": "Forbes",
+"scene": 3
+},
+{
+"kind": "hook",
+"startF": 5726,
+"durF": 45,
+"text": "Wait for the number.",
+"scene": 3
+},
+{
+"kind": "src",
+"startF": 6823,
+"durF": 66,
+"text": "Kranish & Fisher, Trump Revealed",
+"scene": 4
+},
+{
+"kind": "src",
+"startF": 7790,
+"durF": 66,
+"text": "Strictly Business (Kwek's authorized biography)",
+"scene": 4
+},
+{
+"kind": "src",
+"startF": 8363,
+"durF": 66,
+"text": "Julie Satow, The Plaza (2019)",
+"scene": 5
+},
+{
+"kind": "tlmark",
+"startF": 8608,
+"durF": 75,
+"text": "timeline_1987",
+"scene": 5
+},
+{
+"kind": "src",
+"startF": 8813,
+"durF": 66,
+"text": "WBZ-TV Boston",
+"scene": 5
+},
+{
+"kind": "src",
+"startF": 8920,
+"durF": 66,
+"text": "Inside Edition, 1990",
+"scene": 5
+},
+{
+"kind": "name",
+"startF": 9678,
+"durF": 96,
+"text": "Ivana Trump",
+"role": "Businesswoman, 1990",
+"scene": 6
+},
+{
+"kind": "src",
+"startF": 9794,
+"durF": 66,
+"text": "The New York Times",
+"scene": 6
+},
+{
+"kind": "inset",
+"startF": 9980,
+"durF": 58,
+"file": "assets/trump-plaza/img/ivana88_2.jpg",
+"scene": 6
+},
+{
+"kind": "name",
+"startF": 10507,
+"durF": 90,
+"text": "Chris Columbus",
+"role": "Director, Home Alone 2",
+"scene": 6
+},
+{
+"kind": "src",
+"startF": 10610,
+"durF": 66,
+"text": "Business Insider (2020) / Truth Social (2023)",
+"scene": 6
+},
+{
+"kind": "src",
+"startF": 10919,
+"durF": 66,
+"text": "Home Alone 2 (1992), 20th Century Fox",
+"scene": 6
+},
+{
+"kind": "hook",
+"startF": 11435,
+"durF": 45,
+"text": "Then 1990 happened.",
+"scene": 6
+},
+{
+"kind": "tag",
+"startF": 11697,
+"durF": 65,
+"text": "Recreation",
+"scene": 7
+},
+{
+"kind": "tag",
+"startF": 11918,
+"durF": 88,
+"text": "Recreation",
+"scene": 7
+},
+{
+"kind": "inset",
+"startF": 12155,
+"durF": 53,
+"file": "assets/trump-plaza/img/shuttle_0.jpg",
+"scene": 7
+},
+{
+"kind": "src",
+"startF": 12357,
+"durF": 66,
+"text": "The New York Times",
+"scene": 7
+},
+{
+"kind": "src",
+"startF": 12924,
+"durF": 66,
+"text": "The New York Times",
+"scene": 7
+},
+{
+"kind": "sil",
+"startF": 13159,
+"durF": 97,
+"text": "callback",
+"scene": 7
+},
+{
+"kind": "src",
+"startF": 13468,
+"durF": 66,
+"text": "Trump, The Art of the Comeback (1997)",
+"scene": 7
+},
+{
+"kind": "tag",
+"startF": 14561,
+"durF": 134,
+"text": "Recreation",
+"scene": 8
+},
+{
+"kind": "inset",
+"startF": 14933,
+"durF": 59,
+"file": "assets/trump-plaza/img/trump90_4.jpg",
+"scene": 8
+},
+{
+"kind": "src",
+"startF": 15089,
+"durF": 66,
+"text": "The New York Times",
+"scene": 8
+},
+{
+"kind": "inset",
+"startF": 15463,
+"durF": 61,
+"file": "assets/trump-plaza/img/marla_0.jpg",
+"scene": 8
+},
+{
+"kind": "name",
+"startF": 15472,
+"durF": 96,
+"text": "Marla Maples",
+"role": "Married Trump at the Plaza, 1993",
+"scene": 8
+},
+{
+"kind": "hook",
+"startF": 16085,
+"durF": 45,
+"text": "Wait for the man behind the wall.",
+"scene": 8
+},
+{
+"kind": "name",
+"startF": 16226,
+"durF": 95,
+"text": "Kwek Leng Beng",
+"role": "City Developments, Singapore",
+"scene": 9
+},
+{
+"kind": "src",
+"startF": 16537,
+"durF": 66,
+"text": "Fortune (Dec 1995)",
+"scene": 9
+},
+{
+"kind": "inset",
+"startF": 16922,
+"durF": 90,
+"file": "assets/trump-plaza/img/alwaleed_3.jpg",
+"scene": 9
+},
+{
+"kind": "name",
+"startF": 16931,
+"durF": 96,
+"text": "Prince Alwaleed bin Talal",
+"role": "Saudi investor",
+"scene": 9
+},
+{
+"kind": "loc",
+"startF": 17093,
+"durF": 78,
+"text": "London",
+"scene": 9
+},
+{
+"kind": "src",
+"startF": 17209,
+"durF": 66,
+"text": "Strictly Business (2023)",
+"scene": 9
+},
+{
+"kind": "loc",
+"startF": 17316,
+"durF": 78,
+"text": "The Vanderbilt Suite, the Plaza",
+"scene": 9
+},
+{
+"kind": "src",
+"startF": 17452,
+"durF": 66,
+"text": "Hong Leong Group / Strictly Business",
+"scene": 9
+},
+{
+"kind": "src",
+"startF": 17564,
+"durF": 66,
+"text": "according to the hotel's history and Kwek's authorized biography",
+"scene": 9
+},
+{
+"kind": "name",
+"startF": 17594,
+"durF": 96,
+"text": "Abraham Wallach",
+"role": "Trump aide",
+"scene": 9
+},
+{
+"kind": "src",
+"startF": 17732,
+"durF": 66,
+"text": "Fortune / City Developments Ltd",
+"scene": 9
+},
+{
+"kind": "src",
+"startF": 18627,
+"durF": 66,
+"text": "Fortune (Dec 1995)",
+"scene": 10
+},
+{
+"kind": "src",
+"startF": 19403,
+"durF": 34,
+"text": "Strictly Business (2023)",
+"scene": 10
+},
+{
+"kind": "inset",
+"startF": 19925,
+"durF": 60,
+"file": "assets/trump-plaza/img/plaza_ext_0.jpg",
+"scene": 10
+},
+{
+"kind": "src",
+"startF": 20405,
+"durF": 66,
+"text": "The New York Times",
+"scene": 11
+},
+{
+"kind": "src",
+"startF": 21046,
+"durF": 66,
+"text": "Commercial Observer",
+"scene": 11
+},
+{
+"kind": "inset",
+"startF": 21239,
+"durF": 70,
+"file": "assets/trump-plaza/img/trump88a_0.jpg",
+"scene": 11
+},
+{
+"kind": "src",
+"startF": 21982,
+"durF": 66,
+"text": "Trump's Plaza ad, 1988",
+"scene": 11
+},
+{
+"kind": "inset",
+"startF": 22329,
+"durF": 73,
+"file": "assets/trump-plaza/img/trump89_1.jpg",
+"scene": 12
+},
+{
+"kind": "inset",
+"startF": 22492,
+"durF": 48,
+"file": "assets/trump-plaza/img/yacht_0.jpg",
+"scene": 12
+},
+{
+"kind": "inset",
+"startF": 22919,
+"durF": 45,
+"file": "assets/trump-plaza/img/palm_court_4.jpg",
+"scene": 12
+}
+],
+"voice": [
+{
+"file": "audio/scene_01.wav",
+"startF": 0,
+"durF": 2163
+},
+{
+"file": "audio/scene_02.wav",
+"startF": 2344,
+"durF": 1455
+},
+{
+"file": "audio/scene_03.wav",
+"startF": 3905,
+"durF": 1864
+},
+{
+"file": "audio/scene_04.wav",
+"startF": 5876,
+"durF": 2174
+},
+{
+"file": "audio/scene_05.wav",
+"startF": 8156,
+"durF": 1425
+},
+{
+"file": "audio/scene_06.wav",
+"startF": 9687,
+"durF": 1792
+},
+{
+"file": "audio/scene_07.wav",
+"startF": 11585,
+"durF": 2266
+},
+{
+"file": "audio/scene_08.wav",
+"startF": 13958,
+"durF": 2172
+},
+{
+"file": "audio/scene_09.wav",
+"startF": 16235,
+"durF": 2292
+},
+{
+"file": "audio/scene_10.wav",
+"startF": 18633,
+"durF": 1437
+},
+{
+"file": "audio/scene_11.wav",
+"startF": 20176,
+"durF": 2064
+},
+{
+"file": "audio/scene_12.wav",
+"startF": 22256,
+"durF": 1780
+}
+],
+"music": [
+{
+"file": "audio/01_opening_Investigations.mp3",
+"startF": 0,
+"durF": 2326,
+"keys": [
+[
+0,
+0.14
+],
+[
+25.17,
+0.14
+],
+[
+25.32,
+0
+],
+[
+26.36,
+0
+],
+[
+26.76,
+0.14
+],
+[
+71.56,
+0.14
+],
+[
+72.06,
+0.35
+],
+[
+75.54,
+0.35
+],
+[
+77.54,
+0
+]
+],
+"fadeInF": 24,
+"fadeOutF": 9
+},
+{
+"file": "audio/02_history_Gymnopedie-No-1.mp3",
+"startF": 2266,
+"durF": 1621,
+"keys": [
+[
+75.54,
+0
+],
+[
+77.54,
+0.12
+],
+[
+97.62,
+0.12
+],
+[
+97.92,
+0
+],
+[
+101.12,
+0
+],
+[
+101.52,
+0.12
+],
+[
+111.62,
+0.12
+],
+[
+111.92,
+0.25
+],
+[
+113.58,
+0.25
+],
+[
+114.18,
+0.12
+]
+],
+"fadeInF": 60,
+"fadeOutF": 54
+},
+{
+"file": "audio/03_deal_Sneaky-Snitch.mp3",
+"startF": 3833,
+"durF": 1850,
+"keys": [
+[
+127.78,
+0.12
+]
+],
+"fadeInF": 30,
+"fadeOutF": 2
+},
+{
+"file": "audio/04_debt-math_Deliberate-Thought.mp3",
+"startF": 5804,
+"durF": 2310,
+"keys": [
+[
+193.46,
+0.1
+],
+[
+232.52,
+0.1
+],
+[
+257.01,
+0.2
+],
+[
+257.06,
+0
+],
+[
+266.19,
+0
+],
+[
+266.24,
+0.14
+]
+],
+"fadeInF": 30,
+"fadeOutF": 45
+},
+{
+"file": "audio/05_80s_Funkorama.mp3",
+"startF": 8084,
+"durF": 3318,
+"keys": [
+[
+269.46,
+0.16
+],
+[
+277.15,
+0.16
+],
+[
+277.4,
+0.25
+],
+[
+278.23,
+0.25
+],
+[
+278.43,
+0.16
+],
+[
+286.05,
+0.16
+],
+[
+286.3,
+0.25
+],
+[
+286.51,
+0.25
+],
+[
+286.71,
+0.16
+],
+[
+302.87,
+0.16
+],
+[
+303.12,
+0.25
+],
+[
+303.63,
+0.25
+],
+[
+303.83,
+0.16
+],
+[
+306.03,
+0.16
+],
+[
+306.28,
+0.25
+],
+[
+306.47,
+0.25
+],
+[
+306.67,
+0.16
+],
+[
+311.25,
+0.16
+],
+[
+311.5,
+0.25
+],
+[
+312.03,
+0.25
+],
+[
+312.23,
+0.16
+],
+[
+318.83,
+0.16
+],
+[
+319.08,
+0.25
+],
+[
+322.65,
+0.25
+],
+[
+322.85,
+0.16
+],
+[
+345.37,
+0.16
+],
+[
+345.62,
+0.25
+],
+[
+345.95,
+0.25
+],
+[
+346.15,
+0.16
+],
+[
+355.29,
+0.16
+],
+[
+355.54,
+0.25
+],
+[
+355.73,
+0.25
+],
+[
+355.93,
+0.16
+],
+[
+363.33,
+0.16
+],
+[
+363.58,
+0
+],
+[
+368.02,
+0
+],
+[
+368.32,
+0.16
+],
+[
+378.46,
+0.16
+],
+[
+379.96,
+0
+]
+],
+"fadeInF": 30,
+"fadeOutF": 3
+},
+{
+"file": "audio/06_crash_Darkest-Child.mp3",
+"startF": 11584,
+"durF": 4567,
+"keys": [
+[
+386.18,
+0.12
+],
+[
+533.76,
+0.12
+],
+[
+534.06,
+0.4
+],
+[
+535.12,
+0.4
+],
+[
+537.58,
+0.1
+]
+],
+"fadeInF": 2,
+"fadeOutF": 24
+},
+{
+"file": "audio/07_singapore_Wistful-Harp.mp3",
+"startF": 16163,
+"durF": 4001,
+"keys": [
+[
+538.78,
+0.12
+],
+[
+584.78,
+0.12
+],
+[
+585.08,
+0.06
+],
+[
+590.66,
+0.06
+],
+[
+591.06,
+0.12
+]
+],
+"fadeInF": 30,
+"fadeOutF": 60
+},
+{
+"file": "audio/08_ending_Clean-Soul.mp3",
+"startF": 20104,
+"durF": 3993,
+"keys": [
+[
+670.14,
+0.1
+],
+[
+740.91,
+0.1
+],
+[
+741.21,
+0.4
+],
+[
+741.76,
+0.4
+],
+[
+742.26,
+0.1
+]
+],
+"fadeInF": 60,
+"fadeOutF": 75
+},
+{
+"file": "audio/09_endscreen_Blue-Skies.mp3",
+"startF": 24031,
+"durF": 603,
+"keys": [
+[
+801.02,
+0
+],
+[
+803.02,
+0.35
+],
+[
+813.14,
+0.35
+],
+[
+821.14,
+0
+]
+],
+"fadeInF": 15,
+"fadeOutF": 6
+}
+],
+"sfx": [
+{
+"file": "assets/trump-plaza/sfx/traffic.mp3",
+"startF": 0,
+"durF": 74,
+"vol": 0.07,
+"name": "traffic",
+"loop": true,
+"fadeF": 15
+},
+{
+"file": "assets/trump-plaza/sfx/flare_whoosh.mp3",
+"startF": 18,
+"durF": 39,
+"vol": 0.1,
+"name": "flare_whoosh"
+},
+{
+"file": "assets/trump-plaza/sfx/traffic.mp3",
+"startF": 74,
+"durF": 81,
+"vol": 0.07,
+"name": "traffic",
+"loop": true,
+"fadeF": 15
+},
+{
+"file": "assets/trump-plaza/sfx/tick.mp3",
+"startF": 84,
+"durF": 9,
+"vol": 0.12,
+"name": "tick"
+},
+{
+"file": "assets/trump-plaza/sfx/tick.mp3",
+"startF": 88,
+"durF": 9,
+"vol": 0.12,
+"name": "tick"
+},
+{
+"file": "assets/trump-plaza/sfx/tick.mp3",
+"startF": 92,
+"durF": 9,
+"vol": 0.12,
+"name": "tick"
+},
+{
+"file": "assets/trump-plaza/sfx/tick.mp3",
+"startF": 96,
+"durF": 9,
+"vol": 0.12,
+"name": "tick"
+},
+{
+"file": "assets/trump-plaza/sfx/tick.mp3",
+"startF": 101,
+"durF": 9,
+"vol": 0.12,
+"name": "tick"
+},
+{
+"file": "assets/trump-plaza/sfx/tick.mp3",
+"startF": 105,
+"durF": 9,
+"vol": 0.12,
+"name": "tick"
+},
+{
+"file": "assets/trump-plaza/sfx/tick.mp3",
+"startF": 110,
+"durF": 9,
+"vol": 0.12,
+"name": "tick"
+},
+{
+"file": "assets/trump-plaza/sfx/tick.mp3",
+"startF": 114,
+"durF": 9,
+"vol": 0.12,
+"name": "tick"
+},
+{
+"file": "assets/trump-plaza/sfx/tick.mp3",
+"startF": 118,
+"durF": 9,
+"vol": 0.12,
+"name": "tick"
+},
+{
+"file": "assets/trump-plaza/sfx/register_ding.mp3",
+"startF": 122,
+"durF": 90,
+"vol": 0.3,
+"name": "register_ding"
+},
+{
+"file": "assets/trump-plaza/sfx/traffic.mp3",
+"startF": 1123,
+"durF": 116,
+"vol": 0.07,
+"name": "traffic",
+"loop": true,
+"fadeF": 15
+},
+{
+"file": "assets/trump-plaza/sfx/vinyl.mp3",
+"startF": 2692,
+"durF": 105,
+"vol": 0.1,
+"name": "vinyl",
+"loop": true,
+"fadeF": 15
+},
+{
+"file": "assets/trump-plaza/sfx/projector.mp3",
+"startF": 2692,
+"durF": 105,
+"vol": 0.05,
+"name": "projector",
+"loop": true,
+"fadeF": 15
+},
+{
+"file": "assets/trump-plaza/sfx/lobby.mp3",
+"startF": 2797,
+"durF": 141,
+"vol": 0.06,
+"name": "lobby",
+"loop": true,
+"fadeF": 15
+},
+{
+"file": "assets/trump-plaza/sfx/strings.mp3",
+"startF": 2797,
+"durF": 141,
+"vol": 0.03,
+"name": "strings",
+"loop": true,
+"fadeF": 15
+},
+{
+"file": "assets/trump-plaza/sfx/vinyl.mp3",
+"startF": 2938,
+"durF": 96,
+"vol": 0.1,
+"name": "vinyl",
+"loop": true,
+"fadeF": 15
+},
+{
+"file": "assets/trump-plaza/sfx/projector.mp3",
+"startF": 2938,
+"durF": 96,
+"vol": 0.05,
+"name": "projector",
+"loop": true,
+"fadeF": 15
+},
+{
+"file": "assets/trump-plaza/sfx/vinyl.mp3",
+"startF": 3034,
+"durF": 102,
+"vol": 0.1,
+"name": "vinyl",
+"loop": true,
+"fadeF": 15
+},
+{
+"file": "assets/trump-plaza/sfx/projector.mp3",
+"startF": 3034,
+"durF": 102,
+"vol": 0.05,
+"name": "projector",
+"loop": true,
+"fadeF": 15
+},
+{
+"file": "assets/trump-plaza/sfx/tick.mp3",
+"startF": 4440,
+"durF": 9,
+"vol": 0.12,
+"name": "tick"
+},
+{
+"file": "assets/trump-plaza/sfx/tick.mp3",
+"startF": 4460,
+"durF": 9,
+"vol": 0.12,
+"name": "tick"
+},
+{
+"file": "assets/trump-plaza/sfx/paper_slam.mp3",
+"startF": 4857,
+"durF": 45,
+"vol": 0.28,
+"name": "paper_slam"
+},
+{
+"file": "assets/trump-plaza/sfx/bass_hit.mp3",
+"startF": 7708,
+"durF": 75,
+"vol": 0.3,
+"name": "bass_hit"
+},
+{
+"file": "assets/trump-plaza/sfx/lobby.mp3",
+"startF": 9669,
+"durF": 113,
+"vol": 0.06,
+"name": "lobby",
+"loop": true,
+"fadeF": 15
+},
+{
+"file": "assets/trump-plaza/sfx/strings.mp3",
+"startF": 9669,
+"durF": 113,
+"vol": 0.03,
+"name": "strings",
+"loop": true,
+"fadeF": 15
+},
+{
+"file": "assets/trump-plaza/sfx/lobby.mp3",
+"startF": 10088,
+"durF": 85,
+"vol": 0.06,
+"name": "lobby",
+"loop": true,
+"fadeF": 15
+},
+{
+"file": "assets/trump-plaza/sfx/strings.mp3",
+"startF": 10088,
+"durF": 85,
+"vol": 0.03,
+"name": "strings",
+"loop": true,
+"fadeF": 15
+},
+{
+"file": "assets/trump-plaza/sfx/lobby.mp3",
+"startF": 11129,
+"durF": 78,
+"vol": 0.06,
+"name": "lobby",
+"loop": true,
+"fadeF": 15
+},
+{
+"file": "assets/trump-plaza/sfx/strings.mp3",
+"startF": 11129,
+"durF": 78,
+"vol": 0.03,
+"name": "strings",
+"loop": true,
+"fadeF": 15
+},
+{
+"file": "assets/trump-plaza/sfx/lobby.mp3",
+"startF": 11207,
+"durF": 99,
+"vol": 0.06,
+"name": "lobby",
+"loop": true,
+"fadeF": 15
+},
+{
+"file": "assets/trump-plaza/sfx/strings.mp3",
+"startF": 11207,
+"durF": 99,
+"vol": 0.03,
+"name": "strings",
+"loop": true,
+"fadeF": 15
+},
+{
+"file": "assets/trump-plaza/sfx/lobby.mp3",
+"startF": 11306,
+"durF": 95,
+"vol": 0.06,
+"name": "lobby",
+"loop": true,
+"fadeF": 15
+},
+{
+"file": "assets/trump-plaza/sfx/strings.mp3",
+"startF": 11306,
+"durF": 95,
+"vol": 0.03,
+"name": "strings",
+"loop": true,
+"fadeF": 15
+},
+{
+"file": "assets/trump-plaza/sfx/paper_slam.mp3",
+"startF": 11699,
+"durF": 45,
+"vol": 0.28,
+"name": "paper_slam"
+},
+{
+"file": "assets/trump-plaza/sfx/paper_slam.mp3",
+"startF": 11920,
+"durF": 45,
+"vol": 0.28,
+"name": "paper_slam"
+},
+{
+"file": "assets/trump-plaza/sfx/traffic.mp3",
+"startF": 13153,
+"durF": 106,
+"vol": 0.06,
+"name": "traffic",
+"loop": true,
+"fadeF": 15
+},
+{
+"file": "assets/trump-plaza/sfx/traffic.mp3",
+"startF": 13335,
+"durF": 121,
+"vol": 0.06,
+"name": "traffic",
+"loop": true,
+"fadeF": 15
+},
+{
+"file": "assets/trump-plaza/sfx/paper_slam.mp3",
+"startF": 14563,
+"durF": 45,
+"vol": 0.28,
+"name": "paper_slam"
+},
+{
+"file": "assets/trump-plaza/sfx/creak.mp3",
+"startF": 17576,
+"durF": 30,
+"vol": 0.26,
+"name": "creak"
+},
+{
+"file": "assets/trump-plaza/sfx/typewriter.mp3",
+"startF": 18802,
+"durF": 90,
+"vol": 0.07,
+"name": "typewriter",
+"loop": true,
+"fadeF": 15
+},
+{
+"file": "assets/trump-plaza/sfx/typewriter.mp3",
+"startF": 18956,
+"durF": 90,
+"vol": 0.07,
+"name": "typewriter",
+"loop": true,
+"fadeF": 15
+},
+{
+"file": "assets/trump-plaza/sfx/typewriter.mp3",
+"startF": 19109,
+"durF": 90,
+"vol": 0.07,
+"name": "typewriter",
+"loop": true,
+"fadeF": 15
+},
+{
+"file": "assets/trump-plaza/sfx/typewriter.mp3",
+"startF": 19391,
+"durF": 49,
+"vol": 0.07,
+"name": "typewriter",
+"loop": true,
+"fadeF": 15
+}
+],
+"ad": [
+[
+{
+"w": "I",
+"f": 246
+},
+{
+"w": "haven't",
+"f": 248
+},
+{
+"w": "purchased",
+"f": 260
+},
+{
+"w": "a",
+"f": 268
+},
+{
+"w": "building,",
+"f": 276
+}
+],
+[
+{
+"w": "I",
+"f": 319
+},
+{
+"w": "have",
+"f": 322
+},
+{
+"w": "purchased",
+"f": 327
+},
+{
+"w": "a",
+"f": 337
+},
+{
+"w": "masterpiece.",
+"f": 349
+}
+],
+[
+{
+"w": "The",
+"f": 388
+},
+{
+"w": "Mona",
+"f": 391
+},
+{
+"w": "Lisa.",
+"f": 407
+}
+],
+[
+{
+"w": "I",
+"f": 590
+},
+{
+"w": "can",
+"f": 591
+},
+{
+"w": "never",
+"f": 598
+},
+{
+"w": "justify",
+"f": 611
+},
+{
+"w": "the",
+"f": 628
+},
+{
+"w": "price",
+"f": 634
+},
+{
+"w": "I",
+"f": 641
+},
+{
+"w": "paid,",
+"f": 648
+}
+],
+[
+{
+"w": "no",
+"f": 665
+},
+{
+"w": "matter",
+"f": 671
+},
+{
+"w": "how",
+"f": 677
+},
+{
+"w": "successful",
+"f": 688
+},
+{
+"w": "the",
+"f": 704
+},
+{
+"w": "Plaza",
+"f": 713
+},
+{
+"w": "becomes.",
+"f": 721
+}
+]
+]
+}

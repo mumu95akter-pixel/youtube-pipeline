@@ -1,0 +1,71 @@
+name: Render Trump Plaza
+
+# "How Donald Trump Lost His $407 Million Plaza Hotel" from renders/trump-plaza.json.
+# All media (12 VO files, 9 music beds, public/clips/trump_*, public/stock/trump_*, images, SFX) is committed under public/.
+# NOTHING here touches YouTube: every clip was cut locally. No artifacts (storage quota): one job renders the whole
+# video and the MP4 + qc_report.txt are published as a GitHub Release asset (the repo is private, so the release is too).
+# frame_limit > 0 renders only the first N frames (600 = the 20 s scene 01 test, published as trump-plaza-test).
+on:
+  workflow_dispatch:
+    inputs:
+      frame_limit:
+        description: "Render only the first N frames (0 = full video, 600 = 20 s test)"
+        required: false
+        default: "0"
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          lfs: true
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+          cache: npm
+      - name: Install ffmpeg
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - name: Install dependencies
+        run: npm ci
+      - name: Check media is present (no downloads on this runner)
+        run: |
+          ls public/clips/trump_scene_* | wc -l
+          ls public/stock/trump_* | wc -l
+          for f in public/audio/scene_{01..12}.wav; do test -s "$f" || { echo "missing $f"; exit 1; }; done
+          ls public/audio/0*_*.mp3
+      - name: Render (1920x1080 30fps h264 yuv420p, AAC 48 kHz)
+        env:
+          LIMIT: ${{ inputs.frame_limit }}
+        run: |
+          mkdir -p out
+          FRAMES=""
+          if [ "${LIMIT:-0}" -gt 0 ]; then FRAMES="--frames=0-$((LIMIT - 1))"; fi
+          npx remotion render src/trump/index.js TrumpPlaza out/trump-plaza.mp4 \
+            --props=renders/trump-plaza.json --codec=h264 --crf=18 --pixel-format=yuv420p --image-format=png \
+            --audio-codec=aac --audio-bitrate=192k --concurrency=2 $FRAMES
+          ls -la out/trump-plaza.mp4
+      - name: QC (freezedetect, mpdecimate, ffprobe duration + fps); unintended freeze fails the job
+        env:
+          LIMIT: ${{ inputs.frame_limit }}
+        run: |
+          LIM=100000; if [ "${LIMIT:-0}" -gt 0 ]; then LIM=$((LIMIT / 30)); fi
+          python3 tp/qc.py out/trump-plaza.mp4 out/qc "$LIM"
+          cp out/qc/qc_report.txt qc_report.txt
+          cat qc_report.txt
+      - name: Publish the MP4 + QC report as a release asset
+        env:
+          GH_TOKEN: ${{ github.token }}
+          LIMIT: ${{ inputs.frame_limit }}
+        run: |
+          TAG=trump-plaza-v1
+          if [ "${LIMIT:-0}" -gt 0 ]; then TAG=trump-plaza-test; fi
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" out/trump-plaza.mp4 qc_report.txt --clobber
+          else
+            gh release create "$TAG" out/trump-plaza.mp4 qc_report.txt --title "$TAG" --notes "Trump Plaza render (run ${{ github.run_id }}, frame_limit ${LIMIT:-0})"
+          fi
