@@ -94,7 +94,9 @@ export const AdPage = ({ s, ad, mode = 'live' }) => {
     let prev = 400;
     firsts.forEach((f0, i) => {
       if (CAM[i] === prev) return;
-      const u = interpolate(g, [f0 - 8, f0 + 14], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.out(Easing.exp) });
+      // line 4 follows a cut away to footage: move while the ad is off screen, so it is already framed when we cut back
+      const win = i === 3 ? [f0 - 34, f0 - 8] : [f0 - 8, f0 + 14];
+      const u = interpolate(g, win, [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.out(Easing.exp) });
       camY += (CAM[i] - prev) * u; if (i === 0) sc += (1.45 - 1.62) * u; prev = CAM[i];
     });
   } else { camY = 1040; sc = 1.3; }

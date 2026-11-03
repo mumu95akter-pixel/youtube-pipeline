@@ -47,7 +47,7 @@ jobs:
           if [ "${LIMIT:-0}" -gt 0 ]; then FRAMES="--frames=0-$((LIMIT - 1))"; fi
           npx remotion render src/trump/index.js TrumpPlaza out/trump-plaza.mp4 \
             --props=renders/trump-plaza.json --codec=h264 --crf=18 --pixel-format=yuv420p --image-format=png \
-            --audio-codec=aac --audio-bitrate=192k --concurrency=2 $FRAMES
+            --audio-codec=aac --audio-bitrate=192k --concurrency=4 $FRAMES
           ls -la out/trump-plaza.mp4
       - name: QC (freezedetect, mpdecimate, ffprobe duration + fps); unintended freeze fails the job
         env:
