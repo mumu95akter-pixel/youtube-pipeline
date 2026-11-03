@@ -15,8 +15,14 @@ IMG = json.load(open(f"{O}/img_cands.json"))
 for p in ("public/clips", "public/stock", "public/assets/trump-plaza/img", f"{S}/pxhd"): os.makedirs(p, exist_ok=True)
 MP = f"{O}/media.json"; media = json.load(open(MP)) if os.path.exists(MP) else {}
 def dur(p): return float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", p], capture_output=True, text=True).stdout)
-def enc(src, ss, t, out, audio=True):
-    cmd = ["ffmpeg", "-y", "-v", "error", "-ss", f"{max(0, ss - 3):.3f}", "-i", src, "-ss", f"{min(3, ss):.3f}", "-t", f"{t:.3f}", "-vf", VF,
+FILL = ("[0:v]fps=30,split[a][b];[a]scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,boxblur=40:3,eq=brightness=-0.22:saturation=0.75[bg];"
+        "[b]scale=1920:1080:force_original_aspect_ratio=decrease[fg];[bg][fg]overlay=(W-w)/2:(H-h)/2,setsar=1,format=yuv420p[v]")
+def narrow(src):
+    w, h = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height", "-of", "csv=p=0", src], capture_output=True, text=True).stdout.strip().split(",")[:2]
+    return int(w) / int(h) < 1.6
+def enc(src, ss, t, out, audio=True, fill=False):
+    vf = ["-filter_complex", FILL, "-map", "[v]", "-map", "0:a?"] if fill else ["-vf", VF]
+    cmd = ["ffmpeg", "-y", "-v", "error", "-ss", f"{max(0, ss - 3):.3f}", "-i", src, "-ss", f"{min(3, ss):.3f}", "-t", f"{t:.3f}", *vf,
            "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-r", "30", "-g", "30", "-keyint_min", "30", "-sc_threshold", "0", "-movflags", "+faststart"]
     cmd += (["-c:a", "aac", "-ar", "48000", "-b:a", "160k"] if audio else ["-an"]) + ["-map_metadata", "-1", "-dn", out]
     subprocess.run(cmd, check=True)
@@ -37,13 +43,15 @@ def do(s):
     print(s["id"], "GAVE UP", flush=True)
 def _do(s):
     sid = s["id"]
-    if s["start"] > LIMIT or (sid in media and media[sid].get("ok") and media[sid].get("asset") == s["asset"] and abs(media[sid].get("need", 0) - s["dur"]) < 0.01): return
+    if s["start"] > LIMIT or (sid in media and media[sid].get("ok") and media[sid].get("asset") == s["asset"] and abs(media[sid].get("need", 0) - s["dur"]) < 0.01 and (s["type"] != "CLIP" or "fill" in media[sid])): return
     t = s["asset"].split(":")[0]; need = s["dur"]
     if t == "yt":
         f, ins = s["asset"][3:].split("@"); ins = float(ins); src = f"{S}/yt/{f}.mp4"; L = dur(src)
         a = max(0.0, ins - H); b = min(L, ins + need + H); out = s["clipname"]
-        if not (os.path.exists(out) and probe(out)["ok"] and abs(probe(out)["dur"] - (b - a)) < 0.1): enc(src, a, b - a, out, has_audio(src))
-        m = {"file": out[7:], "handle": round(ins - a, 3), "src": f"https://www.youtube.com/watch?v={f[:11]}", "src_in": round(ins + (float(f[12:]) if len(f) > 12 else 0), 2)}
+        fill = narrow(src)   # 4:3 archive: blurred copy of itself fills the sides (baked in, one decode at render)
+        prev = media.get(sid, {})
+        if fill and not prev.get("fill") or not (os.path.exists(out) and probe(out)["ok"] and abs(probe(out)["dur"] - (b - a)) < 0.1): enc(src, a, b - a, out, has_audio(src), fill)
+        m = {"file": out[7:], "handle": round(ins - a, 3), "src": f"https://www.youtube.com/watch?v={f[:11]}", "src_in": round(ins + (float(f[12:]) if len(f) > 12 else 0), 2), "fill": fill}
         if b - ins < need: m["short_by"] = round(need - (b - ins), 3)
     elif t == "px":
         c = s["px"]; dst = f"{S}/pxhd/{c['id']}.mp4"; out = f"public/stock/trump_{sid}.mp4"

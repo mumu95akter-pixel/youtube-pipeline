@@ -36,7 +36,9 @@ for s in slots:
             S_ = open("tp/.scratch").read().strip(); f_ = src.split("@")[0]
             wh = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries", "stream=width,height", "-of", "csv=p=0", f"{S_}/yt/{f_}.mp4"], capture_output=True, text=True).stdout.strip().split(",")
             pil = int(wh[0]) / int(wh[1]) < 1.6
-        o.update(type="video", pillar=pil, file=m["file"], handleF=F(m.get("handle", 0)), scan=t == "yt" and src[:11] in ARCH_TV, bw=t == "yt" and src[:11] in ARCH_BW)
+        pw = round(1080 * int(wh[0]) / int(wh[1])) if t == "yt" and pil else 1920
+        o.update(type="video", pillar=False, pillarW=pw,  # fill is baked into the clip file (tp/media.py)
+                  file=m["file"], handleF=F(m.get("handle", 0)), scan=t == "yt" and src[:11] in ARCH_TV, bw=t == "yt" and src[:11] in ARCH_BW)
     elif t == "gfx": o.update(type="gfx", kind=s["asset"][4:], states=[[F(a) - s["startF"], k] for a, k in s.get("states", [])])
     elif t == "quote": o.update(type="quote", quote=s["asset"][6:])
     elif t == "black": o.update(type="black")

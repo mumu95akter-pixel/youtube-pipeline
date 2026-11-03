@@ -79,23 +79,25 @@ export const Silhouette = ({ durF, overlay = false }) => {
 // One page, one camera. Each slot that shows the ad shares the same page and camera clock (global frames),
 // so cuts between ad slots hand off cleanly. Words land 2 f before they are heard.
 const PAGE_W = 1500, PAGE_H = 2100;
-const LINE_Y = [700, 880, 1080, 1330, 1500];   // centre y of each quote line on the page
+const LINE_Y = [700, 880, 1080, 1480, 1650];  // centre y of each quote line on the page
 const LINE_SIZE = [84, 84, 132, 70, 70];
+// camera windows (page y at frame centre) chosen so no line is ever cut by the frame edge at scale 1.45
+const CAM = [890, 890, 890, 1565, 1565];
 export const AdPage = ({ s, ad, mode = 'live' }) => {
   const frame = useCurrentFrame();
   const g = s.startF + frame;                              // global frame
   const firsts = ad.map((ln) => (ln.length ? ln[0].f : 1e9));
-  // camera: wide on the page, then pushes onto each line as it is spoken (expo-like ease, 0.7s)
-  const wideScale = 1.32, lineScale = 1.45;
-  let camY = 470, sc = wideScale;   // never a small page on a void: the page always covers the frame
+  let camY = 400, sc = 1.32;
   if (mode === 'live') {
+    // before the quote: a slow designed push into the title ("took out a full-page ad")
+    sc = 1.32 + 0.3 * interpolate(g, [firsts[0] - 110, firsts[0] - 8], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: ease });
+    let prev = 400;
     firsts.forEach((f0, i) => {
+      if (CAM[i] === prev) return;
       const u = interpolate(g, [f0 - 8, f0 + 14], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp', easing: Easing.out(Easing.exp) });
-      const prevY = i === 0 ? 470 : LINE_Y[i - 1];
-      camY += (LINE_Y[i] - prevY) * u;
-      if (i === 0) sc = wideScale + (lineScale - wideScale) * u;
+      camY += (CAM[i] - prev) * u; if (i === 0) sc += (1.45 - 1.62) * u; prev = CAM[i];
     });
-  } else { camY = 1050; sc = 1.32; }
+  } else { camY = 1040; sc = 1.3; }
   // page arrives: slides up from below and settles (document reveal), only in the ad_page slot
   const enter = s.kind === 'ad_page' ? interpolate(frame, [0, 20], [0.55, 0], { extrapolateRight: 'clamp', easing: Easing.out(Easing.exp) }) : 0;
   const push = 1 + 0.025 * interpolate(frame, [0, s.durF], [0, 1], { extrapolateRight: 'clamp', easing: ease });
@@ -126,8 +128,8 @@ export const AdPage = ({ s, ad, mode = 'live' }) => {
             ))}
           </div>
         ))}
-        <div style={{ position: 'absolute', left: 110, right: 110, top: 1700, textAlign: 'right', fontFamily: news, fontStyle: 'italic', fontSize: 40, color: '#3a3226', opacity: visible(firsts[0]) ? 1 : 0 }}>Donald J. Trump, 1988</div>
-        <div style={{ position: 'absolute', left: 90, right: 90, top: 1880, borderTop: '1.5px solid #2a241c' }} />
+        <div style={{ position: 'absolute', left: 110, right: 110, top: 1800, textAlign: 'right', fontFamily: news, fontStyle: 'italic', fontSize: 40, color: '#3a3226', opacity: visible(firsts[0]) ? 1 : 0 }}>Donald J. Trump, 1988</div>
+        <div style={{ position: 'absolute', left: 90, right: 90, top: 1950, borderTop: '1.5px solid #2a241c' }} />
       </div>
       <div style={{ position: 'absolute', right: 96, bottom: 60, fontFamily: sans, fontStyle: 'italic', fontSize: 22, color: '#2a241c', opacity: 0.8 }}>Recreation</div>
     </AbsoluteFill>

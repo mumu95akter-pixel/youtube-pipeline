@@ -25,7 +25,7 @@ const VideoSlot = ({ s }) => {
     <AbsoluteFill style={{ filter: s.bw ? 'grayscale(1) contrast(1.08)' : undefined }}>
       {s.pillar && (
         // 4:3 archive: a blurred, darkened copy fills the sides; the real picture stays uncropped
-        <AbsoluteFill style={{ transform: 'scale(1.4)', filter: 'blur(36px) brightness(0.42) saturate(0.8)' }}>
+        <AbsoluteFill style={{ transform: `scale(${(1920 / (s.pillarW || 1440)) * 1.15})`, filter: 'blur(36px) brightness(0.42) saturate(0.8)' }}>
           <OffthreadVideo src={staticFile(s.file)} startFrom={s.handleF || 0} muted style={{ ...fill, objectFit: 'cover' }} />
         </AbsoluteFill>
       )}
