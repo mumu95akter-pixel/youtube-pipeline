@@ -19,7 +19,7 @@ permissions:
 jobs:
   render:
     runs-on: ubuntu-latest
-    timeout-minutes: 300
+    timeout-minutes: 355
     steps:
       - uses: actions/checkout@v5
         with:
@@ -43,11 +43,12 @@ jobs:
           LIMIT: ${{ inputs.frame_limit }}
         run: |
           mkdir -p out
+          echo "CPU cores on this runner: $(nproc)"
           FRAMES=""
           if [ "${LIMIT:-0}" -gt 0 ]; then FRAMES="--frames=0-$((LIMIT - 1))"; fi
           npx remotion render src/trump/index.js TrumpPlaza out/trump-plaza.mp4 \
             --props=renders/trump-plaza.json --codec=h264 --crf=18 --pixel-format=yuv420p --image-format=png \
-            --audio-codec=aac --audio-bitrate=192k --concurrency=4 $FRAMES
+            --audio-codec=aac --audio-bitrate=192k --concurrency=$(nproc) $FRAMES
           ls -la out/trump-plaza.mp4
       - name: QC (freezedetect, mpdecimate, ffprobe duration + fps); unintended freeze fails the job
         env:
