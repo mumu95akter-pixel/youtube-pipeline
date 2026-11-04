@@ -28,7 +28,7 @@ const TONE = { warm: 'rgba(120,92,52,0.32)', dark: 'rgba(110,34,28,0.30)', teal:
 export const toneFor = (scene) => (scene === 7 || scene === 8 ? 'dark' : scene === 9 || scene === 10 ? 'teal' : scene === 5 || scene === 6 ? 'gold' : 'warm');
 export const Ground = ({ tone = 'warm', durF = 90 }) => {
   const f = useCurrentFrame();
-  const x = 50 + 6 * Math.sin(f / 70), y = 44 + 4 * Math.cos(f / 90);
+  const x = 50 + 10 * Math.sin(f / 26), y = 44 + 6 * Math.cos(f / 34);   // light keeps drifting during holds
   if (tone === 'paper') return (
     <AbsoluteFill style={{ backgroundColor: C.paper }}>
       <AbsoluteFill style={{ backgroundImage: `url(${staticFile('grain.png')})`, opacity: 0.4, mixBlendMode: 'multiply' }} />

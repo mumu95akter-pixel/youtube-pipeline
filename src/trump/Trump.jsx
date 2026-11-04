@@ -1,5 +1,5 @@
 import React from 'react';
-import { AbsoluteFill, Audio, Easing, Img, OffthreadVideo, Sequence, interpolate, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
+import { AbsoluteFill, Audio, Easing, Img, OffthreadVideo, Sequence, interpolate, random, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
 import { FilmLook } from '../components/Chrome.jsx';
 import { useGsap } from '../lib/useGsap.js';
 import { BG, INK, GOLD, RED, serif, sans, accentFor, Words, Gfx, LensFlare, Silhouette } from './gfx.jsx';
@@ -234,11 +234,25 @@ const keyVol = (keys, t) => {
   return keys[keys.length - 1][1];
 };
 
+// Graphics, quote cards and title cards never hold still: a slow camera push (1.02 -> 1.08, never exposing an edge) and a 1.5% pan
+// across the whole slot (sine.inOut), so there is always one living thing on screen (R4, QC freezedetect).
+const Drift = ({ durF, children }) => {
+  const frame = useCurrentFrame();
+  const p = prog(frame, durF);
+  return <AbsoluteFill style={{ transform: `scale(${1.02 + 0.06 * p}) translateX(${-0.75 + 1.5 * p}%)` }}>{children}</AbsoluteFill>;
+};
+// Film grain that also shows on near-black (screen blend; the shared overlay grain vanishes on dark grounds)
+const DarkGrain = () => {
+  const frame = useCurrentFrame();
+  const x = Math.floor(random(`dg-x-${frame}`) * 512), y = Math.floor(random(`dg-y-${frame}`) * 512);
+  return <AbsoluteFill style={{ backgroundImage: `url(${staticFile('grain.png')})`, backgroundSize: '512px 512px', backgroundPosition: `${x}px ${y}px`, mixBlendMode: 'screen', opacity: 0.045, pointerEvents: 'none' }} />;
+};
 const SlotBody = ({ s, ad }) => {
-  if (s.type === 'card') return <Card s={s} />;
+  if (s.type === 'card' && s.kind === 'black') return <AbsoluteFill style={{ backgroundColor: '#000' }} />;
+  if (s.type === 'card') return <Drift durF={s.durF}><Card s={s} /></Drift>;
   if (s.type === 'black') return <AbsoluteFill style={{ backgroundColor: '#000' }} />;
-  if (s.type === 'quote') return <QuoteSlot s={s} />;
-  if (s.type === 'gfx') return <Gfx s={s} ad={ad} />;
+  if (s.type === 'quote') return <Drift durF={s.durF}><QuoteSlot s={s} /></Drift>;
+  if (s.type === 'gfx') return <Drift durF={s.durF}><Gfx s={s} ad={ad} /></Drift>;
   return (
     <AbsoluteFill style={{ filter: GRADE[s.grade] || GRADE.warm }}>
       {s.type === 'video' && <VideoSlot s={s} />}
@@ -256,6 +270,7 @@ export const TrumpPlaza = ({ slots = [], overlays = [], voice = [], music = [], 
       </Sequence>
     ))}
     <FilmLook vignette={0.42} grain={0.06} />
+    <DarkGrain />
     {overlays.map((o, i) => (
       <Sequence key={'ov' + i} from={o.startF} durationInFrames={Math.max(1, o.durF)} premountFor={15} name={`${o.kind}: ${o.text || o.file || ''}`}>
         <Overlay o={o} />
