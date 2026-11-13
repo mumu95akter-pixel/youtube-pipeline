@@ -54,7 +54,7 @@ jobs:
             $ENC --audio-codec=aac --audio-bitrate=192k $ARG
           END=$(date +%s)
           ffmpeg -y -v error -i out/raw.mp4 $POST -c:a copy out/jennifer-lawrence.mp4
-          N=$(ffprobe -v error -count_frames -select_streams v:0 -show_entries stream=nb_read_frames -of csv=p=0 out/jennifer-lawrence.mp4)
+          N=$(ffprobe -v error -count_frames -select_streams v:0 -show_entries stream=nb_read_frames -of default=nw=1:nk=1 out/jennifer-lawrence.mp4 | tr -dc 0-9)
           TOTAL=$(node -e "console.log(require('./renders/jennifer-lawrence.json').totalF)")
           node -e "const s=$END-$START, n=$N, t=$TOTAL; const fps=n/s; console.log('RENDER SPEED: '+n+' frames in '+s+' s = '+fps.toFixed(2)+' fps; full video ('+t+' frames) ~ '+(t/fps/60).toFixed(0)+' min')" | tee speed.txt
           ls -la out/jennifer-lawrence.mp4
@@ -105,12 +105,15 @@ jobs:
           mkdir -p out
           R=$(node -e "const t=require('./renders/jennifer-lawrence.json').totalF, i=${{ matrix.idx }}, a=Math.floor(t*i/4), b=Math.floor(t*(i+1)/4)-1; console.log(a+'-'+b)")
           echo "part ${{ matrix.idx }} frames $R"
+          S=$(date +%s)
           npx remotion render src/jl/index.js JenniferLawrence out/part${{ matrix.idx }}.mp4 --props=renders/jennifer-lawrence.json $ENC --muted --frames=$R
+          echo "part ${{ matrix.idx }}: $(( $(date +%s) - S )) s"
       - name: Upload part to the release
         env: { GH_TOKEN: "${{ github.token }}" }
         run: |
+          sleep $(( ${{ matrix.idx }} * 20 ))
           gh release view jennifer-lawrence-v1 >/dev/null 2>&1 || gh release create jennifer-lawrence-v1 --title jennifer-lawrence-v1 --notes "parts in progress" || true
-          gh release upload jennifer-lawrence-v1 out/part${{ matrix.idx }}.mp4 --clobber
+          for k in 1 2 3 4 5; do gh release upload jennifer-lawrence-v1 out/part${{ matrix.idx }}.mp4 --clobber && break; sleep 30; done
 
   join:
     if: inputs.mode == 'chunk'
