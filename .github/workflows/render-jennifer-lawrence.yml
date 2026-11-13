@@ -22,7 +22,9 @@ permissions:
   contents: write
 
 env:
-  ENC: --codec=h264 --crf=20 --max-rate=8M --buffer-size=16M --pixel-format=yuv420p --image-format=png --gl=swangle --concurrency=2
+  ENC: --codec=h264 --crf=16 --pixel-format=yuv420p --image-format=jpeg --jpeg-quality=92 --gl=swangle --concurrency=2
+  # final pass: film grain + moderate vignette (moved out of the browser for speed), TV range yuv420p, -crf 20 -maxrate 8M
+  POST: -vf vignette=angle=0.55,noise=alls=6:allf=t+u,scale=out_range=tv,format=yuv420p -c:v libx264 -preset medium -crf 20 -maxrate 8M -bufsize 16M -r 30 -g 60 -movflags +faststart
 
 jobs:
   single:
@@ -48,9 +50,10 @@ jobs:
           mkdir -p out; echo "CPU cores: $(nproc)"
           ARG=""; if [ -n "$FR" ]; then ARG="--frames=$FR"; fi
           START=$(date +%s)
-          npx remotion render src/jl/index.js JenniferLawrence out/jennifer-lawrence.mp4 --props=renders/jennifer-lawrence.json \
+          npx remotion render src/jl/index.js JenniferLawrence out/raw.mp4 --props=renders/jennifer-lawrence.json \
             $ENC --audio-codec=aac --audio-bitrate=192k $ARG
           END=$(date +%s)
+          ffmpeg -y -v error -i out/raw.mp4 $POST -c:a copy out/jennifer-lawrence.mp4
           N=$(ffprobe -v error -count_frames -select_streams v:0 -show_entries stream=nb_read_frames -of csv=p=0 out/jennifer-lawrence.mp4)
           TOTAL=$(node -e "console.log(require('./renders/jennifer-lawrence.json').totalF)")
           node -e "const s=$END-$START, n=$N, t=$TOTAL; const fps=n/s; console.log('RENDER SPEED: '+n+' frames in '+s+' s = '+fps.toFixed(2)+' fps; full video ('+t+' frames) ~ '+(t/fps/60).toFixed(0)+' min')" | tee speed.txt
@@ -127,7 +130,7 @@ jobs:
           ffmpeg -y -v error -f concat -safe 0 -i list.txt -c copy video.mp4
           cd ..
           npx remotion render src/jl/index.js JenniferLawrence out/audio.wav --props=renders/jennifer-lawrence.json --codec=wav
-          ffmpeg -y -v error -i out/video.mp4 -i out/audio.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 192k -ar 48000 -shortest -movflags +faststart out/jennifer-lawrence.mp4
+          ffmpeg -y -v error -i out/video.mp4 -i out/audio.wav -map 0:v -map 1:a $POST -c:a aac -b:a 192k -ar 48000 out/jennifer-lawrence.mp4
       - name: QC
         id: qc
         run: |

@@ -44,7 +44,7 @@ const PhotoSlot = ({ s }) => {
   return (
     <AbsoluteFill style={{ backgroundColor: C.bg }}>
       {/* blurred fill so portrait photos never show bars */}
-      <AbsoluteFill style={{ transform: 'scale(1.2)', filter: 'blur(40px) brightness(0.45)' }}><Img src={staticFile(s.file)} style={fill} /></AbsoluteFill>
+      <AbsoluteFill><Img src={staticFile(s.file.replace('/img/', '/bg/'))} style={fill} /></AbsoluteFill>
       <AbsoluteFill style={{ transform: `scale(${sc}) translateX(${x}%)` }}><Img src={staticFile(s.file)} style={{ ...fill, objectFit: 'contain' }} /></AbsoluteFill>
       {s.flare && <Flare durF={s.durF} />}
     </AbsoluteFill>
@@ -76,7 +76,7 @@ const Body = ({ s }) => {
 // graphics never hold still: a slow push across the slot
 const Drift = ({ durF, children, still }) => {
   const f = useCurrentFrame(); const p = prog(f, 0, durF);
-  return <AbsoluteFill style={{ transform: still ? undefined : `scale(${1.0 + 0.04 * p})` }}>{children}</AbsoluteFill>;
+  return <AbsoluteFill style={{ transform: still ? undefined : `scale(${1.0 + 0.07 * p}) translateX(${-0.9 + 1.8 * p}%)` }}>{children}</AbsoluteFill>;
 };
 // transitions INTO a scene, applied to its first slot
 const TRANS_F = { dissolve: 12, slowdissolve: 24 };
@@ -134,8 +134,6 @@ const keyVol = (keys, t) => {
   for (let i = 1; i < keys.length; i++) if (t <= keys[i][0]) { const [t0, v0] = keys[i - 1]; const [t1, v1] = keys[i]; const u = Math.min(1, Math.max(0, (t - t0) / Math.max(1e-6, t1 - t0))); return v0 + (v1 - v0) * (u * u * (3 - 2 * u)); }
   return keys[keys.length - 1][1];
 };
-const DarkGrain = () => { const f = useCurrentFrame(); const x = Math.floor(random(`dg-x-${f}`) * 512), y = Math.floor(random(`dg-y-${f}`) * 512);
-  return <AbsoluteFill style={{ backgroundImage: `url(${staticFile('grain.png')})`, backgroundSize: '512px 512px', backgroundPosition: `${x}px ${y}px`, mixBlendMode: 'screen', opacity: 0.04, pointerEvents: 'none' }} />; };
 
 export const JenniferLawrence = ({ slots = [], overlays = [], voice = [], music = [], sfx = [] }) => (
   <AbsoluteFill style={{ backgroundColor: C.bg }}>
@@ -147,8 +145,7 @@ export const JenniferLawrence = ({ slots = [], overlays = [], voice = [], music 
         </Sequence>
       );
     })}
-    <FilmLook vignette={0.42} grain={0.06} />
-    <DarkGrain />
+    {/* film grain + vignette are applied in the final ffmpeg pass (workflow): full-frame blend modes are too slow in software rendering */}
     {overlays.map((o, i) => (
       <Sequence key={'ov' + i} from={o.startF} durationInFrames={Math.max(1, o.durF)} premountFor={15} name={`${o.kind}: ${o.text || ''}`}><Overlay o={o} /></Sequence>
     ))}
