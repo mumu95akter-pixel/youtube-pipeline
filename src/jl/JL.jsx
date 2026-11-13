@@ -1,0 +1,172 @@
+import React from 'react';
+import { AbsoluteFill, Audio, Easing, Img, OffthreadVideo, Sequence, interpolate, random, staticFile, useCurrentFrame, useVideoConfig } from 'remotion';
+import { FilmLook } from '../components/Chrome.jsx';
+import { C, sans, mono, serif, Stamp, useEnv, prog, p3, expo, sine, clamp, Label, fmt } from './kit.jsx';
+import { Gfx, QuoteCard, FileCard, ChapterCard, VideoTitle } from './gfx.jsx';
+
+// Scene grades (footage only). Natural, flattering skin on every face; nothing graded to look worse.
+const GRADE = {
+  warm: 'contrast(1.04) saturate(1.04) sepia(0.07)',
+  cold: 'contrast(1.04) saturate(0.95) hue-rotate(-6deg) brightness(0.99)',
+  minimal: 'contrast(1.03) saturate(0.97)',
+  dark: 'contrast(1.08) saturate(0.72) brightness(0.9)',
+  golden: 'contrast(1.04) saturate(1.12) sepia(0.14) brightness(1.03)',
+};
+const fill = { width: '100%', height: '100%', objectFit: 'cover' };
+const MOVES = { in: (p) => [1 + 0.06 * p, 0], out: (p) => [1.06 - 0.06 * p, 0], panL: (p) => [1.06, 1.6 - 3.2 * p], panR: (p) => [1.06, -1.6 + 3.2 * p] };
+
+const VideoSlot = ({ s }) => {
+  const frame = useCurrentFrame();
+  const push = 1 + 0.025 * prog(frame, 0, s.durF);
+  const vol = s.bite ? (f) => s.biteVol * Math.min(1, f / 4, (s.durF - f) / 6) : 0;
+  return (
+    <AbsoluteFill style={{ transform: `scale(${push})` }}>
+      <OffthreadVideo src={staticFile(s.file)} startFrom={s.handleF || 0} muted={!s.bite} volume={vol} style={{ ...fill, objectFit: 'contain' }} />
+    </AbsoluteFill>
+  );
+};
+// stills: Ken Burns 1.00->1.06 or a 3.2% pan (sine.inOut), gentle on faces; long stills switch to a framed print at mid
+const PhotoSlot = ({ s }) => {
+  const frame = useCurrentFrame();
+  const half = s.reframe ? Math.floor(s.durF / 2) : s.durF;
+  const second = s.reframe && frame >= half;
+  const p = prog(second ? frame - half : frame, 0, second ? s.durF - half : half);
+  const [sc, x] = (MOVES[s.move] || MOVES.in)(p);
+  if (second) {
+    return (
+      <AbsoluteFill style={{ background: `radial-gradient(ellipse at 50% 45%, #2a241c 0%, ${C.bg} 75%)`, justifyContent: 'center', alignItems: 'center' }}>
+        <div style={{ height: 860, transform: `scale(${1 + 0.035 * p}) rotate(${-1 + 0.6 * p}deg)`, padding: 18, background: '#f3eee4', boxShadow: '0 40px 100px rgba(0,0,0,0.65)' }}>
+          <Img src={staticFile(s.file)} style={{ height: 824, width: 'auto', display: 'block' }} />
+        </div>
+      </AbsoluteFill>
+    );
+  }
+  return (
+    <AbsoluteFill style={{ backgroundColor: C.bg }}>
+      {/* blurred fill so portrait photos never show bars */}
+      <AbsoluteFill style={{ transform: 'scale(1.2)', filter: 'blur(40px) brightness(0.45)' }}><Img src={staticFile(s.file)} style={fill} /></AbsoluteFill>
+      <AbsoluteFill style={{ transform: `scale(${sc}) translateX(${x}%)` }}><Img src={staticFile(s.file)} style={{ ...fill, objectFit: 'contain' }} /></AbsoluteFill>
+      {s.flare && <Flare durF={s.durF} />}
+    </AbsoluteFill>
+  );
+};
+const Flare = ({ durF }) => {
+  const f = useCurrentFrame(); const p = prog(f, 8, Math.min(durF, 70)); const a = interpolate(f, [8, 24, Math.min(durF, 70) - 12, Math.min(durF, 70)], [0, 0.7, 0.5, 0], clamp);
+  const x = 20 + 30 * p;
+  return <AbsoluteFill style={{ mixBlendMode: 'screen', opacity: a, background: `radial-gradient(circle at ${x}% 24%, rgba(255,214,150,0.85) 0%, rgba(255,170,80,0.3) 6%, rgba(0,0,0,0) 22%)` }} />;
+};
+const Black = () => <AbsoluteFill style={{ backgroundColor: '#000' }} />;
+const Body = ({ s }) => {
+  if (s.type === 'black') return <Black />;
+  if (s.type === 'card') {
+    if (s.kind === 'black') return <Black />;
+    if (s.kind === 'video_title') return <VideoTitle s={s} />;
+    if (s.kind === 'file') return <FileCard s={s} />;
+    return <ChapterCard s={s} />;
+  }
+  if (s.type === 'quote') return <AbsoluteFill style={{ background: s.grade === 'dark' ? '#060606' : `radial-gradient(ellipse at 50% 42%, #221c15 0%, ${C.bg} 70%)` }}><Drift durF={s.durF}><QuoteCard s={s} /></Drift></AbsoluteFill>;
+  if (s.type === 'gfx') return <Drift durF={s.durF} still={['lens3d', 'hyal', 'avgface', 'mirror', 'senpai', 'endscreen'].includes((s.kind || '').split('=')[0])}><Gfx s={s} /></Drift>;
+  return (
+    <AbsoluteFill style={{ filter: GRADE[s.grade] || GRADE.warm }}>
+      {s.type === 'video' ? <VideoSlot s={s} /> : <PhotoSlot s={s} />}
+      {s.scan && <FilmLook vignette={0} grain={0.06} scanlines={0.16} />}
+    </AbsoluteFill>
+  );
+};
+// graphics never hold still: a slow push across the slot
+const Drift = ({ durF, children, still }) => {
+  const f = useCurrentFrame(); const p = prog(f, 0, durF);
+  return <AbsoluteFill style={{ transform: still ? undefined : `scale(${1.0 + 0.04 * p})` }}>{children}</AbsoluteFill>;
+};
+// transitions INTO a scene, applied to its first slot
+const TRANS_F = { dissolve: 12, slowdissolve: 24 };
+const Enter = ({ kind, children }) => {
+  const f = useCurrentFrame();
+  if (!kind || kind === 'cut') return children;
+  const st = (n) => prog(f, 0, n, kind === 'whip' ? Easing.out(Easing.cubic) : expo);
+  if (kind === 'dissolve' || kind === 'slowdissolve') return <AbsoluteFill style={{ opacity: prog(f, 0, TRANS_F[kind], sine) }}>{children}</AbsoluteFill>;
+  if (kind === 'fadeblack') return <AbsoluteFill>{children}<AbsoluteFill style={{ background: '#000', opacity: 1 - prog(f, 0, 24, sine) }} /></AbsoluteFill>;
+  if (kind === 'whip') { const p = st(10); return <AbsoluteFill style={{ transform: `translateX(${(1 - p) * 100}%)`, filter: `blur(${(1 - p) * 18}px)` }}>{children}</AbsoluteFill>; }
+  if (kind === 'slideup') { const p = st(14); return <AbsoluteFill style={{ transform: `translateY(${(1 - p) * 100}%)` }}>{children}</AbsoluteFill>; }
+  if (kind === 'folder') { const p = st(16); return <AbsoluteFill style={{ transform: `translateX(${(1 - p) * 105}%) rotate(${(1 - p) * 2}deg)`, boxShadow: '-40px 0 80px rgba(0,0,0,0.6)' }}>{children}</AbsoluteFill>; }
+  if (kind === 'pageturn') { const p = st(16); return <AbsoluteFill style={{ transformOrigin: '0% 50%', transform: `perspective(2400px) rotateY(${(1 - p) * -80}deg)`, boxShadow: '0 0 120px rgba(0,0,0,0.7)' }}>{children}</AbsoluteFill>; }
+  if (kind === 'depth') { const p = st(20); return <AbsoluteFill style={{ transform: `scale(${1.3 - 0.3 * p})`, filter: `blur(${(1 - p) * 10}px)`, opacity: Math.min(1, p * 2) }}>{children}</AbsoluteFill>; }
+  if (kind === 'leak') { const a = interpolate(f, [0, 8, 34], [0.0, 0.55, 0], clamp); return <AbsoluteFill>{children}<AbsoluteFill style={{ mixBlendMode: 'screen', opacity: a, background: 'radial-gradient(ellipse at 15% 30%, rgba(255,170,90,0.95) 0%, rgba(255,120,40,0.4) 30%, rgba(0,0,0,0) 65%)' }} /></AbsoluteFill>; }
+  return children;
+};
+// ---------- overlays ----------
+const shadow = '0 2px 18px rgba(0,0,0,0.85)';
+const useOv = (durF) => {
+  const f = useCurrentFrame();
+  return { y: interpolate(f, [0, 14], [110, 0], { ...clamp, easing: p3 }) + interpolate(f, [durF - 10, durF], [0, -110], { ...clamp, easing: Easing.in(Easing.quad) }), l: interpolate(f, [4, 22], [0, 1], { ...clamp, easing: p3 }) * interpolate(f, [durF - 10, durF], [1, 0], clamp) };
+};
+const Mask = ({ y, children, style }) => <div style={{ overflow: 'hidden', paddingBottom: 6, ...style }}><div style={{ transform: `translateY(${y}%)` }}>{children}</div></div>;
+const NameLabel = ({ o }) => { const st = useOv(o.durF); return (
+  <div style={{ position: 'absolute', left: 96, bottom: 96 }}>
+    <Mask y={st.y}><div style={{ fontFamily: sans, fontWeight: 700, fontSize: 58, color: C.ink, textShadow: shadow }}>{o.text}</div></Mask>
+    <div style={{ height: 3, width: 320 * st.l, background: C.amber, margin: '4px 0 10px' }} />
+    <Mask y={st.y}><div style={{ fontFamily: sans, fontWeight: 500, fontSize: 28, color: C.ink, textShadow: shadow }}>{o.role}</div></Mask>
+  </div>); };
+const Src = ({ o }) => { const st = useOv(o.durF); return <div style={{ position: 'absolute', left: 96, bottom: 46 }}><Mask y={st.y}><div style={{ fontFamily: sans, fontSize: 22, color: C.ink, opacity: 0.85, textShadow: shadow }}>Source: {o.text}</div></Mask></div>; };
+const Tag = ({ o }) => { const st = useOv(o.durF); return (
+  <div style={{ position: 'absolute', right: 96, top: 70 }}><Mask y={st.y}><div style={{ fontFamily: mono, fontWeight: 600, fontSize: 24, letterSpacing: 3, color: C.paperInk, background: 'rgba(236,230,216,0.92)', padding: '8px 16px', textTransform: 'uppercase' }}>{o.text}</div></Mask></div>); };
+const Hook = ({ o }) => { const st = useOv(o.durF); return <div style={{ position: 'absolute', left: 0, right: 0, bottom: 64, display: 'flex', justifyContent: 'center' }}><Mask y={st.y}><div style={{ fontFamily: sans, fontWeight: 500, fontSize: 36, color: '#fff', textShadow: shadow }}>{o.text}</div></Mask></div>; };
+const Sub = ({ o }) => { const st = useOv(o.durF); return <div style={{ position: 'absolute', left: 0, right: 0, bottom: 130, display: 'flex', justifyContent: 'center' }}><Mask y={st.y}><div style={{ fontFamily: sans, fontWeight: 600, fontSize: 44, color: '#fff', background: 'rgba(0,0,0,0.55)', padding: '8px 22px', borderRadius: 6 }}>{o.text}</div></Mask></div>; };
+const Stat = ({ o }) => {
+  const { fps } = useVideoConfig(); const f = useCurrentFrame(); const st = useOv(o.durF);
+  const m = o.text.match(/^([~$]?)([\d,.]+)(%?)\s*(.*)$/); const target = m ? parseFloat(m[2].replace(/,/g, '')) : 0;
+  const v = target * prog(f, 4, Math.min(o.durF - 8, 46), sine);
+  const shown = m ? `${m[1]}${target >= 1000 ? fmt(v) : Math.round(v)}${m[3]}` : o.text;
+  return (<div style={{ position: 'absolute', right: 96, bottom: 90, textAlign: 'right' }}><Mask y={st.y}><div style={{ fontFamily: sans, fontWeight: 700, fontSize: 110, lineHeight: 1, color: C.amber, textShadow: shadow, fontVariantNumeric: 'tabular-nums' }}>{shown}</div></Mask>
+    {m && m[4] && <Mask y={st.y}><div style={{ fontFamily: sans, fontSize: 32, color: C.ink, textShadow: shadow }}>{m[4]}</div></Mask>}</div>);
+};
+const StampOv = ({ o }) => { const f = useCurrentFrame(); const a = interpolate(f, [o.durF - 8, o.durF], [1, 0], clamp);
+  return <div style={{ position: 'absolute', right: 300, top: 600, opacity: a }}><Stamp text={o.text} size={78} /></div>; };
+const Overlay = ({ o }) => {
+  switch (o.kind) {
+    case 'name': return <NameLabel o={o} />; case 'src': return <Src o={o} />; case 'tag': return <Tag o={o} />; case 'hook': return <Hook o={o} />;
+    case 'sub': return <Sub o={o} />; case 'stat': return <Stat o={o} />; case 'stamp': return <StampOv o={o} />; default: return null;
+  }
+};
+// smoothstep between volume keys (absolute seconds)
+const keyVol = (keys, t) => {
+  if (t <= keys[0][0]) return keys[0][1];
+  for (let i = 1; i < keys.length; i++) if (t <= keys[i][0]) { const [t0, v0] = keys[i - 1]; const [t1, v1] = keys[i]; const u = Math.min(1, Math.max(0, (t - t0) / Math.max(1e-6, t1 - t0))); return v0 + (v1 - v0) * (u * u * (3 - 2 * u)); }
+  return keys[keys.length - 1][1];
+};
+const DarkGrain = () => { const f = useCurrentFrame(); const x = Math.floor(random(`dg-x-${f}`) * 512), y = Math.floor(random(`dg-y-${f}`) * 512);
+  return <AbsoluteFill style={{ backgroundImage: `url(${staticFile('grain.png')})`, backgroundSize: '512px 512px', backgroundPosition: `${x}px ${y}px`, mixBlendMode: 'screen', opacity: 0.04, pointerEvents: 'none' }} />; };
+
+export const JenniferLawrence = ({ slots = [], overlays = [], voice = [], music = [], sfx = [] }) => (
+  <AbsoluteFill style={{ backgroundColor: C.bg }}>
+    {slots.map((s, i) => {
+      const next = slots[i + 1]; const ext = next && TRANS_F[next.trans] ? TRANS_F[next.trans] : 0;
+      return (
+        <Sequence key={s.id + s.startF} from={s.startF} durationInFrames={Math.max(1, s.durF + ext)} premountFor={30} name={`${s.id} ${s.type} ${s.kind || ''}`}>
+          <Enter kind={s.trans}><Body s={s} /></Enter>
+        </Sequence>
+      );
+    })}
+    <FilmLook vignette={0.42} grain={0.06} />
+    <DarkGrain />
+    {overlays.map((o, i) => (
+      <Sequence key={'ov' + i} from={o.startF} durationInFrames={Math.max(1, o.durF)} premountFor={15} name={`${o.kind}: ${o.text || ''}`}><Overlay o={o} /></Sequence>
+    ))}
+    {voice.map((v, i) => (
+      <Sequence key={'v' + i} from={v.startF} durationInFrames={v.durF} name={`VO ${v.file}`}><Audio src={staticFile(v.file)} startFrom={v.fromF} volume={1} /></Sequence>
+    ))}
+    {music.map((m, i) => (
+      <Sequence key={'m' + i} from={m.startF} durationInFrames={m.durF} name={`music ${m.name}`}>
+        <Audio src={staticFile(m.file)} loop volume={(f) => {
+          const fin = Math.min(1, f / Math.max(1, m.fadeInF)); const fout = Math.min(1, (m.durF - f) / Math.max(1, m.fadeOutF));
+          return Math.min(1, keyVol(m.keys, (m.startF + f) / 30)) * Math.max(0, Math.min(fin, fout));
+        }} />
+      </Sequence>
+    ))}
+    {sfx.map((x, i) => (
+      <Sequence key={'x' + i} from={x.startF} durationInFrames={Math.max(1, x.durF)} name={`sfx ${x.name}`}>
+        <Audio src={staticFile(x.file)} loop={!!x.loop} volume={(f) => (x.fadeF ? x.vol * Math.max(0, Math.min(1, f / x.fadeF, (x.durF - f) / x.fadeF)) : x.vol)} />
+      </Sequence>
+    ))}
+  </AbsoluteFill>
+);
