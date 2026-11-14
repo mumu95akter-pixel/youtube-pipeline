@@ -1,63 +1,65 @@
 name: Render Jennifer Lawrence
 
 # "What Happened to Jennifer Lawrence's Face? And 19 More Stars" from renders/jennifer-lawrence.json.
+# ONE job renders the whole video straight to one final MP4 (no parts, no join).
 # All media (levelled VO + music in public/audio/n, public/clips/jl_*, public/stock/jl_*, images, SFX) is committed.
-# NOTHING here touches YouTube: every clip was cut locally. Outputs are GitHub RELEASE assets (no artifacts).
-#   mode=single, frames="0-599" -> 20 s test (release jennifer-lawrence-test)
-#   mode=single, frames=""      -> full video in one job (release jennifer-lawrence-v1)
-#   mode=chunk                   -> 4 video-only parts in parallel, joined with concat -c copy, audio rendered once and muxed
+# NOTHING here touches YouTube: every clip was cut locally. Output is a GitHub RELEASE asset (no artifacts).
+#   frames=""       -> full video (release jennifer-lawrence-v1)
+#   frames="0-599"  -> 20 s speed test (release jennifer-lawrence-test)
 on:
   workflow_dispatch:
     inputs:
       frames:
-        description: "Frame range for mode=single, e.g. 0-599 (empty = full video)"
+        description: "Empty = full video. A range like 0-599 = short speed test."
         required: false
         default: ""
-      mode:
-        description: "single, chunk, or join (re-run only the join from the 4 parts already in the release)"
-        required: false
-        default: "single"
 
 permissions:
   contents: write
 
 env:
-  ENC: --codec=h264 --crf=16 --pixel-format=yuv420p --image-format=jpeg --jpeg-quality=92 --gl=swangle --concurrency=2
-  # final pass: film grain + moderate vignette (moved out of the browser for speed), TV range yuv420p, -crf 20 -maxrate 8M
-  POST: -vf vignette=angle=0.55,noise=alls=6:allf=t+u,scale=out_range=tv,format=yuv420p -c:v libx264 -preset medium -crf 20 -maxrate 8M -bufsize 16M -r 30 -g 60 -movflags +faststart
+  # Remotion's intermediate encode uses a fast x264 preset so it doesn't steal the 2 CPU cores from frame rendering;
+  # the final pass below does the real encode (grain + vignette, TV-range yuv420p, -crf 20 -maxrate 8M).
+  ENC: --codec=h264 --crf=14 --x264-preset=ultrafast --pixel-format=yuv420p --image-format=jpeg --jpeg-quality=90 --gl=swangle --concurrency=3
+  POST: -vf vignette=angle=0.55,noise=alls=6:allf=t+u,scale=out_range=tv,format=yuv420p -c:v libx264 -preset faster -crf 20 -maxrate 8M -bufsize 16M -r 30 -g 60 -movflags +faststart
 
 jobs:
-  single:
-    if: inputs.mode == 'single' || inputs.mode == ''
+  render:
     runs-on: ubuntu-latest
-    timeout-minutes: 350
+    timeout-minutes: 360
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-node@v5
         with: { node-version: 24, cache: npm }
-      - name: Install ffmpeg
-        run: sudo apt-get update && sudo apt-get install -y ffmpeg
-      - run: npm ci
+      - name: Free disk space
+        run: |
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL /usr/local/share/boost /usr/local/.ghcup || true
+          df -h /
+      - name: Install ffmpeg + node modules
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg && npm ci
       - name: Check media is present (no downloads on this runner)
         run: |
           ls public/clips/jl_scene_* | wc -l; ls public/stock/jl_* | wc -l
           for n in $(seq -w 1 19); do test -s "public/audio/n/scene_$n.wav" || { echo "missing VO $n"; exit 1; }; done
           ls public/audio/n/*.mp3 | wc -l
-      - name: Render (1920x1080 30fps h264 yuv420p, AAC 48 kHz)
+      - name: Premix VO + SFX stems (keeps Remotion's audio temp files small)
+        run: python3 jl/stems.py
+      - name: Render the whole video (1920x1080 30fps, AAC 48 kHz)
         id: render
         env: { FR: "${{ inputs.frames }}" }
         run: |
           mkdir -p out; echo "CPU cores: $(nproc)"
           ARG=""; if [ -n "$FR" ]; then ARG="--frames=$FR"; fi
           START=$(date +%s)
-          npx remotion render src/jl/index.js JenniferLawrence out/raw.mp4 --props=renders/jennifer-lawrence.json \
+          npx remotion render src/jl/index.js JenniferLawrence out/raw.mp4 --props=renders/jennifer-lawrence-audio.json \
             $ENC --audio-codec=aac --audio-bitrate=192k $ARG
-          END=$(date +%s)
+          MID=$(date +%s)
           ffmpeg -y -v error -i out/raw.mp4 $POST -c:a copy out/jennifer-lawrence.mp4
+          END=$(date +%s); rm -f out/raw.mp4
           N=$(ffprobe -v error -count_frames -select_streams v:0 -show_entries stream=nb_read_frames -of default=nw=1:nk=1 out/jennifer-lawrence.mp4 | tr -dc 0-9)
           TOTAL=$(node -e "console.log(require('./renders/jennifer-lawrence.json').totalF)")
-          node -e "const s=$END-$START, n=$N, t=$TOTAL; const fps=n/s; console.log('RENDER SPEED: '+n+' frames in '+s+' s = '+fps.toFixed(2)+' fps; full video ('+t+' frames) ~ '+(t/fps/60).toFixed(0)+' min')" | tee speed.txt
-          ls -la out/jennifer-lawrence.mp4
+          node -e "const r=$MID-$START, p=$END-$MID, n=$N, t=$TOTAL; console.log('RENDER SPEED: '+n+' frames: render '+r+' s ('+(n/r).toFixed(2)+' fps) + final pass '+p+' s; full video ('+t+' frames) ~ '+((t/n)*(r+p)/60).toFixed(0)+' min')" | tee speed.txt
+          ls -la out/jennifer-lawrence.mp4; df -h /
       - name: Size guard (release assets < 2 GB)
         run: |
           SZ=$(stat -c %s out/jennifer-lawrence.mp4); echo "size $SZ"
@@ -81,89 +83,9 @@ jobs:
         run: |
           TAG=jennifer-lawrence-v1; if [ -n "$FR" ]; then TAG=jennifer-lawrence-test; fi
           FILE=out/jennifer-lawrence.mp4; NOTE="QC passed"
-          if [ "${QC:-1}" != "0" ]; then TAG="$TAG-unqcd"; FILE=out/jennifer-lawrence-unqcd.mp4; cp out/jennifer-lawrence.mp4 "$FILE"; NOTE="UNQC'D: QC FAILED"; fi
+          if [ "${QC:-1}" != "0" ]; then FILE=out/jennifer-lawrence-unqcd.mp4; cp out/jennifer-lawrence.mp4 "$FILE"; NOTE="UNQC'D: QC FAILED"; fi
           if gh release view "$TAG" >/dev/null 2>&1; then gh release upload "$TAG" "$FILE" qc_report.txt render_qc.html out/qc/scene_*.jpg --clobber
           else gh release create "$TAG" "$FILE" qc_report.txt render_qc.html out/qc/scene_*.jpg --title "$TAG" --notes "Run ${{ github.run_id }}, frames '${FR:-all}'. $NOTE"; fi
-      - name: Fail if QC failed (MP4 already saved as unqc'd release)
+      - name: Fail if QC failed (MP4 already saved as unqc'd)
         if: always() && steps.qc.outputs.status != '0' && steps.qc.outcome == 'success'
         run: exit 1
-
-  part:
-    if: inputs.mode == 'chunk'
-    runs-on: ubuntu-latest
-    timeout-minutes: 350
-    strategy:
-      fail-fast: false
-      matrix: { idx: [0, 1, 2, 3] }
-    steps:
-      - uses: actions/checkout@v5
-      - uses: actions/setup-node@v5
-        with: { node-version: 24, cache: npm }
-      - run: sudo apt-get update && sudo apt-get install -y ffmpeg && npm ci
-      - name: Render part ${{ matrix.idx }} (video only)
-        run: |
-          mkdir -p out
-          R=$(node -e "const t=require('./renders/jennifer-lawrence.json').totalF, i=${{ matrix.idx }}, a=Math.floor(t*i/4), b=Math.floor(t*(i+1)/4)-1; console.log(a+'-'+b)")
-          echo "part ${{ matrix.idx }} frames $R"
-          S=$(date +%s)
-          npx remotion render src/jl/index.js JenniferLawrence out/part${{ matrix.idx }}.mp4 --props=renders/jennifer-lawrence.json $ENC --muted --frames=$R
-          echo "part ${{ matrix.idx }}: $(( $(date +%s) - S )) s"
-      - name: Upload part to the release
-        env: { GH_TOKEN: "${{ github.token }}" }
-        run: |
-          sleep $(( ${{ matrix.idx }} * 20 ))
-          gh release view jennifer-lawrence-v1 >/dev/null 2>&1 || gh release create jennifer-lawrence-v1 --title jennifer-lawrence-v1 --notes "parts in progress" || true
-          for k in 1 2 3 4 5; do gh release upload jennifer-lawrence-v1 out/part${{ matrix.idx }}.mp4 --clobber && break; sleep 30; done
-
-  join:
-    if: always() && (inputs.mode == 'join' || (inputs.mode == 'chunk' && needs.part.result == 'success'))
-    needs: part
-    runs-on: ubuntu-latest
-    timeout-minutes: 300
-    steps:
-      - uses: actions/checkout@v5
-      - uses: actions/setup-node@v5
-        with: { node-version: 24, cache: npm }
-      - name: Free disk space (the first join ran out of disk during the audio mix)
-        run: |
-          df -h /
-          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL /usr/local/share/boost /usr/local/.ghcup || true
-          sudo docker image prune -af >/dev/null 2>&1 || true
-          df -h /
-      - run: sudo apt-get update && sudo apt-get install -y ffmpeg && npm ci
-      - name: Download parts, join (concat -c copy)
-        env: { GH_TOKEN: "${{ github.token }}" }
-        run: |
-          mkdir -p out && cd out
-          for i in 0 1 2 3; do gh release download jennifer-lawrence-v1 -p "part$i.mp4" --clobber; echo "file 'part$i.mp4'" >> list.txt; done
-          ffmpeg -y -v error -f concat -safe 0 -i list.txt -c copy video.mp4
-          rm -f part*.mp4; ls -la video.mp4; df -h /
-      - name: Render the full audio once (VO + SFX premixed into 2 stems; music curves + bites in Remotion)
-        run: |
-          python3 jl/stems.py
-          npx remotion render src/jl/index.js JenniferLawrence out/audio.wav --props=renders/jennifer-lawrence-audio.json --codec=wav --concurrency=2
-          ls -la out/audio.wav; df -h /
-      - name: Mux audio onto the joined video (+ grain/vignette pass)
-        run: |
-          ffmpeg -y -v error -i out/video.mp4 -i out/audio.wav -map 0:v -map 1:a $POST -c:a aac -b:a 192k -ar 48000 out/jennifer-lawrence.mp4
-          rm -f out/video.mp4; ls -la out/jennifer-lawrence.mp4
-      - name: Size guard (release assets < 2 GB)
-        run: |
-          SZ=$(stat -c %s out/jennifer-lawrence.mp4); echo "size $SZ"
-          if [ "$SZ" -gt 1900000000 ]; then
-            ffmpeg -y -v error -i out/jennifer-lawrence.mp4 -c:v libx264 -b:v 6M -pass 1 -an -f mp4 /dev/null
-            ffmpeg -y -v error -i out/jennifer-lawrence.mp4 -c:v libx264 -b:v 6M -pass 2 -pix_fmt yuv420p -c:a copy -movflags +faststart out/re.mp4 && mv out/re.mp4 out/jennifer-lawrence.mp4
-          fi
-      - name: QC
-        id: qc
-        run: |
-          set +e; python3 jl/qc.py out/jennifer-lawrence.mp4 out/qc; QC=$?
-          cp out/qc/qc_report.txt qc_report.txt 2>/dev/null || echo "QC crashed" > qc_report.txt; cp out/qc/render_qc.html render_qc.html 2>/dev/null || true
-          cat qc_report.txt; echo "status=$QC" >> "$GITHUB_OUTPUT"; exit 0
-      - name: Publish final, delete parts
-        env: { GH_TOKEN: "${{ github.token }}", QC: "${{ steps.qc.outputs.status }}" }
-        run: |
-          FILE=out/jennifer-lawrence.mp4; if [ "${QC:-1}" != "0" ]; then FILE=out/jennifer-lawrence-unqcd.mp4; mv out/jennifer-lawrence.mp4 "$FILE"; fi
-          gh release upload jennifer-lawrence-v1 "$FILE" qc_report.txt render_qc.html out/qc/scene_*.jpg --clobber
-          for i in 0 1 2 3; do gh release delete-asset jennifer-lawrence-v1 "part$i.mp4" -y || true; done
-          if [ "${QC:-1}" != "0" ]; then exit 1; fi

@@ -64,7 +64,7 @@ const Body = ({ s }) => {
     if (s.kind === 'file') return <FileCard s={s} />;
     return <ChapterCard s={s} />;
   }
-  if (s.type === 'quote') return <AbsoluteFill style={{ background: s.grade === 'dark' ? '#060606' : `radial-gradient(ellipse at 50% 42%, #221c15 0%, ${C.bg} 70%)` }}><Drift durF={s.durF}><QuoteCard s={s} /></Drift></AbsoluteFill>;
+  if (s.type === 'quote') return <QuoteGround s={s}><Drift durF={s.durF}><QuoteCard s={s} /></Drift></QuoteGround>;
   if (s.type === 'gfx') return <Drift durF={s.durF} still={['lens3d', 'hyal', 'avgface', 'mirror', 'senpai', 'endscreen'].includes((s.kind || '').split('=')[0])}><Gfx s={s} /></Drift>;
   return (
     <AbsoluteFill style={{ filter: GRADE[s.grade] || GRADE.warm }}>
@@ -72,6 +72,15 @@ const Body = ({ s }) => {
       {s.scan && <FilmLook vignette={0} grain={0.06} scanlines={0.16} />}
     </AbsoluteFill>
   );
+};
+// quote-card ground: a soft light slowly travels behind the words, so even near-black cards never hold still
+// (the near-black scene-10 cards froze for ~1 s in QC: grain is clipped to black there)
+const QuoteGround = ({ s, children }) => {
+  const f = useCurrentFrame(); const p = prog(f, 0, s.durF);
+  const dark = s.grade === 'dark'; const x = 38 + 24 * p, y = 40 + 6 * Math.sin(p * Math.PI);
+  const bg = dark ? `radial-gradient(ellipse 60% 70% at ${x}% ${y}%, #1d1a17 0%, #0d0c0b 55%, #070707 100%)`
+                  : `radial-gradient(ellipse 65% 75% at ${x}% ${y}%, #2a2219 0%, ${C.bg} 70%)`;
+  return <AbsoluteFill style={{ background: bg }}>{children}</AbsoluteFill>;
 };
 // graphics never hold still: a slow push across the slot
 const Drift = ({ durF, children, still }) => {
