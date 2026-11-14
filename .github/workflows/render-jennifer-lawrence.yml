@@ -20,7 +20,7 @@ permissions:
 env:
   # Remotion's intermediate encode uses a fast x264 preset so it doesn't steal the 2 CPU cores from frame rendering;
   # the final pass below does the real encode (grain + vignette, TV-range yuv420p, -crf 20 -maxrate 8M).
-  ENC: --codec=h264 --crf=14 --x264-preset=ultrafast --pixel-format=yuv420p --image-format=jpeg --jpeg-quality=90 --gl=swangle --concurrency=3
+  ENC: --codec=h264 --crf=14 --x264-preset=ultrafast --pixel-format=yuv420p --image-format=jpeg --jpeg-quality=90 --gl=swangle --concurrency=2
   POST: -vf vignette=angle=0.55,noise=alls=6:allf=t+u,scale=out_range=tv,format=yuv420p -c:v libx264 -preset faster -crf 20 -maxrate 8M -bufsize 16M -r 30 -g 60 -movflags +faststart
 
 jobs:
