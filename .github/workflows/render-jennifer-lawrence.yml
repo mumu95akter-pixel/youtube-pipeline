@@ -14,7 +14,7 @@ on:
         required: false
         default: ""
       mode:
-        description: "single or chunk"
+        description: "single, chunk, or join (re-run only the join from the 4 parts already in the release)"
         required: false
         default: "single"
 
@@ -28,7 +28,7 @@ env:
 
 jobs:
   single:
-    if: inputs.mode != 'chunk'
+    if: inputs.mode == 'single' || inputs.mode == ''
     runs-on: ubuntu-latest
     timeout-minutes: 350
     steps:
@@ -116,7 +116,7 @@ jobs:
           for k in 1 2 3 4 5; do gh release upload jennifer-lawrence-v1 out/part${{ matrix.idx }}.mp4 --clobber && break; sleep 30; done
 
   join:
-    if: inputs.mode == 'chunk'
+    if: always() && (inputs.mode == 'join' || (inputs.mode == 'chunk' && needs.part.result == 'success'))
     needs: part
     runs-on: ubuntu-latest
     timeout-minutes: 300
@@ -124,16 +124,36 @@ jobs:
       - uses: actions/checkout@v5
       - uses: actions/setup-node@v5
         with: { node-version: 24, cache: npm }
+      - name: Free disk space (the first join ran out of disk during the audio mix)
+        run: |
+          df -h /
+          sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc /opt/hostedtoolcache/CodeQL /usr/local/share/boost /usr/local/.ghcup || true
+          sudo docker image prune -af >/dev/null 2>&1 || true
+          df -h /
       - run: sudo apt-get update && sudo apt-get install -y ffmpeg && npm ci
-      - name: Download parts, join (concat -c copy), render audio once, mux
+      - name: Download parts, join (concat -c copy)
         env: { GH_TOKEN: "${{ github.token }}" }
         run: |
           mkdir -p out && cd out
           for i in 0 1 2 3; do gh release download jennifer-lawrence-v1 -p "part$i.mp4" --clobber; echo "file 'part$i.mp4'" >> list.txt; done
           ffmpeg -y -v error -f concat -safe 0 -i list.txt -c copy video.mp4
-          cd ..
-          npx remotion render src/jl/index.js JenniferLawrence out/audio.wav --props=renders/jennifer-lawrence.json --codec=wav
+          rm -f part*.mp4; ls -la video.mp4; df -h /
+      - name: Render the full audio once (VO + SFX premixed into 2 stems; music curves + bites in Remotion)
+        run: |
+          python3 jl/stems.py
+          npx remotion render src/jl/index.js JenniferLawrence out/audio.wav --props=renders/jennifer-lawrence-audio.json --codec=wav --concurrency=2
+          ls -la out/audio.wav; df -h /
+      - name: Mux audio onto the joined video (+ grain/vignette pass)
+        run: |
           ffmpeg -y -v error -i out/video.mp4 -i out/audio.wav -map 0:v -map 1:a $POST -c:a aac -b:a 192k -ar 48000 out/jennifer-lawrence.mp4
+          rm -f out/video.mp4; ls -la out/jennifer-lawrence.mp4
+      - name: Size guard (release assets < 2 GB)
+        run: |
+          SZ=$(stat -c %s out/jennifer-lawrence.mp4); echo "size $SZ"
+          if [ "$SZ" -gt 1900000000 ]; then
+            ffmpeg -y -v error -i out/jennifer-lawrence.mp4 -c:v libx264 -b:v 6M -pass 1 -an -f mp4 /dev/null
+            ffmpeg -y -v error -i out/jennifer-lawrence.mp4 -c:v libx264 -b:v 6M -pass 2 -pix_fmt yuv420p -c:a copy -movflags +faststart out/re.mp4 && mv out/re.mp4 out/jennifer-lawrence.mp4
+          fi
       - name: QC
         id: qc
         run: |

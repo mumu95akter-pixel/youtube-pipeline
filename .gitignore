@@ -13,3 +13,7 @@ public/assets/sfx/
 # Explicitly track Kim and future video asset directories
 !public/assets/kim/
 !public/assets/stewart/
+
+# generated on the runner by jl/stems.py
+public/audio/stems/
+renders/jennifer-lawrence-audio.json
