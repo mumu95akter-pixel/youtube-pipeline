@@ -17,3 +17,6 @@ public/assets/sfx/
 # generated on the runner by jl/stems.py
 public/audio/stems/
 renders/jennifer-lawrence-audio.json
+
+# generated on the runner by jdn/stems.py
+renders/jaden-smith-audio.json

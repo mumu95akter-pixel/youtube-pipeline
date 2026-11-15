@@ -1,0 +1,8971 @@
+{
+"fps": 30,
+"totalF": 17092,
+"slots": [
+{
+"id": "01-01",
+"scene": 1,
+"startF": 0,
+"durF": 191,
+"text": "Jaden Smith is twenty-eight years old. Michèle Lamy is eighty-two.",
+"grade": "dark_pink",
+"trans": "cut",
+"type": "gfx",
+"kind": "split28=jaden",
+"states": [
+[
+0,
+"split28=jaden"
+],
+[
+115,
+"split28=lamy"
+]
+],
+"photos": [
+"jaden_2025_2",
+"lamy_recent_3"
+],
+"words": [
+{
+"w": "Jaden",
+"f": 0
+},
+{
+"w": "Smith",
+"f": 23
+},
+{
+"w": "is",
+"f": 35
+},
+{
+"w": "twenty-eight",
+"f": 47
+},
+{
+"w": "years",
+"f": 70
+},
+{
+"w": "old.",
+"f": 89
+},
+{
+"w": "Michèle",
+"f": 118
+},
+{
+"w": "Lamy",
+"f": 128
+},
+{
+"w": "is",
+"f": 138
+},
+{
+"w": "eighty-two.",
+"f": 148
+}
+]
+},
+{
+"id": "01-02",
+"scene": 1,
+"startF": 191,
+"durF": 99,
+"text": "And for the past week, half the internet has been saying they're engaged.",
+"grade": "dark_pink",
+"type": "video",
+"file": "clips/jaden_scene_01_01.mp4",
+"handleF": 15,
+"scan": false,
+"light": true,
+"words": [
+{
+"w": "And",
+"f": 4
+},
+{
+"w": "for",
+"f": 12
+},
+{
+"w": "the",
+"f": 16
+},
+{
+"w": "past",
+"f": 19
+},
+{
+"w": "week,",
+"f": 26
+},
+{
+"w": "half",
+"f": 44
+},
+{
+"w": "the",
+"f": 48
+},
+{
+"w": "internet",
+"f": 55
+},
+{
+"w": "has",
+"f": 64
+},
+{
+"w": "been",
+"f": 72
+},
+{
+"w": "saying",
+"f": 78
+},
+{
+"w": "they're",
+"f": 90
+}
+]
+},
+{
+"id": "01-03",
+"scene": 1,
+"startF": 290,
+"durF": 119,
+"text": "It started on X around November 9th.",
+"grade": "dark_pink",
+"type": "video",
+"file": "stock/jaden_01-03.mp4",
+"handleF": 0,
+"scan": false,
+"light": false,
+"words": [
+{
+"w": "engaged.",
+"f": 6
+},
+{
+"w": "It",
+"f": 51
+},
+{
+"w": "started",
+"f": 55
+},
+{
+"w": "on",
+"f": 64
+},
+{
+"w": "X",
+"f": 73
+},
+{
+"w": "around",
+"f": 81
+},
+{
+"w": "November",
+"f": 90
+},
+{
+"w": "9th.",
+"f": 100
+}
+]
+},
+{
+"id": "01-04",
+"scene": 1,
+"startF": 409,
+"durF": 121,
+"text": "One post said Jaden had gone to Lamy's home to ask for her blessing.",
+"grade": "dark_pink",
+"type": "gfx",
+"kind": "xstack=blessing",
+"states": [],
+"photos": [],
+"words": [
+{
+"w": "One",
+"f": 4
+},
+{
+"w": "post",
+"f": 9
+},
+{
+"w": "said",
+"f": 15
+},
+{
+"w": "Jaden",
+"f": 24
+},
+{
+"w": "had",
+"f": 35
+},
+{
+"w": "gone",
+"f": 40
+},
+{
+"w": "to",
+"f": 48
+},
+{
+"w": "Lamy's",
+"f": 52
+},
+{
+"w": "home",
+"f": 63
+},
+{
+"w": "to",
+"f": 70
+},
+{
+"w": "ask",
+"f": 77
+},
+{
+"w": "for",
+"f": 83
+},
+{
+"w": "her",
+"f": 88
+},
+{
+"w": "blessing.",
+"f": 94
+}
+]
+},
+{
+"id": "01-05",
+"scene": 1,
+"startF": 530,
+"durF": 125,
+"text": "Then came photos. The two of them holding hands. Selfies. A kiss.",
+"grade": "dark_pink",
+"type": "video",
+"file": "clips/jaden_scene_01_02.mp4",
+"handleF": 9,
+"scan": false,
+"light": true,
+"fake": true,
+"words": [
+{
+"w": "Then",
+"f": 4
+},
+{
+"w": "came",
+"f": 8
+},
+{
+"w": "photos.",
+"f": 15
+},
+{
+"w": "The",
+"f": 42
+},
+{
+"w": "two",
+"f": 44
+},
+{
+"w": "of",
+"f": 47
+},
+{
+"w": "them",
+"f": 50
+},
+{
+"w": "holding",
+"f": 54
+},
+{
+"w": "hands.",
+"f": 62
+},
+{
+"w": "Selfies.",
+"f": 87
+},
+{
+"w": "A",
+"f": 105
+},
+{
+"w": "kiss.",
+"f": 105
+}
+]
+},
+{
+"id": "01-06",
+"scene": 1,
+"startF": 655,
+"durF": 304,
+"text": "Then a post saying they'd announced an engagement. And then the wildest part. Lamy was supposedly so in love, she'd promised Jaden eighty percent of her properties.",
+"grade": "dark_pink",
+"type": "gfx",
+"kind": "xstack=blessing|engagement",
+"states": [
+[
+0,
+"xstack=blessing|engagement"
+],
+[
+95,
+"xstack=blessing|engagement|wild"
+],
+[
+168,
+"xstack=blessing|engagement|80"
+]
+],
+"photos": [],
+"words": [
+{
+"w": "Then",
+"f": 4
+},
+{
+"w": "a",
+"f": 13
+},
+{
+"w": "post",
+"f": 20
+},
+{
+"w": "saying",
+"f": 25
+},
+{
+"w": "they'd",
+"f": 34
+},
+{
+"w": "announced",
+"f": 43
+},
+{
+"w": "an",
+"f": 59
+},
+{
+"w": "engagement.",
+"f": 68
+},
+{
+"w": "And",
+"f": 99
+},
+{
+"w": "then",
+"f": 108
+},
+{
+"w": "the",
+"f": 115
+},
+{
+"w": "wildest",
+"f": 124
+},
+{
+"w": "part.",
+"f": 149
+},
+{
+"w": "Lamy",
+"f": 171
+},
+{
+"w": "was",
+"f": 175
+},
+{
+"w": "supposedly",
+"f": 180
+},
+{
+"w": "so",
+"f": 195
+},
+{
+"w": "in",
+"f": 208
+},
+{
+"w": "love,",
+"f": 214
+},
+{
+"w": "she'd",
+"f": 221
+},
+{
+"w": "promised",
+"f": 234
+},
+{
+"w": "Jaden",
+"f": 243
+},
+{
+"w": "eighty",
+"f": 253
+},
+{
+"w": "percent",
+"f": 268
+},
+{
+"w": "of",
+"f": 283
+},
+{
+"w": "her",
+"f": 289
+},
+{
+"w": "properties.",
+"f": 293
+}
+]
+},
+{
+"id": "01-07",
+"scene": 1,
+"startF": 959,
+"durF": 116,
+"text": "Real? Fake? Some kind of joke?",
+"grade": "dark_pink",
+"type": "gfx",
+"kind": "kinetic=REAL?|FAKE?",
+"states": [
+[
+0,
+"kinetic=REAL?|FAKE?"
+],
+[
+71,
+"kinetic=REAL?|FAKE?|A JOKE?"
+]
+],
+"photos": [],
+"words": [
+{
+"w": "Real?",
+"f": 3
+},
+{
+"w": "Fake?",
+"f": 47
+},
+{
+"w": "Some",
+"f": 75
+},
+{
+"w": "kind",
+"f": 78
+},
+{
+"w": "of",
+"f": 83
+},
+{
+"w": "joke?",
+"f": 90
+}
+]
+},
+{
+"id": "01-08",
+"scene": 1,
+"startF": 1075,
+"durF": 135,
+"text": "Here's the thing. With almost any other famous son, nobody would even ask.",
+"grade": "dark_pink",
+"type": "video",
+"file": "stock/jaden_01-08.mp4",
+"handleF": 0,
+"scan": false,
+"light": false,
+"words": [
+{
+"w": "Here's",
+"f": 3
+},
+{
+"w": "the",
+"f": 12
+},
+{
+"w": "thing.",
+"f": 16
+},
+{
+"w": "With",
+"f": 34
+},
+{
+"w": "almost",
+"f": 39
+},
+{
+"w": "any",
+"f": 48
+},
+{
+"w": "other",
+"f": 57
+},
+{
+"w": "famous",
+"f": 64
+},
+{
+"w": "son,",
+"f": 73
+},
+{
+"w": "nobody",
+"f": 90
+},
+{
+"w": "would",
+"f": 94
+},
+{
+"w": "even",
+"f": 102
+},
+{
+"w": "ask.",
+"f": 109
+}
+]
+},
+{
+"id": "01-09",
+"scene": 1,
+"startF": 1210,
+"durF": 152,
+"text": "With Jaden Smith, millions of people looked at it and thought, \"Honestly...",
+"grade": "dark_pink",
+"type": "photo",
+"file": "assets/jaden-smith/img/jaden_2018_2.jpg",
+"move": "in",
+"reframe": false,
+"words": [
+{
+"w": "With",
+"f": 4
+},
+{
+"w": "Jaden",
+"f": 9
+},
+{
+"w": "Smith,",
+"f": 22
+},
+{
+"w": "millions",
+"f": 49
+},
+{
+"w": "of",
+"f": 55
+},
+{
+"w": "people",
+"f": 65
+},
+{
+"w": "looked",
+"f": 71
+},
+{
+"w": "at",
+"f": 77
+},
+{
+"w": "it",
+"f": 83
+},
+{
+"w": "and",
+"f": 87
+},
+{
+"w": "thought,",
+"f": 92
+},
+{
+"w": "\"Honestly...",
+"f": 127
+}
+]
+},
+{
+"id": "01-10",
+"scene": 1,
+"startF": 1362,
+"durF": 148,
+"text": "maybe.\" So before we get to the answer, we need to understand how one kid became",
+"grade": "dark_pink",
+"type": "photo",
+"file": "assets/jaden-smith/img/jaden_2006_0.jpg",
+"move": "panR",
+"reframe": false,
+"words": [
+{
+"w": "maybe.\"",
+"f": 4
+},
+{
+"w": "So",
+"f": 39
+},
+{
+"w": "before",
+"f": 47
+},
+{
+"w": "we",
+"f": 56
+},
+{
+"w": "get",
+"f": 61
+},
+{
+"w": "to",
+"f": 64
+},
+{
+"w": "the",
+"f": 68
+},
+{
+"w": "answer,",
+"f": 71
+},
+{
+"w": "we",
+"f": 89
+},
+{
+"w": "need",
+"f": 94
+},
+{
+"w": "to",
+"f": 98
+},
+{
+"w": "understand",
+"f": 102
+},
+{
+"w": "how",
+"f": 113
+},
+{
+"w": "one",
+"f": 121
+},
+{
+"w": "kid",
+"f": 131
+},
+{
+"w": "became",
+"f": 141
+}
+]
+},
+{
+"id": "01-11",
+"scene": 1,
+"startF": 1510,
+"durF": 77,
+"text": "the person the internet will believe anything about.",
+"grade": "dark_pink",
+"type": "video",
+"file": "stock/jaden_01-11.mp4",
+"handleF": 0,
+"scan": false,
+"light": false,
+"words": [
+{
+"w": "the",
+"f": 4
+},
+{
+"w": "person",
+"f": 10
+},
+{
+"w": "the",
+"f": 19
+},
+{
+"w": "internet",
+"f": 24
+},
+{
+"w": "will",
+"f": 35
+},
+{
+"w": "believe",
+"f": 41
+},
+{
+"w": "anything",
+"f": 51
+},
+{
+"w": "about.",
+"f": 67
+}
+]
+},
+{
+"id": "01-12",
+"scene": 1,
+"startF": 1587,
+"durF": 103,
+"text": "And there's one detail in his real life, from just last year,",
+"grade": "dark_pink",
+"type": "video",
+"file": "clips/jaden_scene_01_03.mp4",
+"handleF": 15,
+"scan": false,
+"light": true,
+"words": [
+{
+"w": "And",
+"f": 4
+},
+{
+"w": "there's",
+"f": 22
+},
+{
+"w": "one",
+"f": 31
+},
+{
+"w": "detail",
+"f": 36
+},
+{
+"w": "in",
+"f": 46
+},
+{
+"w": "his",
+"f": 52
+},
+{
+"w": "real",
+"f": 55
+},
+{
+"w": "life,",
+"f": 62
+},
+{
+"w": "from",
+"f": 73
+},
+{
+"w": "just",
+"f": 82
+},
+{
+"w": "last",
+"f": 89
+},
+{
+"w": "year,",
+"f": 95
+}
+]
+},
+{
+"id": "01-13",
+"scene": 1,
+"startF": 1690,
+"durF": 103,
+"text": "that makes this story a lot less crazy than it sounds.",
+"grade": "dark_pink",
+"type": "photo",
+"file": "assets/jaden-smith/img/jaden_2026_2.jpg",
+"move": "in",
+"reframe": false,
+"words": [
+{
+"w": "that",
+"f": 3
+},
+{
+"w": "makes",
+"f": 15
+},
+{
+"w": "this",
+"f": 19
+},
+{
+"w": "story",
+"f": 27
+},
+{
+"w": "a",
+"f": 35
+},
+{
+"w": "lot",
+"f": 43
+},
+{
+"w": "less",
+"f": 57
+},
+{
+"w": "crazy",
+"f": 64
+},
+{
+"w": "than",
+"f": 72
+},
+{
+"w": "it",
+"f": 80
+},
+{
+"w": "sounds.",
+"f": 84
+}
+]
+},
+{
+"id": "01-14",
+"scene": 1,
+"startF": 1793,
+"durF": 30,
+"text": "",
+"grade": "dark_pink",
+"type": "black",
+"words": []
+},
+{
+"id": "01-15",
+"scene": 1,
+"startF": 1823,
+"durF": 92,
+"text": "I'm Amuse, this is Senpai.",
+"grade": "dark_pink",
+"type": "gfx",
+"kind": "senpai",
+"states": [],
+"photos": [],
+"words": [
+{
+"w": "I'm",
+"f": 11
+},
+{
+"w": "Amuse,",
+"f": 17
+},
+{
+"w": "this",
+"f": 38
+},
+{
+"w": "is",
+"f": 42
+},
+{
+"w": "Senpai.",
+"f": 52
+}
+]
+},
+{
+"id": "card-64",
+"scene": 0,
+"startF": 1915,
+"durF": 78,
+"text": "",
+"grade": "warm",
+"type": "card",
+"kind": "video_title",
+"title": "Jaden Smith & Michèle Lamy \"Engaged\"? The Truth About Will Smith's Son",
+"words": []
+},
+{
+"id": "card-67",
+"scene": 2,
+"startF": 2011,
+"durF": 54,
+"text": "",
+"grade": "noir_gold",
+"type": "card",
+"kind": "chapter",
+"title": "Who Is Michèle Lamy?",
+"words": []
+},
+{
+"id": "02-02",
+"scene": 2,
+"startF": 2065,
+"durF": 75,
+"text": "First, who is she?",
+"grade": "noir_gold",
+"trans": "cut",
+"type": "video",
+"file": "clips/jaden_scene_02_01.mp4",
+"handleF": 15,
+"scan": false,
+"light": true,
+"words": [
+{
+"w": "First,",
+"f": 18
+},
+{
+"w": "who",
+"f": 42
+},
+{
+"w": "is",
+"f": 45
+},
+{
+"w": "she?",
+"f": 51
+}
+]
+},
+{
+"id": "02-03",
+"scene": 2,
+"startF": 2140,
+"durF": 91,
+"text": "Michèle Lamy was born in France in 1944.",
+"grade": "noir_gold",
+"type": "photo",
+"file": "assets/jaden-smith/img/les_deux_cafes_5.jpg",
+"move": "panR",
+"reframe": false,
+"words": [
+{
+"w": "Michèle",
+"f": 4
+},
+{
+"w": "Lamy",
+"f": 8
+},
+{
+"w": "was",
+"f": 13
+},
+{
+"w": "born",
+"f": 19
+},
+{
+"w": "in",
+"f": 26
+},
+{
+"w": "France",
+"f": 33
+},
+{
+"w": "in",
+"f": 40
+},
+{
+"w": "1944.",
+"f": 48
+}
+]
+},
+{
+"id": "02-04",
+"scene": 2,
+"startF": 2231,
+"durF": 192,
+"text": "She worked as a criminal defense lawyer. She danced on stage. She lived in New York's Hotel Chelsea,",
+"grade": "noir_gold",
+"type": "gfx",
+"kind": "lamytl=1",
+"states": [
+[
+0,
+"lamytl=1"
+],
+[
+66,
+"lamytl=2"
+],
+[
+120,
+"lamytl=3"
+]
+],
+"photos": [
+"hotel_chelsea_0"
+],
+"panels": [
+"stock/jaden_panel-02-courthouse.mp4",
+"stock/jaden_panel-02-stage.mp4",
+"assets/jaden-smith/img/hotel_chelsea_0.jpg"
+],
+"words": [
+{
+"w": "She",
+"f": 4
+},
+{
+"w": "worked",
+"f": 5
+},
+{
+"w": "as",
+"f": 11
+},
+{
+"w": "a",
+"f": 16
+},
+{
+"w": "criminal",
+"f": 27
+},
+{
+"w": "defense",
+"f": 34
+},
+{
+"w": "lawyer.",
+"f": 48
+},
+{
+"w": "She",
+"f": 70
+},
+{
+"w": "danced",
+"f": 72
+},
+{
+"w": "on",
+"f": 83
+},
+{
+"w": "stage.",
+"f": 92
+},
+{
+"w": "She",
+"f": 124
+},
+{
+"w": "lived",
+"f": 125
+},
+{
+"w": "in",
+"f": 129
+},
+{
+"w": "New",
+"f": 134
+},
+{
+"w": "York's",
+"f": 138
+},
+{
+"w": "Hotel",
+"f": 150
+},
+{
+"w": "Chelsea,",
+"f": 162
+}
+]
+},
+{
+"id": "02-05",
+"scene": 2,
+"startF": 2423,
+"durF": 75,
+"text": "launched her own fashion label in Los Angeles,",
+"grade": "noir_gold",
+"type": "video",
+"file": "clips/jaden_scene_02_02.mp4",
+"handleF": 15,
+"scan": false,
+"light": true,
+"words": [
+{
+"w": "launched",
+"f": 3
+},
+{
+"w": "her",
+"f": 8
+},
+{
+"w": "own",
+"f": 14
+},
+{
+"w": "fashion",
+"f": 18
+},
+{
+"w": "label",
+"f": 32
+},
+{
+"w": "in",
+"f": 41
+},
+{
+"w": "Los",
+"f": 47
+},
+{
+"w": "Angeles,",
+"f": 53
+}
+]
+},
+{
+"id": "02-06",
+"scene": 2,
+"startF": 2498,
+"durF": 138,
+"text": "and ran a Hollywood restaurant where stars like Madonna would turn up.",
+"grade": "noir_gold",
+"type": "photo",
+"file": "assets/jaden-smith/img/lamy_young_1.jpg",
+"move": "panL",
+"reframe": false,
+"words": [
+{
+"w": "and",
+"f": 4
+},
+{
+"w": "ran",
+"f": 11
+},
+{
+"w": "a",
+"f": 20
+},
+{
+"w": "Hollywood",
+"f": 26
+},
+{
+"w": "restaurant",
+"f": 40
+},
+{
+"w": "where",
+"f": 56
+},
+{
+"w": "stars",
+"f": 69
+},
+{
+"w": "like",
+"f": 80
+},
+{
+"w": "Madonna",
+"f": 88
+},
+{
+"w": "would",
+"f": 107
+},
+{
+"w": "turn",
+"f": 116
+},
+{
+"w": "up.",
+"f": 122
+}
+]
+},
+{
+"id": "02-07",
+"scene": 2,
+"startF": 2636,
+"durF": 125,
+"text": "In 1990, she hired a young pattern cutter named Rick Owens.",
+"grade": "noir_gold",
+"type": "photo",
+"file": "assets/jaden-smith/img/lamy_young_3.jpg",
+"move": "panR",
+"reframe": false,
+"words": [
+{
+"w": "In",
+"f": 3
+},
+{
+"w": "1990,",
+"f": 8
+},
+{
+"w": "she",
+"f": 36
+},
+{
+"w": "hired",
+"f": 38
+},
+{
+"w": "a",
+"f": 47
+},
+{
+"w": "young",
+"f": 54
+},
+{
+"w": "pattern",
+"f": 61
+},
+{
+"w": "cutter",
+"f": 75
+},
+{
+"w": "named",
+"f": 84
+},
+{
+"w": "Rick",
+"f": 93
+},
+{
+"w": "Owens.",
+"f": 102
+}
+]
+},
+{
+"id": "02-08",
+"scene": 2,
+"startF": 2761,
+"durF": 102,
+"text": "He became her business partner, then her partner in life.",
+"grade": "noir_gold",
+"type": "video",
+"file": "clips/jaden_scene_02_03.mp4",
+"handleF": 15,
+"scan": false,
+"light": true,
+"words": [
+{
+"w": "He",
+"f": 4
+},
+{
+"w": "became",
+"f": 7
+},
+{
+"w": "her",
+"f": 14
+},
+{
+"w": "business",
+"f": 20
+},
+{
+"w": "partner,",
+"f": 29
+},
+{
+"w": "then",
+"f": 49
+},
+{
+"w": "her",
+"f": 57
+},
+{
+"w": "partner",
+"f": 65
+},
+{
+"w": "in",
+"f": 73
+},
+{
+"w": "life.",
+"f": 81
+}
+]
+},
+{
+"id": "02-09",
+"scene": 2,
+"startF": 2863,
+"durF": 90,
+"text": "They moved to Paris and married in 2006.",
+"grade": "noir_gold",
+"type": "video",
+"file": "clips/jaden_scene_02_04.mp4",
+"handleF": 9,
+"scan": false,
+"light": true,
+"words": [
+{
+"w": "They",
+"f": 3
+},
+{
+"w": "moved",
+"f": 6
+},
+{
+"w": "to",
+"f": 10
+},
+{
+"w": "Paris",
+"f": 17
+},
+{
+"w": "and",
+"f": 24
+},
+{
+"w": "married",
+"f": 34
+},
+{
+"w": "in",
+"f": 43
+},
+{
+"w": "2006.",
+"f": 52
+}
+]
+},
+{
+"id": "02-10",
+"scene": 2,
+"startF": 2953,
+"durF": 92,
+"text": "Yes. Married. Hold onto that.",
+"grade": "noir_gold",
+"type": "gfx",
+"kind": "married",
+"states": [],
+"photos": [],
+"words": [
+{
+"w": "Yes.",
+"f": 4
+},
+{
+"w": "Married.",
+"f": 26
+},
+{
+"w": "Hold",
+"f": 27
+},
+{
+"w": "onto",
+"f": 39
+},
+{
+"w": "that.",
+"f": 50
+}
+]
+},
+{
+"id": "02-11",
+"scene": 2,
+"startF": 3045,
+"durF": 148,
+"text": "So why would anyone believe she'd leave all that for Will Smith's son?",
+"grade": "noir_gold",
+"type": "video",
+"file": "clips/jaden_scene_02_05.mp4",
+"handleF": 15,
+"scan": false,
+"light": true,
+"words": [
+{
+"w": "So",
+"f": 4
+},
+{
+"w": "why",
+"f": 4
+},
+{
+"w": "would",
+"f": 14
+},
+{
+"w": "anyone",
+"f": 20
+},
+{
+"w": "believe",
+"f": 35
+},
+{
+"w": "she'd",
+"f": 47
+},
+{
+"w": "leave",
+"f": 58
+},
+{
+"w": "all",
+"f": 63
+},
+{
+"w": "that",
+"f": 76
+},
+{
+"w": "for",
+"f": 89
+},
+{
+"w": "Will",
+"f": 97
+},
+{
+"w": "Smith's",
+"f": 105
+},
+{
+"w": "son?",
+"f": 124
+}
+]
+},
+{
+"id": "02-12",
+"scene": 2,
+"startF": 3193,
+"durF": 110,
+"text": "To get that, we have to go back to the start.",
+"grade": "noir_gold",
+"type": "gfx",
+"kind": "rewind=2026|1998",
+"states": [],
+"photos": [],
+"words": [
+{
+"w": "To",
+"f": 4
+},
+{
+"w": "get",
+"f": 7
+},
+{
+"w": "that,",
+"f": 11
+},
+{
+"w": "we",
+"f": 27
+},
+{
+"w": "have",
+"f": 31
+},
+{
+"w": "to",
+"f": 34
+},
+{
+"w": "go",
+"f": 38
+},
+{
+"w": "back",
+"f": 41
+},
+{
+"w": "to",
+"f": 50
+},
+{
+"w": "the",
+"f": 55
+},
+{
+"w": "start.",
+"f": 58
+}
+]
+},
+{
+"id": "card-110",
+"scene": 3,
+"startF": 3303,
+"durF": 54,
+"text": "",
+"grade": "golden",
+"type": "card",
+"kind": "chapter",
+"title": "The Heir",
+"words": []
+},
+{
+"id": "03-02",
+"scene": 3,
+"startF": 3357,
+"durF": 178,
+"text": "Jaden Smith was born in Malibu on July 8th, 1998.",
+"grade": "golden",
+"trans": "leak",
+"type": "video",
+"file": "stock/jaden_03-02.mp4",
+"handleF": 0,
+"scan": false,
+"light": false,
+"words": [
+{
+"w": "Jaden",
+"f": 18
+},
+{
+"w": "Smith",
+"f": 43
+},
+{
+"w": "was",
+"f": 59
+},
+{
+"w": "born",
+"f": 70
+},
+{
+"w": "in",
+"f": 77
+},
+{
+"w": "Malibu",
+"f": 84
+},
+{
+"w": "on",
+"f": 99
+},
+{
+"w": "July",
+"f": 109
+},
+{
+"w": "8th,",
+"f": 118
+},
+{
+"w": "1998.",
+"f": 154
+}
+]
+},
+{
+"id": "03-03",
+"scene": 3,
+"startF": 3535,
+"durF": 135,
+"text": "His father, Will Smith, was about to become the biggest movie star on the planet.",
+"grade": "golden",
+"type": "photo",
+"file": "assets/jaden-smith/img/will_1998b_1.jpg",
+"move": "panR",
+"reframe": false,
+"words": [
+{
+"w": "His",
+"f": 4
+},
+{
+"w": "father,",
+"f": 7
+},
+{
+"w": "Will",
+"f": 31
+},
+{
+"w": "Smith,",
+"f": 32
+},
+{
+"w": "was",
+"f": 48
+},
+{
+"w": "about",
+"f": 52
+},
+{
+"w": "to",
+"f": 58
+},
+{
+"w": "become",
+"f": 63
+},
+{
+"w": "the",
+"f": 70
+},
+{
+"w": "biggest",
+"f": 75
+},
+{
+"w": "movie",
+"f": 85
+},
+{
+"w": "star",
+"f": 94
+},
+{
+"w": "on",
+"f": 102
+},
+{
+"w": "the",
+"f": 106
+},
+{
+"w": "planet.",
+"f": 111
+}
+]
+},
+{
+"id": "03-04",
+"scene": 3,
+"startF": 3670,
+"durF": 205,
+"text": "His mother, Jada Pinkett Smith, had her own career and her own very strong ideas about raising kids.",
+"grade": "golden",
+"type": "photo",
+"file": "assets/jaden-smith/img/jada_90s_2.jpg",
+"move": "in",
+"reframe": false,
+"words": [
+{
+"w": "His",
+"f": 4
+},
+{
+"w": "mother,",
+"f": 7
+},
+{
+"w": "Jada",
+"f": 31
+},
+{
+"w": "Pinkett",
+"f": 35
+},
+{
+"w": "Smith,",
+"f": 46
+},
+{
+"w": "had",
+"f": 61
+},
+{
+"w": "her",
+"f": 66
+},
+{
+"w": "own",
+"f": 70
+},
+{
+"w": "career",
+"f": 80
+},
+{
+"w": "and",
+"f": 90
+},
+{
+"w": "her",
+"f": 101
+},
+{
+"w": "own",
+"f": 106
+},
+{
+"w": "very",
+"f": 116
+},
+{
+"w": "strong",
+"f": 128
+},
+{
+"w": "ideas",
+"f": 144
+},
+{
+"w": "about",
+"f": 158
+},
+{
+"w": "raising",
+"f": 168
+},
+{
+"w": "kids.",
+"f": 178
+}
+]
+},
+{
+"id": "03-05",
+"scene": 3,
+"startF": 3875,
+"durF": 137,
+"text": "They didn't hide their children from the cameras. They put them in front of them.",
+"grade": "golden",
+"type": "video",
+"file": "stock/jaden_03-05.mp4",
+"handleF": 0,
+"scan": false,
+"light": false,
+"words": [
+{
+"w": "They",
+"f": 3
+},
+{
+"w": "didn't",
+"f": 11
+},
+{
+"w": "hide",
+"f": 20
+},
+{
+"w": "their",
+"f": 35
+},
+{
+"w": "children",
+"f": 44
+},
+{
+"w": "from",
+"f": 52
+},
+{
+"w": "the",
+"f": 62
+},
+{
+"w": "cameras.",
+"f": 66
+},
+{
+"w": "They",
+"f": 84
+},
+{
+"w": "put",
+"f": 89
+},
+{
+"w": "them",
+"f": 93
+},
+{
+"w": "in",
+"f": 98
+},
+{
+"w": "front",
+"f": 104
+},
+{
+"w": "of",
+"f": 111
+},
+{
+"w": "them.",
+"f": 115
+}
+]
+},
+{
+"id": "03-06",
+"scene": 3,
+"startF": 4012,
+"durF": 195,
+"text": "In 2006, at about seven, Jaden played Will's son in The Pursuit of Happyness. The scene",
+"grade": "golden",
+"type": "photo",
+"file": "assets/jaden-smith/img/jaden_2006_2.jpg",
+"move": "panL",
+"reframe": false,
+"words": [
+{
+"w": "In",
+"f": 3
+},
+{
+"w": "2006,",
+"f": 9
+},
+{
+"w": "at",
+"f": 44
+},
+{
+"w": "about",
+"f": 48
+},
+{
+"w": "seven,",
+"f": 53
+},
+{
+"w": "Jaden",
+"f": 82
+},
+{
+"w": "played",
+"f": 89
+},
+{
+"w": "Will's",
+"f": 99
+},
+{
+"w": "son",
+"f": 114
+},
+{
+"w": "in",
+"f": 121
+},
+{
+"w": "The",
+"f": 131
+},
+{
+"w": "Pursuit",
+"f": 138
+},
+{
+"w": "of",
+"f": 150
+},
+{
+"w": "Happyness.",
+"f": 154
+},
+{
+"w": "The",
+"f": 169
+},
+{
+"w": "scene",
+"f": 190
+}
+]
+},
+{
+"id": "03-07",
+"scene": 3,
+"startF": 4207,
+"durF": 223,
+"text": "where they sleep on a subway bathroom floor still hurts to watch, because it's a real father holding his real son.",
+"grade": "golden",
+"type": "video",
+"file": "clips/jaden_scene_03_01.mp4",
+"handleF": 15,
+"scan": false,
+"light": true,
+"words": [
+{
+"w": "where",
+"f": 3
+},
+{
+"w": "they",
+"f": 11
+},
+{
+"w": "sleep",
+"f": 16
+},
+{
+"w": "on",
+"f": 26
+},
+{
+"w": "a",
+"f": 31
+},
+{
+"w": "subway",
+"f": 36
+},
+{
+"w": "bathroom",
+"f": 48
+},
+{
+"w": "floor",
+"f": 63
+},
+{
+"w": "still",
+"f": 75
+},
+{
+"w": "hurts",
+"f": 93
+},
+{
+"w": "to",
+"f": 102
+},
+{
+"w": "watch,",
+"f": 109
+},
+{
+"w": "because",
+"f": 119
+},
+{
+"w": "it's",
+"f": 136
+},
+{
+"w": "a",
+"f": 143
+},
+{
+"w": "real",
+"f": 145
+},
+{
+"w": "father",
+"f": 156
+},
+{
+"w": "holding",
+"f": 167
+},
+{
+"w": "his",
+"f": 178
+},
+{
+"w": "real",
+"f": 186
+},
+{
+"w": "son.",
+"f": 198
+}
+]
+},
+{
+"id": "03-08",
+"scene": 3,
+"startF": 4430,
+"durF": 120,
+"text": "",
+"grade": "golden",
+"type": "video",
+"file": "clips/jaden_scene_03_02.mp4",
+"handleF": 15,
+"scan": false,
+"light": true,
+"bite": true,
+"biteVol": 3.981,
+"words": []
+},
+{
+"id": "03-09",
+"scene": 3,
+"startF": 4550,
+"durF": 131,
+"text": "Jaden won an MTV Movie Award for Breakthrough Performance.",
+"grade": "golden",
+"type": "gfx",
+"kind": "award=MTV Movie Awards · 2007|Breakthrough Performance",
+"states": [],
+"photos": [
+"jaden_2006_1"
+],
+"words": [
+{
+"w": "Jaden",
+"f": 10
+},
+{
+"w": "won",
+"f": 15
+},
+{
+"w": "an",
+"f": 23
+},
+{
+"w": "MTV",
+"f": 27
+},
+{
+"w": "Movie",
+"f": 42
+},
+{
+"w": "Award",
+"f": 53
+},
+{
+"w": "for",
+"f": 65
+},
+{
+"w": "Breakthrough",
+"f": 75
+},
+{
+"w": "Performance.",
+"f": 86
+}
+]
+},
+{
+"id": "03-10",
+"scene": 3,
+"startF": 4681,
+"durF": 100,
+"text": "Four years later came The Karate Kid, with Jackie Chan.",
+"grade": "golden",
+"type": "photo",
+"file": "assets/jaden-smith/img/karate_poster_5.jpg",
+"move": "out",
+"reframe": false,
+"words": [
+{
+"w": "Four",
+"f": 3
+},
+{
+"w": "years",
+"f": 4
+},
+{
+"w": "later",
+"f": 10
+},
+{
+"w": "came",
+"f": 23
+},
+{
+"w": "The",
+"f": 31
+},
+{
+"w": "Karate",
+"f": 37
+},
+{
+"w": "Kid,",
+"f": 49
+},
+{
+"w": "with",
+"f": 58
+},
+{
+"w": "Jackie",
+"f": 67
+},
+{
+"w": "Chan.",
+"f": 76
+}
+]
+},
+{
+"id": "03-11",
+"scene": 3,
+"startF": 4781,
+"durF": 87,
+"text": "People called it the ultimate nepotism project.",
+"grade": "golden",
+"type": "video",
+"file": "clips/jaden_scene_03_03.mp4",
+"handleF": 15,
+"scan": false,
+"light": true,
+"words": [
+{
+"w": "People",
+"f": 3
+},
+{
+"w": "called",
+"f": 8
+},
+{
+"w": "it",
+"f": 16
+},
+{
+"w": "the",
+"f": 23
+},
+{
+"w": "ultimate",
+"f": 26
+},
+{
+"w": "nepotism",
+"f": 43
+},
+{
+"w": "project.",
+"f": 66
+}
+]
+},
+{
+"id": "03-12",
+"scene": 3,
+"startF": 4868,
+"durF": 173,
+"text": "His parents produced it. Then it made around three hundred and fifty million dollars worldwide.",
+"grade": "golden",
+"type": "video",
+"file": "clips/jaden_scene_03_04.mp4",
+"handleF": 15,
+"scan": false,
+"light": true,
+"words": [
+{
+"w": "His",
+"f": 3
+},
+{
+"w": "parents",
+"f": 6
+},
+{
+"w": "produced",
+"f": 14
+},
+{
+"w": "it.",
+"f": 25
+},
+{
+"w": "Then",
+"f": 50
+},
+{
+"w": "it",
+"f": 54
+},
+{
+"w": "made",
+"f": 61
+},
+{
+"w": "around",
+"f": 66
+},
+{
+"w": "three",
+"f": 74
+},
+{
+"w": "hundred",
+"f": 81
+},
+{
+"w": "and",
+"f": 88
+},
+{
+"w": "fifty",
+"f": 95
+},
+{
+"w": "million",
+"f": 102
+},
+{
+"w": "dollars",
+"f": 129
+},
+{
+"w": "worldwide.",
+"f": 129
+}
+]
+},
+{
+"id": "03-13",
+"scene": 3,
+"startF": 5041,
+"durF": 150,
+"text": "Its theme song, Never Say Never with Justin Bieber, hit number eight in America.",
+"grade": "golden",
+"type": "video",
+"file": "clips/jaden_scene_03_05.mp4",
+"handleF": 15,
+"scan": false,
+"light": true,
+"words": [
+{
+"w": "Its",
+"f": 3
+},
+{
+"w": "theme",
+"f": 7
+},
+{
+"w": "song,",
+"f": 17
+},
+{
+"w": "Never",
+"f": 27
+},
+{
+"w": "Say",
+"f": 40
+},
+{
+"w": "Never",
+"f": 46
+},
+{
+"w": "with",
+"f": 56
+},
+{
+"w": "Justin",
+"f": 63
+},
+{
+"w": "Bieber,",
+"f": 72
+},
+{
+"w": "hit",
+"f": 82
+},
+{
+"w": "number",
+"f": 97
+},
+{
+"w": "eight",
+"f": 103
+},
+{
+"w": "in",
+"f": 114
+},
+{
+"w": "America.",
+"f": 121
+}
+]
+},
+{
+"id": "03-14",
+"scene": 3,
+"startF": 5191,
+"durF": 91,
+"text": "He was twelve, with a hit movie and a hit song.",
+"grade": "golden",
+"type": "photo",
+"file": "assets/jaden-smith/img/karate_poster_9.jpg",
+"move": "in",
+"reframe": false,
+"words": [
+{
+"w": "He",
+"f": 4
+},
+{
+"w": "was",
+"f": 7
+},
+{
+"w": "twelve,",
+"f": 11
+},
+{
+"w": "with",
+"f": 22
+},
+{
+"w": "a",
+"f": 34
+},
+{
+"w": "hit",
+"f": 37
+},
+{
+"w": "movie",
+"f": 43
+},
+{
+"w": "and",
+"f": 52
+},
+{
+"w": "a",
+"f": 66
+},
+{
+"w": "hit",
+"f": 69
+},
+{
+"w": "song.",
+"f": 73
+}
+]
+},
+{
+"id": "03-15",
+"scene": 3,
+"startF": 5282,
+"durF": 158,
+"text": "The road ahead looked obvious: become the next Will Smith. It didn't last.",
+"grade": "golden",
+"type": "gfx",
+"kind": "nextwill",
+"states": [],
+"photos": [],
+"words": [
+{
+"w": "The",
+"f": 4
+},
+{
+"w": "road",
+"f": 6
+},
+{
+"w": "ahead",
+"f": 10
+},
+{
+"w": "looked",
+"f": 17
+},
+{
+"w": "obvious:",
+"f": 26
+},
+{
+"w": "become",
+"f": 54
+},
+{
+"w": "the",
+"f": 58
+},
+{
+"w": "next",
+"f": 63
+},
+{
+"w": "Will",
+"f": 73
+},
+{
+"w": "Smith.",
+"f": 81
+},
+{
+"w": "It",
+"f": 119
+},
+{
+"w": "didn't",
+"f": 126
+},
+{
+"w": "last.",
+"f": 135
+}
+]
+},
+{
+"id": "card-181",
+"scene": 4,
+"startF": 5440,
+"durF": 30,
+"text": "",
+"grade": "coldblue",
+"desat": 0,
+"type": "card",
+"kind": "black",
+"title": "black",
+"words": []
+},
+{
+"id": "card-182",
+"scene": 4,
+"startF": 5473,
+"durF": 54,
+"text": "",
+"grade": "coldblue",
+"desat": 0,
+"type": "card",
+"kind": "chapter",
+"title": "After Earth",
+"words": []
+},
+{
+"id": "04-03",
+"scene": 4,
+"startF": 5527,
+"durF": 144,
+"text": "In 2013, father and son starred together again,",
+"grade": "coldblue",
+"desat": 0,
+"trans": "cut",
+"type": "video",
+"file": "clips/jaden_scene_04_01.mp4",
+"handleF": 15,
+"scan": false,
+"light": true,
+"words": [
+{
+"w": "In",
+"f": 18
+},
+{
+"w": "2013,",
+"f": 31
+},
+{
+"w": "father",
+"f": 84
+},
+{
+"w": "and",
+"f": 88
+},
+{
+"w": "son",
+"f": 96
+},
+{
+"w": "starred",
+"f": 103
+},
+{
+"w": "together",
+"f": 117
+},
+{
+"w": "again,",
+"f": 131
+}
+]
+},
+{
+"id": "04-04",
+"scene": 4,
+"startF": 5671,
+"durF": 116,
+"text": "in a big-budget sci-fi film called After Earth.",
+"grade": "coldblue",
+"desat": 0.115,
+"type": "photo",
+"file": "assets/jaden-smith/img/afterearth_poster_1.jpg",
+"move": "panR",
+"reframe": false,
+"words": [
+{
+"w": "in",
+"f": 3
+},
+{
+"w": "a",
+"f": 19
+},
+{
+"w": "big-budget",
+"f": 22
+},
+{
+"w": "sci-fi",
+"f": 42
+},
+{
+"w": "film",
+"f": 62
+},
+{
+"w": "called",
+"f": 70
+},
+{
+"w": "After",
+"f": 81
+},
+{
+"w": "Earth.",
+"f": 96
+}
+]
+},
+{
+"id": "04-05",
+"scene": 4,
+"startF": 5787,
+"durF": 94,
+"text": "This time, Jaden carried the movie.",
+"grade": "coldblue",
+"desat": 0.209,
+"type": "video",
+"file": "clips/jaden_scene_04_02.mp4",
+"handleF": 15,
+"scan": false,
+"light": true,
+"words": [
+{
+"w": "This",
+"f": 4
+},
+{
+"w": "time,",
+"f": 10
+},
+{
+"w": "Jaden",
+"f": 29
+},
+{
+"w": "carried",
+"f": 35
+},
+{
+"w": "the",
+"f": 45
+},
+{
+"w": "movie.",
+"f": 52
+}
+]
+},
+{
+"id": "04-06",
+"scene": 4,
+"startF": 5881,
+"durF": 88,
+"text": "Critics tore it apart. And at the Razzies,",
+"grade": "coldblue",
+"desat": 0.285,
+"type": "video",
+"file": "clips/jaden_scene_04_03.mp4",
+"handleF": 15,
+"scan": false,
+"light": true,
+"words": [
+{
+"w": "Critics",
+"f": 4
+},
+{
+"w": "tore",
+"f": 4
+},
+{
+"w": "it",
+"f": 22
+},
+{
+"w": "apart.",
+"f": 28
+},
+{
+"w": "And",
+"f": 58
+},
+{
+"w": "at",
+"f": 61
+},
+{
+"w": "the",
+"f": 66
+},
+{
+"w": "Razzies,",
+"f": 73
+}
+]
+},
+{
+"id": "04-07",
+"scene": 4,
+"startF": 5969,
+"durF": 71,
+"text": "the awards for the year's worst films,",
+"grade": "coldblue",
+"desat": 0.356,
+"type": "video",
+"file": "clips/jaden_scene_04_04.mp4",
+"handleF": 15,
+"scan": true,
+"light": true,
+"words": [
+{
+"w": "the",
+"f": 4
+},
+{
+"w": "awards",
+"f": 5
+},
+{
+"w": "for",
+"f": 12
+},
+{
+"w": "the",
+"f": 19
+},
+{
+"w": "year's",
+"f": 23
+},
+{
+"w": "worst",
+"f": 32
+},
+{
+"w": "films,",
+"f": 41
+}
+]
+},
+{
+"id": "04-08",
+"scene": 4,
+"startF": 6040,
+"durF": 201,
+"text": "Jaden won Worst Actor. He and his father won Worst Screen Combo. Together.",
+"grade": "coldblue",
+"desat": 0.412,
+"type": "gfx",
+"kind": "razzie=actor",
+"states": [
+[
+0,
+"razzie=actor"
+],
+[
+69,
+"razzie=actor|combo"
+],
+[
+161,
+"razzie=actor|combo|together"
+]
+],
+"photos": [
+"razzie_0"
+],
+"words": [
+{
+"w": "Jaden",
+"f": 3
+},
+{
+"w": "won",
+"f": 10
+},
+{
+"w": "Worst",
+"f": 19
+},
+{
+"w": "Actor.",
+"f": 33
+},
+{
+"w": "He",
+"f": 72
+},
+{
+"w": "and",
+"f": 78
+},
+{
+"w": "his",
+"f": 80
+},
+{
+"w": "father",
+"f": 85
+},
+{
+"w": "won",
+"f": 93
+},
+{
+"w": "Worst",
+"f": 101
+},
+{
+"w": "Screen",
+"f": 117
+},
+{
+"w": "Combo.",
+"f": 133
+},
+{
+"w": "Together.",
+"f": 165
+}
+]
+},
+{
+"id": "04-09",
+"scene": 4,
+"startF": 6241,
+"durF": 78,
+"text": "He was fourteen.",
+"grade": "coldblue",
+"desat": 0.574,
+"type": "gfx",
+"kind": "fourteen",
+"states": [],
+"photos": [],
+"words": [
+{
+"w": "He",
+"f": 3
+},
+{
+"w": "was",
+"f": 10
+},
+{
+"w": "fourteen.",
+"f": 14
+}
+]
+},
+{
+"id": "04-10",
+"scene": 4,
+"startF": 6319,
+"durF": 104,
+"text": "Most child stars break after a moment like that.",
+"grade": "coldblue",
+"desat": 0.637,
+"type": "video",
+"file": "stock/jaden_04-10.mp4",
+"handleF": 0,
+"scan": false,
+"light": false,
+"words": [
+{
+"w": "Most",
+"f": 4
+},
+{
+"w": "child",
+"f": 22
+},
+{
+"w": "stars",
+"f": 32
+},
+{
+"w": "break",
+"f": 42
+},
+{
+"w": "after",
+"f": 55
+},
+{
+"w": "a",
+"f": 64
+},
+{
+"w": "moment",
+"f": 69
+},
+{
+"w": "like",
+"f": 75
+},
+{
+"w": "that.",
+"f": 82
+}
+]
+},
+{
+"id": "04-11",
+"scene": 4,
+"startF": 6423,
+"durF": 112,
+"text": "They quit, or spend years trying to win everyone back.",
+"grade": "coldblue",
+"desat": 0.72,
+"type": "photo",
+"file": "assets/jaden-smith/img/jaden_2016_2.jpg",
+"move": "in",
+"reframe": false,
+"words": [
+{
+"w": "They",
+"f": 4
+},
+{
+"w": "quit,",
+"f": 5
+},
+{
+"w": "or",
+"f": 16
+},
+{
+"w": "spend",
+"f": 30
+},
+{
+"w": "years",
+"f": 37
+},
+{
+"w": "trying",
+"f": 52
+},
+{
+"w": "to",
+"f": 61
+},
+{
+"w": "win",
+"f": 64
+},
+{
+"w": "everyone",
+"f": 68
+},
+{
+"w": "back.",
+"f": 77
+}
+]
+},
+{
+"id": "04-12",
+"scene": 4,
+"startF": 6535,
+"durF": 136,
+"text": "Jaden did something else. He stopped trying to be what people expected.",
+"grade": "coldblue",
+"desat": 0.81,
+"type": "photo",
+"file": "assets/jaden-smith/img/jaden_2016_1.jpg",
+"move": "panL",
+"reframe": false,
+"words": [
+{
+"w": "Jaden",
+"f": 3
+},
+{
+"w": "did",
+"f": 9
+},
+{
+"w": "something",
+"f": 18
+},
+{
+"w": "else.",
+"f": 27
+},
+{
+"w": "He",
+"f": 51
+},
+{
+"w": "stopped",
+"f": 56
+},
+{
+"w": "trying",
+"f": 65
+},
+{
+"w": "to",
+"f": 77
+},
+{
+"w": "be",
+"f": 81
+},
+{
+"w": "what",
+"f": 88
+},
+{
+"w": "people",
+"f": 95
+},
+{
+"w": "expected.",
+"f": 103
+}
+]
+},
+{
+"id": "04-13",
+"scene": 4,
+"startF": 6671,
+"durF": 100,
+"text": "And that's exactly when the internet decided who he was.",
+"grade": "coldblue",
+"desat": 0.919,
+"type": "video",
+"file": "stock/jaden_04-13.mp4",
+"handleF": 0,
+"scan": false,
+"light": false,
+"words": [
+{
+"w": "And",
+"f": 3
+},
+{
+"w": "that's",
+"f": 5
+},
+{
+"w": "exactly",
+"f": 11
+},
+{
+"w": "when",
+"f": 21
+},
+{
+"w": "the",
+"f": 30
+},
+{
+"w": "internet",
+"f": 35
+},
+{
+"w": "decided",
+"f": 48
+},
+{
+"w": "who",
+"f": 65
+},
+{
+"w": "he",
+"f": 73
+},
+{
+"w": "was.",
+"f": 77
+}
+]
+},
+{
+"id": "card-226",
+"scene": 5,
+"startF": 6771,
+"durF": 30,
+"text": "",
+"grade": "bright",
+"type": "card",
+"kind": "black",
+"title": "black",
+"words": []
+},
+{
+"id": "card-227",
+"scene": 5,
+"startF": 6804,
+"durF": 54,
+"text": "",
+"grade": "bright",
+"type": "card",
+"kind": "chapter",
+"title": "The Internet's Favorite Weirdo",
+"trans": "glitch",
+"words": []
+},
+{
+"id": "05-03",
+"scene": 5,
+"startF": 6858,
+"durF": 167,
+"text": "You probably remember the tweets. Every single word Capitalized.",
+"grade": "bright",
+"trans": "cut",
+"type": "gfx",
+"kind": "tweets=mirrors",
+"states": [
+[
+0,
+"tweets=mirrors"
+],
+[
+92,
+"tweets=mirrors|caps"
+]
+],
+"photos": [],
+"words": [
+{
+"w": "You",
+"f": 18
+},
+{
+"w": "probably",
+"f": 32
+},
+{
+"w": "remember",
+"f": 44
+},
+{
+"w": "the",
+"f": 59
+},
+{
+"w": "tweets.",
+"f": 66
+},
+{
+"w": "Every",
+"f": 95
+},
+{
+"w": "single",
+"f": 107
+},
+{
+"w": "word",
+"f": 118
+},
+{
+"w": "Capitalized.",
+"f": 129
+}
+]
+},
+{
+"id": "05-04",
+"scene": 5,
+"startF": 7025,
+"durF": 108,
+"text": "Thoughts about mirrors and eyes, about chemtrails,",
+"grade": "bright",
+"type": "video",
+"file": "clips/jaden_scene_05_01.mp4",
+"handleF": 15,
+"scan": false,
+"light": true,
+"words": [
+{
+"w": "Thoughts",
+"f": 4
+},
+{
+"w": "about",
+"f": 8
+},
+{
+"w": "mirrors",
+"f": 17
+},
+{
+"w": "and",
+"f": 32
+},
+{
+"w": "eyes,",
+"f": 41
+},
+{
+"w": "about",
+"f": 72
+},
+{
+"w": "chemtrails,",
+"f": 76
+}
+]
+},
+{
+"id": "05-05",
+"scene": 5,
+"startF": 7133,
+"durF": 90,
+"text": "about the Illuminati. They became memes.",
+"grade": "bright",
+"type": "gfx",
+"kind": "tweets=trees",
+"states": [],
+"photos": [],
+"words": [
+{
+"w": "about",
+"f": 3
+},
+{
+"w": "the",
+"f": 9
+},
+{
+"w": "Illuminati.",
+"f": 14
+},
+{
+"w": "They",
+"f": 47
+},
+{
+"w": "became",
+"f": 53
+},
+{
+"w": "memes.",
+"f": 63
+}
+]
+},
+{
+"id": "05-06",
+"scene": 5,
+"startF": 7223,
+"durF": 54,
+"text": "Whole websites ranked them.",
+"grade": "bright",
+"type": "video",
+"file": "stock/jaden_05-06.mp4",
+"handleF": 0,
+"scan": false,
+"light": false,
+"words": [
+{
+"w": "Whole",
+"f": 3
+},
+{
+"w": "websites",
+"f": 5
+},
+{
+"w": "ranked",
+"f": 19
+},
+{
+"w": "them.",
+"f": 32
+}
+]
+},
+{
+"id": "05-07",
+"scene": 5,
+"startF": 7277,
+"durF": 154,
+"text": "On Ellen, asked about his dad's story that he'd wanted to be emancipated at fifteen,",
+"grade": "bright",
+"type": "video",
+"file": "clips/jaden_scene_05_02.mp4",
+"handleF": 15,
+"scan": true,
+"light": true,
+"words": [
+{
+"w": "On",
+"f": 4
+},
+{
+"w": "Ellen,",
+"f": 11
+},
+{
+"w": "asked",
+"f": 30
+},
+{
+"w": "about",
+"f": 35
+},
+{
+"w": "his",
+"f": 42
+},
+{
+"w": "dad's",
+"f": 47
+},
+{
+"w": "story",
+"f": 58
+},
+{
+"w": "that",
+"f": 65
+},
+{
+"w": "he'd",
+"f": 72
+},
+{
+"w": "wanted",
+"f": 81
+},
+{
+"w": "to",
+"f": 89
+},
+{
+"w": "be",
+"f": 93
+},
+{
+"w": "emancipated",
+"f": 97
+},
+{
+"w": "at",
+"f": 119
+},
+{
+"w": "fifteen,",
+"f": 125
+}
+]
+},
+{
+"id": "05-08",
+"scene": 5,
+"startF": 7431,
+"durF": 100,
+"text": "Jaden joked he'd never leave. Everything at home was free.",
+"grade": "bright",
+"type": "video",
+"file": "clips/jaden_scene_05_03.mp4",
+"handleF": 15,
+"scan": true,
+"light": true,
+"words": [
+{
+"w": "Jaden",
+"f": 4
+},
+{
+"w": "joked",
+"f": 8
+},
+{
+"w": "he'd",
+"f": 18
+},
+{
+"w": "never",
+"f": 32
+},
+{
+"w": "leave.",
+"f": 38
+},
+{
+"w": "Everything",
+"f": 61
+},
+{
+"w": "at",
+"f": 67
+},
+{
+"w": "home",
+"f": 73
+},
+{
+"w": "was",
+"f": 77
+},
+{
+"w": "free.",
+"f": 81
+}
+]
+},
+{
+"id": "05-09",
+"scene": 5,
+"startF": 7531,
+"durF": 234,
+"text": "",
+"grade": "bright",
+"type": "video",
+"file": "clips/jaden_scene_05_04.mp4",
+"handleF": 15,
+"scan": true,
+"light": true,
+"bite": true,
+"biteVol": 1.365,
+"words": []
+},
+{
+"id": "05-10",
+"scene": 5,
+"startF": 7765,
+"durF": 106,
+"text": "That same year, he told kids to drop out of school.",
+"grade": "bright",
+"type": "gfx",
+"kind": "tweets=school",
+"states": [],
+"photos": [],
+"plate": "stock/jaden_panel-05-hallway.mp4",
+"words": [
+{
+"w": "That",
+"f": 7
+},
+{
+"w": "same",
+"f": 13
+},
+{
+"w": "year,",
+"f": 21
+},
+{
+"w": "he",
+"f": 34
+},
+{
+"w": "told",
+"f": 40
+},
+{
+"w": "kids",
+"f": 46
+},
+{
+"w": "to",
+"f": 55
+},
+{
+"w": "drop",
+"f": 61
+},
+{
+"w": "out",
+"f": 67
+},
+{
+"w": "of",
+"f": 72
+},
+{
+"w": "school.",
+"f": 76
+}
+]
+},
+{
+"id": "05-11",
+"scene": 5,
+"startF": 7871,
+"durF": 42,
+"text": "Then came the clothes.",
+"grade": "bright",
+"type": "photo",
+"file": "assets/jaden-smith/img/jaden_2016_4.jpg",
+"move": "out",
+"reframe": false,
+"words": [
+{
+"w": "Then",
+"f": 4
+},
+{
+"w": "came",
+"f": 12
+},
+{
+"w": "the",
+"f": 23
+},
+{
+"w": "clothes.",
+"f": 33
+}
+]
+},
+{
+"id": "05-12",
+"scene": 5,
+"startF": 7913,
+"durF": 234,
+"text": "In 2016, he appeared in a Louis Vuitton womenswear campaign wearing a skirt, reported to be the first man to do it.",
+"grade": "bright",
+"type": "video",
+"file": "clips/jaden_scene_05_05.mp4",
+"handleF": 15,
+"scan": false,
+"light": true,
+"words": [
+{
+"w": "In",
+"f": 3
+},
+{
+"w": "2016,",
+"f": 24
+},
+{
+"w": "he",
+"f": 54
+},
+{
+"w": "appeared",
+"f": 54
+},
+{
+"w": "in",
+"f": 64
+},
+{
+"w": "a",
+"f": 72
+},
+{
+"w": "Louis",
+"f": 77
+},
+{
+"w": "Vuitton",
+"f": 84
+},
+{
+"w": "womenswear",
+"f": 96
+},
+{
+"w": "campaign",
+"f": 116
+},
+{
+"w": "wearing",
+"f": 141
+},
+{
+"w": "a",
+"f": 144
+},
+{
+"w": "skirt,",
+"f": 150
+},
+{
+"w": "reported",
+"f": 169
+},
+{
+"w": "to",
+"f": 179
+},
+{
+"w": "be",
+"f": 186
+},
+{
+"w": "the",
+"f": 189
+},
+{
+"w": "first",
+"f": 193
+},
+{
+"w": "man",
+"f": 200
+},
+{
+"w": "to",
+"f": 207
+},
+{
+"w": "do",
+"f": 212
+},
+{
+"w": "it.",
+"f": 215
+}
+]
+},
+{
+"id": "05-13",
+"scene": 5,
+"startF": 8147,
+"durF": 135,
+"text": "And he explained why, in a line that's aged better than most of the jokes about him.",
+"grade": "bright",
+"type": "photo",
+"file": "assets/jaden-smith/img/lv_2016_3.jpg",
+"move": "in",
+"reframe": false,
+"words": [
+{
+"w": "And",
+"f": 3
+},
+{
+"w": "he",
+"f": 8
+},
+{
+"w": "explained",
+"f": 11
+},
+{
+"w": "why,",
+"f": 23
+},
+{
+"w": "in",
+"f": 45
+},
+{
+"w": "a",
+"f": 48
+},
+{
+"w": "line",
+"f": 51
+},
+{
+"w": "that's",
+"f": 58
+},
+{
+"w": "aged",
+"f": 66
+},
+{
+"w": "better",
+"f": 73
+},
+{
+"w": "than",
+"f": 83
+},
+{
+"w": "most",
+"f": 93
+},
+{
+"w": "of",
+"f": 101
+},
+{
+"w": "the",
+"f": 105
+},
+{
+"w": "jokes",
+"f": 108
+},
+{
+"w": "about",
+"f": 114
+},
+{
+"w": "him.",
+"f": 122
+}
+]
+},
+{
+"id": "05-14",
+"scene": 5,
+"startF": 8282,
+"durF": 165,
+"text": "He said that in five years, a kid could wear a skirt to school and not get beaten up for it.",
+"grade": "bright",
+"type": "quote",
+"quote": "In five years, a kid could wear a skirt to school and not get beaten up for it.",
+"words": [
+{
+"w": "He",
+"f": 4
+},
+{
+"w": "said",
+"f": 9
+},
+{
+"w": "that",
+"f": 14
+},
+{
+"w": "in",
+"f": 18
+},
+{
+"w": "five",
+"f": 23
+},
+{
+"w": "years,",
+"f": 33
+},
+{
+"w": "a",
+"f": 60
+},
+{
+"w": "kid",
+"f": 60
+},
+{
+"w": "could",
+"f": 66
+},
+{
+"w": "wear",
+"f": 71
+},
+{
+"w": "a",
+"f": 77
+},
+{
+"w": "skirt",
+"f": 81
+},
+{
+"w": "to",
+"f": 87
+},
+{
+"w": "school",
+"f": 92
+},
+{
+"w": "and",
+"f": 99
+},
+{
+"w": "not",
+"f": 113
+},
+{
+"w": "get",
+"f": 123
+},
+{
+"w": "beaten",
+"f": 130
+},
+{
+"w": "up",
+"f": 137
+},
+{
+"w": "for",
+"f": 144
+},
+{
+"w": "it.",
+"f": 150
+}
+]
+},
+{
+"id": "05-15",
+"scene": 5,
+"startF": 8447,
+"durF": 112,
+"text": "He wasn't trying to be strange. He was trying to be early.",
+"grade": "bright",
+"type": "gfx",
+"kind": "early",
+"states": [],
+"photos": [],
+"words": [
+{
+"w": "He",
+"f": 4
+},
+{
+"w": "wasn't",
+"f": 7
+},
+{
+"w": "trying",
+"f": 15
+},
+{
+"w": "to",
+"f": 21
+},
+{
+"w": "be",
+"f": 24
+},
+{
+"w": "strange.",
+"f": 29
+},
+{
+"w": "He",
+"f": 57
+},
+{
+"w": "was",
+"f": 61
+},
+{
+"w": "trying",
+"f": 65
+},
+{
+"w": "to",
+"f": 73
+},
+{
+"w": "be",
+"f": 77
+},
+{
+"w": "early.",
+"f": 82
+}
+]
+},
+{
+"id": "05-16",
+"scene": 5,
+"startF": 8559,
+"durF": 56,
+"text": "But the label stuck.",
+"grade": "bright",
+"type": "photo",
+"file": "assets/jaden-smith/img/jaden_2018_9.jpg",
+"move": "panR",
+"reframe": false,
+"words": [
+{
+"w": "But",
+"f": 4
+},
+{
+"w": "the",
+"f": 13
+},
+{
+"w": "label",
+"f": 23
+},
+{
+"w": "stuck.",
+"f": 30
+}
+]
+},
+{
+"id": "05-17",
+"scene": 5,
+"startF": 8615,
+"durF": 122,
+"text": "Jaden Smith: unpredictable, otherworldly, capable of anything.",
+"grade": "bright",
+"type": "gfx",
+"kind": "label",
+"states": [],
+"photos": [
+"jaden_2025_4"
+],
+"words": [
+{
+"w": "Jaden",
+"f": 4
+},
+{
+"w": "Smith:",
+"f": 11
+},
+{
+"w": "unpredictable,",
+"f": 53
+},
+{
+"w": "otherworldly,",
+"f": 69
+},
+{
+"w": "capable",
+"f": 100
+},
+{
+"w": "of",
+"f": 107
+},
+{
+"w": "anything.",
+"f": 117
+}
+]
+},
+{
+"id": "05-18",
+"scene": 5,
+"startF": 8737,
+"durF": 173,
+"text": "And when people believe you're capable of anything, they'll believe anything about you.",
+"grade": "bright",
+"type": "video",
+"file": "stock/jaden_05-18.mp4",
+"handleF": 0,
+"scan": false,
+"light": false,
+"words": [
+{
+"w": "And",
+"f": 4
+},
+{
+"w": "when",
+"f": 29
+},
+{
+"w": "people",
+"f": 33
+},
+{
+"w": "believe",
+"f": 43
+},
+{
+"w": "you're",
+"f": 52
+},
+{
+"w": "capable",
+"f": 60
+},
+{
+"w": "of",
+"f": 69
+},
+{
+"w": "anything,",
+"f": 77
+},
+{
+"w": "they'll",
+"f": 110
+},
+{
+"w": "believe",
+"f": 114
+},
+{
+"w": "anything",
+"f": 121
+},
+{
+"w": "about",
+"f": 135
+},
+{
+"w": "you.",
+"f": 147
+}
+]
+},
+{
+"id": "05-19",
+"scene": 5,
+"startF": 8910,
+"durF": 86,
+"text": "Even Jaden figured that out.",
+"grade": "bright",
+"type": "photo",
+"file": "assets/jaden-smith/img/jaden_2016_0.jpg",
+"move": "in",
+"reframe": false,
+"words": [
+{
+"w": "Even",
+"f": 4
+},
+{
+"w": "Jaden",
+"f": 9
+},
+{
+"w": "figured",
+"f": 19
+},
+{
+"w": "that",
+"f": 26
+},
+{
+"w": "out.",
+"f": 35
+}
+]
+},
+{
+"id": "card-300",
+"scene": 6,
+"startF": 8996,
+"durF": 54,
+"text": "",
+"grade": "bright",
+"type": "card",
+"kind": "chapter",
+"title": "The Time He Fooled Everyone",
+"words": []
+},
+{
+"id": "06-02",
+"scene": 6,
+"startF": 9050,
+"durF": 122,
+"text": "By then, he'd basically traded acting for music.",
+"grade": "bright",
+"trans": "cut",
+"type": "video",
+"file": "stock/jaden_06-02.mp4",
+"handleF": 0,
+"scan": false,
+"light": false,
+"words": [
+{
+"w": "By",
+"f": 18
+},
+{
+"w": "then,",
+"f": 30
+},
+{
+"w": "he'd",
+"f": 48
+},
+{
+"w": "basically",
+"f": 52
+},
+{
+"w": "traded",
+"f": 60
+},
+{
+"w": "acting",
+"f": 74
+},
+{
+"w": "for",
+"f": 87
+},
+{
+"w": "music.",
+"f": 100
+}
+]
+},
+{
+"id": "06-03",
+"scene": 6,
+"startF": 9172,
+"durF": 174,
+"text": "His debut album, Syre, entered the Billboard 200 at number twenty-four in 2017.",
+"grade": "bright",
+"type": "video",
+"file": "clips/jaden_scene_06_01.mp4",
+"handleF": 15,
+"scan": false,
+"light": true,
+"words": [
+{
+"w": "His",
+"f": 4
+},
+{
+"w": "debut",
+"f": 7
+},
+{
+"w": "album,",
+"f": 17
+},
+{
+"w": "Syre,",
+"f": 43
+},
+{
+"w": "entered",
+"f": 59
+},
+{
+"w": "the",
+"f": 66
+},
+{
+"w": "Billboard",
+"f": 72
+},
+{
+"w": "200",
+"f": 81
+},
+{
+"w": "at",
+"f": 94
+},
+{
+"w": "number",
+"f": 106
+},
+{
+"w": "twenty-four",
+"f": 114
+},
+{
+"w": "in",
+"f": 135
+},
+{
+"w": "2017.",
+"f": 142
+}
+]
+},
+{
+"id": "06-04",
+"scene": 6,
+"startF": 9346,
+"durF": 113,
+"text": "The next one, Erys, landed at number twelve.",
+"grade": "bright",
+"type": "photo",
+"file": "assets/jaden-smith/img/erys_cover_0.jpg",
+"move": "panL",
+"reframe": false,
+"words": [
+{
+"w": "The",
+"f": 4
+},
+{
+"w": "next",
+"f": 8
+},
+{
+"w": "one,",
+"f": 16
+},
+{
+"w": "Erys,",
+"f": 35
+},
+{
+"w": "landed",
+"f": 50
+},
+{
+"w": "at",
+"f": 60
+},
+{
+"w": "number",
+"f": 70
+},
+{
+"w": "twelve.",
+"f": 80
+}
+]
+},
+{
+"id": "06-05",
+"scene": 6,
+"startF": 9459,
+"durF": 147,
+"text": "And in November 2018, he pulled the move that explains this whole story.",
+"grade": "bright",
+"type": "photo",
+"file": "assets/jaden-smith/img/flog_gnaw_1.jpg",
+"move": "out",
+"reframe": false,
+"words": [
+{
+"w": "And",
+"f": 4
+},
+{
+"w": "in",
+"f": 8
+},
+{
+"w": "November",
+"f": 12
+},
+{
+"w": "2018,",
+"f": 20
+},
+{
+"w": "he",
+"f": 56
+},
+{
+"w": "pulled",
+"f": 60
+},
+{
+"w": "the",
+"f": 68
+},
+{
+"w": "move",
+"f": 74
+},
+{
+"w": "that",
+"f": 81
+},
+{
+"w": "explains",
+"f": 87
+},
+{
+"w": "this",
+"f": 103
+},
+{
+"w": "whole",
+"f": 112
+},
+{
+"w": "story.",
+"f": 122
+}
+]
+},
+{
+"id": "06-06",
+"scene": 6,
+"startF": 9606,
+"durF": 137,
+"text": "At a concert, Jaden told the crowd that Tyler, the Creator was his boyfriend.",
+"grade": "bright",
+"type": "video",
+"file": "stock/jaden_06-06.mp4",
+"handleF": 0,
+"scan": false,
+"light": false,
+"words": [
+{
+"w": "At",
+"f": 4
+},
+{
+"w": "a",
+"f": 8
+},
+{
+"w": "concert,",
+"f": 13
+},
+{
+"w": "Jaden",
+"f": 38
+},
+{
+"w": "told",
+"f": 42
+},
+{
+"w": "the",
+"f": 47
+},
+{
+"w": "crowd",
+"f": 53
+},
+{
+"w": "that",
+"f": 59
+},
+{
+"w": "Tyler,",
+"f": 67
+},
+{
+"w": "the",
+"f": 76
+},
+{
+"w": "Creator",
+"f": 84
+},
+{
+"w": "was",
+"f": 94
+},
+{
+"w": "his",
+"f": 106
+},
+{
+"w": "boyfriend.",
+"f": 112
+}
+]
+},
+{
+"id": "06-07",
+"scene": 6,
+"startF": 9743,
+"durF": 150,
+"text": "",
+"grade": "bright",
+"type": "video",
+"file": "clips/jaden_scene_06_02.mp4",
+"handleF": 15,
+"scan": false,
+"light": true,
+"bite": true,
+"biteVol": 0.335,
+"words": []
+},
+{
+"id": "06-08",
+"scene": 6,
+"startF": 9893,
+"durF": 66,
+"text": "He kept repeating it online.",
+"grade": "bright",
+"type": "video",
+"file": "clips/jaden_scene_06_03.mp4",
+"handleF": 15,
+"scan": false,
+"light": true,
+"words": [
+{
+"w": "He",
+"f": 8
+},
+{
+"w": "kept",
+"f": 11
+},
+{
+"w": "repeating",
+"f": 15
+},
+{
+"w": "it",
+"f": 30
+},
+{
+"w": "online.",
+"f": 38
+}
+]
+},
+{
+"id": "06-09",
+"scene": 6,
+"startF": 9959,
+"durF": 48,
+"text": "Headlines exploded.",
+"grade": "bright",
+"type": "gfx",
+"kind": "headlines",
+"states": [],
+"photos": [],
+"words": [
+{
+"w": "Headlines",
+"f": 4
+},
+{
+"w": "exploded.",
+"f": 12
+}
+]
+},
+{
+"id": "06-10",
+"scene": 6,
+"startF": 10007,
+"durF": 28,
+"text": "Tyler laughed it off.",
+"grade": "bright",
+"type": "photo",
+"file": "assets/jaden-smith/img/tyler_2.jpg",
+"move": "in",
+"reframe": false,
+"words": [
+{
+"w": "Tyler",
+"f": 4
+},
+{
+"w": "laughed",
+"f": 12
+},
+{
+"w": "it",
+"f": 20
+},
+{
+"w": "off.",
+"f": 25
+}
+]
+},
+{
+"id": "06-11",
+"scene": 6,
+"startF": 10035,
+"durF": 155,
+"text": "And on his next album, Jaden more or less admitted it had been sarcasm the whole time.",
+"grade": "bright",
+"type": "gfx",
+"kind": "sarcasm",
+"states": [],
+"photos": [
+"erys_cover_0"
+],
+"words": [
+{
+"w": "And",
+"f": 4
+},
+{
+"w": "on",
+"f": 19
+},
+{
+"w": "his",
+"f": 23
+},
+{
+"w": "next",
+"f": 26
+},
+{
+"w": "album,",
+"f": 34
+},
+{
+"w": "Jaden",
+"f": 55
+},
+{
+"w": "more",
+"f": 59
+},
+{
+"w": "or",
+"f": 65
+},
+{
+"w": "less",
+"f": 67
+},
+{
+"w": "admitted",
+"f": 73
+},
+{
+"w": "it",
+"f": 80
+},
+{
+"w": "had",
+"f": 88
+},
+{
+"w": "been",
+"f": 92
+},
+{
+"w": "sarcasm",
+"f": 97
+},
+{
+"w": "the",
+"f": 118
+},
+{
+"w": "whole",
+"f": 123
+},
+{
+"w": "time.",
+"f": 129
+}
+]
+},
+{
+"id": "06-12",
+"scene": 6,
+"startF": 10190,
+"durF": 104,
+"text": "Jaden had learned something. Say something shocking about your love life,",
+"grade": "bright",
+"type": "video",
+"file": "clips/jaden_scene_06_04.mp4",
+"handleF": 15,
+"scan": false,
+"light": true,
+"words": [
+{
+"w": "Jaden",
+"f": 4
+},
+{
+"w": "had",
+"f": 15
+},
+{
+"w": "learned",
+"f": 19
+},
+{
+"w": "something.",
+"f": 25
+},
+{
+"w": "Say",
+"f": 51
+},
+{
+"w": "something",
+"f": 55
+},
+{
+"w": "shocking",
+"f": 65
+},
+{
+"w": "about",
+"f": 79
+},
+{
+"w": "your",
+"f": 89
+},
+{
+"w": "love",
+"f": 93
+},
+{
+"w": "life,",
+"f": 98
+}
+]
+},
+{
+"id": "06-13",
+"scene": 6,
+"startF": 10294,
+"durF": 113,
+"text": "and the internet will run with it, whether or not it's real.",
+"grade": "bright",
+"type": "video",
+"file": "stock/jaden_06-13.mp4",
+"handleF": 0,
+"scan": false,
+"light": false,
+"words": [
+{
+"w": "and",
+"f": 3
+},
+{
+"w": "the",
+"f": 16
+},
+{
+"w": "internet",
+"f": 21
+},
+{
+"w": "will",
+"f": 33
+},
+{
+"w": "run",
+"f": 45
+},
+{
+"w": "with",
+"f": 54
+},
+{
+"w": "it,",
+"f": 60
+},
+{
+"w": "whether",
+"f": 73
+},
+{
+"w": "or",
+"f": 76
+},
+{
+"w": "not",
+"f": 81
+},
+{
+"w": "it's",
+"f": 84
+},
+{
+"w": "real.",
+"f": 90
+}
+]
+},
+{
+"id": "06-14",
+"scene": 6,
+"startF": 10407,
+"durF": 98,
+"text": "This time, though, he hasn't said a single word.",
+"grade": "bright",
+"type": "photo",
+"file": "assets/jaden-smith/img/jaden_2026_3.jpg",
+"move": "panR",
+"reframe": false,
+"words": [
+{
+"w": "This",
+"f": 4
+},
+{
+"w": "time,",
+"f": 10
+},
+{
+"w": "though,",
+"f": 20
+},
+{
+"w": "he",
+"f": 32
+},
+{
+"w": "hasn't",
+"f": 36
+},
+{
+"w": "said",
+"f": 45
+},
+{
+"w": "a",
+"f": 50
+},
+{
+"w": "single",
+"f": 58
+},
+{
+"w": "word.",
+"f": 69
+}
+]
+},
+{
+"id": "06-15",
+"scene": 6,
+"startF": 10505,
+"durF": 81,
+"text": "Somebody else said it for him.",
+"grade": "bright",
+"type": "gfx",
+"kind": "blankpost",
+"states": [],
+"photos": [],
+"words": [
+{
+"w": "Somebody",
+"f": 3
+},
+{
+"w": "else",
+"f": 9
+},
+{
+"w": "said",
+"f": 15
+},
+{
+"w": "it",
+"f": 21
+},
+{
+"w": "for",
+"f": 24
+},
+{
+"w": "him.",
+"f": 31
+}
+]
+},
+{
+"id": "card-353",
+"scene": 7,
+"startF": 10586,
+"durF": 54,
+"text": "",
+"grade": "warmdoc",
+"type": "card",
+"kind": "chapter",
+"title": "The Side Nobody Memes",
+"words": []
+},
+{
+"id": "07-02",
+"scene": 7,
+"startF": 10640,
+"durF": 121,
+"text": "There's a version of Jaden that never made the meme pages.",
+"grade": "warmdoc",
+"trans": "dissolve",
+"type": "photo",
+"file": "assets/jaden-smith/img/jaden_2019_3.jpg",
+"move": "in",
+"reframe": false,
+"words": [
+{
+"w": "There's",
+"f": 18
+},
+{
+"w": "a",
+"f": 29
+},
+{
+"w": "version",
+"f": 33
+},
+{
+"w": "of",
+"f": 40
+},
+{
+"w": "Jaden",
+"f": 48
+},
+{
+"w": "that",
+"f": 57
+},
+{
+"w": "never",
+"f": 65
+},
+{
+"w": "made",
+"f": 78
+},
+{
+"w": "the",
+"f": 88
+},
+{
+"w": "meme",
+"f": 93
+},
+{
+"w": "pages.",
+"f": 100
+}
+]
+},
+{
+"id": "07-03",
+"scene": 7,
+"startF": 10761,
+"durF": 106,
+"text": "Since around age twelve, he'd been a partner in JUST Water,",
+"grade": "warmdoc",
+"type": "video",
+"file": "clips/jaden_scene_07_01.mp4",
+"handleF": 15,
+"scan": false,
+"light": true,
+"words": [
+{
+"w": "Since",
+"f": 4
+},
+{
+"w": "around",
+"f": 9
+},
+{
+"w": "age",
+"f": 17
+},
+{
+"w": "twelve,",
+"f": 27
+},
+{
+"w": "he'd",
+"f": 48
+},
+{
+"w": "been",
+"f": 53
+},
+{
+"w": "a",
+"f": 56
+},
+{
+"w": "partner",
+"f": 60
+},
+{
+"w": "in",
+"f": 67
+},
+{
+"w": "JUST",
+"f": 77
+},
+{
+"w": "Water,",
+"f": 88
+}
+]
+},
+{
+"id": "07-04",
+"scene": 7,
+"startF": 10867,
+"durF": 108,
+"text": "selling water in plant-based cartons instead of plastic bottles.",
+"grade": "warmdoc",
+"type": "photo",
+"file": "assets/jaden-smith/img/just_water_7.jpg",
+"move": "panL",
+"reframe": false,
+"words": [
+{
+"w": "selling",
+"f": 3
+},
+{
+"w": "water",
+"f": 10
+},
+{
+"w": "in",
+"f": 21
+},
+{
+"w": "plant-based",
+"f": 28
+},
+{
+"w": "cartons",
+"f": 46
+},
+{
+"w": "instead",
+"f": 61
+},
+{
+"w": "of",
+"f": 70
+},
+{
+"w": "plastic",
+"f": 75
+},
+{
+"w": "bottles.",
+"f": 85
+}
+]
+},
+{
+"id": "07-05",
+"scene": 7,
+"startF": 10975,
+"durF": 184,
+"text": "In 2019, he launched a mobile vegan restaurant that gave free meals to people experiencing homelessness.",
+"grade": "warmdoc",
+"type": "video",
+"file": "clips/jaden_scene_07_02.mp4",
+"handleF": 15,
+"scan": false,
+"light": true,
+"words": [
+{
+"w": "In",
+"f": 4
+},
+{
+"w": "2019,",
+"f": 8
+},
+{
+"w": "he",
+"f": 42
+},
+{
+"w": "launched",
+"f": 44
+},
+{
+"w": "a",
+"f": 52
+},
+{
+"w": "mobile",
+"f": 58
+},
+{
+"w": "vegan",
+"f": 66
+},
+{
+"w": "restaurant",
+"f": 76
+},
+{
+"w": "that",
+"f": 92
+},
+{
+"w": "gave",
+"f": 99
+},
+{
+"w": "free",
+"f": 103
+},
+{
+"w": "meals",
+"f": 114
+},
+{
+"w": "to",
+"f": 123
+},
+{
+"w": "people",
+"f": 129
+},
+{
+"w": "experiencing",
+"f": 135
+},
+{
+"w": "homelessness.",
+"f": 153
+}
+]
+},
+{
+"id": "07-06",
+"scene": 7,
+"startF": 11159,
+"durF": 92,
+"text": "That same year, on his mother's show Red Table Talk,",
+"grade": "warmdoc",
+"type": "photo",
+"file": "assets/jaden-smith/img/redtable_6.jpg",
+"move": "out",
+"reframe": false,
+"words": [
+{
+"w": "That",
+"f": 3
+},
+{
+"w": "same",
+"f": 8
+},
+{
+"w": "year,",
+"f": 17
+},
+{
+"w": "on",
+"f": 30
+},
+{
+"w": "his",
+"f": 35
+},
+{
+"w": "mother's",
+"f": 39
+},
+{
+"w": "show",
+"f": 51
+},
+{
+"w": "Red",
+"f": 63
+},
+{
+"w": "Table",
+"f": 68
+},
+{
+"w": "Talk,",
+"f": 77
+}
+]
+},
+{
+"id": "07-07",
+"scene": 7,
+"startF": 11251,
+"durF": 88,
+"text": "his parents admitted they'd staged an intervention.",
+"grade": "warmdoc",
+"type": "video",
+"file": "clips/jaden_scene_07_03.mp4",
+"handleF": 15,
+"scan": false,
+"light": true,
+"words": [
+{
+"w": "his",
+"f": 4
+},
+{
+"w": "parents",
+"f": 8
+},
+{
+"w": "admitted",
+"f": 18
+},
+{
+"w": "they'd",
+"f": 28
+},
+{
+"w": "staged",
+"f": 38
+},
+{
+"w": "an",
+"f": 51
+},
+{
+"w": "intervention.",
+"f": 58
+}
+]
+},
+{
+"id": "07-08",
+"scene": 7,
+"startF": 11339,
+"durF": 158,
+"text": "He'd been eating one or two meals a day and looked, in their words, drained.",
+"grade": "warmdoc",
+"type": "video",
+"file": "clips/jaden_scene_07_04.mp4",
+"handleF": 15,
+"scan": false,
+"light": true,
+"words": [
+{
+"w": "He'd",
+"f": 4
+},
+{
+"w": "been",
+"f": 10
+},
+{
+"w": "eating",
+"f": 13
+},
+{
+"w": "one",
+"f": 21
+},
+{
+"w": "or",
+"f": 33
+},
+{
+"w": "two",
+"f": 40
+},
+{
+"w": "meals",
+"f": 48
+},
+{
+"w": "a",
+"f": 56
+},
+{
+"w": "day",
+"f": 62
+},
+{
+"w": "and",
+"f": 71
+},
+{
+"w": "looked,",
+"f": 84
+},
+{
+"w": "in",
+"f": 96
+},
+{
+"w": "their",
+"f": 101
+},
+{
+"w": "words,",
+"f": 106
+},
+{
+"w": "drained.",
+"f": 116
+}
+]
+},
+{
+"id": "07-09",
+"scene": 7,
+"startF": 11497,
+"durF": 58,
+"text": "And the noise never stopped.",
+"grade": "warmdoc",
+"type": "video",
+"file": "stock/jaden_07-09.mp4",
+"handleF": 0,
+"scan": false,
+"light": false,
+"words": [
+{
+"w": "And",
+"f": 4
+},
+{
+"w": "the",
+"f": 10
+},
+{
+"w": "noise",
+"f": 13
+},
+{
+"w": "never",
+"f": 22
+},
+{
+"w": "stopped.",
+"f": 35
+}
+]
+},
+{
+"id": "07-10",
+"scene": 7,
+"startF": 11555,
+"durF": 111,
+"text": "In 2022, his father slapped Chris Rock at the Oscars.",
+"grade": "warmdoc",
+"type": "video",
+"file": "clips/jaden_scene_07_05.mp4",
+"handleF": 15,
+"scan": false,
+"light": true,
+"words": [
+{
+"w": "In",
+"f": 4
+},
+{
+"w": "2022,",
+"f": 6
+},
+{
+"w": "his",
+"f": 33
+},
+{
+"w": "father",
+"f": 37
+},
+{
+"w": "slapped",
+"f": 45
+},
+{
+"w": "Chris",
+"f": 64
+},
+{
+"w": "Rock",
+"f": 74
+},
+{
+"w": "at",
+"f": 81
+},
+{
+"w": "the",
+"f": 87
+},
+{
+"w": "Oscars.",
+"f": 92
+}
+]
+},
+{
+"id": "07-11",
+"scene": 7,
+"startF": 11666,
+"durF": 130,
+"text": "In 2023, a hoax claimed Jaden had died. He hadn't.",
+"grade": "warmdoc",
+"type": "gfx",
+"kind": "hoax",
+"states": [],
+"photos": [],
+"words": [
+{
+"w": "In",
+"f": 4
+},
+{
+"w": "2023,",
+"f": 8
+},
+{
+"w": "a",
+"f": 42
+},
+{
+"w": "hoax",
+"f": 44
+},
+{
+"w": "claimed",
+"f": 51
+},
+{
+"w": "Jaden",
+"f": 65
+},
+{
+"w": "had",
+"f": 75
+},
+{
+"w": "died.",
+"f": 81
+},
+{
+"w": "He",
+"f": 105
+},
+{
+"w": "hadn't.",
+"f": 110
+}
+]
+},
+{
+"id": "07-12",
+"scene": 7,
+"startF": 11796,
+"durF": 128,
+"text": "A fake death. A fake boyfriend. Now, maybe, a fake fiancée.",
+"grade": "warmdoc",
+"type": "gfx",
+"kind": "fakestack=death",
+"states": [
+[
+0,
+"fakestack=death"
+],
+[
+28,
+"fakestack=death|boyfriend"
+],
+[
+61,
+"fakestack=death|boyfriend|fiancee"
+]
+],
+"photos": [],
+"words": [
+{
+"w": "A",
+"f": 4
+},
+{
+"w": "fake",
+"f": 7
+},
+{
+"w": "death.",
+"f": 15
+},
+{
+"w": "A",
+"f": 32
+},
+{
+"w": "fake",
+"f": 35
+},
+{
+"w": "boyfriend.",
+"f": 42
+},
+{
+"w": "Now,",
+"f": 65
+},
+{
+"w": "maybe,",
+"f": 74
+},
+{
+"w": "a",
+"f": 85
+},
+{
+"w": "fake",
+"f": 94
+},
+{
+"w": "fiancée.",
+"f": 100
+}
+]
+},
+{
+"id": "07-13",
+"scene": 7,
+"startF": 11924,
+"durF": 152,
+"text": "The internet has been writing fan fiction about Jaden Smith for more than ten years.",
+"grade": "warmdoc",
+"type": "video",
+"file": "stock/jaden_07-13.mp4",
+"handleF": 0,
+"scan": false,
+"light": false,
+"words": [
+{
+"w": "The",
+"f": 3
+},
+{
+"w": "internet",
+"f": 8
+},
+{
+"w": "has",
+"f": 16
+},
+{
+"w": "been",
+"f": 24
+},
+{
+"w": "writing",
+"f": 29
+},
+{
+"w": "fan",
+"f": 39
+},
+{
+"w": "fiction",
+"f": 50
+},
+{
+"w": "about",
+"f": 60
+},
+{
+"w": "Jaden",
+"f": 70
+},
+{
+"w": "Smith",
+"f": 82
+},
+{
+"w": "for",
+"f": 90
+},
+{
+"w": "more",
+"f": 96
+},
+{
+"w": "than",
+"f": 101
+},
+{
+"w": "ten",
+"f": 108
+},
+{
+"w": "years.",
+"f": 121
+}
+]
+},
+{
+"id": "07-14",
+"scene": 7,
+"startF": 12076,
+"durF": 97,
+"text": "But this latest one had something the others didn't.",
+"grade": "warmdoc",
+"type": "photo",
+"file": "assets/jaden-smith/img/jaden_2026_9.jpg",
+"move": "in",
+"reframe": false,
+"words": [
+{
+"w": "But",
+"f": 4
+},
+{
+"w": "this",
+"f": 13
+},
+{
+"w": "latest",
+"f": 18
+},
+{
+"w": "one",
+"f": 27
+},
+{
+"w": "had",
+"f": 35
+},
+{
+"w": "something",
+"f": 45
+},
+{
+"w": "the",
+"f": 55
+},
+{
+"w": "others",
+"f": 61
+},
+{
+"w": "didn't.",
+"f": 71
+}
+]
+},
+{
+"id": "07-15",
+"scene": 7,
+"startF": 12173,
+"durF": 90,
+"text": "A real address.",
+"grade": "warmdoc",
+"type": "gfx",
+"kind": "mappin=Paris",
+"states": [],
+"photos": [],
+"words": [
+{
+"w": "A",
+"f": 4
+},
+{
+"w": "real",
+"f": 8
+},
+{
+"w": "address.",
+"f": 21
+}
+]
+},
+{
+"id": "card-409",
+"scene": 8,
+"startF": 12263,
+"durF": 54,
+"text": "",
+"grade": "paris",
+"type": "card",
+"kind": "chapter",
+"title": "Paris",
+"words": []
+},
+{
+"id": "08-02",
+"scene": 8,
+"startF": 12317,
+"durF": 155,
+"text": "In September 2025, Christian Louboutin, the house with the red-soled",
+"grade": "paris",
+"trans": "cut",
+"type": "video",
+"file": "clips/jaden_scene_08_01.mp4",
+"handleF": 12,
+"scan": false,
+"light": true,
+"words": [
+{
+"w": "In",
+"f": 18
+},
+{
+"w": "September",
+"f": 31
+},
+{
+"w": "2025,",
+"f": 43
+},
+{
+"w": "Christian",
+"f": 87
+},
+{
+"w": "Louboutin,",
+"f": 95
+},
+{
+"w": "the",
+"f": 120
+},
+{
+"w": "house",
+"f": 122
+},
+{
+"w": "with",
+"f": 129
+},
+{
+"w": "the",
+"f": 135
+},
+{
+"w": "red-soled",
+"f": 140
+}
+]
+},
+{
+"id": "08-03",
+"scene": 8,
+"startF": 12472,
+"durF": 145,
+"text": "shoes, named Jaden Smith its first-ever men's creative director.",
+"grade": "paris",
+"type": "gfx",
+"kind": "announce",
+"states": [],
+"photos": [
+"jaden_louboutin_1"
+],
+"words": [
+{
+"w": "shoes,",
+"f": 3
+},
+{
+"w": "named",
+"f": 25
+},
+{
+"w": "Jaden",
+"f": 34
+},
+{
+"w": "Smith",
+"f": 45
+},
+{
+"w": "its",
+"f": 54
+},
+{
+"w": "first-ever",
+"f": 64
+},
+{
+"w": "men's",
+"f": 91
+},
+{
+"w": "creative",
+"f": 107
+},
+{
+"w": "director.",
+"f": 118
+}
+]
+},
+{
+"id": "08-04",
+"scene": 8,
+"startF": 12617,
+"durF": 101,
+"text": "He'd lead men's shoes, leather goods and accessories.",
+"grade": "paris",
+"type": "video",
+"file": "clips/jaden_scene_08_02.mp4",
+"handleF": 15,
+"scan": false,
+"light": true,
+"words": [
+{
+"w": "He'd",
+"f": 4
+},
+{
+"w": "lead",
+"f": 10
+},
+{
+"w": "men's",
+"f": 17
+},
+{
+"w": "shoes,",
+"f": 30
+},
+{
+"w": "leather",
+"f": 52
+},
+{
+"w": "goods",
+"f": 55
+},
+{
+"w": "and",
+"f": 73
+},
+{
+"w": "accessories.",
+"f": 75
+}
+]
+},
+{
+"id": "08-05",
+"scene": 8,
+"startF": 12718,
+"durF": 82,
+"text": "And he'd move to Paris to do it.",
+"grade": "paris",
+"type": "gfx",
+"kind": "map=Los Angeles|Paris",
+"states": [],
+"photos": [],
+"words": [
+{
+"w": "And",
+"f": 4
+},
+{
+"w": "he'd",
+"f": 10
+},
+{
+"w": "move",
+"f": 17
+},
+{
+"w": "to",
+"f": 21
+},
+{
+"w": "Paris",
+"f": 26
+},
+{
+"w": "to",
+"f": 39
+},
+{
+"w": "do",
+"f": 46
+},
+{
+"w": "it.",
+"f": 50
+}
+]
+},
+{
+"id": "08-06",
+"scene": 8,
+"startF": 12800,
+"durF": 147,
+"text": "Think about that. The kid who won Worst Actor at fourteen was now leading",
+"grade": "paris",
+"type": "gfx",
+"kind": "splitcall",
+"states": [],
+"photos": [
+"afterearth_poster_1",
+"jaden_louboutin_1"
+],
+"words": [
+{
+"w": "Think",
+"f": 3
+},
+{
+"w": "about",
+"f": 8
+},
+{
+"w": "that.",
+"f": 15
+},
+{
+"w": "The",
+"f": 38
+},
+{
+"w": "kid",
+"f": 44
+},
+{
+"w": "who",
+"f": 50
+},
+{
+"w": "won",
+"f": 54
+},
+{
+"w": "Worst",
+"f": 60
+},
+{
+"w": "Actor",
+"f": 72
+},
+{
+"w": "at",
+"f": 85
+},
+{
+"w": "fourteen",
+"f": 93
+},
+{
+"w": "was",
+"f": 116
+},
+{
+"w": "now",
+"f": 134
+},
+{
+"w": "leading",
+"f": 140
+}
+]
+},
+{
+"id": "08-07",
+"scene": 8,
+"startF": 12947,
+"durF": 111,
+"text": "design at one of the most famous luxury houses in France.",
+"grade": "paris",
+"type": "photo",
+"file": "assets/jaden-smith/img/louboutin_store_7.jpg",
+"move": "panR",
+"reframe": false,
+"words": [
+{
+"w": "design",
+"f": 4
+},
+{
+"w": "at",
+"f": 16
+},
+{
+"w": "one",
+"f": 22
+},
+{
+"w": "of",
+"f": 26
+},
+{
+"w": "the",
+"f": 29
+},
+{
+"w": "most",
+"f": 32
+},
+{
+"w": "famous",
+"f": 38
+},
+{
+"w": "luxury",
+"f": 50
+},
+{
+"w": "houses",
+"f": 66
+},
+{
+"w": "in",
+"f": 76
+},
+{
+"w": "France.",
+"f": 84
+}
+]
+},
+{
+"id": "08-08",
+"scene": 8,
+"startF": 13058,
+"durF": 219,
+"text": "",
+"grade": "paris",
+"type": "video",
+"file": "clips/jaden_scene_08_03.mp4",
+"handleF": 15,
+"scan": false,
+"light": true,
+"bite": true,
+"biteVol": 1.778,
+"words": []
+},
+{
+"id": "08-09",
+"scene": 8,
+"startF": 13277,
+"durF": 132,
+"text": "And that's the detail that makes the rumor feel possible.",
+"grade": "paris",
+"type": "video",
+"file": "clips/jaden_scene_08_04.mp4",
+"handleF": 15,
+"scan": false,
+"light": true,
+"words": [
+{
+"w": "And",
+"f": 12
+},
+{
+"w": "that's",
+"f": 19
+},
+{
+"w": "the",
+"f": 33
+},
+{
+"w": "detail",
+"f": 37
+},
+{
+"w": "that",
+"f": 47
+},
+{
+"w": "makes",
+"f": 52
+},
+{
+"w": "the",
+"f": 56
+},
+{
+"w": "rumor",
+"f": 62
+},
+{
+"w": "feel",
+"f": 72
+},
+{
+"w": "possible.",
+"f": 87
+}
+]
+},
+{
+"id": "08-10",
+"scene": 8,
+"startF": 13409,
+"durF": 86,
+"text": "Jaden now works in Michèle Lamy's world.",
+"grade": "paris",
+"type": "photo",
+"file": "assets/jaden-smith/img/owens_runway_3.jpg",
+"move": "in",
+"reframe": false,
+"words": [
+{
+"w": "Jaden",
+"f": 4
+},
+{
+"w": "now",
+"f": 14
+},
+{
+"w": "works",
+"f": 24
+},
+{
+"w": "in",
+"f": 31
+},
+{
+"w": "Michèle",
+"f": 39
+},
+{
+"w": "Lamy's",
+"f": 48
+},
+{
+"w": "world.",
+"f": 62
+}
+]
+},
+{
+"id": "08-11",
+"scene": 8,
+"startF": 13495,
+"durF": 205,
+"text": "Paris fashion. Same fashion weeks, same shows, same small circle of strange, brilliant people.",
+"grade": "paris",
+"type": "video",
+"file": "clips/jaden_scene_08_05.mp4",
+"handleF": 15,
+"scan": false,
+"light": true,
+"words": [
+{
+"w": "Paris",
+"f": 3
+},
+{
+"w": "fashion.",
+"f": 11
+},
+{
+"w": "Same",
+"f": 40
+},
+{
+"w": "fashion",
+"f": 46
+},
+{
+"w": "weeks,",
+"f": 58
+},
+{
+"w": "same",
+"f": 77
+},
+{
+"w": "shows,",
+"f": 82
+},
+{
+"w": "same",
+"f": 108
+},
+{
+"w": "small",
+"f": 112
+},
+{
+"w": "circle",
+"f": 127
+},
+{
+"w": "of",
+"f": 139
+},
+{
+"w": "strange,",
+"f": 146
+},
+{
+"w": "brilliant",
+"f": 168
+},
+{
+"w": "people.",
+"f": 175
+}
+]
+},
+{
+"id": "08-12",
+"scene": 8,
+"startF": 13700,
+"durF": 54,
+"text": "That's how a good fake works.",
+"grade": "paris",
+"type": "video",
+"file": "stock/jaden_08-12.mp4",
+"handleF": 0,
+"scan": false,
+"light": false,
+"words": [
+{
+"w": "That's",
+"f": 4
+},
+{
+"w": "how",
+"f": 14
+},
+{
+"w": "a",
+"f": 17
+},
+{
+"w": "good",
+"f": 21
+},
+{
+"w": "fake",
+"f": 25
+},
+{
+"w": "works.",
+"f": 32
+}
+]
+},
+{
+"id": "08-13",
+"scene": 8,
+"startF": 13754,
+"durF": 111,
+"text": "You start with something true, he's in Paris, she's in Paris.",
+"grade": "paris",
+"type": "gfx",
+"kind": "parissplit",
+"states": [],
+"photos": [
+"jaden_paris_8"
+],
+"panel": "clips/jaden_panel-08-lamy.mp4",
+"words": [
+{
+"w": "You",
+"f": 4
+},
+{
+"w": "start",
+"f": 8
+},
+{
+"w": "with",
+"f": 15
+},
+{
+"w": "something",
+"f": 20
+},
+{
+"w": "true,",
+"f": 29
+},
+{
+"w": "he's",
+"f": 51
+},
+{
+"w": "in",
+"f": 58
+},
+{
+"w": "Paris,",
+"f": 62
+},
+{
+"w": "she's",
+"f": 78
+},
+{
+"w": "in",
+"f": 87
+},
+{
+"w": "Paris.",
+"f": 90
+}
+]
+},
+{
+"id": "08-14",
+"scene": 8,
+"startF": 13865,
+"durF": 68,
+"text": "Then you build the lie on top.",
+"grade": "paris",
+"type": "gfx",
+"kind": "tower",
+"states": [],
+"photos": [],
+"words": [
+{
+"w": "Then",
+"f": 3
+},
+{
+"w": "you",
+"f": 8
+},
+{
+"w": "build",
+"f": 15
+},
+{
+"w": "the",
+"f": 23
+},
+{
+"w": "lie",
+"f": 29
+},
+{
+"w": "on",
+"f": 35
+},
+{
+"w": "top.",
+"f": 43
+}
+]
+},
+{
+"id": "08-15",
+"scene": 8,
+"startF": 13933,
+"durF": 75,
+"text": "So. Is it real?",
+"grade": "paris",
+"type": "gfx",
+"kind": "isitreal",
+"states": [],
+"photos": [],
+"words": [
+{
+"w": "So.",
+"f": 3
+},
+{
+"w": "Is",
+"f": 39
+},
+{
+"w": "it",
+"f": 48
+},
+{
+"w": "real?",
+"f": 51
+}
+]
+},
+{
+"id": "card-467",
+"scene": 9,
+"startF": 14008,
+"durF": 30,
+"text": "",
+"grade": "dark",
+"type": "card",
+"kind": "black",
+"title": "black",
+"words": []
+},
+{
+"id": "09-02",
+"scene": 9,
+"startF": 14038,
+"durF": 357,
+"text": "Here's what we actually know. As of mid-November 2026, neither Jaden Smith nor Michèle Lamy has confirmed a relationship, an engagement, or any property deal.",
+"grade": "dark",
+"trans": "cut",
+"type": "gfx",
+"kind": "checklist=title",
+"states": [
+[
+0,
+"checklist=title"
+],
+[
+64,
+"checklist=title|who"
+],
+[
+207,
+"checklist=title|who|rel"
+],
+[
+268,
+"checklist=title|who|rel|eng"
+],
+[
+293,
+"checklist=title|who|rel|eng|prop"
+]
+],
+"photos": [],
+"words": [
+{
+"w": "Here's",
+"f": 3
+},
+{
+"w": "what",
+"f": 16
+},
+{
+"w": "we",
+"f": 19
+},
+{
+"w": "actually",
+"f": 29
+},
+{
+"w": "know.",
+"f": 42
+},
+{
+"w": "As",
+"f": 68
+},
+{
+"w": "of",
+"f": 72
+},
+{
+"w": "mid-November",
+"f": 77
+},
+{
+"w": "2026,",
+"f": 99
+},
+{
+"w": "neither",
+"f": 144
+},
+{
+"w": "Jaden",
+"f": 147
+},
+{
+"w": "Smith",
+"f": 160
+},
+{
+"w": "nor",
+"f": 169
+},
+{
+"w": "Michèle",
+"f": 187
+},
+{
+"w": "Lamy",
+"f": 200
+},
+{
+"w": "has",
+"f": 211
+},
+{
+"w": "confirmed",
+"f": 219
+},
+{
+"w": "a",
+"f": 236
+},
+{
+"w": "relationship,",
+"f": 244
+},
+{
+"w": "an",
+"f": 272
+},
+{
+"w": "engagement,",
+"f": 274
+},
+{
+"w": "or",
+"f": 297
+},
+{
+"w": "any",
+"f": 301
+},
+{
+"w": "property",
+"f": 312
+},
+{
+"w": "deal.",
+"f": 324
+}
+]
+},
+{
+"id": "09-03",
+"scene": 9,
+"startF": 14395,
+"durF": 85,
+"text": "Parade reported that none of it had been backed up.",
+"grade": "dark",
+"type": "gfx",
+"kind": "headline=parade",
+"states": [],
+"photos": [],
+"words": [
+{
+"w": "Parade",
+"f": 4
+},
+{
+"w": "reported",
+"f": 4
+},
+{
+"w": "that",
+"f": 18
+},
+{
+"w": "none",
+"f": 26
+},
+{
+"w": "of",
+"f": 36
+},
+{
+"w": "it",
+"f": 40
+},
+{
+"w": "had",
+"f": 45
+},
+{
+"w": "been",
+"f": 50
+},
+{
+"w": "backed",
+"f": 55
+},
+{
+"w": "up.",
+"f": 62
+}
+]
+},
+{
+"id": "09-04",
+"scene": 9,
+"startF": 14480,
+"durF": 128,
+"text": "Fashion Times reported the couple photos as fake or AI-generated.",
+"grade": "dark",
+"type": "gfx",
+"kind": "headline=fashiontimes",
+"states": [],
+"photos": [],
+"words": [
+{
+"w": "Fashion",
+"f": 4
+},
+{
+"w": "Times",
+"f": 8
+},
+{
+"w": "reported",
+"f": 20
+},
+{
+"w": "the",
+"f": 32
+},
+{
+"w": "couple",
+"f": 38
+},
+{
+"w": "photos",
+"f": 45
+},
+{
+"w": "as",
+"f": 55
+},
+{
+"w": "fake",
+"f": 63
+},
+{
+"w": "or",
+"f": 72
+},
+{
+"w": "AI-generated.",
+"f": 83
+}
+]
+},
+{
+"id": "09-05",
+"scene": 9,
+"startF": 14608,
+"durF": 112,
+"text": "ABC 10 News even ran a \"Fact or Fiction\" segment on it.",
+"grade": "dark",
+"type": "video",
+"file": "clips/jaden_scene_09_01.mp4",
+"handleF": 15,
+"scan": false,
+"light": true,
+"words": [
+{
+"w": "ABC",
+"f": 3
+},
+{
+"w": "10",
+"f": 12
+},
+{
+"w": "News",
+"f": 24
+},
+{
+"w": "even",
+"f": 33
+},
+{
+"w": "ran",
+"f": 43
+},
+{
+"w": "a",
+"f": 50
+},
+{
+"w": "\"Fact",
+"f": 55
+},
+{
+"w": "or",
+"f": 60
+},
+{
+"w": "Fiction\"",
+"f": 65
+},
+{
+"w": "segment",
+"f": 79
+},
+{
+"w": "on",
+"f": 89
+},
+{
+"w": "it.",
+"f": 100
+}
+]
+},
+{
+"id": "09-06",
+"scene": 9,
+"startF": 14720,
+"durF": 188,
+"text": "",
+"grade": "dark",
+"type": "video",
+"file": "clips/jaden_scene_09_02.mp4",
+"handleF": 15,
+"scan": false,
+"light": true,
+"bite": true,
+"biteVol": 1.479,
+"picfix": [
+12,
+71
+],
+"words": []
+},
+{
+"id": "09-07",
+"scene": 9,
+"startF": 14908,
+"durF": 193,
+"text": "The eighty percent claim came from anonymous posts, not from any document or any outlet.",
+"grade": "dark",
+"type": "gfx",
+"kind": "claim80",
+"states": [],
+"photos": [],
+"words": [
+{
+"w": "The",
+"f": 8
+},
+{
+"w": "eighty",
+"f": 15
+},
+{
+"w": "percent",
+"f": 25
+},
+{
+"w": "claim",
+"f": 36
+},
+{
+"w": "came",
+"f": 49
+},
+{
+"w": "from",
+"f": 64
+},
+{
+"w": "anonymous",
+"f": 70
+},
+{
+"w": "posts,",
+"f": 87
+},
+{
+"w": "not",
+"f": 102
+},
+{
+"w": "from",
+"f": 114
+},
+{
+"w": "any",
+"f": 122
+},
+{
+"w": "document",
+"f": 133
+},
+{
+"w": "or",
+"f": 145
+},
+{
+"w": "any",
+"f": 154
+},
+{
+"w": "outlet.",
+"f": 166
+}
+]
+},
+{
+"id": "09-08",
+"scene": 9,
+"startF": 15101,
+"durF": 141,
+"text": "And Lamy has been with Rick Owens for more than thirty years, married for twenty.",
+"grade": "dark",
+"type": "video",
+"file": "clips/jaden_scene_09_03.mp4",
+"handleF": 15,
+"scan": false,
+"light": true,
+"words": [
+{
+"w": "And",
+"f": 3
+},
+{
+"w": "Lamy",
+"f": 6
+},
+{
+"w": "has",
+"f": 17
+},
+{
+"w": "been",
+"f": 21
+},
+{
+"w": "with",
+"f": 26
+},
+{
+"w": "Rick",
+"f": 32
+},
+{
+"w": "Owens",
+"f": 36
+},
+{
+"w": "for",
+"f": 44
+},
+{
+"w": "more",
+"f": 51
+},
+{
+"w": "than",
+"f": 56
+},
+{
+"w": "thirty",
+"f": 63
+},
+{
+"w": "years,",
+"f": 76
+},
+{
+"w": "married",
+"f": 95
+},
+{
+"w": "for",
+"f": 107
+},
+{
+"w": "twenty.",
+"f": 116
+}
+]
+},
+{
+"id": "09-09",
+"scene": 9,
+"startF": 15242,
+"durF": 114,
+"text": "So, as far as anyone can prove, it isn't real.",
+"grade": "dark",
+"type": "gfx",
+"kind": "tower=collapse",
+"states": [],
+"photos": [],
+"words": [
+{
+"w": "So,",
+"f": 4
+},
+{
+"w": "as",
+"f": 17
+},
+{
+"w": "far",
+"f": 23
+},
+{
+"w": "as",
+"f": 28
+},
+{
+"w": "anyone",
+"f": 32
+},
+{
+"w": "can",
+"f": 41
+},
+{
+"w": "prove,",
+"f": 50
+},
+{
+"w": "it",
+"f": 69
+},
+{
+"w": "isn't",
+"f": 74
+},
+{
+"w": "real.",
+"f": 90
+}
+]
+},
+{
+"id": "09-10",
+"scene": 9,
+"startF": 15356,
+"durF": 105,
+"text": "But the more interesting question was never whether it's real.",
+"grade": "warmdoc",
+"type": "photo",
+"file": "assets/jaden-smith/img/jaden_2025_1.jpg",
+"move": "out",
+"reframe": false,
+"words": [
+{
+"w": "But",
+"f": 4
+},
+{
+"w": "the",
+"f": 9
+},
+{
+"w": "more",
+"f": 16
+},
+{
+"w": "interesting",
+"f": 22
+},
+{
+"w": "question",
+"f": 36
+},
+{
+"w": "was",
+"f": 47
+},
+{
+"w": "never",
+"f": 58
+},
+{
+"w": "whether",
+"f": 68
+},
+{
+"w": "it's",
+"f": 77
+},
+{
+"w": "real.",
+"f": 87
+}
+]
+},
+{
+"id": "09-11",
+"scene": 9,
+"startF": 15461,
+"durF": 104,
+"text": "It's why so many of us wanted it to be.",
+"grade": "warmdoc",
+"type": "video",
+"file": "stock/jaden_09-11.mp4",
+"handleF": 0,
+"scan": false,
+"light": false,
+"words": [
+{
+"w": "It's",
+"f": 3
+},
+{
+"w": "why",
+"f": 12
+},
+{
+"w": "so",
+"f": 26
+},
+{
+"w": "many",
+"f": 38
+},
+{
+"w": "of",
+"f": 46
+},
+{
+"w": "us",
+"f": 52
+},
+{
+"w": "wanted",
+"f": 57
+},
+{
+"w": "it",
+"f": 70
+},
+{
+"w": "to",
+"f": 77
+},
+{
+"w": "be.",
+"f": 82
+}
+]
+},
+{
+"id": "09-12",
+"scene": 9,
+"startF": 15565,
+"durF": 165,
+"text": "Because Jaden Smith spent his whole life refusing to be the normal son of a movie star.",
+"grade": "warmdoc",
+"type": "photo",
+"file": "assets/jaden-smith/img/jaden_2019_7.jpg",
+"move": "out",
+"reframe": false,
+"words": [
+{
+"w": "Because",
+"f": 3
+},
+{
+"w": "Jaden",
+"f": 14
+},
+{
+"w": "Smith",
+"f": 28
+},
+{
+"w": "spent",
+"f": 36
+},
+{
+"w": "his",
+"f": 44
+},
+{
+"w": "whole",
+"f": 51
+},
+{
+"w": "life",
+"f": 63
+},
+{
+"w": "refusing",
+"f": 77
+},
+{
+"w": "to",
+"f": 90
+},
+{
+"w": "be",
+"f": 100
+},
+{
+"w": "the",
+"f": 105
+},
+{
+"w": "normal",
+"f": 110
+},
+{
+"w": "son",
+"f": 122
+},
+{
+"w": "of",
+"f": 133
+},
+{
+"w": "a",
+"f": 139
+},
+{
+"w": "movie",
+"f": 143
+},
+{
+"w": "star.",
+"f": 148
+}
+]
+},
+{
+"id": "09-13",
+"scene": 9,
+"startF": 15730,
+"durF": 29,
+"text": "He wore the skirt,",
+"grade": "warmdoc",
+"type": "video",
+"file": "clips/jaden_scene_09_04.mp4",
+"handleF": 15,
+"scan": false,
+"light": true,
+"words": [
+{
+"w": "He",
+"f": 4
+},
+{
+"w": "wore",
+"f": 10
+},
+{
+"w": "the",
+"f": 16
+},
+{
+"w": "skirt,",
+"f": 19
+}
+]
+},
+{
+"id": "09-14",
+"scene": 9,
+"startF": 15759,
+"durF": 23,
+"text": "wrote the tweets,",
+"grade": "warmdoc",
+"type": "gfx",
+"kind": "tweets=recap",
+"states": [],
+"photos": [],
+"words": [
+{
+"w": "wrote",
+"f": 4
+},
+{
+"w": "the",
+"f": 12
+},
+{
+"w": "tweets,",
+"f": 18
+}
+]
+},
+{
+"id": "09-15",
+"scene": 9,
+"startF": 15782,
+"durF": 35,
+"text": "made the music,",
+"grade": "warmdoc",
+"type": "video",
+"file": "clips/jaden_scene_09_05.mp4",
+"handleF": 15,
+"scan": false,
+"light": true,
+"words": [
+{
+"w": "made",
+"f": 3
+},
+{
+"w": "the",
+"f": 17
+},
+{
+"w": "music,",
+"f": 21
+}
+]
+},
+{
+"id": "09-16",
+"scene": 9,
+"startF": 15817,
+"durF": 88,
+"text": "and ended up in Paris on his own terms.",
+"grade": "warmdoc",
+"type": "video",
+"file": "clips/jaden_scene_09_06.mp4",
+"handleF": 15,
+"scan": false,
+"light": true,
+"words": [
+{
+"w": "and",
+"f": 3
+},
+{
+"w": "ended",
+"f": 12
+},
+{
+"w": "up",
+"f": 19
+},
+{
+"w": "in",
+"f": 24
+},
+{
+"w": "Paris",
+"f": 29
+},
+{
+"w": "on",
+"f": 36
+},
+{
+"w": "his",
+"f": 43
+},
+{
+"w": "own",
+"f": 47
+},
+{
+"w": "terms.",
+"f": 57
+}
+]
+},
+{
+"id": "09-17",
+"scene": 9,
+"startF": 15905,
+"durF": 116,
+"text": "The internet just can't stop writing the next strange chapter for him.",
+"grade": "warmdoc",
+"type": "video",
+"file": "stock/jaden_09-17.mp4",
+"handleF": 0,
+"scan": false,
+"light": false,
+"words": [
+{
+"w": "The",
+"f": 3
+},
+{
+"w": "internet",
+"f": 8
+},
+{
+"w": "just",
+"f": 14
+},
+{
+"w": "can't",
+"f": 23
+},
+{
+"w": "stop",
+"f": 36
+},
+{
+"w": "writing",
+"f": 43
+},
+{
+"w": "the",
+"f": 52
+},
+{
+"w": "next",
+"f": 59
+},
+{
+"w": "strange",
+"f": 67
+},
+{
+"w": "chapter",
+"f": 81
+},
+{
+"w": "for",
+"f": 93
+},
+{
+"w": "him.",
+"f": 103
+}
+]
+},
+{
+"id": "09-18",
+"scene": 9,
+"startF": 16021,
+"durF": 99,
+"text": "If either of them ever says something, you'll hear it from them first.",
+"grade": "warmdoc",
+"type": "photo",
+"file": "assets/jaden-smith/img/owens_lamy_0.jpg",
+"move": "panL",
+"reframe": false,
+"words": [
+{
+"w": "If",
+"f": 4
+},
+{
+"w": "either",
+"f": 7
+},
+{
+"w": "of",
+"f": 12
+},
+{
+"w": "them",
+"f": 19
+},
+{
+"w": "ever",
+"f": 24
+},
+{
+"w": "says",
+"f": 30
+},
+{
+"w": "something,",
+"f": 37
+},
+{
+"w": "you'll",
+"f": 54
+},
+{
+"w": "hear",
+"f": 61
+},
+{
+"w": "it",
+"f": 66
+},
+{
+"w": "from",
+"f": 70
+},
+{
+"w": "them",
+"f": 74
+},
+{
+"w": "first.",
+"f": 79
+}
+]
+},
+{
+"id": "09-19",
+"scene": 9,
+"startF": 16120,
+"durF": 237,
+"text": "Until then, the only true part of this engagement is how fast the world believed it. Subscribe for more of what's real and what isn't",
+"grade": "warmdoc",
+"type": "quote",
+"quote": "The only true part of this engagement is how fast the world believed it.",
+"words": [
+{
+"w": "Until",
+"f": 3
+},
+{
+"w": "then,",
+"f": 8
+},
+{
+"w": "the",
+"f": 24
+},
+{
+"w": "only",
+"f": 28
+},
+{
+"w": "true",
+"f": 35
+},
+{
+"w": "part",
+"f": 48
+},
+{
+"w": "of",
+"f": 58
+},
+{
+"w": "this",
+"f": 63
+},
+{
+"w": "engagement",
+"f": 67
+},
+{
+"w": "is",
+"f": 83
+},
+{
+"w": "how",
+"f": 100
+},
+{
+"w": "fast",
+"f": 110
+},
+{
+"w": "the",
+"f": 120
+},
+{
+"w": "world",
+"f": 126
+},
+{
+"w": "believed",
+"f": 133
+},
+{
+"w": "it.",
+"f": 148
+},
+{
+"w": "Subscribe",
+"f": 175
+},
+{
+"w": "for",
+"f": 184
+},
+{
+"w": "more",
+"f": 190
+},
+{
+"w": "of",
+"f": 195
+},
+{
+"w": "what's",
+"f": 199
+},
+{
+"w": "real",
+"f": 207
+},
+{
+"w": "and",
+"f": 214
+},
+{
+"w": "what",
+"f": 220
+},
+{
+"w": "isn't",
+"f": 226
+}
+],
+"hold": true
+},
+{
+"id": "09-20",
+"scene": 9,
+"startF": 16357,
+"durF": 135,
+"text": "behind Hollywood's biggest names. I'm Amuse, this is Senpai.",
+"grade": "warmdoc",
+"type": "gfx",
+"kind": "split28=mirror",
+"states": [],
+"photos": [
+"jaden_2025_2",
+"lamy_recent_3"
+],
+"words": [
+{
+"w": "behind",
+"f": 4
+},
+{
+"w": "Hollywood's",
+"f": 13
+},
+{
+"w": "biggest",
+"f": 31
+},
+{
+"w": "names.",
+"f": 40
+},
+{
+"w": "I'm",
+"f": 69
+},
+{
+"w": "Amuse,",
+"f": 76
+},
+{
+"w": "this",
+"f": 94
+},
+{
+"w": "is",
+"f": 99
+},
+{
+"w": "Senpai.",
+"f": 110
+}
+]
+},
+{
+"id": "09-21",
+"scene": 9,
+"startF": 16492,
+"durF": 600,
+"text": "",
+"grade": "warmdoc",
+"type": "gfx",
+"kind": "endscreen",
+"states": [],
+"photos": [],
+"words": []
+}
+],
+"overlays": [
+{
+"kind": "name",
+"startF": 10,
+"durF": 97,
+"text": "Jaden Smith",
+"role": "Musician · designer",
+"scene": 1,
+"side": "left"
+},
+{
+"kind": "name",
+"startF": 125,
+"durF": 65,
+"text": "Michèle Lamy",
+"role": "Artist · designer",
+"scene": 1,
+"side": "right"
+},
+{
+"kind": "src",
+"startF": 203,
+"durF": 60,
+"text": "ABC 10 News",
+"scene": 1
+},
+{
+"kind": "tag",
+"startF": 296,
+"durF": 110,
+"text": "X · around November 9, 2026",
+"scene": 1
+},
+{
+"kind": "tag",
+"startF": 536,
+"durF": 116,
+"text": "REPORTED AS AI-MADE OR EDITED",
+"scene": 1
+},
+{
+"kind": "sub",
+"startF": 1365,
+"durF": 142,
+"text": "Honestly… maybe.",
+"scene": 1
+},
+{
+"kind": "tag",
+"startF": 1593,
+"durF": 94,
+"text": "PARIS · JANUARY 2026",
+"scene": 1
+},
+{
+"kind": "hook",
+"startF": 1745,
+"durF": 45,
+"text": "The answer is at the end.",
+"scene": 1
+},
+{
+"kind": "src",
+"startF": 2077,
+"durF": 60,
+"text": "SHOWstudio",
+"scene": 2
+},
+{
+"kind": "tag",
+"startF": 2146,
+"durF": 82,
+"text": "Jura, France · 1944",
+"scene": 2
+},
+{
+"kind": "src",
+"startF": 2152,
+"durF": 60,
+"text": "Wikipedia (Lamy biography)",
+"scene": 2
+},
+{
+"kind": "tag",
+"startF": 2429,
+"durF": 66,
+"text": "Her own label · Los Angeles",
+"scene": 2
+},
+{
+"kind": "tag",
+"startF": 2504,
+"durF": 129,
+"text": "Les Deux Cafés · Hollywood",
+"scene": 2
+},
+{
+"kind": "chips",
+"startF": 2642,
+"durF": 116,
+"text": "1990",
+"scene": 2
+},
+{
+"kind": "name",
+"startF": 2646,
+"durF": 96,
+"text": "Rick Owens",
+"role": "Designer",
+"scene": 2,
+"side": "left"
+},
+{
+"kind": "src",
+"startF": 2773,
+"durF": 60,
+"text": "MaisonChaplin",
+"scene": 2
+},
+{
+"kind": "chips",
+"startF": 2869,
+"durF": 81,
+"text": "1990 → 2006 · MARRIED",
+"scene": 2
+},
+{
+"kind": "sub",
+"startF": 2956,
+"durF": 86,
+"text": "Hold onto that.",
+"scene": 2
+},
+{
+"kind": "tag",
+"startF": 3051,
+"durF": 139,
+"text": "Rick Owens SS27 · Paris · Oct 2026",
+"scene": 2
+},
+{
+"kind": "hook",
+"startF": 3255,
+"durF": 45,
+"text": "Remember: married.",
+"scene": 2
+},
+{
+"kind": "tag",
+"startF": 3363,
+"durF": 169,
+"text": "Malibu, California · July 8, 1998",
+"scene": 3
+},
+{
+"kind": "name",
+"startF": 3546,
+"durF": 96,
+"text": "Will Smith",
+"role": "Actor",
+"scene": 3,
+"side": "left"
+},
+{
+"kind": "name",
+"startF": 3681,
+"durF": 96,
+"text": "Jada Pinkett Smith",
+"role": "Actress",
+"scene": 3,
+"side": "left"
+},
+{
+"kind": "tag",
+"startF": 4018,
+"durF": 186,
+"text": "The Pursuit of Happyness · 2006",
+"scene": 3
+},
+{
+"kind": "chips",
+"startF": 4018,
+"durF": 186,
+"text": "2006",
+"scene": 3
+},
+{
+"kind": "src",
+"startF": 4024,
+"durF": 60,
+"text": "Columbia Pictures",
+"scene": 3
+},
+{
+"kind": "tag",
+"startF": 4436,
+"durF": 111,
+"text": "The Pursuit of Happyness · 2006",
+"scene": 3
+},
+{
+"kind": "src",
+"startF": 4442,
+"durF": 60,
+"text": "Columbia Pictures",
+"scene": 3
+},
+{
+"kind": "src",
+"startF": 4562,
+"durF": 60,
+"text": "MTV",
+"scene": 3
+},
+{
+"kind": "chips",
+"startF": 4687,
+"durF": 91,
+"text": "2006 → 2010",
+"scene": 3
+},
+{
+"kind": "name",
+"startF": 4691,
+"durF": 88,
+"text": "Jackie Chan",
+"role": "Actor",
+"scene": 3,
+"side": "left"
+},
+{
+"kind": "src",
+"startF": 4793,
+"durF": 60,
+"text": "Sony Pictures",
+"scene": 3
+},
+{
+"kind": "stat",
+"startF": 4872,
+"durF": 166,
+"text": "$350,000,000",
+"scene": 3
+},
+{
+"kind": "src",
+"startF": 4880,
+"durF": 60,
+"text": "Box Office Mojo",
+"scene": 3
+},
+{
+"kind": "stat",
+"startF": 5045,
+"durF": 143,
+"text": "Hot 100 · No. 8",
+"scene": 3
+},
+{
+"kind": "src",
+"startF": 5053,
+"durF": 60,
+"text": "Billboard",
+"scene": 3
+},
+{
+"kind": "src",
+"startF": 5539,
+"durF": 60,
+"text": "Sony Pictures",
+"scene": 4
+},
+{
+"kind": "src",
+"startF": 5981,
+"durF": 56,
+"text": "The Razzie Awards",
+"scene": 4
+},
+{
+"kind": "hook",
+"startF": 6723,
+"durF": 45,
+"text": "Then the internet got involved.",
+"scene": 4
+},
+{
+"kind": "src",
+"startF": 6870,
+"durF": 60,
+"text": "X (Jaden Smith, 2013)",
+"scene": 5
+},
+{
+"kind": "src",
+"startF": 7037,
+"durF": 60,
+"text": "Vanity Fair",
+"scene": 5
+},
+{
+"kind": "tag",
+"startF": 7229,
+"durF": 45,
+"text": "RANKED",
+"scene": 5
+},
+{
+"kind": "src",
+"startF": 7289,
+"durF": 60,
+"text": "The Ellen Show",
+"scene": 5
+},
+{
+"kind": "sub",
+"startF": 7534,
+"durF": 228,
+"text": "Everything at his house is free.",
+"scene": 5
+},
+{
+"kind": "src",
+"startF": 7543,
+"durF": 60,
+"text": "The Ellen Show",
+"scene": 5
+},
+{
+"kind": "tag",
+"startF": 7919,
+"durF": 225,
+"text": "Louis Vuitton · Womenswear · 2016",
+"scene": 5
+},
+{
+"kind": "src",
+"startF": 7925,
+"durF": 60,
+"text": "Louis Vuitton / Good Morning America",
+"scene": 5
+},
+{
+"kind": "src",
+"startF": 8294,
+"durF": 60,
+"text": "Jaden Smith, 2016",
+"scene": 5
+},
+{
+"kind": "hook",
+"startF": 8948,
+"durF": 45,
+"text": "Wait till you see what he did next.",
+"scene": 5
+},
+{
+"kind": "stat",
+"startF": 9177,
+"durF": 166,
+"text": "Billboard 200 · No. 24",
+"scene": 6
+},
+{
+"kind": "tag",
+"startF": 9178,
+"durF": 165,
+"text": "SYRE · 2017",
+"scene": 6
+},
+{
+"kind": "src",
+"startF": 9184,
+"durF": 60,
+"text": "Billboard",
+"scene": 6
+},
+{
+"kind": "stat",
+"startF": 9351,
+"durF": 105,
+"text": "Billboard 200 · No. 12",
+"scene": 6
+},
+{
+"kind": "src",
+"startF": 9358,
+"durF": 60,
+"text": "Billboard",
+"scene": 6
+},
+{
+"kind": "tag",
+"startF": 9465,
+"durF": 138,
+"text": "Camp Flog Gnaw · Los Angeles · Nov 2018",
+"scene": 6
+},
+{
+"kind": "sub",
+"startF": 9746,
+"durF": 144,
+"text": "Tyler's my [bleep] boyfriend.",
+"scene": 6
+},
+{
+"kind": "tag",
+"startF": 9749,
+"durF": 141,
+"text": "Camp Flog Gnaw · Nov 2018",
+"scene": 6
+},
+{
+"kind": "src",
+"startF": 9755,
+"durF": 60,
+"text": "Blurred Culture",
+"scene": 6
+},
+{
+"kind": "src",
+"startF": 9905,
+"durF": 51,
+"text": "E! News",
+"scene": 6
+},
+{
+"kind": "src",
+"startF": 9971,
+"durF": 33,
+"text": "E! News",
+"scene": 6
+},
+{
+"kind": "name",
+"startF": 10018,
+"durF": 16,
+"text": "Tyler, the Creator",
+"role": "Rapper",
+"scene": 6,
+"side": "left"
+},
+{
+"kind": "src",
+"startF": 10202,
+"durF": 60,
+"text": "The Tonight Show Starring Jimmy Fallon",
+"scene": 6
+},
+{
+"kind": "src",
+"startF": 10773,
+"durF": 60,
+"text": "TODAY",
+"scene": 7
+},
+{
+"kind": "tag",
+"startF": 10981,
+"durF": 175,
+"text": "Skid Row, Los Angeles · 2019",
+"scene": 7
+},
+{
+"kind": "src",
+"startF": 10987,
+"durF": 60,
+"text": "CBS News",
+"scene": 7
+},
+{
+"kind": "src",
+"startF": 11171,
+"durF": 60,
+"text": "Red Table Talk",
+"scene": 7
+},
+{
+"kind": "src",
+"startF": 11263,
+"durF": 60,
+"text": "USA TODAY",
+"scene": 7
+},
+{
+"kind": "tag",
+"startF": 11561,
+"durF": 102,
+"text": "Oscars · 2022",
+"scene": 7
+},
+{
+"kind": "name",
+"startF": 11566,
+"durF": 96,
+"text": "Chris Rock",
+"role": "Comedian",
+"scene": 7,
+"side": "left"
+},
+{
+"kind": "src",
+"startF": 11567,
+"durF": 60,
+"text": "E! News",
+"scene": 7
+},
+{
+"kind": "sub",
+"startF": 12176,
+"durF": 84,
+"text": "A real address.",
+"scene": 7
+},
+{
+"kind": "hook",
+"startF": 12215,
+"durF": 45,
+"text": "Now the one real detail.",
+"scene": 7
+},
+{
+"kind": "src",
+"startF": 12484,
+"durF": 60,
+"text": "Christian Louboutin",
+"scene": 8
+},
+{
+"kind": "src",
+"startF": 12629,
+"durF": 60,
+"text": "Christian Louboutin",
+"scene": 8
+},
+{
+"kind": "tag",
+"startF": 12953,
+"durF": 102,
+"text": "19 rue Jean-Jacques Rousseau · Paris",
+"scene": 8
+},
+{
+"kind": "sub",
+"startF": 13061,
+"durF": 213,
+"text": "Suddenly I thought, Jaden, I thought of you.",
+"scene": 8
+},
+{
+"kind": "name",
+"startF": 13069,
+"durF": 96,
+"text": "Christian Louboutin",
+"role": "Founder, Christian Louboutin",
+"scene": 8,
+"side": "left"
+},
+{
+"kind": "src",
+"startF": 13070,
+"durF": 60,
+"text": "Christian Louboutin",
+"scene": 8
+},
+{
+"kind": "src",
+"startF": 13289,
+"durF": 60,
+"text": "AP",
+"scene": 8
+},
+{
+"kind": "src",
+"startF": 13507,
+"durF": 60,
+"text": "Christian Louboutin",
+"scene": 8
+},
+{
+"kind": "src",
+"startF": 14407,
+"durF": 60,
+"text": "Parade",
+"scene": 9
+},
+{
+"kind": "src",
+"startF": 14492,
+"durF": 60,
+"text": "Fashion Times",
+"scene": 9
+},
+{
+"kind": "src",
+"startF": 14620,
+"durF": 60,
+"text": "ABC 10 News",
+"scene": 9
+},
+{
+"kind": "src",
+"startF": 14731,
+"durF": 60,
+"text": "ABC 10 News",
+"scene": 9
+},
+{
+"kind": "src",
+"startF": 15113,
+"durF": 60,
+"text": "MaisonChaplin",
+"scene": 9
+},
+{
+"kind": "married",
+"startF": 15193,
+"durF": 72,
+"scene": 9
+}
+],
+"voice": [
+{
+"file": "audio/n/scene_01.wav",
+"startF": 0,
+"fromF": 0,
+"durF": 1794
+},
+{
+"file": "audio/n/scene_01.wav",
+"startF": 1823,
+"fromF": 1793,
+"durF": 77
+},
+{
+"file": "audio/n/scene_02.wav",
+"startF": 2083,
+"fromF": 0,
+"durF": 935
+},
+{
+"file": "audio/n/scene_02.wav",
+"startF": 3041,
+"fromF": 934,
+"durF": 227
+},
+{
+"file": "audio/n/scene_03.wav",
+"startF": 3375,
+"fromF": 0,
+"durF": 1056
+},
+{
+"file": "audio/n/scene_03.wav",
+"startF": 4550,
+"fromF": 1055,
+"durF": 488
+},
+{
+"file": "audio/n/scene_03.wav",
+"startF": 5037,
+"fromF": 1635,
+"durF": 401
+},
+{
+"file": "audio/n/scene_04.wav",
+"startF": 5545,
+"fromF": 0,
+"durF": 738
+},
+{
+"file": "audio/n/scene_04.wav",
+"startF": 6312,
+"fromF": 737,
+"durF": 457
+},
+{
+"file": "audio/n/scene_05.wav",
+"startF": 6876,
+"fromF": 0,
+"durF": 656
+},
+{
+"file": "audio/n/scene_05.wav",
+"startF": 7765,
+"fromF": 655,
+"durF": 1197
+},
+{
+"file": "audio/n/scene_06.wav",
+"startF": 9068,
+"fromF": 0,
+"durF": 675
+},
+{
+"file": "audio/n/scene_06.wav",
+"startF": 9893,
+"fromF": 674,
+"durF": 659
+},
+{
+"file": "audio/n/scene_07.wav",
+"startF": 10658,
+"fromF": 0,
+"durF": 1569
+},
+{
+"file": "audio/n/scene_08.wav",
+"startF": 12335,
+"fromF": 0,
+"durF": 724
+},
+{
+"file": "audio/n/scene_08.wav",
+"startF": 13277,
+"fromF": 723,
+"durF": 729
+},
+{
+"file": "audio/n/scene_09.wav",
+"startF": 14041,
+"fromF": 0,
+"durF": 680
+},
+{
+"file": "audio/n/scene_09.wav",
+"startF": 14908,
+"fromF": 679,
+"durF": 1584
+}
+],
+"music": [
+{
+"file": "audio/n/01_opening_HiddenAgenda.mp3",
+"startF": 0,
+"durF": 2005,
+"keys": [
+[
+0,
+0.28
+],
+[
+32.0,
+0.28
+],
+[
+32.08,
+0.0
+],
+[
+35.19,
+0.0
+],
+[
+35.89,
+0.28
+],
+[
+59.67,
+0.28
+],
+[
+60.17,
+0.7
+],
+[
+61.12,
+0.44
+],
+[
+63.06,
+0.7
+],
+[
+66.22,
+0.7
+],
+[
+66.82,
+0.0
+]
+],
+"fadeInF": 15,
+"fadeOutF": 18,
+"name": "01_opening_HiddenAgenda"
+},
+{
+"file": "audio/n/02_lamy_DarkestChild.mp3",
+"startF": 2011,
+"durF": 947,
+"keys": [
+[
+67.02,
+0.2
+]
+],
+"fadeInF": 30,
+"fadeOutF": 1,
+"name": "02_lamy_DarkestChild"
+},
+{
+"file": "audio/n/03_heir_CleanSoul.mp3",
+"startF": 3303,
+"durF": 2129,
+"keys": [
+[
+110.1,
+0.24
+],
+[
+147.41,
+0.24
+],
+[
+147.66,
+0.0
+],
+[
+151.66,
+0.0
+],
+[
+151.96,
+0.24
+],
+[
+172.96,
+0.24
+],
+[
+173.16,
+0.6
+],
+[
+176.08,
+0.6
+],
+[
+176.68,
+0.24
+],
+[
+179.94,
+0.24
+],
+[
+181.06,
+0.0
+]
+],
+"fadeInF": 24,
+"fadeOutF": 3,
+"name": "03_heir_CleanSoul"
+},
+{
+"file": "audio/n/04_afterearth_DeliberateThought.mp3",
+"startF": 5473,
+"durF": 800,
+"keys": [
+[
+182.44,
+0.2
+]
+],
+"fadeInF": 24,
+"fadeOutF": 1,
+"name": "04_afterearth_DeliberateThought"
+},
+{
+"file": "audio/n/04_afterearth_DeliberateThought.mp3",
+"startF": 6321,
+"durF": 450,
+"keys": [
+[
+210.76,
+0.16
+]
+],
+"fadeInF": 12,
+"fadeOutF": 9,
+"name": "04_afterearth_DeliberateThought"
+},
+{
+"file": "audio/n/05_pop_OnTheFlip.mp3",
+"startF": 6873,
+"durF": 2758,
+"keys": [
+[
+229.2,
+0.4
+],
+[
+242.36,
+0.4
+],
+[
+242.6,
+0.32
+],
+[
+250.77,
+0.4
+],
+[
+251.02,
+0.0
+],
+[
+258.82,
+0.0
+],
+[
+259.12,
+0.4
+],
+[
+298.28,
+0.5
+],
+[
+302.08,
+0.5
+],
+[
+302.48,
+0.32
+]
+],
+"fadeInF": 2,
+"fadeOutF": 30,
+"name": "05_pop_OnTheFlip"
+},
+{
+"file": "audio/n/06_cheeky_GreatPigInTheSty.mp3",
+"startF": 9592,
+"durF": 477,
+"keys": [
+[
+320.02,
+0.28
+],
+[
+324.51,
+0.28
+],
+[
+324.76,
+0.0
+],
+[
+329.76,
+0.0
+],
+[
+330.06,
+0.28
+]
+],
+"fadeInF": 30,
+"fadeOutF": 60,
+"name": "06_cheeky_GreatPigInTheSty"
+},
+{
+"file": "audio/n/05_pop_OnTheFlip.mp3",
+"startF": 10009,
+"durF": 550,
+"keys": [
+[
+334.62,
+0.32
+]
+],
+"fadeInF": 60,
+"fadeOutF": 36,
+"name": "05_pop_OnTheFlip"
+},
+{
+"file": "audio/n/07_sincere_WistfulHarp.mp3",
+"startF": 10586,
+"durF": 1767,
+"keys": [
+[
+352.88,
+0.22
+],
+[
+371.78,
+0.22
+],
+[
+372.08,
+0.12
+],
+[
+382.7,
+0.12
+],
+[
+383.1,
+0.22
+],
+[
+385.0,
+0.22
+],
+[
+385.3,
+0.12
+],
+[
+388.62,
+0.12
+],
+[
+389.02,
+0.22
+],
+[
+405.7,
+0.22
+],
+[
+405.9,
+0.4
+],
+[
+410.96,
+0.4
+],
+[
+411.76,
+0.0
+]
+],
+"fadeInF": 24,
+"fadeOutF": 24,
+"name": "07_sincere_WistfulHarp"
+},
+{
+"file": "audio/n/08_paris_JazzInParis.mp3",
+"startF": 12329,
+"durF": 1607,
+"keys": [
+[
+411.16,
+0.24
+],
+[
+435.02,
+0.24
+],
+[
+435.27,
+0.0072
+],
+[
+442.57,
+0.0072
+],
+[
+442.87,
+0.24
+],
+[
+464.04,
+0.36
+]
+],
+"fadeInF": 24,
+"fadeOutF": 1,
+"name": "08_paris_JazzInParis"
+},
+{
+"file": "audio/n/09_answer_Investigations.mp3",
+"startF": 14039,
+"durF": 1237,
+"keys": [
+[
+468.02,
+0.18
+],
+[
+490.4,
+0.18
+],
+[
+490.65,
+0.0
+],
+[
+496.95,
+0.0
+],
+[
+497.25,
+0.18
+]
+],
+"fadeInF": 2,
+"fadeOutF": 60,
+"name": "09_answer_Investigations"
+},
+{
+"file": "audio/n/03_heir_CleanSoul.mp3",
+"startF": 15216,
+"durF": 1876,
+"keys": [
+[
+508.2,
+0.24
+],
+[
+542.56,
+0.24
+],
+[
+543.06,
+0.7
+],
+[
+547.34,
+0.7
+],
+[
+547.54,
+0.44
+],
+[
+549.64,
+0.44
+],
+[
+551.54,
+0.7
+],
+[
+561.74,
+0.7
+],
+[
+569.74,
+0.0
+]
+],
+"fadeInF": 60,
+"fadeOutF": 6,
+"name": "03_heir_CleanSoul"
+}
+],
+"sfx": [
+{
+"file": "assets/jaden-smith/sfx/tick.mp3",
+"startF": 9,
+"durF": 9,
+"vol": 0.08,
+"name": "tick"
+},
+{
+"file": "assets/jaden-smith/sfx/tick.mp3",
+"startF": 21,
+"durF": 9,
+"vol": 0.08,
+"name": "tick"
+},
+{
+"file": "assets/jaden-smith/sfx/tick.mp3",
+"startF": 124,
+"durF": 9,
+"vol": 0.08,
+"name": "tick"
+},
+{
+"file": "assets/jaden-smith/sfx/tick.mp3",
+"startF": 136,
+"durF": 9,
+"vol": 0.08,
+"name": "tick"
+},
+{
+"file": "assets/jaden-smith/sfx/keys.mp3",
+"startF": 412,
+"durF": 75,
+"vol": 0.07,
+"name": "keys"
+},
+{
+"file": "assets/jaden-smith/sfx/pop.mp3",
+"startF": 420,
+"durF": 30,
+"vol": 0.16,
+"name": "pop"
+},
+{
+"file": "assets/jaden-smith/sfx/pop.mp3",
+"startF": 666,
+"durF": 30,
+"vol": 0.16,
+"name": "pop"
+},
+{
+"file": "assets/jaden-smith/sfx/tick.mp3",
+"startF": 832,
+"durF": 9,
+"vol": 0.08,
+"name": "tick"
+},
+{
+"file": "assets/jaden-smith/sfx/pop.mp3",
+"startF": 833,
+"durF": 30,
+"vol": 0.16,
+"name": "pop"
+},
+{
+"file": "assets/jaden-smith/sfx/tick.mp3",
+"startF": 844,
+"durF": 9,
+"vol": 0.08,
+"name": "tick"
+},
+{
+"file": "assets/jaden-smith/sfx/whoosh.mp3",
+"startF": 2012,
+"durF": 45,
+"vol": 0.16,
+"name": "whoosh"
+},
+{
+"file": "assets/jaden-smith/sfx/shutter.mp3",
+"startF": 2146,
+"durF": 30,
+"vol": 0.16,
+"name": "shutter"
+},
+{
+"file": "assets/jaden-smith/sfx/shutter.mp3",
+"startF": 2504,
+"durF": 30,
+"vol": 0.16,
+"name": "shutter"
+},
+{
+"file": "assets/jaden-smith/sfx/shutter.mp3",
+"startF": 2642,
+"durF": 30,
+"vol": 0.16,
+"name": "shutter"
+},
+{
+"file": "assets/jaden-smith/sfx/murmur.mp3",
+"startF": 2863,
+"durF": 90,
+"vol": 0.05,
+"name": "murmur",
+"loop": true,
+"fadeF": 20
+},
+{
+"file": "assets/jaden-smith/sfx/murmur.mp3",
+"startF": 3045,
+"durF": 148,
+"vol": 0.05,
+"name": "murmur",
+"loop": true,
+"fadeF": 20
+},
+{
+"file": "assets/jaden-smith/sfx/whoosh.mp3",
+"startF": 3304,
+"durF": 45,
+"vol": 0.16,
+"name": "whoosh"
+},
+{
+"file": "assets/jaden-smith/sfx/tick.mp3",
+"startF": 4877,
+"durF": 9,
+"vol": 0.08,
+"name": "tick"
+},
+{
+"file": "assets/jaden-smith/sfx/tick.mp3",
+"startF": 4881,
+"durF": 9,
+"vol": 0.08,
+"name": "tick"
+},
+{
+"file": "assets/jaden-smith/sfx/tick.mp3",
+"startF": 4886,
+"durF": 9,
+"vol": 0.08,
+"name": "tick"
+},
+{
+"file": "assets/jaden-smith/sfx/tick.mp3",
+"startF": 4890,
+"durF": 9,
+"vol": 0.08,
+"name": "tick"
+},
+{
+"file": "assets/jaden-smith/sfx/tick.mp3",
+"startF": 4895,
+"durF": 9,
+"vol": 0.08,
+"name": "tick"
+},
+{
+"file": "assets/jaden-smith/sfx/tick.mp3",
+"startF": 4899,
+"durF": 9,
+"vol": 0.08,
+"name": "tick"
+},
+{
+"file": "assets/jaden-smith/sfx/tick.mp3",
+"startF": 4904,
+"durF": 9,
+"vol": 0.08,
+"name": "tick"
+},
+{
+"file": "assets/jaden-smith/sfx/tick.mp3",
+"startF": 4908,
+"durF": 9,
+"vol": 0.08,
+"name": "tick"
+},
+{
+"file": "assets/jaden-smith/sfx/tick.mp3",
+"startF": 5050,
+"durF": 9,
+"vol": 0.08,
+"name": "tick"
+},
+{
+"file": "assets/jaden-smith/sfx/tick.mp3",
+"startF": 5059,
+"durF": 9,
+"vol": 0.08,
+"name": "tick"
+},
+{
+"file": "assets/jaden-smith/sfx/tick.mp3",
+"startF": 5068,
+"durF": 9,
+"vol": 0.08,
+"name": "tick"
+},
+{
+"file": "assets/jaden-smith/sfx/tick.mp3",
+"startF": 5077,
+"durF": 9,
+"vol": 0.08,
+"name": "tick"
+},
+{
+"file": "assets/jaden-smith/sfx/whoosh.mp3",
+"startF": 5475,
+"durF": 45,
+"vol": 0.16,
+"name": "whoosh"
+},
+{
+"file": "assets/jaden-smith/sfx/slam.mp3",
+"startF": 6047,
+"durF": 45,
+"vol": 0.22,
+"name": "slam"
+},
+{
+"file": "assets/jaden-smith/sfx/bass_hit.mp3",
+"startF": 6242,
+"durF": 75,
+"vol": 0.3,
+"name": "bass_hit"
+},
+{
+"file": "assets/jaden-smith/sfx/whoosh.mp3",
+"startF": 6806,
+"durF": 45,
+"vol": 0.16,
+"name": "whoosh"
+},
+{
+"file": "assets/jaden-smith/sfx/pop.mp3",
+"startF": 6868,
+"durF": 30,
+"vol": 0.16,
+"name": "pop"
+},
+{
+"file": "assets/jaden-smith/sfx/pop.mp3",
+"startF": 7143,
+"durF": 30,
+"vol": 0.16,
+"name": "pop"
+},
+{
+"file": "assets/jaden-smith/sfx/pop.mp3",
+"startF": 7775,
+"durF": 30,
+"vol": 0.16,
+"name": "pop"
+},
+{
+"file": "assets/jaden-smith/sfx/whoosh.mp3",
+"startF": 8998,
+"durF": 45,
+"vol": 0.16,
+"name": "whoosh"
+},
+{
+"file": "assets/jaden-smith/sfx/tick.mp3",
+"startF": 9181,
+"durF": 9,
+"vol": 0.08,
+"name": "tick"
+},
+{
+"file": "assets/jaden-smith/sfx/tick.mp3",
+"startF": 9188,
+"durF": 9,
+"vol": 0.08,
+"name": "tick"
+},
+{
+"file": "assets/jaden-smith/sfx/tick.mp3",
+"startF": 9196,
+"durF": 9,
+"vol": 0.08,
+"name": "tick"
+},
+{
+"file": "assets/jaden-smith/sfx/tick.mp3",
+"startF": 9203,
+"durF": 9,
+"vol": 0.08,
+"name": "tick"
+},
+{
+"file": "assets/jaden-smith/sfx/tick.mp3",
+"startF": 9210,
+"durF": 9,
+"vol": 0.08,
+"name": "tick"
+},
+{
+"file": "assets/jaden-smith/sfx/tick.mp3",
+"startF": 9355,
+"durF": 9,
+"vol": 0.08,
+"name": "tick"
+},
+{
+"file": "assets/jaden-smith/sfx/tick.mp3",
+"startF": 9362,
+"durF": 9,
+"vol": 0.08,
+"name": "tick"
+},
+{
+"file": "assets/jaden-smith/sfx/tick.mp3",
+"startF": 9370,
+"durF": 9,
+"vol": 0.08,
+"name": "tick"
+},
+{
+"file": "assets/jaden-smith/sfx/tick.mp3",
+"startF": 9377,
+"durF": 9,
+"vol": 0.08,
+"name": "tick"
+},
+{
+"file": "assets/jaden-smith/sfx/tick.mp3",
+"startF": 9384,
+"durF": 9,
+"vol": 0.08,
+"name": "tick"
+},
+{
+"file": "assets/jaden-smith/sfx/crowd.mp3",
+"startF": 9606,
+"durF": 137,
+"vol": 0.06,
+"name": "crowd",
+"loop": true,
+"fadeF": 20
+},
+{
+"file": "assets/jaden-smith/sfx/bleep.mp3",
+"startF": 9841,
+"durF": 23,
+"vol": 0.32,
+"name": "bleep"
+},
+{
+"file": "assets/jaden-smith/sfx/whoosh.mp3",
+"startF": 10588,
+"durF": 45,
+"vol": 0.16,
+"name": "whoosh"
+},
+{
+"file": "assets/jaden-smith/sfx/pin.mp3",
+"startF": 12194,
+"durF": 24,
+"vol": 0.2,
+"name": "pin"
+},
+{
+"file": "assets/jaden-smith/sfx/whoosh.mp3",
+"startF": 12264,
+"durF": 45,
+"vol": 0.16,
+"name": "whoosh"
+},
+{
+"file": "assets/jaden-smith/sfx/paris.mp3",
+"startF": 12317,
+"durF": 335,
+"vol": 0.05,
+"name": "paris",
+"loop": true,
+"fadeF": 20
+},
+{
+"file": "assets/jaden-smith/sfx/slam.mp3",
+"startF": 12479,
+"durF": 45,
+"vol": 0.22,
+"name": "slam"
+},
+{
+"file": "assets/jaden-smith/sfx/pin.mp3",
+"startF": 12763,
+"durF": 24,
+"vol": 0.2,
+"name": "pin"
+},
+{
+"file": "assets/jaden-smith/sfx/murmur.mp3",
+"startF": 13495,
+"durF": 205,
+"vol": 0.05,
+"name": "murmur",
+"loop": true,
+"fadeF": 20
+},
+{
+"file": "assets/jaden-smith/sfx/murmur.mp3",
+"startF": 13754,
+"durF": 111,
+"vol": 0.05,
+"name": "murmur",
+"loop": true,
+"fadeF": 20
+},
+{
+"file": "assets/jaden-smith/sfx/tumble.mp3",
+"startF": 15254,
+"durF": 90,
+"vol": 0.2,
+"name": "tumble"
+},
+{
+"file": "assets/jaden-smith/sfx/tick.mp3",
+"startF": 16366,
+"durF": 9,
+"vol": 0.08,
+"name": "tick"
+},
+{
+"file": "assets/jaden-smith/sfx/tick.mp3",
+"startF": 16378,
+"durF": 9,
+"vol": 0.08,
+"name": "tick"
+}
+]
+}
