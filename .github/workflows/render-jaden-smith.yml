@@ -38,7 +38,7 @@ jobs:
       - name: Check media is present (no downloads on this runner)
         run: |
           ls public/clips/jaden_* | wc -l; ls public/stock/jaden_* | wc -l
-          for n in $(seq -w 1 9); do test -s "public/audio/n/scene_$n.wav" || { echo "missing VO $n"; exit 1; }; done
+          for n in $(seq -f %02g 1 9); do test -s "public/audio/n/scene_$n.wav" || { echo "missing VO $n"; exit 1; }; done
           ls public/audio/n/0*_*.mp3 | wc -l
           node -e "const p=require('./renders/jaden-smith.json'),fs=require('fs');const miss=[...p.slots.filter(s=>s.file).map(s=>s.file),...p.music.map(m=>m.file),...p.sfx.map(x=>x.file)].filter(f=>!fs.existsSync('public/'+f));if(miss.length){console.log('MISSING',miss);process.exit(1)}console.log('all media present')"
       - name: Premix VO + SFX stems (keeps Remotion's audio temp files small)

@@ -8490,7 +8490,7 @@
 {
 "file": "audio/n/03_heir_CleanSoul.mp3",
 "startF": 15216,
-"durF": 1876,
+"durF": 1324,
 "keys": [
 [
 508.2,
@@ -8517,6 +8517,24 @@
 0.44
 ],
 [
+551.34,
+0.0
+]
+],
+"fadeInF": 60,
+"fadeOutF": 45,
+"name": "03_heir_CleanSoul"
+},
+{
+"file": "audio/n/11_endscreen_BlueSkies.mp3",
+"startF": 16486,
+"durF": 606,
+"keys": [
+[
+549.54,
+0.0
+],
+[
 551.54,
 0.7
 ],
@@ -8529,9 +8547,9 @@
 0.0
 ]
 ],
-"fadeInF": 60,
+"fadeInF": 15,
 "fadeOutF": 6,
-"name": "03_heir_CleanSoul"
+"name": "11_endscreen_BlueSkies"
 }
 ],
 "sfx": [

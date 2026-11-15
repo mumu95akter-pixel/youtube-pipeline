@@ -16,7 +16,7 @@ cards = vo["cards"]
 def card(kind, sc=None): return next(c for c in cards if c["kind"] == kind and c.get("scene") == sc)
 bites = [x for x in vo["inserts"] if x["label"].startswith("bite:")]
 F = {1: "01_opening_HiddenAgenda", 2: "02_lamy_DarkestChild", 3: "03_heir_CleanSoul", 4: "04_afterearth_DeliberateThought", 5: "05_pop_OnTheFlip",
-     6: "06_cheeky_GreatPigInTheSty", 7: "07_sincere_WistfulHarp", 8: "08_paris_JazzInParis", 9: "09_answer_Investigations", 10: "10_endscreen_BlueSkies"}
+     6: "06_cheeky_GreatPigInTheSty", 7: "07_sincere_WistfulHarp", 8: "08_paris_JazzInParis", 9: "09_answer_Investigations", 10: "11_endscreen_BlueSkies"}
 ZERO = ("r7isb4Cu6Xc", "L8SDaFtfP00", "upEzjd_yYtY", "u1_EvuzJKK0")   # brief: 0 under Pursuit, Ellen, Tyler, ABC; Louboutin ~-30 dB
 tracks = []
 def track(n, a, b, keys, fin=1.0, fout=1.0, note=""):
@@ -27,7 +27,7 @@ def track(n, a, b, keys, fin=1.0, fout=1.0, note=""):
             d = 0.0 if any(z in bt["label"] for z in ZERO) else before * 0.03
             ks = [k for k in ks if not (bt["start"] - 0.25 <= k[0] <= bt["end"] + 0.3)]
             ks += [[round(bt["start"] - 0.25, 3), before], [round(bt["start"], 3), d], [round(bt["end"], 3), d], [round(bt["end"] + 0.3, 3), before]]
-    tracks.append(dict(file=f"audio/n/{F[n]}.mp3", name=F[n], start=round(a, 3), end=round(b, 3), keys=sorted(ks), fadeIn=fin, fadeOut=fout, note=note, missing=(n == 10)))
+    tracks.append(dict(file=f"audio/n/{F[n]}.mp3", name=F[n], start=round(a, 3), end=round(b, 3), keys=sorted(ks), fadeIn=fin, fadeOut=fout, note=note, missing=False))
 
 # 01 Hidden Agenda 14%; 0 for one beat on "Real? Fake? Some kind of joke?"; back on "Here's the thing."; swell 35% in the pause before "I'm Amuse"
 r0, _ = at(1, "Real? Fake?"); _, j1 = at(1, "Some kind of joke?"); ht0, _ = at(1, "Here's the thing."); am0, am1 = at(1, "I'm Amuse, this is Senpai.")
@@ -65,8 +65,10 @@ track(8, l1 - 0.2, ir0, [[l1, 12], [ir0 - 0.5, 18]], 0.8, 0.03, "12% rising to 1
 hk0, _ = at(9, "Here's what we actually know."); sf0, _ = at(9, "So, as far as anyone can prove,")
 _, bl1 = at(9, "how fast the world believed it."); fa0, fa1 = at(9, "I'm Amuse, this is Senpai.")
 track(9, hk0 - 0.05, sf0 + 1.0, [[hk0, 9]], 0.05, 2.0, "hard in on 'Here's what we actually know.'")
-track(3, sf0 - 1.0, T, [[sf0, 12], [bl1, 12], [bl1 + 0.5, 35], [fa0 - 0.2, 35], [fa0, 22], [fa1 + 0.3, 22], [fa1 + 2.2, 35], [T - 8, 35], [T, 0]], 2.0, 0.2,
-      "Clean Soul returns (callback to 03); 35% after 'how fast the world believed it.'; carries the end card (Blue Skies not supplied), 8s fade out")
+track(3, sf0 - 1.0, fa1 + 2.0, [[sf0, 12], [bl1, 12], [bl1 + 0.5, 35], [fa0 - 0.2, 35], [fa0, 22], [fa1 + 0.3, 22], [fa1 + 2.0, 0]], 2.0, 1.5,
+      "Clean Soul returns (callback to 03); swell 35% after 'how fast the world believed it.'")
+# end screen: Blue Skies (Silent Partner; levelled copy already in the repo as audio/n/11_endscreen_BlueSkies.mp3) after "I'm Amuse, this is Senpai.", up to 35%, 8s fade out
+track(10, fa1 + 0.2, T, [[fa1 + 0.2, 0], [fa1 + 2.2, 35], [T - 8, 35], [T, 0]], 0.5, 0.2, "end screen: Blue Skies crossfades in, 35%, 8s fade out")
 for t in tracks:
     vals = [p for _, p in t["keys"] if p > 0.5]; lv = lambda p: round(-16 + 20 * math.log10(p / 100 * 2.0), 1)
     t["bed_lufs"] = lv(sorted(vals)[len(vals)//2]) if vals else None; t["peak_lufs"] = lv(max(vals)) if vals else None
