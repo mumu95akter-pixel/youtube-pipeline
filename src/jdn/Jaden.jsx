@@ -78,8 +78,8 @@ const DUST = Array.from({ length: 46 }, (_, i) => ({ x: random(`dx${i}`) * 1920,
 const Dust = () => {
   const f = useCurrentFrame(); const m = (v, n) => ((v % n) + n) % n;
   return <AbsoluteFill style={{ pointerEvents: 'none' }}>{DUST.map((d, i) => (
-    <div key={i} style={{ position: 'absolute', left: m(d.x + d.vx * f, 1960) - 20, top: m(d.y + d.vy * f, 1120) - 20, width: d.r * 2, height: d.r * 2,
-      borderRadius: '50%', background: `rgba(255,236,210,${d.a})`, boxShadow: `0 0 ${d.r * 2}px rgba(255,220,180,${d.a * 0.6})` }} />))}</AbsoluteFill>;
+    <div key={i} style={{ position: 'absolute', left: m(d.x + d.vx * f, 1960) - 20, top: m(d.y + d.vy * f, 1120) - 20, width: d.r * 4, height: d.r * 4,
+      background: `radial-gradient(circle, rgba(255,236,210,${d.a}) 0%, rgba(255,236,210,${d.a}) 25%, rgba(255,220,180,0) 50%)` }} />))}</AbsoluteFill>;
 };
 const Body = ({ s }) => {
   const dust = (s.type === 'card' && s.kind !== 'black') || s.type === 'gfx';
