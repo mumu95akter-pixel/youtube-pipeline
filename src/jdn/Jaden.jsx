@@ -70,7 +70,22 @@ const Flare = ({ durF }) => {
   return <AbsoluteFill style={{ mixBlendMode: 'screen', opacity: a, background: `radial-gradient(circle at ${x}% 24%, rgba(255,214,150,0.85) 0%, rgba(255,170,80,0.3) 6%, rgba(0,0,0,0) 22%)` }} />;
 };
 const Black = () => <AbsoluteFill style={{ backgroundColor: '#000' }} />;
+// floating dust over cards and graphics: specks travel at a fixed 1-2 px per frame whatever the slot length,
+// so a settled graphic (chapter card, end screen) never repeats a frame. The full render's QC found 27 holds of 0.7-1.6 s
+// where eased drifts (sine: ~0 speed at both ends) and still graphics left identical frames; x264 drops the post-pass grain there.
+const DUST = Array.from({ length: 46 }, (_, i) => ({ x: random(`dx${i}`) * 1920, y: random(`dy${i}`) * 1080, r: 2 + random(`dr${i}`) * 4,
+  vx: (random(`dvx${i}`) - 0.5) * 2.4, vy: -(0.6 + random(`dvy${i}`) * 1.2), a: 0.22 + random(`da${i}`) * 0.3 }));
+const Dust = () => {
+  const f = useCurrentFrame(); const m = (v, n) => ((v % n) + n) % n;
+  return <AbsoluteFill style={{ pointerEvents: 'none' }}>{DUST.map((d, i) => (
+    <div key={i} style={{ position: 'absolute', left: m(d.x + d.vx * f, 1960) - 20, top: m(d.y + d.vy * f, 1120) - 20, width: d.r * 2, height: d.r * 2,
+      borderRadius: '50%', background: `rgba(255,236,210,${d.a})`, boxShadow: `0 0 ${d.r * 2}px rgba(255,220,180,${d.a * 0.6})` }} />))}</AbsoluteFill>;
+};
 const Body = ({ s }) => {
+  const dust = (s.type === 'card' && s.kind !== 'black') || s.type === 'gfx';
+  return dust ? <AbsoluteFill><Body0 s={s} /><Dust /></AbsoluteFill> : <Body0 s={s} />;
+};
+const Body0 = ({ s }) => {
   if (s.type === 'black') return <Black />;
   if (s.type === 'card') {
     if (s.kind === 'black') return <Black />;

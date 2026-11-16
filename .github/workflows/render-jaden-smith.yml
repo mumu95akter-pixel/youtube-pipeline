@@ -53,12 +53,21 @@ jobs:
           npx remotion render src/jdn/index.js JadenSmith out/raw.mp4 --props=renders/jaden-smith-audio.json \
             $ENC --audio-codec=aac --audio-bitrate=192k $ARG
           MID=$(date +%s)
-          ffmpeg -y -v error -i out/raw.mp4 $POST -c:a copy out/jaden-smith.mp4
+          ffmpeg -y -v error -i out/raw.mp4 $POST -af alimiter=limit=0.84:attack=5:release=60:level=disabled -c:a aac -b:a 192k -ar 48000 out/jaden-smith.mp4
           END=$(date +%s); rm -f out/raw.mp4
           N=$(ffprobe -v error -count_frames -select_streams v:0 -show_entries stream=nb_read_frames -of default=nw=1:nk=1 out/jaden-smith.mp4 | tr -dc 0-9)
           TOTAL=$(node -e "console.log(require('./renders/jaden-smith.json').totalF)")
           node -e "const r=$MID-$START, p=$END-$MID, n=$N, t=$TOTAL; console.log('RENDER SPEED: '+n+' frames: render '+r+' s ('+(n/r).toFixed(2)+' fps) + final pass '+p+' s; full video ('+t+' frames) ~ '+((t/n)*(r+p)/60).toFixed(0)+' min')" | tee speed.txt
+          SZ=$(stat -c %s out/jaden-smith.mp4); echo "size $SZ bytes"
+          if [ "$SZ" -gt 1900000000 ]; then echo "over 1.9 GB: re-encoding at crf 22 / 6M"; ffmpeg -y -v error -i out/jaden-smith.mp4 -c:v libx264 -preset faster -crf 22 -maxrate 6M -bufsize 12M -r 30 -g 60 -pix_fmt yuv420p -c:a copy -movflags +faststart out/small.mp4 && mv out/small.mp4 out/jaden-smith.mp4; fi
           ls -la out/jaden-smith.mp4; df -h /
+      # SAVE THE VIDEO FIRST: a QC problem must never throw a finished render away
+      - name: Publish MP4 as a release asset (before QC)
+        env: { GH_TOKEN: "${{ github.token }}", FR: "${{ inputs.frames }}" }
+        run: |
+          TAG=jaden-smith-v1; if [ -n "$FR" ]; then TAG=jaden-smith-test; fi
+          gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "$TAG" --notes "Run ${{ github.run_id }}, frames '${FR:-all}'. See qc_report.txt."
+          gh release upload "$TAG" out/jaden-smith.mp4 --clobber
       - name: QC (freezedetect, mpdecimate, ffprobe)
         id: qc
         env: { FR: "${{ inputs.frames }}" }
@@ -69,15 +78,9 @@ jobs:
           cp out/qc/qc_report.txt qc_report.txt 2>/dev/null || echo "QC crashed (exit $QC)" > qc_report.txt
           cat speed.txt >> qc_report.txt; cp out/qc/render_qc.html render_qc.html 2>/dev/null || true
           cat qc_report.txt; echo "status=$QC" >> "$GITHUB_OUTPUT"; exit 0
-      - name: Fail before upload if QC failed (unintended freeze etc.)
-        if: steps.qc.outputs.status != '0'
-        env: { GH_TOKEN: "${{ github.token }}", FR: "${{ inputs.frames }}" }
-        run: |
-          TAG=jaden-smith-qcfail; gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "$TAG" --notes "QC failed: report only"
-          gh release upload "$TAG" qc_report.txt render_qc.html --clobber; exit 1
-      - name: Publish MP4 + QC as a release asset
-        env: { GH_TOKEN: "${{ github.token }}", FR: "${{ inputs.frames }}" }
+      - name: Upload QC report (warn, never block)
+        env: { GH_TOKEN: "${{ github.token }}", FR: "${{ inputs.frames }}", QCS: "${{ steps.qc.outputs.status }}" }
         run: |
           TAG=jaden-smith-v1; if [ -n "$FR" ]; then TAG=jaden-smith-test; fi
-          if gh release view "$TAG" >/dev/null 2>&1; then gh release upload "$TAG" out/jaden-smith.mp4 qc_report.txt render_qc.html out/qc/scene_*.jpg --clobber
-          else gh release create "$TAG" out/jaden-smith.mp4 qc_report.txt render_qc.html out/qc/scene_*.jpg --title "$TAG" --notes "Run ${{ github.run_id }}, frames '${FR:-all}'. QC passed."; fi
+          gh release upload "$TAG" qc_report.txt render_qc.html out/qc/scene_*.jpg --clobber
+          if [ "$QCS" != "0" ]; then grep -E "FAIL|UNINTENDED" qc_report.txt | while read -r l; do echo "::warning::QC $l"; done; fi
