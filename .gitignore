@@ -20,3 +20,9 @@ renders/jennifer-lawrence-audio.json
 
 # generated on the runner by jdn/stems.py
 renders/jaden-smith-audio.json
+
+# adult-actresses: unedited v1 VO takes (contain the cut claims and a studio name) - never commit
+public/audio/_original/
+public/audio/stems_aa/
+renders/adult-actresses-audio.json
+aa/.scratch
