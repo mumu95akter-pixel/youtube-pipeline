@@ -1,0 +1,65 @@
+[
+ {
+  "name": "counter",
+  "piece": "counter",
+  "mode": "count",
+  "durF": 226,
+  "land": 119
+ },
+ {
+  "name": "counter_wait",
+  "piece": "counter",
+  "mode": "wait",
+  "durF": 64,
+  "land": 0
+ },
+ {
+  "name": "chapter_02",
+  "piece": "chapter",
+  "durF": 60,
+  "title": "The Promise",
+  "ledger": "99%",
+  "tl0": 0.0,
+  "tl1": 0.25,
+  "bg": "assets/warren-buffett/bg/buffett_letter_4.jpg",
+  "leak": true
+ },
+ {
+  "name": "chapter_03",
+  "piece": "chapter",
+  "durF": 60,
+  "title": "The Plan",
+  "ledger": "2034",
+  "tl0": 0.25,
+  "tl1": 0.5,
+  "bg": "assets/warren-buffett/bg/kiewit_plaza_6.jpg",
+  "leak": false
+ },
+ {
+  "name": "chapter_04",
+  "piece": "chapter",
+  "durF": 60,
+  "title": "The Tax",
+  "ledger": "$63B",
+  "tl0": 0.5,
+  "tl1": 0.75,
+  "bg": "assets/warren-buffett/bg/us_capitol_3.jpg",
+  "leak": false
+ },
+ {
+  "name": "chapter_05",
+  "piece": "chapter",
+  "durF": 60,
+  "title": "The Gates Break",
+  "ledger": "$47B → 0",
+  "tl0": 0.75,
+  "tl1": 1.0,
+  "bg": "assets/warren-buffett/bg/buffett_gates_bridge_8.jpg",
+  "leak": true
+ },
+ {
+  "name": "sharetable",
+  "piece": "sharetable",
+  "durF": 345
+ }
+]

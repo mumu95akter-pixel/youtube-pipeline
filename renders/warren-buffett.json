@@ -1,0 +1,11369 @@
+{
+"fps": 30,
+"totalF": 22928,
+"slots": [
+{
+"id": "01-01",
+"scene": 1,
+"startF": 2,
+"durF": 56,
+"text": "Warren Buffett promised",
+"words": [
+{
+"w": "Warren",
+"f": 4
+},
+{
+"w": "Buffett",
+"f": 24
+},
+{
+"w": "promised",
+"f": 38
+}
+],
+"type": "photo",
+"file": "assets/warren-buffett/img/buffett_recent_4.jpg",
+"bg": "assets/warren-buffett/bg/buffett_recent_4.jpg",
+"portrait": false,
+"move": "in"
+},
+{
+"id": "01-01+to give away",
+"scene": 1,
+"startF": 58,
+"durF": 87,
+"text": "to give away 99% of",
+"words": [
+{
+"w": "to",
+"f": 4
+},
+{
+"w": "give",
+"f": 16
+},
+{
+"w": "away",
+"f": 21
+},
+{
+"w": "99%",
+"f": 29
+},
+{
+"w": "of",
+"f": 81
+}
+],
+"type": "photo",
+"file": "assets/warren-buffett/img/giving_pledge_1.jpg",
+"bg": "assets/warren-buffett/bg/giving_pledge_1.jpg",
+"portrait": true,
+"move": "panR"
+},
+{
+"id": "01-02",
+"scene": 1,
+"startF": 145,
+"durF": 226,
+"text": "his fortune. When he died on December 1, $157 billion was still in his name.",
+"words": [
+{
+"w": "his",
+"f": 3
+},
+{
+"w": "fortune.",
+"f": 8
+},
+{
+"w": "When",
+"f": 34
+},
+{
+"w": "he",
+"f": 39
+},
+{
+"w": "died",
+"f": 43
+},
+{
+"w": "on",
+"f": 52
+},
+{
+"w": "December",
+"f": 58
+},
+{
+"w": "1,",
+"f": 66
+},
+{
+"w": "$157",
+"f": 94
+},
+{
+"w": "billion",
+"f": 119
+},
+{
+"w": "was",
+"f": 154
+},
+{
+"w": "still",
+"f": 180
+},
+{
+"w": "in",
+"f": 192
+},
+{
+"w": "his",
+"f": 197
+},
+{
+"w": "name.",
+"f": 202
+}
+],
+"type": "pre",
+"file": "clips/wb_pre_counter.mp4"
+},
+{
+"id": "01-04",
+"scene": 1,
+"startF": 371,
+"durF": 64,
+"text": "Wait. How does that work?",
+"words": [
+{
+"w": "Wait.",
+"f": 4
+},
+{
+"w": "How",
+"f": 18
+},
+{
+"w": "does",
+"f": 26
+},
+{
+"w": "that",
+"f": 30
+},
+{
+"w": "work?",
+"f": 36
+}
+],
+"type": "pre",
+"file": "clips/wb_pre_counter_wait.mp4"
+},
+{
+"id": "01-05",
+"scene": 1,
+"startF": 435,
+"durF": 138,
+"text": "He did give money away while he was alive about $66 billion in",
+"words": [
+{
+"w": "He",
+"f": 4
+},
+{
+"w": "did",
+"f": 10
+},
+{
+"w": "give",
+"f": 20
+},
+{
+"w": "money",
+"f": 28
+},
+{
+"w": "away",
+"f": 35
+},
+{
+"w": "while",
+"f": 45
+},
+{
+"w": "he",
+"f": 53
+},
+{
+"w": "was",
+"f": 59
+},
+{
+"w": "alive",
+"f": 62
+},
+{
+"w": "about",
+"f": 85
+},
+{
+"w": "$66",
+"f": 93
+},
+{
+"w": "billion",
+"f": 112
+},
+{
+"w": "in",
+"f": 124
+}
+],
+"type": "gfx",
+"kind": "split",
+"arg": "$66B|given while alive||$157B|still in his name"
+},
+{
+"id": "01-06",
+"scene": 1,
+"startF": 573,
+"durF": 125,
+"text": "stock. More than $47 billion of it went to the Gates Foundation,",
+"words": [
+{
+"w": "stock.",
+"f": 4
+},
+{
+"w": "More",
+"f": 31
+},
+{
+"w": "than",
+"f": 34
+},
+{
+"w": "$47",
+"f": 40
+},
+{
+"w": "billion",
+"f": 61
+},
+{
+"w": "of",
+"f": 73
+},
+{
+"w": "it",
+"f": 80
+},
+{
+"w": "went",
+"f": 83
+},
+{
+"w": "to",
+"f": 88
+},
+{
+"w": "the",
+"f": 92
+},
+{
+"w": "Gates",
+"f": 95
+},
+{
+"w": "Foundation,",
+"f": 102
+}
+],
+"type": "video",
+"file": "clips/wb_01_01.mp4"
+},
+{
+"id": "01-07",
+"scene": 1,
+"startF": 698,
+"durF": 117,
+"text": "far from his family. And yet, on the day he died,",
+"words": [
+{
+"w": "far",
+"f": 3
+},
+{
+"w": "from",
+"f": 12
+},
+{
+"w": "his",
+"f": 18
+},
+{
+"w": "family.",
+"f": 23
+},
+{
+"w": "And",
+"f": 54
+},
+{
+"w": "yet,",
+"f": 62
+},
+{
+"w": "on",
+"f": 71
+},
+{
+"w": "the",
+"f": 77
+},
+{
+"w": "day",
+"f": 81
+},
+{
+"w": "he",
+"f": 87
+},
+{
+"w": "died,",
+"f": 93
+}
+],
+"type": "video",
+"file": "clips/wb_01_02.mp4"
+},
+{
+"id": "01-08",
+"scene": 1,
+"startF": 815,
+"durF": 90,
+"text": "almost everything he owned was still Berkshire Hathaway stock,",
+"words": [
+{
+"w": "almost",
+"f": 3
+},
+{
+"w": "everything",
+"f": 7
+},
+{
+"w": "he",
+"f": 24
+},
+{
+"w": "owned",
+"f": 30
+},
+{
+"w": "was",
+"f": 39
+},
+{
+"w": "still",
+"f": 46
+},
+{
+"w": "Berkshire",
+"f": 57
+},
+{
+"w": "Hathaway",
+"f": 69
+},
+{
+"w": "stock,",
+"f": 83
+}
+],
+"type": "photo",
+"file": "assets/warren-buffett/img/berkshire_logo_5.jpg",
+"bg": "assets/warren-buffett/bg/berkshire_logo_5.jpg",
+"portrait": false,
+"move": "out"
+},
+{
+"id": "01-08+sitting in his",
+"scene": 1,
+"startF": 905,
+"durF": 62,
+"text": "sitting in his account.",
+"words": [
+{
+"w": "sitting",
+"f": 4
+},
+{
+"w": "in",
+"f": 22
+},
+{
+"w": "his",
+"f": 33
+},
+{
+"w": "account.",
+"f": 38
+}
+],
+"type": "video",
+"file": "clips/wb_01_03.mp4"
+},
+{
+"id": "01-10",
+"scene": 1,
+"startF": 967,
+"durF": 70,
+"text": "So where was it meant to go?",
+"words": [
+{
+"w": "So",
+"f": 3
+},
+{
+"w": "where",
+"f": 9
+},
+{
+"w": "was",
+"f": 31
+},
+{
+"w": "it",
+"f": 36
+},
+{
+"w": "meant",
+"f": 40
+},
+{
+"w": "to",
+"f": 42
+},
+{
+"w": "go?",
+"f": 48
+}
+],
+"type": "photo",
+"file": "assets/warren-buffett/img/buffett_recent_0.jpg",
+"bg": "assets/warren-buffett/bg/buffett_recent_0.jpg",
+"portrait": true,
+"move": "panL"
+},
+{
+"id": "01-11",
+"scene": 1,
+"startF": 1037,
+"durF": 48,
+"text": "To strangers in need?",
+"words": [
+{
+"w": "To",
+"f": 4
+},
+{
+"w": "strangers",
+"f": 8
+},
+{
+"w": "in",
+"f": 18
+},
+{
+"w": "need?",
+"f": 27
+}
+],
+"type": "gfx",
+"kind": "silhouettes",
+"arg": "blank|STRANGERS?"
+},
+{
+"id": "01-11+Or to four",
+"scene": 1,
+"startF": 1085,
+"durF": 95,
+"text": "Or to four foundations run by his own children,",
+"words": [
+{
+"w": "Or",
+"f": 3
+},
+{
+"w": "to",
+"f": 13
+},
+{
+"w": "four",
+"f": 18
+},
+{
+"w": "foundations",
+"f": 28
+},
+{
+"w": "run",
+"f": 47
+},
+{
+"w": "by",
+"f": 59
+},
+{
+"w": "his",
+"f": 66
+},
+{
+"w": "own",
+"f": 70
+},
+{
+"w": "children,",
+"f": 75
+}
+],
+"type": "gfx",
+"kind": "four",
+"arg": ""
+},
+{
+"id": "01-12",
+"scene": 1,
+"startF": 1180,
+"durF": 93,
+"text": "with a tax bill cut to almost nothing on the way?",
+"words": [
+{
+"w": "with",
+"f": 4
+},
+{
+"w": "a",
+"f": 12
+},
+{
+"w": "tax",
+"f": 17
+},
+{
+"w": "bill",
+"f": 23
+},
+{
+"w": "cut",
+"f": 30
+},
+{
+"w": "to",
+"f": 37
+},
+{
+"w": "almost",
+"f": 42
+},
+{
+"w": "nothing",
+"f": 48
+},
+{
+"w": "on",
+"f": 63
+},
+{
+"w": "the",
+"f": 70
+},
+{
+"w": "way?",
+"f": 73
+}
+],
+"type": "gfx",
+"kind": "erase",
+"arg": ""
+},
+{
+"id": "01-13",
+"scene": 1,
+"startF": 1273,
+"durF": 59,
+"text": "That is the question.",
+"words": [
+{
+"w": "That",
+"f": 3
+},
+{
+"w": "is",
+"f": 16
+},
+{
+"w": "the",
+"f": 28
+},
+{
+"w": "question.",
+"f": 36
+}
+],
+"type": "photo",
+"file": "assets/warren-buffett/img/buffett_2010s_0.jpg",
+"bg": "assets/warren-buffett/bg/buffett_2010s_0.jpg",
+"portrait": true,
+"move": "in"
+},
+{
+"id": "01-14",
+"scene": 1,
+"startF": 1332,
+"durF": 100,
+"text": "And the answer lives in a trust and a deadline.",
+"words": [
+{
+"w": "And",
+"f": 4
+},
+{
+"w": "the",
+"f": 8
+},
+{
+"w": "answer",
+"f": 11
+},
+{
+"w": "lives",
+"f": 17
+},
+{
+"w": "in",
+"f": 28
+},
+{
+"w": "a",
+"f": 35
+},
+{
+"w": "trust",
+"f": 38
+},
+{
+"w": "and",
+"f": 49
+},
+{
+"w": "a",
+"f": 64
+},
+{
+"w": "deadline.",
+"f": 70
+}
+],
+"type": "gfx",
+"kind": "countdown",
+"arg": ""
+},
+{
+"id": "01-15",
+"scene": 1,
+"startF": 1432,
+"durF": 52,
+"text": "But that's not the strange part.",
+"words": [
+{
+"w": "But",
+"f": 3
+},
+{
+"w": "that's",
+"f": 10
+},
+{
+"w": "not",
+"f": 22
+},
+{
+"w": "the",
+"f": 26
+},
+{
+"w": "strange",
+"f": 30
+},
+{
+"w": "part.",
+"f": 36
+}
+],
+"type": "photo",
+"file": "assets/warren-buffett/img/buffett_children_3.jpg",
+"bg": "assets/warren-buffett/bg/buffett_children_3.jpg",
+"portrait": false,
+"move": "panR"
+},
+{
+"id": "01-16",
+"scene": 1,
+"startF": 1484,
+"durF": 85,
+"text": "The strange part is who decides.",
+"words": [
+{
+"w": "The",
+"f": 4
+},
+{
+"w": "strange",
+"f": 8
+},
+{
+"w": "part",
+"f": 15
+},
+{
+"w": "is",
+"f": 23
+},
+{
+"w": "who",
+"f": 36
+},
+{
+"w": "decides.",
+"f": 42
+}
+],
+"type": "gfx",
+"kind": "silhouettes",
+"arg": "reveal|WHO DECIDES",
+"photos": [
+"assets/warren-buffett/img/susie_buffett_3.jpg",
+"assets/warren-buffett/img/howard_g_buffett_2.jpg",
+"assets/warren-buffett/img/peter_buffett_6.jpg"
+]
+},
+{
+"id": "(chapter)",
+"scene": 2,
+"startF": 1569,
+"durF": 60,
+"text": "The Promise",
+"words": [],
+"type": "pre",
+"file": "clips/wb_pre_chapter_02.mp4"
+},
+{
+"id": "02-01",
+"scene": 2,
+"startF": 1629,
+"durF": 71,
+"text": "The promise is real.",
+"words": [
+{
+"w": "The",
+"f": 13
+},
+{
+"w": "promise",
+"f": 20
+},
+{
+"w": "is",
+"f": 37
+},
+{
+"w": "real.",
+"f": 47
+}
+],
+"type": "photo",
+"file": "assets/warren-buffett/img/berkshire_meeting_0.jpg",
+"bg": "assets/warren-buffett/bg/berkshire_meeting_0.jpg",
+"portrait": false,
+"move": "out"
+},
+{
+"id": "02-02",
+"scene": 2,
+"startF": 1700,
+"durF": 58,
+"text": "It is also old.",
+"words": [
+{
+"w": "It",
+"f": 3
+},
+{
+"w": "is",
+"f": 9
+},
+{
+"w": "also",
+"f": 17
+},
+{
+"w": "old.",
+"f": 28
+}
+],
+"type": "photo",
+"file": "assets/warren-buffett/img/buffett_young_4.jpg",
+"bg": "assets/warren-buffett/bg/buffett_young_4.jpg",
+"portrait": false,
+"move": "panL"
+},
+{
+"id": "02-03",
+"scene": 2,
+"startF": 1758,
+"durF": 119,
+"text": "In 2006, Buffett said he would start giving his Berkshire stock away,",
+"words": [
+{
+"w": "In",
+"f": 4
+},
+{
+"w": "2006,",
+"f": 4
+},
+{
+"w": "Buffett",
+"f": 39
+},
+{
+"w": "said",
+"f": 41
+},
+{
+"w": "he",
+"f": 51
+},
+{
+"w": "would",
+"f": 56
+},
+{
+"w": "start",
+"f": 59
+},
+{
+"w": "giving",
+"f": 66
+},
+{
+"w": "his",
+"f": 74
+},
+{
+"w": "Berkshire",
+"f": 83
+},
+{
+"w": "stock",
+"f": 93
+},
+{
+"w": "away,",
+"f": 104
+}
+],
+"type": "photo",
+"file": "assets/warren-buffett/img/gates_buffett_2006_0.jpg",
+"bg": "assets/warren-buffett/bg/gates_buffett_2006_0.jpg",
+"portrait": true,
+"move": "in"
+},
+{
+"id": "02-04",
+"scene": 2,
+"startF": 1877,
+"durF": 32,
+"text": "year by year.",
+"words": [
+{
+"w": "year",
+"f": 4
+},
+{
+"w": "by",
+"f": 9
+},
+{
+"w": "year.",
+"f": 14
+}
+],
+"type": "photo",
+"file": "assets/warren-buffett/img/gates_buffett_2006_2.jpg",
+"bg": "assets/warren-buffett/bg/gates_buffett_2006_2.jpg",
+"portrait": true,
+"move": "panR"
+},
+{
+"id": "02-04+In 2010,",
+"scene": 2,
+"startF": 1909,
+"durF": 98,
+"text": "In 2010, he wrote it down with Bill and Melinda Gates,",
+"words": [
+{
+"w": "In",
+"f": 4
+},
+{
+"w": "2010,",
+"f": 7
+},
+{
+"w": "he",
+"f": 39
+},
+{
+"w": "wrote",
+"f": 40
+},
+{
+"w": "it",
+"f": 45
+},
+{
+"w": "down",
+"f": 50
+},
+{
+"w": "with",
+"f": 60
+},
+{
+"w": "Bill",
+"f": 69
+},
+{
+"w": "and",
+"f": 78
+},
+{
+"w": "Melinda",
+"f": 82
+},
+{
+"w": "Gates,",
+"f": 92
+}
+],
+"type": "photo",
+"file": "assets/warren-buffett/img/giving_pledge_3.jpg",
+"bg": "assets/warren-buffett/bg/giving_pledge_3.jpg",
+"portrait": true,
+"move": "out"
+},
+{
+"id": "02-05",
+"scene": 2,
+"startF": 2007,
+"durF": 70,
+"text": "when they started the Giving Pledge.",
+"words": [
+{
+"w": "when",
+"f": 4
+},
+{
+"w": "they",
+"f": 19
+},
+{
+"w": "started",
+"f": 23
+},
+{
+"w": "the",
+"f": 31
+},
+{
+"w": "Giving",
+"f": 36
+},
+{
+"w": "Pledge.",
+"f": 47
+}
+],
+"type": "photo",
+"file": "assets/warren-buffett/img/giving_pledge_8.jpg",
+"bg": "assets/warren-buffett/bg/giving_pledge_8.jpg",
+"portrait": false,
+"move": "panL"
+},
+{
+"id": "02-06",
+"scene": 2,
+"startF": 2077,
+"durF": 285,
+"text": "His letter said more than 99 percent of his wealth would go to philanthropy during his life or at his death. He said his family would give up nothing they needed by doing it.",
+"words": [
+{
+"w": "His",
+"f": 4
+},
+{
+"w": "letter",
+"f": 7
+},
+{
+"w": "said",
+"f": 13
+},
+{
+"w": "more",
+"f": 21
+},
+{
+"w": "than",
+"f": 27
+},
+{
+"w": "99",
+"f": 32
+},
+{
+"w": "percent",
+"f": 47
+},
+{
+"w": "of",
+"f": 58
+},
+{
+"w": "his",
+"f": 65
+},
+{
+"w": "wealth",
+"f": 69
+},
+{
+"w": "would",
+"f": 78
+},
+{
+"w": "go",
+"f": 85
+},
+{
+"w": "to",
+"f": 93
+},
+{
+"w": "philanthropy",
+"f": 97
+},
+{
+"w": "during",
+"f": 117
+},
+{
+"w": "his",
+"f": 125
+},
+{
+"w": "life",
+"f": 132
+},
+{
+"w": "or",
+"f": 139
+},
+{
+"w": "at",
+"f": 148
+},
+{
+"w": "his",
+"f": 155
+},
+{
+"w": "death.",
+"f": 159
+},
+{
+"w": "He",
+"f": 188
+},
+{
+"w": "said",
+"f": 192
+},
+{
+"w": "his",
+"f": 198
+},
+{
+"w": "family",
+"f": 204
+},
+{
+"w": "would",
+"f": 215
+},
+{
+"w": "give",
+"f": 223
+},
+{
+"w": "up",
+"f": 229
+},
+{
+"w": "nothing",
+"f": 235
+},
+{
+"w": "they",
+"f": 249
+},
+{
+"w": "needed",
+"f": 257
+},
+{
+"w": "by",
+"f": 267
+},
+{
+"w": "doing",
+"f": 274
+},
+{
+"w": "it.",
+"f": 281
+}
+],
+"type": "gfx",
+"kind": "doc",
+"arg": "pledge"
+},
+{
+"id": "02-08",
+"scene": 2,
+"startF": 2362,
+"durF": 85,
+"text": "One percent, he said, was enough for them.",
+"words": [
+{
+"w": "One",
+"f": 4
+},
+{
+"w": "percent,",
+"f": 22
+},
+{
+"w": "he",
+"f": 34
+},
+{
+"w": "said,",
+"f": 40
+},
+{
+"w": "was",
+"f": 46
+},
+{
+"w": "enough",
+"f": 54
+},
+{
+"w": "for",
+"f": 63
+},
+{
+"w": "them.",
+"f": 68
+}
+],
+"type": "gfx",
+"kind": "kinetic",
+"arg": "*One* *percent* was|enough for them."
+},
+{
+"id": "02-09",
+"scene": 2,
+"startF": 2447,
+"durF": 131,
+"text": "The other 99 percent could change the health and welfare of other people.",
+"words": [
+{
+"w": "The",
+"f": 3
+},
+{
+"w": "other",
+"f": 5
+},
+{
+"w": "99",
+"f": 12
+},
+{
+"w": "percent",
+"f": 27
+},
+{
+"w": "could",
+"f": 39
+},
+{
+"w": "change",
+"f": 47
+},
+{
+"w": "the",
+"f": 55
+},
+{
+"w": "health",
+"f": 61
+},
+{
+"w": "and",
+"f": 68
+},
+{
+"w": "welfare",
+"f": 74
+},
+{
+"w": "of",
+"f": 86
+},
+{
+"w": "other",
+"f": 95
+},
+{
+"w": "people.",
+"f": 102
+}
+],
+"type": "video",
+"file": "clips/wb_02_01.mp4"
+},
+{
+"id": "02-10",
+"scene": 2,
+"startF": 2578,
+"durF": 88,
+"text": "Who was he, to make a promise that big?",
+"words": [
+{
+"w": "Who",
+"f": 3
+},
+{
+"w": "was",
+"f": 6
+},
+{
+"w": "he,",
+"f": 14
+},
+{
+"w": "to",
+"f": 21
+},
+{
+"w": "make",
+"f": 25
+},
+{
+"w": "a",
+"f": 28
+},
+{
+"w": "promise",
+"f": 34
+},
+{
+"w": "that",
+"f": 44
+},
+{
+"w": "big?",
+"f": 55
+}
+],
+"type": "photo",
+"file": "assets/warren-buffett/img/buffett_young_0.jpg",
+"bg": "assets/warren-buffett/bg/buffett_young_0.jpg",
+"portrait": true,
+"move": "in"
+},
+{
+"id": "02-11",
+"scene": 2,
+"startF": 2666,
+"durF": 41,
+"text": "Born in Omaha in 1930,",
+"words": [
+{
+"w": "Born",
+"f": 4
+},
+{
+"w": "in",
+"f": 8
+},
+{
+"w": "Omaha",
+"f": 14
+},
+{
+"w": "in",
+"f": 21
+},
+{
+"w": "1930,",
+"f": 28
+}
+],
+"type": "photo",
+"file": "assets/warren-buffett/img/omaha_1930s_2.jpg",
+"bg": "assets/warren-buffett/bg/omaha_1930s_2.jpg",
+"portrait": true,
+"move": "panR"
+},
+{
+"id": "02-11+in the Depression.",
+"scene": 2,
+"startF": 2707,
+"durF": 46,
+"text": "in the Depression.",
+"words": [
+{
+"w": "in",
+"f": 4
+},
+{
+"w": "the",
+"f": 17
+},
+{
+"w": "Depression.",
+"f": 20
+}
+],
+"type": "video",
+"file": "clips/wb_02_02.mp4"
+},
+{
+"id": "02-12",
+"scene": 2,
+"startF": 2753,
+"durF": 74,
+"text": "Son of a stockbroker who later went to Congress.",
+"words": [
+{
+"w": "Son",
+"f": 3
+},
+{
+"w": "of",
+"f": 6
+},
+{
+"w": "a",
+"f": 9
+},
+{
+"w": "stockbroker",
+"f": 13
+},
+{
+"w": "who",
+"f": 30
+},
+{
+"w": "later",
+"f": 38
+},
+{
+"w": "went",
+"f": 44
+},
+{
+"w": "to",
+"f": 50
+},
+{
+"w": "Congress.",
+"f": 64
+}
+],
+"type": "photo",
+"file": "assets/warren-buffett/img/howard_buffett_father_0.jpg",
+"bg": "assets/warren-buffett/bg/howard_buffett_father_0.jpg",
+"portrait": true,
+"move": "out"
+},
+{
+"id": "02-13",
+"scene": 2,
+"startF": 2827,
+"durF": 88,
+"text": "He learned investing from Benjamin Graham at Columbia,",
+"words": [
+{
+"w": "He",
+"f": 3
+},
+{
+"w": "learned",
+"f": 7
+},
+{
+"w": "investing",
+"f": 13
+},
+{
+"w": "from",
+"f": 27
+},
+{
+"w": "Benjamin",
+"f": 36
+},
+{
+"w": "Graham",
+"f": 46
+},
+{
+"w": "at",
+"f": 57
+},
+{
+"w": "Columbia,",
+"f": 64
+}
+],
+"type": "photo",
+"file": "assets/warren-buffett/img/benjamin_graham_1.jpg",
+"bg": "assets/warren-buffett/bg/benjamin_graham_1.jpg",
+"portrait": true,
+"move": "panL"
+},
+{
+"id": "02-13+then met Charlie",
+"scene": 2,
+"startF": 2915,
+"durF": 60,
+"text": "then met Charlie Munger in 1959,",
+"words": [
+{
+"w": "then",
+"f": 3
+},
+{
+"w": "met",
+"f": 7
+},
+{
+"w": "Charlie",
+"f": 12
+},
+{
+"w": "Munger",
+"f": 25
+},
+{
+"w": "in",
+"f": 35
+},
+{
+"w": "1959,",
+"f": 41
+}
+],
+"type": "photo",
+"file": "assets/warren-buffett/img/munger_young_0.jpg",
+"bg": "assets/warren-buffett/bg/munger_young_0.jpg",
+"portrait": false,
+"move": "in"
+},
+{
+"id": "02-14",
+"scene": 2,
+"startF": 2975,
+"durF": 116,
+"text": "and Munger pushed him from cheap stocks to good businesses.",
+"words": [
+{
+"w": "and",
+"f": 4
+},
+{
+"w": "Munger",
+"f": 23
+},
+{
+"w": "pushed",
+"f": 30
+},
+{
+"w": "him",
+"f": 37
+},
+{
+"w": "from",
+"f": 42
+},
+{
+"w": "cheap",
+"f": 48
+},
+{
+"w": "stocks",
+"f": 57
+},
+{
+"w": "to",
+"f": 71
+},
+{
+"w": "good",
+"f": 79
+},
+{
+"w": "businesses.",
+"f": 87
+}
+],
+"type": "photo",
+"file": "assets/warren-buffett/img/buffett_young_5.jpg",
+"bg": "assets/warren-buffett/bg/buffett_young_5.jpg",
+"portrait": true,
+"move": "panR"
+},
+{
+"id": "02-15",
+"scene": 2,
+"startF": 3091,
+"durF": 99,
+"text": "In 1965 he took control of Berkshire Hathaway,",
+"words": [
+{
+"w": "In",
+"f": 4
+},
+{
+"w": "1965",
+"f": 8
+},
+{
+"w": "he",
+"f": 24
+},
+{
+"w": "took",
+"f": 42
+},
+{
+"w": "control",
+"f": 47
+},
+{
+"w": "of",
+"f": 57
+},
+{
+"w": "Berkshire",
+"f": 72
+},
+{
+"w": "Hathaway,",
+"f": 72
+}
+],
+"type": "photo",
+"file": "assets/warren-buffett/img/berkshire_mill_1.jpg",
+"bg": "assets/warren-buffett/bg/berkshire_mill_1.jpg",
+"portrait": true,
+"move": "out"
+},
+{
+"id": "02-15+a failing textile",
+"scene": 2,
+"startF": 3190,
+"durF": 40,
+"text": "a failing textile mill,",
+"words": [
+{
+"w": "a",
+"f": 3
+},
+{
+"w": "failing",
+"f": 7
+},
+{
+"w": "textile",
+"f": 16
+},
+{
+"w": "mill,",
+"f": 34
+}
+],
+"type": "video",
+"file": "clips/wb_02_03.mp4"
+},
+{
+"id": "02-16",
+"scene": 2,
+"startF": 3230,
+"durF": 93,
+"text": "and turned it into a holding company for insurance,",
+"words": [
+{
+"w": "and",
+"f": 3
+},
+{
+"w": "turned",
+"f": 18
+},
+{
+"w": "it",
+"f": 25
+},
+{
+"w": "into",
+"f": 29
+},
+{
+"w": "a",
+"f": 35
+},
+{
+"w": "holding",
+"f": 39
+},
+{
+"w": "company",
+"f": 48
+},
+{
+"w": "for",
+"f": 60
+},
+{
+"w": "insurance,",
+"f": 69
+}
+],
+"type": "photo",
+"file": "assets/warren-buffett/img/geico_0.jpg",
+"bg": "assets/warren-buffett/bg/geico_0.jpg",
+"portrait": true,
+"move": "panL"
+},
+{
+"id": "02-16+railroads,",
+"scene": 2,
+"startF": 3323,
+"durF": 24,
+"text": "railroads,",
+"words": [
+{
+"w": "railroads,",
+"f": 3
+}
+],
+"type": "photo",
+"file": "assets/warren-buffett/img/bnsf_train_2.jpg",
+"bg": "assets/warren-buffett/bg/bnsf_train_2.jpg",
+"portrait": false,
+"move": "in"
+},
+{
+"id": "02-17",
+"scene": 2,
+"startF": 3347,
+"durF": 11,
+"text": "candy,",
+"words": [
+{
+"w": "candy,",
+"f": 4
+}
+],
+"type": "photo",
+"file": "assets/warren-buffett/img/sees_candies_4.jpg",
+"bg": "assets/warren-buffett/bg/sees_candies_4.jpg",
+"portrait": true,
+"move": "panR"
+},
+{
+"id": "02-17+and soft drinks.",
+"scene": 2,
+"startF": 3358,
+"durF": 36,
+"text": "and soft drinks.",
+"words": [
+{
+"w": "and",
+"f": 3
+},
+{
+"w": "soft",
+"f": 5
+},
+{
+"w": "drinks.",
+"f": 12
+}
+],
+"type": "photo",
+"file": "assets/warren-buffett/img/coca_cola_bottles_1.jpg",
+"bg": "assets/warren-buffett/bg/coca_cola_bottles_1.jpg",
+"portrait": true,
+"move": "out"
+},
+{
+"id": "02-17+His working day",
+"scene": 2,
+"startF": 3394,
+"durF": 87,
+"text": "His working day looked nothing like a billionaire's:",
+"words": [
+{
+"w": "His",
+"f": 3
+},
+{
+"w": "working",
+"f": 9
+},
+{
+"w": "day",
+"f": 20
+},
+{
+"w": "looked",
+"f": 29
+},
+{
+"w": "nothing",
+"f": 38
+},
+{
+"w": "like",
+"f": 51
+},
+{
+"w": "a",
+"f": 60
+},
+{
+"w": "billionaire's:",
+"f": 65
+}
+],
+"type": "photo",
+"file": "assets/warren-buffett/img/kiewit_plaza_0.jpg",
+"bg": "assets/warren-buffett/bg/kiewit_plaza_0.jpg",
+"portrait": true,
+"move": "panL"
+},
+{
+"id": "02-18",
+"scene": 2,
+"startF": 3481,
+"durF": 56,
+"text": "a plain Omaha office,",
+"words": [
+{
+"w": "a",
+"f": 3
+},
+{
+"w": "plain",
+"f": 10
+},
+{
+"w": "Omaha",
+"f": 21
+},
+{
+"w": "office,",
+"f": 32
+}
+],
+"type": "photo",
+"file": "assets/warren-buffett/img/buffett_office_0.jpg",
+"bg": "assets/warren-buffett/bg/buffett_office_0.jpg",
+"portrait": false,
+"move": "in"
+},
+{
+"id": "02-18+about 500 pages",
+"scene": 2,
+"startF": 3537,
+"durF": 67,
+"text": "about 500 pages of reading a day,",
+"words": [
+{
+"w": "about",
+"f": 4
+},
+{
+"w": "500",
+"f": 8
+},
+{
+"w": "pages",
+"f": 22
+},
+{
+"w": "of",
+"f": 32
+},
+{
+"w": "reading",
+"f": 39
+},
+{
+"w": "a",
+"f": 47
+},
+{
+"w": "day,",
+"f": 53
+}
+],
+"type": "gfx",
+"kind": "books",
+"arg": ""
+},
+{
+"id": "02-19",
+"scene": 2,
+"startF": 3604,
+"durF": 85,
+"text": "no email. The reading was the work.",
+"words": [
+{
+"w": "no",
+"f": 3
+},
+{
+"w": "email.",
+"f": 9
+},
+{
+"w": "The",
+"f": 36
+},
+{
+"w": "reading",
+"f": 40
+},
+{
+"w": "was",
+"f": 52
+},
+{
+"w": "the",
+"f": 61
+},
+{
+"w": "work.",
+"f": 65
+}
+],
+"type": "photo",
+"file": "assets/warren-buffett/img/buffett_reading_0.jpg",
+"bg": "assets/warren-buffett/bg/buffett_reading_0.jpg",
+"portrait": false,
+"move": "panR"
+},
+{
+"id": "02-20",
+"scene": 2,
+"startF": 3689,
+"durF": 144,
+"text": "At his annual meetings, ask him for a stock to buy and he'd give you a rule instead.",
+"words": [
+{
+"w": "At",
+"f": 3
+},
+{
+"w": "his",
+"f": 7
+},
+{
+"w": "annual",
+"f": 11
+},
+{
+"w": "meetings,",
+"f": 19
+},
+{
+"w": "ask",
+"f": 39
+},
+{
+"w": "him",
+"f": 45
+},
+{
+"w": "for",
+"f": 50
+},
+{
+"w": "a",
+"f": 53
+},
+{
+"w": "stock",
+"f": 56
+},
+{
+"w": "to",
+"f": 64
+},
+{
+"w": "buy",
+"f": 69
+},
+{
+"w": "and",
+"f": 75
+},
+{
+"w": "he'd",
+"f": 84
+},
+{
+"w": "give",
+"f": 90
+},
+{
+"w": "you",
+"f": 94
+},
+{
+"w": "a",
+"f": 99
+},
+{
+"w": "rule",
+"f": 103
+},
+{
+"w": "instead.",
+"f": 112
+}
+],
+"type": "video",
+"file": "clips/wb_02_04.mp4"
+},
+{
+"id": "02-21",
+"scene": 2,
+"startF": 3833,
+"durF": 71,
+"text": "But the promise is not the story.",
+"words": [
+{
+"w": "But",
+"f": 3
+},
+{
+"w": "the",
+"f": 8
+},
+{
+"w": "promise",
+"f": 12
+},
+{
+"w": "is",
+"f": 24
+},
+{
+"w": "not",
+"f": 35
+},
+{
+"w": "the",
+"f": 43
+},
+{
+"w": "story.",
+"f": 48
+}
+],
+"type": "video",
+"file": "clips/wb_02_05.mp4"
+},
+{
+"id": "02-22",
+"scene": 2,
+"startF": 3904,
+"durF": 78,
+"text": "What he did with the promise is.",
+"words": [
+{
+"w": "What",
+"f": 3
+},
+{
+"w": "he",
+"f": 7
+},
+{
+"w": "did",
+"f": 12
+},
+{
+"w": "with",
+"f": 20
+},
+{
+"w": "the",
+"f": 26
+},
+{
+"w": "promise",
+"f": 30
+},
+{
+"w": "is.",
+"f": 39
+}
+],
+"type": "photo",
+"file": "assets/warren-buffett/img/buffett_letter_8.jpg",
+"bg": "assets/warren-buffett/bg/buffett_letter_8.jpg",
+"portrait": false,
+"move": "out"
+},
+{
+"id": "(chapter)",
+"scene": 3,
+"startF": 3982,
+"durF": 60,
+"text": "The Plan",
+"words": [],
+"type": "pre",
+"file": "clips/wb_pre_chapter_03.mp4"
+},
+{
+"id": "03-01",
+"scene": 3,
+"startF": 4042,
+"durF": 81,
+"text": "Here is the plan.",
+"words": [
+{
+"w": "Here",
+"f": 13
+},
+{
+"w": "is",
+"f": 23
+},
+{
+"w": "the",
+"f": 36
+},
+{
+"w": "plan.",
+"f": 44
+}
+],
+"type": "photo",
+"file": "assets/warren-buffett/img/buffett_2010s_2.jpg",
+"bg": "assets/warren-buffett/bg/buffett_2010s_2.jpg",
+"portrait": false,
+"move": "panL"
+},
+{
+"id": "03-02",
+"scene": 3,
+"startF": 4123,
+"durF": 150,
+"text": "In 2024, Buffett told the Wall Street Journal that nearly all of his remaining fortune",
+"words": [
+{
+"w": "In",
+"f": 4
+},
+{
+"w": "2024,",
+"f": 5
+},
+{
+"w": "Buffett",
+"f": 48
+},
+{
+"w": "told",
+"f": 52
+},
+{
+"w": "the",
+"f": 61
+},
+{
+"w": "Wall",
+"f": 66
+},
+{
+"w": "Street",
+"f": 72
+},
+{
+"w": "Journal",
+"f": 79
+},
+{
+"w": "that",
+"f": 90
+},
+{
+"w": "nearly",
+"f": 97
+},
+{
+"w": "all",
+"f": 105
+},
+{
+"w": "of",
+"f": 121
+},
+{
+"w": "his",
+"f": 126
+},
+{
+"w": "remaining",
+"f": 130
+},
+{
+"w": "fortune",
+"f": 141
+}
+],
+"type": "gfx",
+"kind": "doc",
+"arg": "wsj"
+},
+{
+"id": "03-03",
+"scene": 3,
+"startF": 4273,
+"durF": 139,
+"text": "would go to a new charitable trust, run by his three children after his",
+"words": [
+{
+"w": "would",
+"f": 4
+},
+{
+"w": "go",
+"f": 12
+},
+{
+"w": "to",
+"f": 19
+},
+{
+"w": "a",
+"f": 25
+},
+{
+"w": "new",
+"f": 29
+},
+{
+"w": "charitable",
+"f": 39
+},
+{
+"w": "trust,",
+"f": 55
+},
+{
+"w": "run",
+"f": 70
+},
+{
+"w": "by",
+"f": 86
+},
+{
+"w": "his",
+"f": 93
+},
+{
+"w": "three",
+"f": 99
+},
+{
+"w": "children",
+"f": 110
+},
+{
+"w": "after",
+"f": 123
+},
+{
+"w": "his",
+"f": 136
+}
+],
+"type": "gfx",
+"kind": "flow",
+"arg": "2"
+},
+{
+"id": "03-04",
+"scene": 3,
+"startF": 4412,
+"durF": 66,
+"text": "death. Not to them as cash.",
+"words": [
+{
+"w": "death.",
+"f": 3
+},
+{
+"w": "Not",
+"f": 33
+},
+{
+"w": "to",
+"f": 35
+},
+{
+"w": "them",
+"f": 40
+},
+{
+"w": "as",
+"f": 44
+},
+{
+"w": "cash.",
+"f": 49
+}
+],
+"type": "gfx",
+"kind": "kinetic",
+"arg": "Not to them|as *cash.*"
+},
+{
+"id": "03-05",
+"scene": 3,
+"startF": 4478,
+"durF": 141,
+"text": "To a trust. With one rule: all three must agree together",
+"words": [
+{
+"w": "To",
+"f": 4
+},
+{
+"w": "a",
+"f": 8
+},
+{
+"w": "trust.",
+"f": 12
+},
+{
+"w": "With",
+"f": 39
+},
+{
+"w": "one",
+"f": 45
+},
+{
+"w": "rule:",
+"f": 55
+},
+{
+"w": "all",
+"f": 82
+},
+{
+"w": "three",
+"f": 87
+},
+{
+"w": "must",
+"f": 98
+},
+{
+"w": "agree",
+"f": 111
+},
+{
+"w": "together",
+"f": 124
+}
+],
+"type": "gfx",
+"kind": "kinetic",
+"arg": "All three|must *agree.*"
+},
+{
+"id": "03-06",
+"scene": 3,
+"startF": 4619,
+"durF": 66,
+"text": "on every grant.",
+"words": [
+{
+"w": "on",
+"f": 3
+},
+{
+"w": "every",
+"f": 20
+},
+{
+"w": "grant.",
+"f": 35
+}
+],
+"type": "video",
+"file": "clips/wb_03_01.mp4"
+},
+{
+"id": "03-07",
+"scene": 3,
+"startF": 4685,
+"durF": 116,
+"text": "Then, in July 2026, he added a second piece.",
+"words": [
+{
+"w": "Then,",
+"f": 4
+},
+{
+"w": "in",
+"f": 14
+},
+{
+"w": "July",
+"f": 22
+},
+{
+"w": "2026,",
+"f": 33
+},
+{
+"w": "he",
+"f": 64
+},
+{
+"w": "added",
+"f": 71
+},
+{
+"w": "a",
+"f": 78
+},
+{
+"w": "second",
+"f": 83
+},
+{
+"w": "piece.",
+"f": 92
+}
+],
+"type": "gfx",
+"kind": "doc",
+"arg": "july"
+},
+{
+"id": "03-08",
+"scene": 3,
+"startF": 4801,
+"durF": 112,
+"text": "He said his remaining Berkshire shares would be donated to four foundations,",
+"words": [
+{
+"w": "He",
+"f": 3
+},
+{
+"w": "said",
+"f": 7
+},
+{
+"w": "his",
+"f": 13
+},
+{
+"w": "remaining",
+"f": 19
+},
+{
+"w": "Berkshire",
+"f": 33
+},
+{
+"w": "shares",
+"f": 44
+},
+{
+"w": "would",
+"f": 57
+},
+{
+"w": "be",
+"f": 63
+},
+{
+"w": "donated",
+"f": 69
+},
+{
+"w": "to",
+"f": 79
+},
+{
+"w": "four",
+"f": 87
+},
+{
+"w": "foundations,",
+"f": 99
+}
+],
+"type": "gfx",
+"kind": "flow",
+"arg": "3"
+},
+{
+"id": "03-09",
+"scene": 3,
+"startF": 4913,
+"durF": 132,
+"text": "one way or the other, by December 31, 2034.",
+"words": [
+{
+"w": "one",
+"f": 4
+},
+{
+"w": "way",
+"f": 26
+},
+{
+"w": "or",
+"f": 32
+},
+{
+"w": "the",
+"f": 36
+},
+{
+"w": "other,",
+"f": 41
+},
+{
+"w": "by",
+"f": 47
+},
+{
+"w": "December",
+"f": 56
+},
+{
+"w": "31,",
+"f": 67
+},
+{
+"w": "2034.",
+"f": 98
+}
+],
+"type": "gfx",
+"kind": "countdown",
+"arg": ""
+},
+{
+"id": "03-10+He repeated it",
+"scene": 3,
+"startF": 5045,
+"durF": 66,
+"text": "He repeated it in his last Thanksgiving note,",
+"words": [
+{
+"w": "He",
+"f": 3
+},
+{
+"w": "repeated",
+"f": 7
+},
+{
+"w": "it",
+"f": 20
+},
+{
+"w": "in",
+"f": 28
+},
+{
+"w": "his",
+"f": 33
+},
+{
+"w": "last",
+"f": 37
+},
+{
+"w": "Thanksgiving",
+"f": 45
+},
+{
+"w": "note,",
+"f": 58
+}
+],
+"type": "gfx",
+"kind": "doc",
+"arg": "nov"
+},
+{
+"id": "03-11",
+"scene": 3,
+"startF": 5111,
+"durF": 87,
+"text": "on November 16, 2026,",
+"words": [
+{
+"w": "on",
+"f": 4
+},
+{
+"w": "November",
+"f": 21
+},
+{
+"w": "16,",
+"f": 30
+},
+{
+"w": "2026,",
+"f": 52
+}
+],
+"type": "photo",
+"file": "assets/warren-buffett/img/buffett_recent_9.jpg",
+"bg": "assets/warren-buffett/bg/buffett_recent_9.jpg",
+"portrait": false,
+"move": "in"
+},
+{
+"id": "03-11+two weeks before",
+"scene": 3,
+"startF": 5198,
+"durF": 63,
+"text": "two weeks before he died.",
+"words": [
+{
+"w": "two",
+"f": 3
+},
+{
+"w": "weeks",
+"f": 8
+},
+{
+"w": "before",
+"f": 15
+},
+{
+"w": "he",
+"f": 24
+},
+{
+"w": "died.",
+"f": 29
+}
+],
+"type": "video",
+"file": "clips/wb_03_02.mp4"
+},
+{
+"id": "03-12",
+"scene": 3,
+"startF": 5261,
+"durF": 111,
+"text": "So which is it a trust, or four foundations?",
+"words": [
+{
+"w": "So",
+"f": 4
+},
+{
+"w": "which",
+"f": 6
+},
+{
+"w": "is",
+"f": 12
+},
+{
+"w": "it",
+"f": 17
+},
+{
+"w": "a",
+"f": 32
+},
+{
+"w": "trust,",
+"f": 36
+},
+{
+"w": "or",
+"f": 45
+},
+{
+"w": "four",
+"f": 59
+},
+{
+"w": "foundations?",
+"f": 66
+}
+],
+"type": "gfx",
+"kind": "kinetic",
+"arg": "A trust,|or *four* foundations?"
+},
+{
+"id": "03-13",
+"scene": 3,
+"startF": 5372,
+"durF": 141,
+"text": "Both, as far as the public record shows. The trust is the first stop.",
+"words": [
+{
+"w": "Both,",
+"f": 4
+},
+{
+"w": "as",
+"f": 28
+},
+{
+"w": "far",
+"f": 32
+},
+{
+"w": "as",
+"f": 36
+},
+{
+"w": "the",
+"f": 41
+},
+{
+"w": "public",
+"f": 46
+},
+{
+"w": "record",
+"f": 54
+},
+{
+"w": "shows.",
+"f": 63
+},
+{
+"w": "The",
+"f": 85
+},
+{
+"w": "trust",
+"f": 93
+},
+{
+"w": "is",
+"f": 102
+},
+{
+"w": "the",
+"f": 110
+},
+{
+"w": "first",
+"f": 116
+},
+{
+"w": "stop.",
+"f": 123
+}
+],
+"type": "gfx",
+"kind": "flow",
+"arg": "4"
+},
+{
+"id": "03-15",
+"scene": 3,
+"startF": 5513,
+"durF": 90,
+"text": "The four foundations are the final destination.",
+"words": [
+{
+"w": "The",
+"f": 3
+},
+{
+"w": "four",
+"f": 8
+},
+{
+"w": "foundations",
+"f": 14
+},
+{
+"w": "are",
+"f": 29
+},
+{
+"w": "the",
+"f": 39
+},
+{
+"w": "final",
+"f": 44
+},
+{
+"w": "destination.",
+"f": 54
+}
+],
+"type": "gfx",
+"kind": "flow",
+"arg": "5"
+},
+{
+"id": "03-16",
+"scene": 3,
+"startF": 5603,
+"durF": 112,
+"text": "What we do not have in public is the full text that links the two,",
+"words": [
+{
+"w": "What",
+"f": 3
+},
+{
+"w": "we",
+"f": 9
+},
+{
+"w": "do",
+"f": 15
+},
+{
+"w": "not",
+"f": 20
+},
+{
+"w": "have",
+"f": 25
+},
+{
+"w": "in",
+"f": 30
+},
+{
+"w": "public",
+"f": 34
+},
+{
+"w": "is",
+"f": 42
+},
+{
+"w": "the",
+"f": 49
+},
+{
+"w": "full",
+"f": 53
+},
+{
+"w": "text",
+"f": 63
+},
+{
+"w": "that",
+"f": 76
+},
+{
+"w": "links",
+"f": 84
+},
+{
+"w": "the",
+"f": 94
+},
+{
+"w": "two,",
+"f": 102
+}
+],
+"type": "video",
+"file": "clips/wb_03_03.mp4"
+},
+{
+"id": "03-17",
+"scene": 3,
+"startF": 5715,
+"durF": 165,
+"text": "or whether the unanimous-agreement rule still binds the trust after the shares move.",
+"words": [
+{
+"w": "or",
+"f": 4
+},
+{
+"w": "whether",
+"f": 14
+},
+{
+"w": "the",
+"f": 22
+},
+{
+"w": "unanimous-agreement",
+"f": 31
+},
+{
+"w": "rule",
+"f": 62
+},
+{
+"w": "still",
+"f": 76
+},
+{
+"w": "binds",
+"f": 86
+},
+{
+"w": "the",
+"f": 99
+},
+{
+"w": "trust",
+"f": 106
+},
+{
+"w": "after",
+"f": 113
+},
+{
+"w": "the",
+"f": 125
+},
+{
+"w": "shares",
+"f": 131
+},
+{
+"w": "move.",
+"f": 136
+}
+],
+"type": "gfx",
+"kind": "kinetic",
+"arg": "Still binding?"
+},
+{
+"id": "03-18",
+"scene": 3,
+"startF": 5880,
+"durF": 105,
+"text": "That gap matters, and I am not going to paper over it.",
+"words": [
+{
+"w": "That",
+"f": 4
+},
+{
+"w": "gap",
+"f": 9
+},
+{
+"w": "matters,",
+"f": 15
+},
+{
+"w": "and",
+"f": 39
+},
+{
+"w": "I",
+"f": 41
+},
+{
+"w": "am",
+"f": 47
+},
+{
+"w": "not",
+"f": 50
+},
+{
+"w": "going",
+"f": 59
+},
+{
+"w": "to",
+"f": 64
+},
+{
+"w": "paper",
+"f": 67
+},
+{
+"w": "over",
+"f": 72
+},
+{
+"w": "it.",
+"f": 82
+}
+],
+"type": "video",
+"file": "clips/wb_03_04.mp4"
+},
+{
+"id": "03-19",
+"scene": 3,
+"startF": 5985,
+"durF": 129,
+"text": "The four foundations are: the Susan Thompson Buffett Foundation,",
+"words": [
+{
+"w": "The",
+"f": 4
+},
+{
+"w": "four",
+"f": 11
+},
+{
+"w": "foundations",
+"f": 17
+},
+{
+"w": "are:",
+"f": 32
+},
+{
+"w": "the",
+"f": 44
+},
+{
+"w": "Susan",
+"f": 62
+},
+{
+"w": "Thompson",
+"f": 75
+},
+{
+"w": "Buffett",
+"f": 88
+},
+{
+"w": "Foundation,",
+"f": 101
+}
+],
+"type": "gfx",
+"kind": "fcards",
+"arg": "0"
+},
+{
+"id": "03-20",
+"scene": 3,
+"startF": 6114,
+"durF": 38,
+"text": "named for his late first wife,",
+"words": [
+{
+"w": "named",
+"f": 4
+},
+{
+"w": "for",
+"f": 6
+},
+{
+"w": "his",
+"f": 13
+},
+{
+"w": "late",
+"f": 17
+},
+{
+"w": "first",
+"f": 23
+},
+{
+"w": "wife,",
+"f": 31
+}
+],
+"type": "video",
+"file": "clips/wb_03_05.mp4"
+},
+{
+"id": "03-20+for reproductive health",
+"scene": 3,
+"startF": 6152,
+"durF": 103,
+"text": "for reproductive health and college scholarships.",
+"words": [
+{
+"w": "for",
+"f": 4
+},
+{
+"w": "reproductive",
+"f": 21
+},
+{
+"w": "health",
+"f": 36
+},
+{
+"w": "and",
+"f": 50
+},
+{
+"w": "college",
+"f": 57
+},
+{
+"w": "scholarships.",
+"f": 68
+}
+],
+"type": "video",
+"file": "clips/wb_03_06.mp4"
+},
+{
+"id": "03-21",
+"scene": 3,
+"startF": 6255,
+"durF": 81,
+"text": "The Sherwood Foundation, run by his daughter Susie,",
+"words": [
+{
+"w": "The",
+"f": 4
+},
+{
+"w": "Sherwood",
+"f": 11
+},
+{
+"w": "Foundation,",
+"f": 22
+},
+{
+"w": "run",
+"f": 51
+},
+{
+"w": "by",
+"f": 55
+},
+{
+"w": "his",
+"f": 61
+},
+{
+"w": "daughter",
+"f": 64
+},
+{
+"w": "Susie,",
+"f": 70
+}
+],
+"type": "photo",
+"file": "assets/warren-buffett/img/susie_buffett_1.jpg",
+"bg": "assets/warren-buffett/bg/susie_buffett_1.jpg",
+"portrait": false,
+"move": "panR"
+},
+{
+"id": "03-21+for early childhood",
+"scene": 3,
+"startF": 6336,
+"durF": 66,
+"text": "for early childhood education and",
+"words": [
+{
+"w": "for",
+"f": 4
+},
+{
+"w": "early",
+"f": 18
+},
+{
+"w": "childhood",
+"f": 29
+},
+{
+"w": "education",
+"f": 41
+},
+{
+"w": "and",
+"f": 57
+}
+],
+"type": "video",
+"file": "clips/wb_03_07.mp4"
+},
+{
+"id": "03-22",
+"scene": 3,
+"startF": 6402,
+"durF": 52,
+"text": "Omaha nonprofits.",
+"words": [
+{
+"w": "Omaha",
+"f": 4
+},
+{
+"w": "nonprofits.",
+"f": 16
+}
+],
+"type": "gfx",
+"kind": "fcards",
+"arg": "1"
+},
+{
+"id": "03-22+The Howard G.",
+"scene": 3,
+"startF": 6454,
+"durF": 103,
+"text": "The Howard G. Buffett Foundation, run by his son Howard,",
+"words": [
+{
+"w": "The",
+"f": 4
+},
+{
+"w": "Howard",
+"f": 14
+},
+{
+"w": "G.",
+"f": 26
+},
+{
+"w": "Buffett",
+"f": 45
+},
+{
+"w": "Foundation,",
+"f": 45
+},
+{
+"w": "run",
+"f": 74
+},
+{
+"w": "by",
+"f": 79
+},
+{
+"w": "his",
+"f": 85
+},
+{
+"w": "son",
+"f": 90
+},
+{
+"w": "Howard,",
+"f": 96
+}
+],
+"type": "photo",
+"file": "assets/warren-buffett/img/howard_g_buffett_1.jpg",
+"bg": "assets/warren-buffett/bg/howard_g_buffett_1.jpg",
+"portrait": true,
+"move": "out"
+},
+{
+"id": "03-23+for food security,",
+"scene": 3,
+"startF": 6557,
+"durF": 53,
+"text": "for food security,",
+"words": [
+{
+"w": "for",
+"f": 3
+},
+{
+"w": "food",
+"f": 18
+},
+{
+"w": "security,",
+"f": 26
+}
+],
+"type": "video",
+"file": "clips/wb_03_08.mp4"
+},
+{
+"id": "03-24",
+"scene": 3,
+"startF": 6610,
+"durF": 52,
+"text": "conflict, and migration.",
+"words": [
+{
+"w": "conflict,",
+"f": 3
+},
+{
+"w": "and",
+"f": 20
+},
+{
+"w": "migration.",
+"f": 22
+}
+],
+"type": "gfx",
+"kind": "fcards",
+"arg": "2"
+},
+{
+"id": "03-24+And the NoVo",
+"scene": 3,
+"startF": 6662,
+"durF": 59,
+"text": "And the NoVo Foundation,",
+"words": [
+{
+"w": "And",
+"f": 3
+},
+{
+"w": "the",
+"f": 12
+},
+{
+"w": "NoVo",
+"f": 20
+},
+{
+"w": "Foundation,",
+"f": 36
+}
+],
+"type": "photo",
+"file": "assets/warren-buffett/img/peter_buffett_7.jpg",
+"bg": "assets/warren-buffett/bg/peter_buffett_7.jpg",
+"portrait": false,
+"move": "panL"
+},
+{
+"id": "03-25",
+"scene": 3,
+"startF": 6721,
+"durF": 137,
+"text": "run by his son Peter, for women and girls and Indigenous communities.",
+"words": [
+{
+"w": "run",
+"f": 4
+},
+{
+"w": "by",
+"f": 7
+},
+{
+"w": "his",
+"f": 13
+},
+{
+"w": "son",
+"f": 16
+},
+{
+"w": "Peter,",
+"f": 21
+},
+{
+"w": "for",
+"f": 31
+},
+{
+"w": "women",
+"f": 47
+},
+{
+"w": "and",
+"f": 54
+},
+{
+"w": "girls",
+"f": 60
+},
+{
+"w": "and",
+"f": 69
+},
+{
+"w": "Indigenous",
+"f": 80
+},
+{
+"w": "communities.",
+"f": 95
+}
+],
+"type": "gfx",
+"kind": "fcards",
+"arg": "3"
+},
+{
+"id": "03-26",
+"scene": 3,
+"startF": 6858,
+"durF": 113,
+"text": "His children are Susie, 73, Howard, 71,",
+"words": [
+{
+"w": "His",
+"f": 4
+},
+{
+"w": "children",
+"f": 4
+},
+{
+"w": "are",
+"f": 13
+},
+{
+"w": "Susie,",
+"f": 24
+},
+{
+"w": "73,",
+"f": 45
+},
+{
+"w": "Howard,",
+"f": 78
+},
+{
+"w": "71,",
+"f": 88
+}
+],
+"type": "video",
+"file": "clips/wb_03_09.mp4"
+},
+{
+"id": "03-27",
+"scene": 3,
+"startF": 6971,
+"durF": 125,
+"text": "and Peter, 68. Past retirement age, all three.",
+"words": [
+{
+"w": "and",
+"f": 4
+},
+{
+"w": "Peter,",
+"f": 6
+},
+{
+"w": "68.",
+"f": 18
+},
+{
+"w": "Past",
+"f": 61
+},
+{
+"w": "retirement",
+"f": 63
+},
+{
+"w": "age,",
+"f": 77
+},
+{
+"w": "all",
+"f": 89
+},
+{
+"w": "three.",
+"f": 93
+}
+],
+"type": "video",
+"file": "clips/wb_03_10.mp4"
+},
+{
+"id": "03-28",
+"scene": 3,
+"startF": 7096,
+"durF": 114,
+"text": "Buffett said that out loud in 2024, and he meant it as a clock.",
+"words": [
+{
+"w": "Buffett",
+"f": 4
+},
+{
+"w": "said",
+"f": 7
+},
+{
+"w": "that",
+"f": 13
+},
+{
+"w": "out",
+"f": 18
+},
+{
+"w": "loud",
+"f": 24
+},
+{
+"w": "in",
+"f": 30
+},
+{
+"w": "2024,",
+"f": 36
+},
+{
+"w": "and",
+"f": 64
+},
+{
+"w": "he",
+"f": 66
+},
+{
+"w": "meant",
+"f": 68
+},
+{
+"w": "it",
+"f": 75
+},
+{
+"w": "as",
+"f": 81
+},
+{
+"w": "a",
+"f": 85
+},
+{
+"w": "clock.",
+"f": 91
+}
+],
+"type": "photo",
+"file": "assets/warren-buffett/img/berkshire_meeting_1.jpg",
+"bg": "assets/warren-buffett/bg/berkshire_meeting_1.jpg",
+"portrait": false,
+"move": "in"
+},
+{
+"id": "03-29",
+"scene": 3,
+"startF": 7210,
+"durF": 347,
+"text": "They have to give the money away within 10 years after his estate is settled. At current values, that is well over $15 billion a year, every year, for a decade.",
+"words": [
+{
+"w": "They",
+"f": 4
+},
+{
+"w": "have",
+"f": 9
+},
+{
+"w": "to",
+"f": 18
+},
+{
+"w": "give",
+"f": 24
+},
+{
+"w": "the",
+"f": 28
+},
+{
+"w": "money",
+"f": 32
+},
+{
+"w": "away",
+"f": 36
+},
+{
+"w": "within",
+"f": 48
+},
+{
+"w": "10",
+"f": 57
+},
+{
+"w": "years",
+"f": 67
+},
+{
+"w": "after",
+"f": 77
+},
+{
+"w": "his",
+"f": 90
+},
+{
+"w": "estate",
+"f": 96
+},
+{
+"w": "is",
+"f": 105
+},
+{
+"w": "settled.",
+"f": 110
+},
+{
+"w": "At",
+"f": 139
+},
+{
+"w": "current",
+"f": 145
+},
+{
+"w": "values,",
+"f": 152
+},
+{
+"w": "that",
+"f": 171
+},
+{
+"w": "is",
+"f": 179
+},
+{
+"w": "well",
+"f": 183
+},
+{
+"w": "over",
+"f": 187
+},
+{
+"w": "$15",
+"f": 193
+},
+{
+"w": "billion",
+"f": 211
+},
+{
+"w": "a",
+"f": 224
+},
+{
+"w": "year,",
+"f": 244
+},
+{
+"w": "every",
+"f": 253
+},
+{
+"w": "year,",
+"f": 275
+},
+{
+"w": "for",
+"f": 288
+},
+{
+"w": "a",
+"f": 303
+},
+{
+"w": "decade.",
+"f": 310
+}
+],
+"type": "gfx",
+"kind": "countdown",
+"arg": "rate"
+},
+{
+"id": "03-32",
+"scene": 3,
+"startF": 7557,
+"durF": 54,
+"text": "He did not give his children the money.",
+"words": [
+{
+"w": "He",
+"f": 4
+},
+{
+"w": "did",
+"f": 4
+},
+{
+"w": "not",
+"f": 8
+},
+{
+"w": "give",
+"f": 14
+},
+{
+"w": "his",
+"f": 25
+},
+{
+"w": "children",
+"f": 32
+},
+{
+"w": "the",
+"f": 40
+},
+{
+"w": "money.",
+"f": 46
+}
+],
+"type": "gfx",
+"kind": "kinetic",
+"arg": "Not the *money.*"
+},
+{
+"id": "03-33",
+"scene": 3,
+"startF": 7611,
+"durF": 65,
+"text": "He gave them the job.",
+"words": [
+{
+"w": "He",
+"f": 4
+},
+{
+"w": "gave",
+"f": 11
+},
+{
+"w": "them",
+"f": 17
+},
+{
+"w": "the",
+"f": 26
+},
+{
+"w": "job.",
+"f": 34
+}
+],
+"type": "gfx",
+"kind": "kinetic",
+"arg": "The *job.*"
+},
+{
+"id": "03-34",
+"scene": 3,
+"startF": 7676,
+"durF": 123,
+"text": "If they cannot agree, under the 2024 plan, the money does not move.",
+"words": [
+{
+"w": "If",
+"f": 4
+},
+{
+"w": "they",
+"f": 6
+},
+{
+"w": "cannot",
+"f": 11
+},
+{
+"w": "agree,",
+"f": 17
+},
+{
+"w": "under",
+"f": 29
+},
+{
+"w": "the",
+"f": 36
+},
+{
+"w": "2024",
+"f": 41
+},
+{
+"w": "plan,",
+"f": 55
+},
+{
+"w": "the",
+"f": 84
+},
+{
+"w": "money",
+"f": 86
+},
+{
+"w": "does",
+"f": 91
+},
+{
+"w": "not",
+"f": 99
+},
+{
+"w": "move.",
+"f": 106
+}
+],
+"type": "video",
+"file": "clips/wb_03_11.mp4"
+},
+{
+"id": "03-35",
+"scene": 3,
+"startF": 7799,
+"durF": 102,
+"text": "If they move slowly, the clock runs out.",
+"words": [
+{
+"w": "If",
+"f": 3
+},
+{
+"w": "they",
+"f": 8
+},
+{
+"w": "move",
+"f": 12
+},
+{
+"w": "slowly,",
+"f": 18
+},
+{
+"w": "the",
+"f": 42
+},
+{
+"w": "clock",
+"f": 47
+},
+{
+"w": "runs",
+"f": 56
+},
+{
+"w": "out.",
+"f": 65
+}
+],
+"type": "video",
+"file": "clips/wb_03_12.mp4"
+},
+{
+"id": "03-36",
+"scene": 3,
+"startF": 7901,
+"durF": 101,
+"text": "Power, yes. Ownership, no.",
+"words": [
+{
+"w": "Power,",
+"f": 4
+},
+{
+"w": "yes.",
+"f": 15
+},
+{
+"w": "Ownership,",
+"f": 45
+},
+{
+"w": "no.",
+"f": 66
+}
+],
+"type": "gfx",
+"kind": "kinetic",
+"arg": "Power, *yes.*|Ownership, no."
+},
+{
+"id": "03-37",
+"scene": 3,
+"startF": 8002,
+"durF": 100,
+"text": "But wait if the money is going to his children's foundations,",
+"words": [
+{
+"w": "But",
+"f": 4
+},
+{
+"w": "wait",
+"f": 7
+},
+{
+"w": "if",
+"f": 27
+},
+{
+"w": "the",
+"f": 33
+},
+{
+"w": "money",
+"f": 37
+},
+{
+"w": "is",
+"f": 42
+},
+{
+"w": "going",
+"f": 46
+},
+{
+"w": "to",
+"f": 52
+},
+{
+"w": "his",
+"f": 57
+},
+{
+"w": "children's",
+"f": 63
+},
+{
+"w": "foundations,",
+"f": 77
+}
+],
+"type": "photo",
+"file": "assets/warren-buffett/img/buffett_children_5.jpg",
+"bg": "assets/warren-buffett/bg/buffett_children_5.jpg",
+"portrait": true,
+"move": "panR"
+},
+{
+"id": "03-37+is this just",
+"scene": 3,
+"startF": 8102,
+"durF": 117,
+"text": "is this just a family handover with a charity label on it?",
+"words": [
+{
+"w": "is",
+"f": 4
+},
+{
+"w": "this",
+"f": 8
+},
+{
+"w": "just",
+"f": 13
+},
+{
+"w": "a",
+"f": 20
+},
+{
+"w": "family",
+"f": 27
+},
+{
+"w": "handover",
+"f": 38
+},
+{
+"w": "with",
+"f": 54
+},
+{
+"w": "a",
+"f": 62
+},
+{
+"w": "charity",
+"f": 68
+},
+{
+"w": "label",
+"f": 81
+},
+{
+"w": "on",
+"f": 92
+},
+{
+"w": "it?",
+"f": 99
+}
+],
+"type": "gfx",
+"kind": "kinetic",
+"arg": "A family handover|with a *charity label* on it?"
+},
+{
+"id": "03-39",
+"scene": 3,
+"startF": 8219,
+"durF": 74,
+"text": "That is the tax question.",
+"words": [
+{
+"w": "That",
+"f": 4
+},
+{
+"w": "is",
+"f": 18
+},
+{
+"w": "the",
+"f": 32
+},
+{
+"w": "tax",
+"f": 41
+},
+{
+"w": "question.",
+"f": 56
+}
+],
+"type": "gfx",
+"kind": "kinetic",
+"arg": "The *tax* question."
+},
+{
+"id": "03-40",
+"scene": 3,
+"startF": 8293,
+"durF": 141,
+"text": "And the answer starts in a house in Omaha.",
+"words": [
+{
+"w": "And",
+"f": 4
+},
+{
+"w": "the",
+"f": 21
+},
+{
+"w": "answer",
+"f": 25
+},
+{
+"w": "starts",
+"f": 37
+},
+{
+"w": "in",
+"f": 55
+},
+{
+"w": "a",
+"f": 65
+},
+{
+"w": "house",
+"f": 69
+},
+{
+"w": "in",
+"f": 79
+},
+{
+"w": "Omaha.",
+"f": 91
+}
+],
+"type": "video",
+"file": "clips/wb_03_13.mp4"
+},
+{
+"id": "(chapter)",
+"scene": 4,
+"startF": 8434,
+"durF": 60,
+"text": "The Tax",
+"words": [],
+"type": "pre",
+"file": "clips/wb_pre_chapter_04.mp4"
+},
+{
+"id": "04-01",
+"scene": 4,
+"startF": 8494,
+"durF": 118,
+"text": "He still lived in the same house he bought in 1958",
+"words": [
+{
+"w": "He",
+"f": 13
+},
+{
+"w": "still",
+"f": 22
+},
+{
+"w": "lived",
+"f": 31
+},
+{
+"w": "in",
+"f": 42
+},
+{
+"w": "the",
+"f": 50
+},
+{
+"w": "same",
+"f": 53
+},
+{
+"w": "house",
+"f": 65
+},
+{
+"w": "he",
+"f": 76
+},
+{
+"w": "bought",
+"f": 82
+},
+{
+"w": "in",
+"f": 88
+},
+{
+"w": "1958",
+"f": 94
+}
+],
+"type": "photo",
+"file": "assets/warren-buffett/img/buffett_house_1.jpg",
+"bg": "assets/warren-buffett/bg/buffett_house_1.jpg",
+"portrait": false,
+"move": "out"
+},
+{
+"id": "04-01+for $31,500.",
+"scene": 4,
+"startF": 8612,
+"durF": 81,
+"text": "for $31,500.",
+"words": [
+{
+"w": "for",
+"f": 4
+},
+{
+"w": "$31,500.",
+"f": 18
+}
+],
+"type": "video",
+"file": "clips/wb_04_01.mp4"
+},
+{
+"id": "04-02",
+"scene": 4,
+"startF": 8693,
+"durF": 54,
+"text": "He drove himself to McDonald's,",
+"words": [
+{
+"w": "He",
+"f": 4
+},
+{
+"w": "drove",
+"f": 10
+},
+{
+"w": "himself",
+"f": 18
+},
+{
+"w": "to",
+"f": 29
+},
+{
+"w": "McDonald's,",
+"f": 36
+}
+],
+"type": "photo",
+"file": "assets/warren-buffett/img/buffett_mcdonalds_5.jpg",
+"bg": "assets/warren-buffett/bg/buffett_mcdonalds_5.jpg",
+"portrait": false,
+"move": "panL"
+},
+{
+"id": "04-02+paid with exact",
+"scene": 4,
+"startF": 8747,
+"durF": 78,
+"text": "paid with exact change from a cup in the car",
+"words": [
+{
+"w": "paid",
+"f": 4
+},
+{
+"w": "with",
+"f": 8
+},
+{
+"w": "exact",
+"f": 14
+},
+{
+"w": "change",
+"f": 24
+},
+{
+"w": "from",
+"f": 36
+},
+{
+"w": "a",
+"f": 42
+},
+{
+"w": "cup",
+"f": 47
+},
+{
+"w": "in",
+"f": 51
+},
+{
+"w": "the",
+"f": 57
+},
+{
+"w": "car",
+"f": 60
+}
+],
+"type": "video",
+"file": "clips/wb_04_02.mp4"
+},
+{
+"id": "04-02+$2.61,",
+"scene": 4,
+"startF": 8825,
+"durF": 153,
+"text": "$2.61, $2.95, or $3.17,",
+"words": [
+{
+"w": "$2.61,",
+"f": 3
+},
+{
+"w": "$2.95,",
+"f": 45
+},
+{
+"w": "or",
+"f": 102
+},
+{
+"w": "$3.17,",
+"f": 108
+}
+],
+"type": "video",
+"file": "clips/wb_04_03.mp4"
+},
+{
+"id": "04-04",
+"scene": 4,
+"startF": 8978,
+"durF": 99,
+"text": "depending on the market that morning and used coupons.",
+"words": [
+{
+"w": "depending",
+"f": 4
+},
+{
+"w": "on",
+"f": 11
+},
+{
+"w": "the",
+"f": 17
+},
+{
+"w": "market",
+"f": 20
+},
+{
+"w": "that",
+"f": 27
+},
+{
+"w": "morning",
+"f": 35
+},
+{
+"w": "and",
+"f": 51
+},
+{
+"w": "used",
+"f": 59
+},
+{
+"w": "coupons.",
+"f": 66
+}
+],
+"type": "photo",
+"file": "assets/warren-buffett/img/mcdonalds_omaha_0.jpg",
+"bg": "assets/warren-buffett/bg/mcdonalds_omaha_0.jpg",
+"portrait": false,
+"move": "in"
+},
+{
+"id": "04-05",
+"scene": 4,
+"startF": 9077,
+"durF": 67,
+"text": "He drank five cans of Coca-Cola a day,",
+"words": [
+{
+"w": "He",
+"f": 3
+},
+{
+"w": "drank",
+"f": 8
+},
+{
+"w": "five",
+"f": 14
+},
+{
+"w": "cans",
+"f": 27
+},
+{
+"w": "of",
+"f": 38
+},
+{
+"w": "Coca-Cola",
+"f": 45
+},
+{
+"w": "a",
+"f": 57
+},
+{
+"w": "day,",
+"f": 65
+}
+],
+"type": "photo",
+"file": "assets/warren-buffett/img/buffett_coke_2.jpg",
+"bg": "assets/warren-buffett/bg/buffett_coke_2.jpg",
+"portrait": false,
+"move": "panR"
+},
+{
+"id": "04-05+and ate ice",
+"scene": 4,
+"startF": 9144,
+"durF": 77,
+"text": "and ate ice cream for breakfast.",
+"words": [
+{
+"w": "and",
+"f": 4
+},
+{
+"w": "ate",
+"f": 23
+},
+{
+"w": "ice",
+"f": 31
+},
+{
+"w": "cream",
+"f": 40
+},
+{
+"w": "for",
+"f": 47
+},
+{
+"w": "breakfast.",
+"f": 54
+}
+],
+"type": "video",
+"file": "clips/wb_04_04.mp4"
+},
+{
+"id": "04-06",
+"scene": 4,
+"startF": 9221,
+"durF": 160,
+"text": "He told his children they should have enough to do anything, but not enough to do nothing.",
+"words": [
+{
+"w": "He",
+"f": 3
+},
+{
+"w": "told",
+"f": 9
+},
+{
+"w": "his",
+"f": 13
+},
+{
+"w": "children",
+"f": 18
+},
+{
+"w": "they",
+"f": 26
+},
+{
+"w": "should",
+"f": 36
+},
+{
+"w": "have",
+"f": 40
+},
+{
+"w": "enough",
+"f": 46
+},
+{
+"w": "to",
+"f": 56
+},
+{
+"w": "do",
+"f": 61
+},
+{
+"w": "anything,",
+"f": 66
+},
+{
+"w": "but",
+"f": 90
+},
+{
+"w": "not",
+"f": 95
+},
+{
+"w": "enough",
+"f": 104
+},
+{
+"w": "to",
+"f": 113
+},
+{
+"w": "do",
+"f": 124
+},
+{
+"w": "nothing.",
+"f": 130
+}
+],
+"type": "video",
+"file": "clips/wb_04_05.mp4"
+},
+{
+"id": "04-07",
+"scene": 4,
+"startF": 9381,
+"durF": 59,
+"text": "He joked about it himself.",
+"words": [
+{
+"w": "He",
+"f": 4
+},
+{
+"w": "joked",
+"f": 11
+},
+{
+"w": "about",
+"f": 21
+},
+{
+"w": "it",
+"f": 29
+},
+{
+"w": "himself.",
+"f": 34
+}
+],
+"type": "video",
+"file": "clips/wb_04_06.mp4"
+},
+{
+"id": "04-08",
+"scene": 4,
+"startF": 9440,
+"durF": 116,
+"text": "He said he had checked the tables and found six-year-olds had the lowest death rate,",
+"words": [
+{
+"w": "He",
+"f": 4
+},
+{
+"w": "said",
+"f": 5
+},
+{
+"w": "he",
+"f": 9
+},
+{
+"w": "had",
+"f": 14
+},
+{
+"w": "checked",
+"f": 17
+},
+{
+"w": "the",
+"f": 24
+},
+{
+"w": "tables",
+"f": 29
+},
+{
+"w": "and",
+"f": 39
+},
+{
+"w": "found",
+"f": 45
+},
+{
+"w": "six-year-olds",
+"f": 52
+},
+{
+"w": "had",
+"f": 73
+},
+{
+"w": "the",
+"f": 78
+},
+{
+"w": "lowest",
+"f": 83
+},
+{
+"w": "death",
+"f": 95
+},
+{
+"w": "rate,",
+"f": 106
+}
+],
+"type": "gfx",
+"kind": "kinetic",
+"arg": "Lowest death rate:|*six-year-olds.*"
+},
+{
+"id": "04-09",
+"scene": 4,
+"startF": 9556,
+"durF": 87,
+"text": "so he decided to eat like a six-year-old.",
+"words": [
+{
+"w": "so",
+"f": 4
+},
+{
+"w": "he",
+"f": 12
+},
+{
+"w": "decided",
+"f": 15
+},
+{
+"w": "to",
+"f": 24
+},
+{
+"w": "eat",
+"f": 31
+},
+{
+"w": "like",
+"f": 36
+},
+{
+"w": "a",
+"f": 41
+},
+{
+"w": "six-year-old.",
+"f": 45
+}
+],
+"type": "photo",
+"file": "assets/warren-buffett/img/cherry_coke_7.jpg",
+"bg": "assets/warren-buffett/bg/cherry_coke_7.jpg",
+"portrait": true,
+"move": "out"
+},
+{
+"id": "04-10",
+"scene": 4,
+"startF": 9643,
+"durF": 93,
+"text": "Now hold that image next to the tax math.",
+"words": [
+{
+"w": "Now",
+"f": 4
+},
+{
+"w": "hold",
+"f": 7
+},
+{
+"w": "that",
+"f": 15
+},
+{
+"w": "image",
+"f": 21
+},
+{
+"w": "next",
+"f": 33
+},
+{
+"w": "to",
+"f": 44
+},
+{
+"w": "the",
+"f": 51
+},
+{
+"w": "tax",
+"f": 55
+},
+{
+"w": "math.",
+"f": 67
+}
+],
+"type": "photo",
+"file": "assets/warren-buffett/img/buffett_house_7.jpg",
+"bg": "assets/warren-buffett/bg/buffett_house_7.jpg",
+"portrait": false,
+"move": "panL"
+},
+{
+"id": "04-11",
+"scene": 4,
+"startF": 9736,
+"durF": 66,
+"text": "Yes, there is a tax benefit.",
+"words": [
+{
+"w": "Yes,",
+"f": 4
+},
+{
+"w": "there",
+"f": 16
+},
+{
+"w": "is",
+"f": 20
+},
+{
+"w": "a",
+"f": 30
+},
+{
+"w": "tax",
+"f": 38
+},
+{
+"w": "benefit.",
+"f": 46
+}
+],
+"type": "gfx",
+"kind": "kinetic",
+"arg": "Yes, there is a|*tax benefit.*"
+},
+{
+"id": "04-12",
+"scene": 4,
+"startF": 9802,
+"durF": 152,
+"text": "A big one. Let's do it in plain numbers, with one figure all the way through.",
+"words": [
+{
+"w": "A",
+"f": 3
+},
+{
+"w": "big",
+"f": 7
+},
+{
+"w": "one.",
+"f": 15
+},
+{
+"w": "Let's",
+"f": 35
+},
+{
+"w": "do",
+"f": 40
+},
+{
+"w": "it",
+"f": 43
+},
+{
+"w": "in",
+"f": 46
+},
+{
+"w": "plain",
+"f": 49
+},
+{
+"w": "numbers,",
+"f": 55
+},
+{
+"w": "with",
+"f": 66
+},
+{
+"w": "one",
+"f": 77
+},
+{
+"w": "figure",
+"f": 88
+},
+{
+"w": "all",
+"f": 97
+},
+{
+"w": "the",
+"f": 109
+},
+{
+"w": "way",
+"f": 113
+},
+{
+"w": "through.",
+"f": 118
+}
+],
+"type": "video",
+"file": "clips/wb_04_07.mp4"
+},
+{
+"id": "04-13",
+"scene": 4,
+"startF": 9954,
+"durF": 142,
+"text": "Buffett's fortune at death was about $157 billion, almost all Berkshire",
+"words": [
+{
+"w": "Buffett's",
+"f": 4
+},
+{
+"w": "fortune",
+"f": 11
+},
+{
+"w": "at",
+"f": 16
+},
+{
+"w": "death",
+"f": 20
+},
+{
+"w": "was",
+"f": 30
+},
+{
+"w": "about",
+"f": 37
+},
+{
+"w": "$157",
+"f": 44
+},
+{
+"w": "billion,",
+"f": 67
+},
+{
+"w": "almost",
+"f": 114
+},
+{
+"w": "all",
+"f": 124
+},
+{
+"w": "Berkshire",
+"f": 136
+}
+],
+"type": "gfx",
+"kind": "equation",
+"arg": "1"
+},
+{
+"id": "04-14",
+"scene": 4,
+"startF": 10096,
+"durF": 191,
+"text": "stock. US estate tax is 40 percent at the top rate, above a $15 million exemption.",
+"words": [
+{
+"w": "stock.",
+"f": 3
+},
+{
+"w": "US",
+"f": 37
+},
+{
+"w": "estate",
+"f": 51
+},
+{
+"w": "tax",
+"f": 55
+},
+{
+"w": "is",
+"f": 66
+},
+{
+"w": "40",
+"f": 73
+},
+{
+"w": "percent",
+"f": 84
+},
+{
+"w": "at",
+"f": 94
+},
+{
+"w": "the",
+"f": 100
+},
+{
+"w": "top",
+"f": 104
+},
+{
+"w": "rate,",
+"f": 109
+},
+{
+"w": "above",
+"f": 124
+},
+{
+"w": "a",
+"f": 134
+},
+{
+"w": "$15",
+"f": 139
+},
+{
+"w": "million",
+"f": 149
+},
+{
+"w": "exemption.",
+"f": 159
+}
+],
+"type": "gfx",
+"kind": "equation",
+"arg": "2"
+},
+{
+"id": "04-16",
+"scene": 4,
+"startF": 10287,
+"durF": 154,
+"text": "Apply that rate to $157 billion, and the tax bill would be about $63",
+"words": [
+{
+"w": "Apply",
+"f": 4
+},
+{
+"w": "that",
+"f": 12
+},
+{
+"w": "rate",
+"f": 20
+},
+{
+"w": "to",
+"f": 28
+},
+{
+"w": "$157",
+"f": 33
+},
+{
+"w": "billion,",
+"f": 50
+},
+{
+"w": "and",
+"f": 86
+},
+{
+"w": "the",
+"f": 95
+},
+{
+"w": "tax",
+"f": 99
+},
+{
+"w": "bill",
+"f": 109
+},
+{
+"w": "would",
+"f": 116
+},
+{
+"w": "be",
+"f": 122
+},
+{
+"w": "about",
+"f": 126
+},
+{
+"w": "$63",
+"f": 136
+}
+],
+"type": "gfx",
+"kind": "equation",
+"arg": "3"
+},
+{
+"id": "04-17",
+"scene": 4,
+"startF": 10441,
+"durF": 256,
+"text": "billion. Give the stock to charity instead, and that estate tax bill falls away, because a gift to charity is deductible.",
+"words": [
+{
+"w": "billion.",
+"f": 4
+},
+{
+"w": "Give",
+"f": 52
+},
+{
+"w": "the",
+"f": 66
+},
+{
+"w": "stock",
+"f": 70
+},
+{
+"w": "to",
+"f": 76
+},
+{
+"w": "charity",
+"f": 81
+},
+{
+"w": "instead,",
+"f": 93
+},
+{
+"w": "and",
+"f": 117
+},
+{
+"w": "that",
+"f": 122
+},
+{
+"w": "estate",
+"f": 126
+},
+{
+"w": "tax",
+"f": 135
+},
+{
+"w": "bill",
+"f": 145
+},
+{
+"w": "falls",
+"f": 153
+},
+{
+"w": "away,",
+"f": 160
+},
+{
+"w": "because",
+"f": 171
+},
+{
+"w": "a",
+"f": 187
+},
+{
+"w": "gift",
+"f": 192
+},
+{
+"w": "to",
+"f": 196
+},
+{
+"w": "charity",
+"f": 202
+},
+{
+"w": "is",
+"f": 213
+},
+{
+"w": "deductible.",
+"f": 223
+}
+],
+"type": "gfx",
+"kind": "erase",
+"arg": ""
+},
+{
+"id": "04-19",
+"scene": 4,
+"startF": 10697,
+"durF": 96,
+"text": "The destination is what erases the tax.",
+"words": [
+{
+"w": "The",
+"f": 3
+},
+{
+"w": "destination",
+"f": 9
+},
+{
+"w": "is",
+"f": 24
+},
+{
+"w": "what",
+"f": 41
+},
+{
+"w": "erases",
+"f": 46
+},
+{
+"w": "the",
+"f": 60
+},
+{
+"w": "tax.",
+"f": 66
+}
+],
+"type": "gfx",
+"kind": "kinetic",
+"arg": "The *destination*|erases the tax."
+},
+{
+"id": "04-20",
+"scene": 4,
+"startF": 10793,
+"durF": 140,
+"text": "That's the simple math. But estimates differ, because experts count different things.",
+"words": [
+{
+"w": "That's",
+"f": 3
+},
+{
+"w": "the",
+"f": 12
+},
+{
+"w": "simple",
+"f": 17
+},
+{
+"w": "math.",
+"f": 24
+},
+{
+"w": "But",
+"f": 38
+},
+{
+"w": "estimates",
+"f": 45
+},
+{
+"w": "differ,",
+"f": 55
+},
+{
+"w": "because",
+"f": 65
+},
+{
+"w": "experts",
+"f": 78
+},
+{
+"w": "count",
+"f": 92
+},
+{
+"w": "different",
+"f": 105
+},
+{
+"w": "things.",
+"f": 116
+}
+],
+"type": "gfx",
+"kind": "kinetic",
+"arg": "Estimates *differ.*"
+},
+{
+"id": "04-21",
+"scene": 4,
+"startF": 10933,
+"durF": 216,
+"text": "Law professor Allison Tait put the total lower, at $33 billion to $56 billion, depending on how the shares are sold.",
+"words": [
+{
+"w": "Law",
+"f": 4
+},
+{
+"w": "professor",
+"f": 14
+},
+{
+"w": "Allison",
+"f": 24
+},
+{
+"w": "Tait",
+"f": 37
+},
+{
+"w": "put",
+"f": 51
+},
+{
+"w": "the",
+"f": 58
+},
+{
+"w": "total",
+"f": 62
+},
+{
+"w": "lower,",
+"f": 69
+},
+{
+"w": "at",
+"f": 79
+},
+{
+"w": "$33",
+"f": 94
+},
+{
+"w": "billion",
+"f": 111
+},
+{
+"w": "to",
+"f": 121
+},
+{
+"w": "$56",
+"f": 127
+},
+{
+"w": "billion,",
+"f": 141
+},
+{
+"w": "depending",
+"f": 155
+},
+{
+"w": "on",
+"f": 162
+},
+{
+"w": "how",
+"f": 168
+},
+{
+"w": "the",
+"f": 171
+},
+{
+"w": "shares",
+"f": 175
+},
+{
+"w": "are",
+"f": 180
+},
+{
+"w": "sold.",
+"f": 187
+}
+],
+"type": "gfx",
+"kind": "range",
+"arg": ""
+},
+{
+"id": "04-23",
+"scene": 4,
+"startF": 11149,
+"durF": 145,
+"text": "Either way, we are talking tens of billions, not a rounding error.",
+"words": [
+{
+"w": "Either",
+"f": 3
+},
+{
+"w": "way,",
+"f": 8
+},
+{
+"w": "we",
+"f": 21
+},
+{
+"w": "are",
+"f": 25
+},
+{
+"w": "talking",
+"f": 28
+},
+{
+"w": "tens",
+"f": 39
+},
+{
+"w": "of",
+"f": 52
+},
+{
+"w": "billions,",
+"f": 64
+},
+{
+"w": "not",
+"f": 85
+},
+{
+"w": "a",
+"f": 94
+},
+{
+"w": "rounding",
+"f": 103
+},
+{
+"w": "error.",
+"f": 111
+}
+],
+"type": "gfx",
+"kind": "kinetic",
+"arg": "Tens of *billions.*"
+},
+{
+"id": "04-24",
+"scene": 4,
+"startF": 11294,
+"durF": 159,
+"text": "One thing most coverage gets wrong: capital gains tax isn't the main saving here.",
+"words": [
+{
+"w": "One",
+"f": 3
+},
+{
+"w": "thing",
+"f": 8
+},
+{
+"w": "most",
+"f": 13
+},
+{
+"w": "coverage",
+"f": 23
+},
+{
+"w": "gets",
+"f": 32
+},
+{
+"w": "wrong:",
+"f": 40
+},
+{
+"w": "capital",
+"f": 77
+},
+{
+"w": "gains",
+"f": 77
+},
+{
+"w": "tax",
+"f": 86
+},
+{
+"w": "isn't",
+"f": 97
+},
+{
+"w": "the",
+"f": 113
+},
+{
+"w": "main",
+"f": 119
+},
+{
+"w": "saving",
+"f": 125
+},
+{
+"w": "here.",
+"f": 135
+}
+],
+"type": "video",
+"file": "clips/wb_04_08.mp4"
+},
+{
+"id": "04-25",
+"scene": 4,
+"startF": 11453,
+"durF": 294,
+"text": "Under US law, heirs get a stepped-up basis at death the stock is reset to its value on the day he died so much of the past gain would vanish for tax purposes anyway.",
+"words": [
+{
+"w": "Under",
+"f": 4
+},
+{
+"w": "US",
+"f": 9
+},
+{
+"w": "law,",
+"f": 25
+},
+{
+"w": "heirs",
+"f": 42
+},
+{
+"w": "get",
+"f": 42
+},
+{
+"w": "a",
+"f": 48
+},
+{
+"w": "stepped-up",
+"f": 53
+},
+{
+"w": "basis",
+"f": 68
+},
+{
+"w": "at",
+"f": 77
+},
+{
+"w": "death",
+"f": 85
+},
+{
+"w": "the",
+"f": 102
+},
+{
+"w": "stock",
+"f": 105
+},
+{
+"w": "is",
+"f": 111
+},
+{
+"w": "reset",
+"f": 116
+},
+{
+"w": "to",
+"f": 128
+},
+{
+"w": "its",
+"f": 134
+},
+{
+"w": "value",
+"f": 137
+},
+{
+"w": "on",
+"f": 146
+},
+{
+"w": "the",
+"f": 155
+},
+{
+"w": "day",
+"f": 159
+},
+{
+"w": "he",
+"f": 164
+},
+{
+"w": "died",
+"f": 170
+},
+{
+"w": "so",
+"f": 188
+},
+{
+"w": "much",
+"f": 198
+},
+{
+"w": "of",
+"f": 207
+},
+{
+"w": "the",
+"f": 212
+},
+{
+"w": "past",
+"f": 215
+},
+{
+"w": "gain",
+"f": 222
+},
+{
+"w": "would",
+"f": 229
+},
+{
+"w": "vanish",
+"f": 234
+},
+{
+"w": "for",
+"f": 246
+},
+{
+"w": "tax",
+"f": 253
+},
+{
+"w": "purposes",
+"f": 262
+},
+{
+"w": "anyway.",
+"f": 273
+}
+],
+"type": "gfx",
+"kind": "stepup",
+"arg": ""
+},
+{
+"id": "04-27",
+"scene": 4,
+"startF": 11747,
+"durF": 112,
+"text": "The capital gains saving was real for the gifts he made while alive,",
+"words": [
+{
+"w": "The",
+"f": 4
+},
+{
+"w": "capital",
+"f": 18
+},
+{
+"w": "gains",
+"f": 29
+},
+{
+"w": "saving",
+"f": 36
+},
+{
+"w": "was",
+"f": 46
+},
+{
+"w": "real",
+"f": 53
+},
+{
+"w": "for",
+"f": 62
+},
+{
+"w": "the",
+"f": 69
+},
+{
+"w": "gifts",
+"f": 72
+},
+{
+"w": "he",
+"f": 77
+},
+{
+"w": "made",
+"f": 81
+},
+{
+"w": "while",
+"f": 87
+},
+{
+"w": "alive,",
+"f": 98
+}
+],
+"type": "gfx",
+"kind": "kinetic",
+"arg": "Gifts made|*while alive.*"
+},
+{
+"id": "04-27+when he gave",
+"scene": 4,
+"startF": 11859,
+"durF": 106,
+"text": "when he gave stock that had grown for decades without ever selling it.",
+"words": [
+{
+"w": "when",
+"f": 4
+},
+{
+"w": "he",
+"f": 14
+},
+{
+"w": "gave",
+"f": 18
+},
+{
+"w": "stock",
+"f": 23
+},
+{
+"w": "that",
+"f": 31
+},
+{
+"w": "had",
+"f": 36
+},
+{
+"w": "grown",
+"f": 40
+},
+{
+"w": "for",
+"f": 46
+},
+{
+"w": "decades",
+"f": 52
+},
+{
+"w": "without",
+"f": 62
+},
+{
+"w": "ever",
+"f": 71
+},
+{
+"w": "selling",
+"f": 78
+},
+{
+"w": "it.",
+"f": 85
+}
+],
+"type": "photo",
+"file": "assets/warren-buffett/img/buffett_young_9.jpg",
+"bg": "assets/warren-buffett/bg/buffett_young_9.jpg",
+"portrait": false,
+"move": "in"
+},
+{
+"id": "04-29",
+"scene": 4,
+"startF": 11965,
+"durF": 129,
+"text": "For the money left at death, the big saving is estate tax.",
+"words": [
+{
+"w": "For",
+"f": 3
+},
+{
+"w": "the",
+"f": 7
+},
+{
+"w": "money",
+"f": 10
+},
+{
+"w": "left",
+"f": 13
+},
+{
+"w": "at",
+"f": 20
+},
+{
+"w": "death,",
+"f": 25
+},
+{
+"w": "the",
+"f": 43
+},
+{
+"w": "big",
+"f": 45
+},
+{
+"w": "saving",
+"f": 51
+},
+{
+"w": "is",
+"f": 62
+},
+{
+"w": "estate",
+"f": 75
+},
+{
+"w": "tax.",
+"f": 92
+}
+],
+"type": "gfx",
+"kind": "kinetic",
+"arg": "The big saving:|*estate tax.*"
+},
+{
+"id": "04-30",
+"scene": 4,
+"startF": 12094,
+"durF": 104,
+"text": "Buffett knew all of this. At the Berkshire annual meeting on May 1,",
+"words": [
+{
+"w": "Buffett",
+"f": 4
+},
+{
+"w": "knew",
+"f": 7
+},
+{
+"w": "all",
+"f": 14
+},
+{
+"w": "of",
+"f": 24
+},
+{
+"w": "this.",
+"f": 28
+},
+{
+"w": "At",
+"f": 45
+},
+{
+"w": "the",
+"f": 49
+},
+{
+"w": "Berkshire",
+"f": 54
+},
+{
+"w": "annual",
+"f": 61
+},
+{
+"w": "meeting",
+"f": 71
+},
+{
+"w": "on",
+"f": 81
+},
+{
+"w": "May",
+"f": 87
+},
+{
+"w": "1,",
+"f": 94
+}
+],
+"type": "photo",
+"file": "assets/warren-buffett/img/qwest_center_1.jpg",
+"bg": "assets/warren-buffett/bg/qwest_center_1.jpg",
+"portrait": true,
+"move": "panR"
+},
+{
+"id": "04-31",
+"scene": 4,
+"startF": 12198,
+"durF": 192,
+"text": "2010, a shareholder asked how he could call for higher taxes while planning to give almost all his fortune away.",
+"words": [
+{
+"w": "2010,",
+"f": 4
+},
+{
+"w": "a",
+"f": 29
+},
+{
+"w": "shareholder",
+"f": 30
+},
+{
+"w": "asked",
+"f": 39
+},
+{
+"w": "how",
+"f": 52
+},
+{
+"w": "he",
+"f": 59
+},
+{
+"w": "could",
+"f": 64
+},
+{
+"w": "call",
+"f": 68
+},
+{
+"w": "for",
+"f": 74
+},
+{
+"w": "higher",
+"f": 80
+},
+{
+"w": "taxes",
+"f": 86
+},
+{
+"w": "while",
+"f": 100
+},
+{
+"w": "planning",
+"f": 113
+},
+{
+"w": "to",
+"f": 123
+},
+{
+"w": "give",
+"f": 128
+},
+{
+"w": "almost",
+"f": 133
+},
+{
+"w": "all",
+"f": 142
+},
+{
+"w": "his",
+"f": 152
+},
+{
+"w": "fortune",
+"f": 157
+},
+{
+"w": "away.",
+"f": 164
+}
+],
+"type": "video",
+"file": "clips/wb_04_09.mp4"
+},
+{
+"id": "04-32+Buffett laughed and",
+"scene": 4,
+"startF": 12390,
+"durF": 171,
+"text": "Buffett laughed and said, if you want to give away all your money, it is a terrific tax dodge.",
+"words": [
+{
+"w": "Buffett",
+"f": 4
+},
+{
+"w": "laughed",
+"f": 11
+},
+{
+"w": "and",
+"f": 26
+},
+{
+"w": "said,",
+"f": 37
+},
+{
+"w": "if",
+"f": 54
+},
+{
+"w": "you",
+"f": 56
+},
+{
+"w": "want",
+"f": 60
+},
+{
+"w": "to",
+"f": 64
+},
+{
+"w": "give",
+"f": 67
+},
+{
+"w": "away",
+"f": 70
+},
+{
+"w": "all",
+"f": 76
+},
+{
+"w": "your",
+"f": 82
+},
+{
+"w": "money,",
+"f": 88
+},
+{
+"w": "it",
+"f": 100
+},
+{
+"w": "is",
+"f": 104
+},
+{
+"w": "a",
+"f": 109
+},
+{
+"w": "terrific",
+"f": 115
+},
+{
+"w": "tax",
+"f": 133
+},
+{
+"w": "dodge.",
+"f": 149
+}
+],
+"type": "video",
+"file": "clips/wb_04_10.mp4"
+},
+{
+"id": "(bite)",
+"scene": 4,
+"startF": 12561,
+"durF": 126,
+"text": "",
+"words": [],
+"type": "video",
+"file": "clips/wb_04_11.mp4"
+},
+{
+"id": "04-34",
+"scene": 4,
+"startF": 12687,
+"durF": 217,
+"text": "He added that he had more than $7 billion in unused charitable deductions carried forward on his tax return.",
+"words": [
+{
+"w": "He",
+"f": 13
+},
+{
+"w": "added",
+"f": 18
+},
+{
+"w": "that",
+"f": 25
+},
+{
+"w": "he",
+"f": 31
+},
+{
+"w": "had",
+"f": 35
+},
+{
+"w": "more",
+"f": 41
+},
+{
+"w": "than",
+"f": 47
+},
+{
+"w": "$7",
+"f": 54
+},
+{
+"w": "billion",
+"f": 68
+},
+{
+"w": "in",
+"f": 84
+},
+{
+"w": "unused",
+"f": 100
+},
+{
+"w": "charitable",
+"f": 114
+},
+{
+"w": "deductions",
+"f": 127
+},
+{
+"w": "carried",
+"f": 157
+},
+{
+"w": "forward",
+"f": 162
+},
+{
+"w": "on",
+"f": 171
+},
+{
+"w": "his",
+"f": 178
+},
+{
+"w": "tax",
+"f": 181
+},
+{
+"w": "return.",
+"f": 187
+}
+],
+"type": "video",
+"file": "clips/wb_04_12.mp4"
+},
+{
+"id": "04-36",
+"scene": 4,
+"startF": 12904,
+"durF": 110,
+"text": "He also spent years arguing for a stronger estate tax.",
+"words": [
+{
+"w": "He",
+"f": 4
+},
+{
+"w": "also",
+"f": 9
+},
+{
+"w": "spent",
+"f": 17
+},
+{
+"w": "years",
+"f": 24
+},
+{
+"w": "arguing",
+"f": 37
+},
+{
+"w": "for",
+"f": 50
+},
+{
+"w": "a",
+"f": 59
+},
+{
+"w": "stronger",
+"f": 64
+},
+{
+"w": "estate",
+"f": 74
+},
+{
+"w": "tax.",
+"f": 88
+}
+],
+"type": "photo",
+"file": "assets/warren-buffett/img/us_capitol_1.jpg",
+"bg": "assets/warren-buffett/bg/us_capitol_1.jpg",
+"portrait": false,
+"move": "out"
+},
+{
+"id": "04-37",
+"scene": 4,
+"startF": 13014,
+"durF": 191,
+"text": "In 2007, he told the Senate that dynastic wealth was the enemy of a meritocracy.",
+"words": [
+{
+"w": "In",
+"f": 3
+},
+{
+"w": "2007,",
+"f": 9
+},
+{
+"w": "he",
+"f": 38
+},
+{
+"w": "told",
+"f": 39
+},
+{
+"w": "the",
+"f": 44
+},
+{
+"w": "Senate",
+"f": 50
+},
+{
+"w": "that",
+"f": 56
+},
+{
+"w": "dynastic",
+"f": 70
+},
+{
+"w": "wealth",
+"f": 92
+},
+{
+"w": "was",
+"f": 103
+},
+{
+"w": "the",
+"f": 117
+},
+{
+"w": "enemy",
+"f": 128
+},
+{
+"w": "of",
+"f": 142
+},
+{
+"w": "a",
+"f": 154
+},
+{
+"w": "meritocracy.",
+"f": 158
+}
+],
+"type": "video",
+"file": "clips/wb_04_13.mp4"
+},
+{
+"id": "(bite)",
+"scene": 4,
+"startF": 13205,
+"durF": 143,
+"text": "",
+"words": [],
+"type": "video",
+"file": "clips/wb_04_14.mp4"
+},
+{
+"id": "04-39",
+"scene": 4,
+"startF": 13348,
+"durF": 137,
+"text": "So he used the rules as they are, while calling for the rules to change.",
+"words": [
+{
+"w": "So",
+"f": 14
+},
+{
+"w": "he",
+"f": 21
+},
+{
+"w": "used",
+"f": 31
+},
+{
+"w": "the",
+"f": 38
+},
+{
+"w": "rules",
+"f": 44
+},
+{
+"w": "as",
+"f": 50
+},
+{
+"w": "they",
+"f": 59
+},
+{
+"w": "are,",
+"f": 64
+},
+{
+"w": "while",
+"f": 77
+},
+{
+"w": "calling",
+"f": 82
+},
+{
+"w": "for",
+"f": 90
+},
+{
+"w": "the",
+"f": 96
+},
+{
+"w": "rules",
+"f": 100
+},
+{
+"w": "to",
+"f": 105
+},
+{
+"w": "change.",
+"f": 112
+}
+],
+"type": "gfx",
+"kind": "kinetic",
+"arg": "Used the rules,|calling for them *to change.*"
+},
+{
+"id": "04-40",
+"scene": 4,
+"startF": 13485,
+"durF": 59,
+"text": "That tension is real.",
+"words": [
+{
+"w": "That",
+"f": 4
+},
+{
+"w": "tension",
+"f": 11
+},
+{
+"w": "is",
+"f": 22
+},
+{
+"w": "real.",
+"f": 34
+}
+],
+"type": "photo",
+"file": "assets/warren-buffett/img/buffett_2010s_4.jpg",
+"bg": "assets/warren-buffett/bg/buffett_2010s_4.jpg",
+"portrait": true,
+"move": "panL"
+},
+{
+"id": "04-41",
+"scene": 4,
+"startF": 13544,
+"durF": 102,
+"text": "It does not make the gift fake, and it does not make it pure.",
+"words": [
+{
+"w": "It",
+"f": 4
+},
+{
+"w": "does",
+"f": 8
+},
+{
+"w": "not",
+"f": 12
+},
+{
+"w": "make",
+"f": 16
+},
+{
+"w": "the",
+"f": 20
+},
+{
+"w": "gift",
+"f": 25
+},
+{
+"w": "fake,",
+"f": 30
+},
+{
+"w": "and",
+"f": 52
+},
+{
+"w": "it",
+"f": 55
+},
+{
+"w": "does",
+"f": 58
+},
+{
+"w": "not",
+"f": 62
+},
+{
+"w": "make",
+"f": 68
+},
+{
+"w": "it",
+"f": 73
+},
+{
+"w": "pure.",
+"f": 81
+}
+],
+"type": "gfx",
+"kind": "kinetic",
+"arg": "Not *fake.* Not *pure.*"
+},
+{
+"id": "04-42",
+"scene": 4,
+"startF": 13646,
+"durF": 141,
+"text": "A man who would not spend $3.17 without checking the market left",
+"words": [
+{
+"w": "A",
+"f": 4
+},
+{
+"w": "man",
+"f": 10
+},
+{
+"w": "who",
+"f": 16
+},
+{
+"w": "would",
+"f": 27
+},
+{
+"w": "not",
+"f": 36
+},
+{
+"w": "spend",
+"f": 43
+},
+{
+"w": "$3.17",
+"f": 52
+},
+{
+"w": "without",
+"f": 90
+},
+{
+"w": "checking",
+"f": 106
+},
+{
+"w": "the",
+"f": 117
+},
+{
+"w": "market",
+"f": 122
+},
+{
+"w": "left",
+"f": 129
+}
+],
+"type": "video",
+"file": "clips/wb_04_15.mp4"
+},
+{
+"id": "04-43",
+"scene": 4,
+"startF": 13787,
+"durF": 139,
+"text": "a fortune with a tax bill of about $63 billion attached to it,",
+"words": [
+{
+"w": "a",
+"f": 4
+},
+{
+"w": "fortune",
+"f": 10
+},
+{
+"w": "with",
+"f": 17
+},
+{
+"w": "a",
+"f": 26
+},
+{
+"w": "tax",
+"f": 31
+},
+{
+"w": "bill",
+"f": 38
+},
+{
+"w": "of",
+"f": 45
+},
+{
+"w": "about",
+"f": 51
+},
+{
+"w": "$63",
+"f": 58
+},
+{
+"w": "billion",
+"f": 77
+},
+{
+"w": "attached",
+"f": 103
+},
+{
+"w": "to",
+"f": 123
+},
+{
+"w": "it,",
+"f": 131
+}
+],
+"type": "gfx",
+"kind": "equation",
+"arg": "3"
+},
+{
+"id": "04-44",
+"scene": 4,
+"startF": 13926,
+"durF": 111,
+"text": "and chose the one path that made that bill disappear.",
+"words": [
+{
+"w": "and",
+"f": 3
+},
+{
+"w": "chose",
+"f": 8
+},
+{
+"w": "the",
+"f": 14
+},
+{
+"w": "one",
+"f": 20
+},
+{
+"w": "path",
+"f": 27
+},
+{
+"w": "that",
+"f": 34
+},
+{
+"w": "made",
+"f": 45
+},
+{
+"w": "that",
+"f": 51
+},
+{
+"w": "bill",
+"f": 60
+},
+{
+"w": "disappear.",
+"f": 69
+}
+],
+"type": "gfx",
+"kind": "kinetic",
+"arg": "One path. Made that bill *disappear.*"
+},
+{
+"id": "04-45",
+"scene": 4,
+"startF": 14037,
+"durF": 63,
+"text": "So, did he dodge tax?",
+"words": [
+{
+"w": "So,",
+"f": 3
+},
+{
+"w": "did",
+"f": 30
+},
+{
+"w": "he",
+"f": 31
+},
+{
+"w": "dodge",
+"f": 36
+},
+{
+"w": "tax?",
+"f": 43
+}
+],
+"type": "gfx",
+"kind": "kinetic",
+"arg": "Did he *dodge* tax?"
+},
+{
+"id": "04-46",
+"scene": 4,
+"startF": 14100,
+"durF": 70,
+"text": "In effect, yes. Did he keep the money?",
+"words": [
+{
+"w": "In",
+"f": 3
+},
+{
+"w": "effect,",
+"f": 6
+},
+{
+"w": "yes.",
+"f": 24
+},
+{
+"w": "Did",
+"f": 46
+},
+{
+"w": "he",
+"f": 49
+},
+{
+"w": "keep",
+"f": 52
+},
+{
+"w": "the",
+"f": 56
+},
+{
+"w": "money?",
+"f": 60
+}
+],
+"type": "gfx",
+"kind": "kinetic",
+"arg": "In effect, *yes.*|Keep the money?"
+},
+{
+"id": "04-47",
+"scene": 4,
+"startF": 14170,
+"durF": 126,
+"text": "No. A private foundation cannot pay his children's personal bills.",
+"words": [
+{
+"w": "No.",
+"f": 4
+},
+{
+"w": "A",
+"f": 24
+},
+{
+"w": "private",
+"f": 30
+},
+{
+"w": "foundation",
+"f": 37
+},
+{
+"w": "cannot",
+"f": 52
+},
+{
+"w": "pay",
+"f": 65
+},
+{
+"w": "his",
+"f": 75
+},
+{
+"w": "children's",
+"f": 82
+},
+{
+"w": "personal",
+"f": 98
+},
+{
+"w": "bills.",
+"f": 107
+}
+],
+"type": "gfx",
+"kind": "doc",
+"arg": "f990"
+},
+{
+"id": "04-48",
+"scene": 4,
+"startF": 14296,
+"durF": 143,
+"text": "It must report its grants each year, and it must pay out at least 5 percent of its assets each",
+"words": [
+{
+"w": "It",
+"f": 4
+},
+{
+"w": "must",
+"f": 10
+},
+{
+"w": "report",
+"f": 14
+},
+{
+"w": "its",
+"f": 24
+},
+{
+"w": "grants",
+"f": 29
+},
+{
+"w": "each",
+"f": 38
+},
+{
+"w": "year,",
+"f": 48
+},
+{
+"w": "and",
+"f": 66
+},
+{
+"w": "it",
+"f": 70
+},
+{
+"w": "must",
+"f": 72
+},
+{
+"w": "pay",
+"f": 76
+},
+{
+"w": "out",
+"f": 82
+},
+{
+"w": "at",
+"f": 86
+},
+{
+"w": "least",
+"f": 90
+},
+{
+"w": "5",
+"f": 94
+},
+{
+"w": "percent",
+"f": 106
+},
+{
+"w": "of",
+"f": 117
+},
+{
+"w": "its",
+"f": 123
+},
+{
+"w": "assets",
+"f": 127
+},
+{
+"w": "each",
+"f": 137
+}
+],
+"type": "gfx",
+"kind": "kinetic",
+"arg": "At least *5%*|every year."
+},
+{
+"id": "04-49",
+"scene": 4,
+"startF": 14439,
+"durF": 129,
+"text": "year. His foundations have paid out far more than that in recent years.",
+"words": [
+{
+"w": "year.",
+"f": 4
+},
+{
+"w": "His",
+"f": 28
+},
+{
+"w": "foundations",
+"f": 32
+},
+{
+"w": "have",
+"f": 43
+},
+{
+"w": "paid",
+"f": 51
+},
+{
+"w": "out",
+"f": 57
+},
+{
+"w": "far",
+"f": 65
+},
+{
+"w": "more",
+"f": 73
+},
+{
+"w": "than",
+"f": 81
+},
+{
+"w": "that",
+"f": 87
+},
+{
+"w": "in",
+"f": 91
+},
+{
+"w": "recent",
+"f": 95
+},
+{
+"w": "years.",
+"f": 103
+}
+],
+"type": "video",
+"file": "clips/wb_04_16.mp4"
+},
+{
+"id": "04-50",
+"scene": 4,
+"startF": 14568,
+"durF": 111,
+"text": "That is the line to hold: the tax saving is real,",
+"words": [
+{
+"w": "That",
+"f": 3
+},
+{
+"w": "is",
+"f": 14
+},
+{
+"w": "the",
+"f": 22
+},
+{
+"w": "line",
+"f": 28
+},
+{
+"w": "to",
+"f": 34
+},
+{
+"w": "hold:",
+"f": 39
+},
+{
+"w": "the",
+"f": 62
+},
+{
+"w": "tax",
+"f": 63
+},
+{
+"w": "saving",
+"f": 70
+},
+{
+"w": "is",
+"f": 80
+},
+{
+"w": "real,",
+"f": 87
+}
+],
+"type": "gfx",
+"kind": "kinetic",
+"arg": "The saving is *real.*"
+},
+{
+"id": "04-51",
+"scene": 4,
+"startF": 14679,
+"durF": 77,
+"text": "and the money leaving the family is real, too.",
+"words": [
+{
+"w": "and",
+"f": 3
+},
+{
+"w": "the",
+"f": 6
+},
+{
+"w": "money",
+"f": 9
+},
+{
+"w": "leaving",
+"f": 12
+},
+{
+"w": "the",
+"f": 24
+},
+{
+"w": "family",
+"f": 30
+},
+{
+"w": "is",
+"f": 37
+},
+{
+"w": "real,",
+"f": 45
+},
+{
+"w": "too.",
+"f": 60
+}
+],
+"type": "video",
+"file": "clips/wb_04_17.mp4"
+},
+{
+"id": "04-52",
+"scene": 4,
+"startF": 14756,
+"durF": 108,
+"text": "Both can be true at once. But there is one more twist,",
+"words": [
+{
+"w": "Both",
+"f": 3
+},
+{
+"w": "can",
+"f": 6
+},
+{
+"w": "be",
+"f": 12
+},
+{
+"w": "true",
+"f": 16
+},
+{
+"w": "at",
+"f": 22
+},
+{
+"w": "once.",
+"f": 26
+},
+{
+"w": "But",
+"f": 54
+},
+{
+"w": "there",
+"f": 58
+},
+{
+"w": "is",
+"f": 64
+},
+{
+"w": "one",
+"f": 67
+},
+{
+"w": "more",
+"f": 78
+},
+{
+"w": "twist,",
+"f": 87
+}
+],
+"type": "photo",
+"file": "assets/warren-buffett/img/buffett_2010s_6.jpg",
+"bg": "assets/warren-buffett/bg/buffett_2010s_6.jpg",
+"portrait": true,
+"move": "in"
+},
+{
+"id": "04-53",
+"scene": 4,
+"startF": 14864,
+"durF": 134,
+"text": "and it is the one that changed who got his gifts in his last year.",
+"words": [
+{
+"w": "and",
+"f": 3
+},
+{
+"w": "it",
+"f": 6
+},
+{
+"w": "is",
+"f": 9
+},
+{
+"w": "the",
+"f": 13
+},
+{
+"w": "one",
+"f": 17
+},
+{
+"w": "that",
+"f": 22
+},
+{
+"w": "changed",
+"f": 30
+},
+{
+"w": "who",
+"f": 43
+},
+{
+"w": "got",
+"f": 57
+},
+{
+"w": "his",
+"f": 65
+},
+{
+"w": "gifts",
+"f": 73
+},
+{
+"w": "in",
+"f": 82
+},
+{
+"w": "his",
+"f": 92
+},
+{
+"w": "last",
+"f": 97
+},
+{
+"w": "year.",
+"f": 104
+}
+],
+"type": "video",
+"file": "clips/wb_04_18.mp4"
+},
+{
+"id": "(chapter)",
+"scene": 5,
+"startF": 14998,
+"durF": 60,
+"text": "The Gates Break",
+"words": [],
+"type": "pre",
+"file": "clips/wb_pre_chapter_05.mp4"
+},
+{
+"id": "05-01",
+"scene": 5,
+"startF": 15058,
+"durF": 96,
+"text": "For 20 years, the Gates Foundation got",
+"words": [
+{
+"w": "For",
+"f": 22
+},
+{
+"w": "20",
+"f": 22
+},
+{
+"w": "years,",
+"f": 41
+},
+{
+"w": "the",
+"f": 64
+},
+{
+"w": "Gates",
+"f": 68
+},
+{
+"w": "Foundation",
+"f": 74
+},
+{
+"w": "got",
+"f": 88
+}
+],
+"type": "photo",
+"file": "assets/warren-buffett/img/gates_foundation_hq_9.jpg",
+"bg": "assets/warren-buffett/bg/gates_foundation_hq_9.jpg",
+"portrait": false,
+"move": "panR"
+},
+{
+"id": "05-01+the largest share",
+"scene": 5,
+"startF": 15154,
+"durF": 54,
+"text": "the largest share of Buffett's",
+"words": [
+{
+"w": "the",
+"f": 4
+},
+{
+"w": "largest",
+"f": 9
+},
+{
+"w": "share",
+"f": 24
+},
+{
+"w": "of",
+"f": 37
+},
+{
+"w": "Buffett's",
+"f": 46
+}
+],
+"type": "photo",
+"file": "assets/warren-buffett/img/bill_gates_3.jpg",
+"bg": "assets/warren-buffett/bg/bill_gates_3.jpg",
+"portrait": true,
+"move": "out"
+},
+{
+"id": "05-02",
+"scene": 5,
+"startF": 15208,
+"durF": 137,
+"text": "giving. More than $47 billion since 2006,",
+"words": [
+{
+"w": "giving.",
+"f": 4
+},
+{
+"w": "More",
+"f": 24
+},
+{
+"w": "than",
+"f": 29
+},
+{
+"w": "$47",
+"f": 36
+},
+{
+"w": "billion",
+"f": 66
+},
+{
+"w": "since",
+"f": 81
+},
+{
+"w": "2006,",
+"f": 103
+}
+],
+"type": "gfx",
+"kind": "gates47",
+"arg": ""
+},
+{
+"id": "05-03",
+"scene": 5,
+"startF": 15345,
+"durF": 33,
+"text": "for vaccines,",
+"words": [
+{
+"w": "for",
+"f": 4
+},
+{
+"w": "vaccines,",
+"f": 9
+}
+],
+"type": "video",
+"file": "clips/wb_05_01.mp4"
+},
+{
+"id": "05-03+malaria,",
+"scene": 5,
+"startF": 15378,
+"durF": 97,
+"text": "malaria, tuberculosis, and HIV work.",
+"words": [
+{
+"w": "malaria,",
+"f": 4
+},
+{
+"w": "tuberculosis,",
+"f": 43
+},
+{
+"w": "and",
+"f": 55
+},
+{
+"w": "HIV",
+"f": 56
+},
+{
+"w": "work.",
+"f": 68
+}
+],
+"type": "video",
+"file": "clips/wb_05_02.mp4"
+},
+{
+"id": "05-04",
+"scene": 5,
+"startF": 15475,
+"durF": 77,
+"text": "That money went outside the family,",
+"words": [
+{
+"w": "That",
+"f": 3
+},
+{
+"w": "money",
+"f": 12
+},
+{
+"w": "went",
+"f": 23
+},
+{
+"w": "outside",
+"f": 34
+},
+{
+"w": "the",
+"f": 55
+},
+{
+"w": "family,",
+"f": 63
+}
+],
+"type": "photo",
+"file": "assets/warren-buffett/img/melinda_gates_0.jpg",
+"bg": "assets/warren-buffett/bg/melinda_gates_0.jpg",
+"portrait": true,
+"move": "panL"
+},
+{
+"id": "05-04+to a foundation",
+"scene": 5,
+"startF": 15552,
+"durF": 95,
+"text": "to a foundation he did not control.",
+"words": [
+{
+"w": "to",
+"f": 4
+},
+{
+"w": "a",
+"f": 9
+},
+{
+"w": "foundation",
+"f": 13
+},
+{
+"w": "he",
+"f": 26
+},
+{
+"w": "did",
+"f": 35
+},
+{
+"w": "not",
+"f": 40
+},
+{
+"w": "control.",
+"f": 46
+}
+],
+"type": "photo",
+"file": "assets/warren-buffett/img/bill_gates_2.jpg",
+"bg": "assets/warren-buffett/bg/bill_gates_2.jpg",
+"portrait": true,
+"move": "in"
+},
+{
+"id": "05-05",
+"scene": 5,
+"startF": 15647,
+"durF": 107,
+"text": "For years, Buffett played bridge online most evenings,",
+"words": [
+{
+"w": "For",
+"f": 4
+},
+{
+"w": "years,",
+"f": 11
+},
+{
+"w": "Buffett",
+"f": 36
+},
+{
+"w": "played",
+"f": 40
+},
+{
+"w": "bridge",
+"f": 50
+},
+{
+"w": "online",
+"f": 63
+},
+{
+"w": "most",
+"f": 77
+},
+{
+"w": "evenings,",
+"f": 89
+}
+],
+"type": "video",
+"file": "clips/wb_05_03.mp4"
+},
+{
+"id": "05-06",
+"scene": 5,
+"startF": 15754,
+"durF": 99,
+"text": "often with Gates, who called him his favourite partner.",
+"words": [
+{
+"w": "often",
+"f": 3
+},
+{
+"w": "with",
+"f": 10
+},
+{
+"w": "Gates,",
+"f": 17
+},
+{
+"w": "who",
+"f": 34
+},
+{
+"w": "called",
+"f": 37
+},
+{
+"w": "him",
+"f": 43
+},
+{
+"w": "his",
+"f": 48
+},
+{
+"w": "favourite",
+"f": 54
+},
+{
+"w": "partner.",
+"f": 68
+}
+],
+"type": "video",
+"file": "clips/wb_05_04.mp4"
+},
+{
+"id": "05-07",
+"scene": 5,
+"startF": 15853,
+"durF": 63,
+"text": "Buffett said no two hands were ever the same.",
+"words": [
+{
+"w": "Buffett",
+"f": 4
+},
+{
+"w": "said",
+"f": 9
+},
+{
+"w": "no",
+"f": 16
+},
+{
+"w": "two",
+"f": 25
+},
+{
+"w": "hands",
+"f": 31
+},
+{
+"w": "were",
+"f": 39
+},
+{
+"w": "ever",
+"f": 45
+},
+{
+"w": "the",
+"f": 53
+},
+{
+"w": "same.",
+"f": 58
+}
+],
+"type": "photo",
+"file": "assets/warren-buffett/img/buffett_gates_bridge_1.jpg",
+"bg": "assets/warren-buffett/bg/buffett_gates_bridge_1.jpg",
+"portrait": false,
+"move": "panR"
+},
+{
+"id": "05-08",
+"scene": 5,
+"startF": 15916,
+"durF": 157,
+"text": "It was how he spent his evenings, and who he spent them with.",
+"words": [
+{
+"w": "It",
+"f": 3
+},
+{
+"w": "was",
+"f": 18
+},
+{
+"w": "how",
+"f": 24
+},
+{
+"w": "he",
+"f": 31
+},
+{
+"w": "spent",
+"f": 38
+},
+{
+"w": "his",
+"f": 46
+},
+{
+"w": "evenings,",
+"f": 52
+},
+{
+"w": "and",
+"f": 75
+},
+{
+"w": "who",
+"f": 86
+},
+{
+"w": "he",
+"f": 96
+},
+{
+"w": "spent",
+"f": 100
+},
+{
+"w": "them",
+"f": 106
+},
+{
+"w": "with.",
+"f": 112
+}
+],
+"type": "video",
+"file": "clips/wb_05_05.mp4"
+},
+{
+"id": "(black)",
+"scene": 5,
+"startF": 16073,
+"durF": 30,
+"text": "",
+"words": [],
+"type": "black"
+},
+{
+"id": "05-08",
+"scene": 5,
+"startF": 16103,
+"durF": 31,
+"text": "",
+"words": [],
+"type": "video",
+"file": "clips/wb_05_06.mp4"
+},
+{
+"id": "05-09",
+"scene": 5,
+"startF": 16134,
+"durF": 80,
+"text": "Then, in July 2026,",
+"words": [
+{
+"w": "Then,",
+"f": 4
+},
+{
+"w": "in",
+"f": 13
+},
+{
+"w": "July",
+"f": 24
+},
+{
+"w": "2026,",
+"f": 34
+}
+],
+"type": "photo",
+"file": "assets/warren-buffett/img/gates_foundation_hq_6.jpg",
+"bg": "assets/warren-buffett/bg/gates_foundation_hq_6.jpg",
+"portrait": false,
+"move": "out"
+},
+{
+"id": "05-09+Gates got nothing.",
+"scene": 5,
+"startF": 16214,
+"durF": 63,
+"text": "Gates got nothing.",
+"words": [
+{
+"w": "Gates",
+"f": 4
+},
+{
+"w": "got",
+"f": 6
+},
+{
+"w": "nothing.",
+"f": 23
+}
+],
+"type": "gfx",
+"kind": "kinetic",
+"arg": "Gates got *nothing.*"
+},
+{
+"id": "05-10",
+"scene": 5,
+"startF": 16277,
+"durF": 131,
+"text": "Buffett sent about $6 billion to the four family foundations instead.",
+"words": [
+{
+"w": "Buffett",
+"f": 4
+},
+{
+"w": "sent",
+"f": 4
+},
+{
+"w": "about",
+"f": 11
+},
+{
+"w": "$6",
+"f": 17
+},
+{
+"w": "billion",
+"f": 32
+},
+{
+"w": "to",
+"f": 47
+},
+{
+"w": "the",
+"f": 66
+},
+{
+"w": "four",
+"f": 70
+},
+{
+"w": "family",
+"f": 76
+},
+{
+"w": "foundations",
+"f": 85
+},
+{
+"w": "instead.",
+"f": 105
+}
+],
+"type": "gfx",
+"kind": "four",
+"arg": ""
+},
+{
+"id": "05-11",
+"scene": 5,
+"startF": 16408,
+"durF": 345,
+"text": "In November, he sent another $5.5 billion to the same four. The biggest share went to the foundation named for his late wife, Susan. The rest was split three ways.",
+"words": [
+{
+"w": "In",
+"f": 4
+},
+{
+"w": "November,",
+"f": 11
+},
+{
+"w": "he",
+"f": 30
+},
+{
+"w": "sent",
+"f": 35
+},
+{
+"w": "another",
+"f": 40
+},
+{
+"w": "$5.5",
+"f": 54
+},
+{
+"w": "billion",
+"f": 88
+},
+{
+"w": "to",
+"f": 94
+},
+{
+"w": "the",
+"f": 112
+},
+{
+"w": "same",
+"f": 117
+},
+{
+"w": "four.",
+"f": 122
+},
+{
+"w": "The",
+"f": 144
+},
+{
+"w": "biggest",
+"f": 151
+},
+{
+"w": "share",
+"f": 162
+},
+{
+"w": "went",
+"f": 171
+},
+{
+"w": "to",
+"f": 181
+},
+{
+"w": "the",
+"f": 184
+},
+{
+"w": "foundation",
+"f": 188
+},
+{
+"w": "named",
+"f": 199
+},
+{
+"w": "for",
+"f": 210
+},
+{
+"w": "his",
+"f": 217
+},
+{
+"w": "late",
+"f": 220
+},
+{
+"w": "wife,",
+"f": 228
+},
+{
+"w": "Susan.",
+"f": 242
+},
+{
+"w": "The",
+"f": 264
+},
+{
+"w": "rest",
+"f": 269
+},
+{
+"w": "was",
+"f": 277
+},
+{
+"w": "split",
+"f": 286
+},
+{
+"w": "three",
+"f": 293
+},
+{
+"w": "ways.",
+"f": 301
+}
+],
+"type": "pre",
+"file": "clips/wb_pre_sharetable.mp4"
+},
+{
+"id": "05-14",
+"scene": 5,
+"startF": 16753,
+"durF": 116,
+"text": "Why? Here's what's on the record, and what isn't.",
+"words": [
+{
+"w": "Why?",
+"f": 3
+},
+{
+"w": "Here's",
+"f": 33
+},
+{
+"w": "what's",
+"f": 47
+},
+{
+"w": "on",
+"f": 52
+},
+{
+"w": "the",
+"f": 56
+},
+{
+"w": "record,",
+"f": 60
+},
+{
+"w": "and",
+"f": 77
+},
+{
+"w": "what",
+"f": 79
+},
+{
+"w": "isn't.",
+"f": 87
+}
+],
+"type": "gfx",
+"kind": "kinetic",
+"arg": "What's *on the record.*"
+},
+{
+"id": "05-15",
+"scene": 5,
+"startF": 16869,
+"durF": 307,
+"text": "CNN reported, citing the Wall Street Journal, that Buffett held back his usual Gates donation while outside lawyers reviewed the foundation's ties to Jeffrey Epstein.",
+"words": [
+{
+"w": "CNN",
+"f": 4
+},
+{
+"w": "reported,",
+"f": 8
+},
+{
+"w": "citing",
+"f": 28
+},
+{
+"w": "the",
+"f": 35
+},
+{
+"w": "Wall",
+"f": 41
+},
+{
+"w": "Street",
+"f": 46
+},
+{
+"w": "Journal,",
+"f": 52
+},
+{
+"w": "that",
+"f": 76
+},
+{
+"w": "Buffett",
+"f": 77
+},
+{
+"w": "held",
+"f": 88
+},
+{
+"w": "back",
+"f": 97
+},
+{
+"w": "his",
+"f": 106
+},
+{
+"w": "usual",
+"f": 113
+},
+{
+"w": "Gates",
+"f": 127
+},
+{
+"w": "donation",
+"f": 136
+},
+{
+"w": "while",
+"f": 149
+},
+{
+"w": "outside",
+"f": 164
+},
+{
+"w": "lawyers",
+"f": 184
+},
+{
+"w": "reviewed",
+"f": 196
+},
+{
+"w": "the",
+"f": 209
+},
+{
+"w": "foundation's",
+"f": 215
+},
+{
+"w": "ties",
+"f": 234
+},
+{
+"w": "to",
+"f": 240
+},
+{
+"w": "Jeffrey",
+"f": 248
+},
+{
+"w": "Epstein.",
+"f": 257
+}
+],
+"type": "gfx",
+"kind": "headline",
+"arg": "CNN|Buffett held back his usual Gates donation while lawyers reviewed the foundation's ties to Jeffrey Epstein.|report"
+},
+{
+"id": "05-17",
+"scene": 5,
+"startF": 17176,
+"durF": 34,
+"text": "Buffett told CNBC",
+"words": [
+{
+"w": "Buffett",
+"f": 4
+},
+{
+"w": "told",
+"f": 16
+},
+{
+"w": "CNBC",
+"f": 23
+}
+],
+"type": "photo",
+"file": "assets/warren-buffett/img/buffett_cnbc_7.jpg",
+"bg": "assets/warren-buffett/bg/buffett_cnbc_7.jpg",
+"portrait": false,
+"move": "panL"
+},
+{
+"id": "05-17+in a March",
+"scene": 5,
+"startF": 17210,
+"durF": 105,
+"text": "in a March 2026 interview that he was no longer",
+"words": [
+{
+"w": "in",
+"f": 3
+},
+{
+"w": "a",
+"f": 24
+},
+{
+"w": "March",
+"f": 28
+},
+{
+"w": "2026",
+"f": 33
+},
+{
+"w": "interview",
+"f": 59
+},
+{
+"w": "that",
+"f": 71
+},
+{
+"w": "he",
+"f": 84
+},
+{
+"w": "was",
+"f": 86
+},
+{
+"w": "no",
+"f": 90
+},
+{
+"w": "longer",
+"f": 99
+}
+],
+"type": "photo",
+"file": "assets/warren-buffett/img/buffett_2010s_8.jpg",
+"bg": "assets/warren-buffett/bg/buffett_2010s_8.jpg",
+"portrait": true,
+"move": "in"
+},
+{
+"id": "05-18",
+"scene": 5,
+"startF": 17315,
+"durF": 144,
+"text": "speaking to Gates, and that until it gets cleared up, he did not think it made sense to",
+"words": [
+{
+"w": "speaking",
+"f": 4
+},
+{
+"w": "to",
+"f": 14
+},
+{
+"w": "Gates,",
+"f": 21
+},
+{
+"w": "and",
+"f": 43
+},
+{
+"w": "that",
+"f": 47
+},
+{
+"w": "until",
+"f": 51
+},
+{
+"w": "it",
+"f": 66
+},
+{
+"w": "gets",
+"f": 71
+},
+{
+"w": "cleared",
+"f": 77
+},
+{
+"w": "up,",
+"f": 85
+},
+{
+"w": "he",
+"f": 103
+},
+{
+"w": "did",
+"f": 105
+},
+{
+"w": "not",
+"f": 109
+},
+{
+"w": "think",
+"f": 116
+},
+{
+"w": "it",
+"f": 122
+},
+{
+"w": "made",
+"f": 127
+},
+{
+"w": "sense",
+"f": 132
+},
+{
+"w": "to",
+"f": 140
+}
+],
+"type": "video",
+"file": "clips/wb_05_07.mp4"
+},
+{
+"id": "05-19",
+"scene": 5,
+"startF": 17459,
+"durF": 42,
+"text": "do a lot of talking. He also said he had never met Epstein, and he did not want to be called to testify.",
+"words": [
+{
+"w": "do",
+"f": 3
+},
+{
+"w": "a",
+"f": 7
+},
+{
+"w": "lot",
+"f": 11
+},
+{
+"w": "of",
+"f": 18
+},
+{
+"w": "talking.",
+"f": 21
+}
+],
+"type": "gfx",
+"kind": "headline",
+"arg": "CNBC|He never met Epstein. He did not want to testify.|report"
+},
+{
+"id": "(bite)",
+"scene": 5,
+"startF": 17501,
+"durF": 156,
+"text": "",
+"words": [],
+"type": "gfx",
+"kind": "quote",
+"arg": "Until it gets cleared up, I just don't think it makes sense to do a lot of talking.|Warren Buffett|CNBC · March 2026"
+},
+{
+"id": "05-19",
+"scene": 5,
+"startF": 17657,
+"durF": 135,
+"text": "",
+"words": [
+{
+"w": "He",
+"f": 22
+},
+{
+"w": "also",
+"f": 27
+},
+{
+"w": "said",
+"f": 32
+},
+{
+"w": "he",
+"f": 40
+},
+{
+"w": "had",
+"f": 45
+},
+{
+"w": "never",
+"f": 48
+},
+{
+"w": "met",
+"f": 56
+},
+{
+"w": "Epstein,",
+"f": 63
+},
+{
+"w": "and",
+"f": 85
+},
+{
+"w": "he",
+"f": 91
+},
+{
+"w": "did",
+"f": 95
+},
+{
+"w": "not",
+"f": 100
+},
+{
+"w": "want",
+"f": 106
+},
+{
+"w": "to",
+"f": 110
+},
+{
+"w": "be",
+"f": 112
+},
+{
+"w": "called",
+"f": 115
+},
+{
+"w": "to",
+"f": 121
+},
+{
+"w": "testify.",
+"f": 125
+}
+],
+"type": "gfx",
+"kind": "headline",
+"arg": "CNBC|He never met Epstein. He did not want to testify.|report"
+},
+{
+"id": "05-21",
+"scene": 5,
+"startF": 17792,
+"durF": 133,
+"text": "He said he did not regret his past donations to Gates.",
+"words": [
+{
+"w": "He",
+"f": 4
+},
+{
+"w": "said",
+"f": 23
+},
+{
+"w": "he",
+"f": 28
+},
+{
+"w": "did",
+"f": 34
+},
+{
+"w": "not",
+"f": 38
+},
+{
+"w": "regret",
+"f": 44
+},
+{
+"w": "his",
+"f": 55
+},
+{
+"w": "past",
+"f": 61
+},
+{
+"w": "donations",
+"f": 68
+},
+{
+"w": "to",
+"f": 80
+},
+{
+"w": "Gates.",
+"f": 90
+}
+],
+"type": "video",
+"file": "clips/wb_05_08.mp4"
+},
+{
+"id": "05-22",
+"scene": 5,
+"startF": 17925,
+"durF": 179,
+"text": "Gates has said his relationship with Epstein was a huge mistake, and he has denied personal wrongdoing.",
+"words": [
+{
+"w": "Gates",
+"f": 4
+},
+{
+"w": "has",
+"f": 12
+},
+{
+"w": "said",
+"f": 18
+},
+{
+"w": "his",
+"f": 24
+},
+{
+"w": "relationship",
+"f": 30
+},
+{
+"w": "with",
+"f": 43
+},
+{
+"w": "Epstein",
+"f": 53
+},
+{
+"w": "was",
+"f": 62
+},
+{
+"w": "a",
+"f": 72
+},
+{
+"w": "huge",
+"f": 83
+},
+{
+"w": "mistake,",
+"f": 93
+},
+{
+"w": "and",
+"f": 121
+},
+{
+"w": "he",
+"f": 123
+},
+{
+"w": "has",
+"f": 126
+},
+{
+"w": "denied",
+"f": 130
+},
+{
+"w": "personal",
+"f": 140
+},
+{
+"w": "wrongdoing.",
+"f": 153
+}
+],
+"type": "gfx",
+"kind": "headline",
+"arg": "GATES|His relationship with Epstein was a huge mistake. He denies personal wrongdoing.|denial"
+},
+{
+"id": "(bite)",
+"scene": 5,
+"startF": 18104,
+"durF": 258,
+"text": "",
+"words": [],
+"type": "gfx",
+"kind": "quote",
+"arg": "I apologize to other people who are drawn into this because of the mistake that I made. I did nothing illicit. I saw nothing illicit.|Bill Gates|Gates Foundation town hall, 2026 (as broadcast)"
+},
+{
+"id": "05-22",
+"scene": 5,
+"startF": 18362,
+"durF": 33,
+"text": "",
+"words": [],
+"type": "gfx",
+"kind": "headline",
+"arg": "GATES|His relationship with Epstein was a huge mistake. He denies personal wrongdoing.|denial"
+},
+{
+"id": "05-24",
+"scene": 5,
+"startF": 18395,
+"durF": 143,
+"text": "Buffett's own July note stressed a different point: his children were ready to take on",
+"words": [
+{
+"w": "Buffett's",
+"f": 4
+},
+{
+"w": "own",
+"f": 12
+},
+{
+"w": "July",
+"f": 20
+},
+{
+"w": "note",
+"f": 30
+},
+{
+"w": "stressed",
+"f": 41
+},
+{
+"w": "a",
+"f": 53
+},
+{
+"w": "different",
+"f": 61
+},
+{
+"w": "point:",
+"f": 68
+},
+{
+"w": "his",
+"f": 92
+},
+{
+"w": "children",
+"f": 95
+},
+{
+"w": "were",
+"f": 105
+},
+{
+"w": "ready",
+"f": 120
+},
+{
+"w": "to",
+"f": 128
+},
+{
+"w": "take",
+"f": 135
+},
+{
+"w": "on",
+"f": 140
+}
+],
+"type": "video",
+"file": "clips/wb_05_09.mp4"
+},
+{
+"id": "05-25",
+"scene": 5,
+"startF": 18538,
+"durF": 99,
+"text": "the work. A friendship can cool, and a plan can change,",
+"words": [
+{
+"w": "the",
+"f": 3
+},
+{
+"w": "work.",
+"f": 7
+},
+{
+"w": "A",
+"f": 36
+},
+{
+"w": "friendship",
+"f": 39
+},
+{
+"w": "can",
+"f": 48
+},
+{
+"w": "cool,",
+"f": 57
+},
+{
+"w": "and",
+"f": 66
+},
+{
+"w": "a",
+"f": 75
+},
+{
+"w": "plan",
+"f": 78
+},
+{
+"w": "can",
+"f": 85
+},
+{
+"w": "change,",
+"f": 93
+}
+],
+"type": "photo",
+"file": "assets/warren-buffett/img/gates_buffett_9.jpg",
+"bg": "assets/warren-buffett/bg/gates_buffett_9.jpg",
+"portrait": false,
+"move": "panR"
+},
+{
+"id": "05-26",
+"scene": 5,
+"startF": 18637,
+"durF": 406,
+"text": "at the same time. One thing to be clear on: Gates was never going to get money from his estate. The 2006 pledge was for gifts while he was alive. What changed in 2026 was those lifetime gifts.",
+"words": [
+{
+"w": "at",
+"f": 4
+},
+{
+"w": "the",
+"f": 8
+},
+{
+"w": "same",
+"f": 12
+},
+{
+"w": "time.",
+"f": 16
+},
+{
+"w": "One",
+"f": 52
+},
+{
+"w": "thing",
+"f": 58
+},
+{
+"w": "to",
+"f": 63
+},
+{
+"w": "be",
+"f": 66
+},
+{
+"w": "clear",
+"f": 70
+},
+{
+"w": "on:",
+"f": 77
+},
+{
+"w": "Gates",
+"f": 104
+},
+{
+"w": "was",
+"f": 107
+},
+{
+"w": "never",
+"f": 116
+},
+{
+"w": "going",
+"f": 127
+},
+{
+"w": "to",
+"f": 135
+},
+{
+"w": "get",
+"f": 139
+},
+{
+"w": "money",
+"f": 144
+},
+{
+"w": "from",
+"f": 150
+},
+{
+"w": "his",
+"f": 157
+},
+{
+"w": "estate.",
+"f": 162
+},
+{
+"w": "The",
+"f": 187
+},
+{
+"w": "2006",
+"f": 192
+},
+{
+"w": "pledge",
+"f": 210
+},
+{
+"w": "was",
+"f": 222
+},
+{
+"w": "for",
+"f": 231
+},
+{
+"w": "gifts",
+"f": 235
+},
+{
+"w": "while",
+"f": 247
+},
+{
+"w": "he",
+"f": 256
+},
+{
+"w": "was",
+"f": 261
+},
+{
+"w": "alive.",
+"f": 264
+},
+{
+"w": "What",
+"f": 287
+},
+{
+"w": "changed",
+"f": 296
+},
+{
+"w": "in",
+"f": 307
+},
+{
+"w": "2026",
+"f": 318
+},
+{
+"w": "was",
+"f": 341
+},
+{
+"w": "those",
+"f": 350
+},
+{
+"w": "lifetime",
+"f": 356
+},
+{
+"w": "gifts.",
+"f": 374
+}
+],
+"type": "gfx",
+"kind": "timeline",
+"arg": ""
+},
+{
+"id": "05-29",
+"scene": 5,
+"startF": 19043,
+"durF": 138,
+"text": "Everything left now goes, through the trust, to the four family foundations.",
+"words": [
+{
+"w": "Everything",
+"f": 4
+},
+{
+"w": "left",
+"f": 13
+},
+{
+"w": "now",
+"f": 21
+},
+{
+"w": "goes,",
+"f": 31
+},
+{
+"w": "through",
+"f": 39
+},
+{
+"w": "the",
+"f": 53
+},
+{
+"w": "trust,",
+"f": 57
+},
+{
+"w": "to",
+"f": 66
+},
+{
+"w": "the",
+"f": 73
+},
+{
+"w": "four",
+"f": 77
+},
+{
+"w": "family",
+"f": 85
+},
+{
+"w": "foundations.",
+"f": 95
+}
+],
+"type": "gfx",
+"kind": "flow",
+"arg": "4"
+},
+{
+"id": "05-30",
+"scene": 5,
+"startF": 19181,
+"durF": 86,
+"text": "That is why the headline needs a second sentence.",
+"words": [
+{
+"w": "That",
+"f": 4
+},
+{
+"w": "is",
+"f": 16
+},
+{
+"w": "why",
+"f": 23
+},
+{
+"w": "the",
+"f": 29
+},
+{
+"w": "headline",
+"f": 33
+},
+{
+"w": "needs",
+"f": 43
+},
+{
+"w": "a",
+"f": 50
+},
+{
+"w": "second",
+"f": 57
+},
+{
+"w": "sentence.",
+"f": 63
+}
+],
+"type": "gfx",
+"kind": "kinetic",
+"arg": "A second *sentence.*"
+},
+{
+"id": "05-31",
+"scene": 5,
+"startF": 19267,
+"durF": 78,
+"text": "He promised 99 percent to philanthropy,",
+"words": [
+{
+"w": "He",
+"f": 3
+},
+{
+"w": "promised",
+"f": 10
+},
+{
+"w": "99",
+"f": 19
+},
+{
+"w": "percent",
+"f": 42
+},
+{
+"w": "to",
+"f": 52
+},
+{
+"w": "philanthropy,",
+"f": 58
+}
+],
+"type": "photo",
+"file": "assets/warren-buffett/img/gates_buffett_5.jpg",
+"bg": "assets/warren-buffett/bg/gates_buffett_5.jpg",
+"portrait": true,
+"move": "out"
+},
+{
+"id": "05-31+and he kept",
+"scene": 5,
+"startF": 19345,
+"durF": 64,
+"text": "and he kept giving while alive.",
+"words": [
+{
+"w": "and",
+"f": 3
+},
+{
+"w": "he",
+"f": 9
+},
+{
+"w": "kept",
+"f": 13
+},
+{
+"w": "giving",
+"f": 20
+},
+{
+"w": "while",
+"f": 30
+},
+{
+"w": "alive.",
+"f": 38
+}
+],
+"type": "photo",
+"file": "assets/warren-buffett/img/buffett_2010s_5.jpg",
+"bg": "assets/warren-buffett/bg/buffett_2010s_5.jpg",
+"portrait": true,
+"move": "panL"
+},
+{
+"id": "05-32",
+"scene": 5,
+"startF": 19409,
+"durF": 75,
+"text": "He did not finish the job before he died.",
+"words": [
+{
+"w": "He",
+"f": 3
+},
+{
+"w": "did",
+"f": 9
+},
+{
+"w": "not",
+"f": 12
+},
+{
+"w": "finish",
+"f": 19
+},
+{
+"w": "the",
+"f": 28
+},
+{
+"w": "job",
+"f": 33
+},
+{
+"w": "before",
+"f": 41
+},
+{
+"w": "he",
+"f": 50
+},
+{
+"w": "died.",
+"f": 56
+}
+],
+"type": "photo",
+"file": "assets/warren-buffett/img/buffett_recent_7.jpg",
+"bg": "assets/warren-buffett/bg/buffett_recent_7.jpg",
+"portrait": true,
+"move": "in"
+},
+{
+"id": "05-33",
+"scene": 5,
+"startF": 19484,
+"durF": 111,
+"text": "He left a trust, a deadline December 31,",
+"words": [
+{
+"w": "He",
+"f": 4
+},
+{
+"w": "left",
+"f": 13
+},
+{
+"w": "a",
+"f": 21
+},
+{
+"w": "trust,",
+"f": 30
+},
+{
+"w": "a",
+"f": 53
+},
+{
+"w": "deadline",
+"f": 57
+},
+{
+"w": "December",
+"f": 85
+},
+{
+"w": "31,",
+"f": 92
+}
+],
+"type": "gfx",
+"kind": "kinetic",
+"arg": "A trust. A deadline.|*December 31, 2034.*"
+},
+{
+"id": "05-34",
+"scene": 5,
+"startF": 19595,
+"durF": 239,
+"text": "2034 and three children who, under the 2024 plan, must agree on how to finish it.",
+"words": [
+{
+"w": "2034",
+"f": 4
+},
+{
+"w": "and",
+"f": 40
+},
+{
+"w": "three",
+"f": 48
+},
+{
+"w": "children",
+"f": 59
+},
+{
+"w": "who,",
+"f": 70
+},
+{
+"w": "under",
+"f": 89
+},
+{
+"w": "the",
+"f": 97
+},
+{
+"w": "2024",
+"f": 102
+},
+{
+"w": "plan,",
+"f": 119
+},
+{
+"w": "must",
+"f": 143
+},
+{
+"w": "agree",
+"f": 153
+},
+{
+"w": "on",
+"f": 169
+},
+{
+"w": "how",
+"f": 180
+},
+{
+"w": "to",
+"f": 186
+},
+{
+"w": "finish",
+"f": 189
+},
+{
+"w": "it.",
+"f": 196
+}
+],
+"type": "gfx",
+"kind": "silhouettes",
+"arg": "reveal|MUST AGREE",
+"photos": [
+"assets/warren-buffett/img/susie_buffett_3.jpg",
+"assets/warren-buffett/img/howard_g_buffett_2.jpg",
+"assets/warren-buffett/img/peter_buffett_6.jpg"
+]
+},
+{
+"id": "06-01",
+"scene": 6,
+"startF": 19834,
+"durF": 335,
+"text": "So, was the 99 percent claim true? As a promise, yes. As a plan, yes. As a finished fact on the day he died, no.",
+"words": [
+{
+"w": "So,",
+"f": 4
+},
+{
+"w": "was",
+"f": 28
+},
+{
+"w": "the",
+"f": 35
+},
+{
+"w": "99",
+"f": 45
+},
+{
+"w": "percent",
+"f": 79
+},
+{
+"w": "claim",
+"f": 96
+},
+{
+"w": "true?",
+"f": 105
+},
+{
+"w": "As",
+"f": 136
+},
+{
+"w": "a",
+"f": 141
+},
+{
+"w": "promise,",
+"f": 145
+},
+{
+"w": "yes.",
+"f": 169
+},
+{
+"w": "As",
+"f": 189
+},
+{
+"w": "a",
+"f": 192
+},
+{
+"w": "plan,",
+"f": 197
+},
+{
+"w": "yes.",
+"f": 221
+},
+{
+"w": "As",
+"f": 246
+},
+{
+"w": "a",
+"f": 250
+},
+{
+"w": "finished",
+"f": 258
+},
+{
+"w": "fact",
+"f": 265
+},
+{
+"w": "on",
+"f": 279
+},
+{
+"w": "the",
+"f": 288
+},
+{
+"w": "day",
+"f": 291
+},
+{
+"w": "he",
+"f": 295
+},
+{
+"w": "died,",
+"f": 300
+},
+{
+"w": "no.",
+"f": 320
+}
+],
+"type": "gfx",
+"kind": "verdict",
+"arg": ""
+},
+{
+"id": "06-05",
+"scene": 6,
+"startF": 20169,
+"durF": 229,
+"text": "Not yet. About $157 billion was still in his name on December 1, 2026.",
+"words": [
+{
+"w": "Not",
+"f": 4
+},
+{
+"w": "yet.",
+"f": 9
+},
+{
+"w": "About",
+"f": 33
+},
+{
+"w": "$157",
+"f": 38
+},
+{
+"w": "billion",
+"f": 60
+},
+{
+"w": "was",
+"f": 87
+},
+{
+"w": "still",
+"f": 110
+},
+{
+"w": "in",
+"f": 124
+},
+{
+"w": "his",
+"f": 132
+},
+{
+"w": "name",
+"f": 138
+},
+{
+"w": "on",
+"f": 148
+},
+{
+"w": "December",
+"f": 157
+},
+{
+"w": "1,",
+"f": 165
+},
+{
+"w": "2026.",
+"f": 188
+}
+],
+"type": "gfx",
+"kind": "big157",
+"arg": "caption"
+},
+{
+"id": "06-07",
+"scene": 6,
+"startF": 20398,
+"durF": 55,
+"text": "What happens next will decide",
+"words": [
+{
+"w": "What",
+"f": 4
+},
+{
+"w": "happens",
+"f": 10
+},
+{
+"w": "next",
+"f": 19
+},
+{
+"w": "will",
+"f": 37
+},
+{
+"w": "decide",
+"f": 49
+}
+],
+"type": "photo",
+"file": "assets/warren-buffett/img/berkshire_meeting_7.jpg",
+"bg": "assets/warren-buffett/bg/berkshire_meeting_7.jpg",
+"portrait": false,
+"move": "panR"
+},
+{
+"id": "06-07+how history reads",
+"scene": 6,
+"startF": 20453,
+"durF": 78,
+"text": "how history reads that headline.",
+"words": [
+{
+"w": "how",
+"f": 4
+},
+{
+"w": "history",
+"f": 14
+},
+{
+"w": "reads",
+"f": 27
+},
+{
+"w": "that",
+"f": 44
+},
+{
+"w": "headline.",
+"f": 52
+}
+],
+"type": "video",
+"file": "clips/wb_06_01.mp4"
+},
+{
+"id": "06-08",
+"scene": 6,
+"startF": 20531,
+"durF": 113,
+"text": "If his children give the money away fast, in large amounts,",
+"words": [
+{
+"w": "If",
+"f": 3
+},
+{
+"w": "his",
+"f": 11
+},
+{
+"w": "children",
+"f": 15
+},
+{
+"w": "give",
+"f": 27
+},
+{
+"w": "the",
+"f": 39
+},
+{
+"w": "money",
+"f": 44
+},
+{
+"w": "away",
+"f": 48
+},
+{
+"w": "fast,",
+"f": 59
+},
+{
+"w": "in",
+"f": 83
+},
+{
+"w": "large",
+"f": 86
+},
+{
+"w": "amounts,",
+"f": 96
+}
+],
+"type": "video",
+"file": "clips/wb_06_02.mp4"
+},
+{
+"id": "06-09",
+"scene": 6,
+"startF": 20644,
+"durF": 153,
+"text": "to health, food, education, and women's programs, the headline will look right.",
+"words": [
+{
+"w": "to",
+"f": 4
+},
+{
+"w": "health,",
+"f": 7
+},
+{
+"w": "food,",
+"f": 28
+},
+{
+"w": "education,",
+"f": 45
+},
+{
+"w": "and",
+"f": 65
+},
+{
+"w": "women's",
+"f": 68
+},
+{
+"w": "programs,",
+"f": 79
+},
+{
+"w": "the",
+"f": 105
+},
+{
+"w": "headline",
+"f": 109
+},
+{
+"w": "will",
+"f": 119
+},
+{
+"w": "look",
+"f": 127
+},
+{
+"w": "right.",
+"f": 132
+}
+],
+"type": "video",
+"file": "clips/wb_06_03.mp4"
+},
+{
+"id": "06-10",
+"scene": 6,
+"startF": 20797,
+"durF": 138,
+"text": "If they move slowly, or fight, or hold the money in the foundations,",
+"words": [
+{
+"w": "If",
+"f": 4
+},
+{
+"w": "they",
+"f": 12
+},
+{
+"w": "move",
+"f": 16
+},
+{
+"w": "slowly,",
+"f": 22
+},
+{
+"w": "or",
+"f": 51
+},
+{
+"w": "fight,",
+"f": 54
+},
+{
+"w": "or",
+"f": 79
+},
+{
+"w": "hold",
+"f": 81
+},
+{
+"w": "the",
+"f": 91
+},
+{
+"w": "money",
+"f": 97
+},
+{
+"w": "in",
+"f": 102
+},
+{
+"w": "the",
+"f": 108
+},
+{
+"w": "foundations,",
+"f": 111
+}
+],
+"type": "video",
+"file": "clips/wb_06_04.mp4"
+},
+{
+"id": "06-11",
+"scene": 6,
+"startF": 20935,
+"durF": 107,
+"text": "the headline will look like a wish, not a fact.",
+"words": [
+{
+"w": "the",
+"f": 4
+},
+{
+"w": "headline",
+"f": 9
+},
+{
+"w": "will",
+"f": 19
+},
+{
+"w": "look",
+"f": 27
+},
+{
+"w": "like",
+"f": 33
+},
+{
+"w": "a",
+"f": 38
+},
+{
+"w": "wish,",
+"f": 43
+},
+{
+"w": "not",
+"f": 62
+},
+{
+"w": "a",
+"f": 70
+},
+{
+"w": "fact.",
+"f": 74
+}
+],
+"type": "gfx",
+"kind": "kinetic",
+"arg": "A wish,|not a *fact.*"
+},
+{
+"id": "06-12",
+"scene": 6,
+"startF": 21042,
+"durF": 232,
+"text": "His last public note was not about money. It was about kindness. He wrote that much of his good fortune came from people who were kind",
+"words": [
+{
+"w": "His",
+"f": 4
+},
+{
+"w": "last",
+"f": 11
+},
+{
+"w": "public",
+"f": 23
+},
+{
+"w": "note",
+"f": 34
+},
+{
+"w": "was",
+"f": 43
+},
+{
+"w": "not",
+"f": 53
+},
+{
+"w": "about",
+"f": 66
+},
+{
+"w": "money.",
+"f": 74
+},
+{
+"w": "It",
+"f": 94
+},
+{
+"w": "was",
+"f": 97
+},
+{
+"w": "about",
+"f": 100
+},
+{
+"w": "kindness.",
+"f": 106
+},
+{
+"w": "He",
+"f": 138
+},
+{
+"w": "wrote",
+"f": 142
+},
+{
+"w": "that",
+"f": 146
+},
+{
+"w": "much",
+"f": 152
+},
+{
+"w": "of",
+"f": 160
+},
+{
+"w": "his",
+"f": 166
+},
+{
+"w": "good",
+"f": 169
+},
+{
+"w": "fortune",
+"f": 176
+},
+{
+"w": "came",
+"f": 190
+},
+{
+"w": "from",
+"f": 199
+},
+{
+"w": "people",
+"f": 206
+},
+{
+"w": "who",
+"f": 215
+},
+{
+"w": "were",
+"f": 221
+},
+{
+"w": "kind",
+"f": 225
+}
+],
+"type": "gfx",
+"kind": "doc",
+"arg": "kindness"
+},
+{
+"id": "06-14",
+"scene": 6,
+"startF": 21274,
+"durF": 81,
+"text": "to him and expected nothing in return.",
+"words": [
+{
+"w": "to",
+"f": 3
+},
+{
+"w": "him",
+"f": 10
+},
+{
+"w": "and",
+"f": 15
+},
+{
+"w": "expected",
+"f": 27
+},
+{
+"w": "nothing",
+"f": 39
+},
+{
+"w": "in",
+"f": 49
+},
+{
+"w": "return.",
+"f": 57
+}
+],
+"type": "video",
+"file": "clips/wb_06_05.mp4"
+},
+{
+"id": "06-15",
+"scene": 6,
+"startF": 21355,
+"durF": 103,
+"text": "He asked readers to thank one of those people in their own life.",
+"words": [
+{
+"w": "He",
+"f": 3
+},
+{
+"w": "asked",
+"f": 9
+},
+{
+"w": "readers",
+"f": 15
+},
+{
+"w": "to",
+"f": 25
+},
+{
+"w": "thank",
+"f": 34
+},
+{
+"w": "one",
+"f": 40
+},
+{
+"w": "of",
+"f": 50
+},
+{
+"w": "those",
+"f": 55
+},
+{
+"w": "people",
+"f": 61
+},
+{
+"w": "in",
+"f": 69
+},
+{
+"w": "their",
+"f": 76
+},
+{
+"w": "own",
+"f": 80
+},
+{
+"w": "life.",
+"f": 85
+}
+],
+"type": "video",
+"file": "clips/wb_06_06.mp4"
+},
+{
+"id": "06-16",
+"scene": 6,
+"startF": 21458,
+"durF": 119,
+"text": "Better yet, he wrote, be a benefactor for someone else.",
+"words": [
+{
+"w": "Better",
+"f": 4
+},
+{
+"w": "yet,",
+"f": 9
+},
+{
+"w": "he",
+"f": 20
+},
+{
+"w": "wrote,",
+"f": 20
+},
+{
+"w": "be",
+"f": 34
+},
+{
+"w": "a",
+"f": 45
+},
+{
+"w": "benefactor",
+"f": 51
+},
+{
+"w": "for",
+"f": 69
+},
+{
+"w": "someone",
+"f": 77
+},
+{
+"w": "else.",
+"f": 87
+}
+],
+"type": "gfx",
+"kind": "quote",
+"arg": "Be a benefactor for someone else.|Warren Buffett|November 2026"
+},
+{
+"id": "06-17",
+"scene": 6,
+"startF": 21577,
+"durF": 97,
+"text": "He lived in the same house for 68 years.",
+"words": [
+{
+"w": "He",
+"f": 4
+},
+{
+"w": "lived",
+"f": 8
+},
+{
+"w": "in",
+"f": 15
+},
+{
+"w": "the",
+"f": 21
+},
+{
+"w": "same",
+"f": 25
+},
+{
+"w": "house",
+"f": 33
+},
+{
+"w": "for",
+"f": 43
+},
+{
+"w": "68",
+"f": 54
+},
+{
+"w": "years.",
+"f": 70
+}
+],
+"type": "photo",
+"file": "assets/warren-buffett/img/buffett_house_3.jpg",
+"bg": "assets/warren-buffett/bg/buffett_house_3.jpg",
+"portrait": false,
+"move": "out"
+},
+{
+"id": "06-18",
+"scene": 6,
+"startF": 21674,
+"durF": 78,
+"text": "He ate the same breakfast for decades.",
+"words": [
+{
+"w": "He",
+"f": 3
+},
+{
+"w": "ate",
+"f": 6
+},
+{
+"w": "the",
+"f": 9
+},
+{
+"w": "same",
+"f": 15
+},
+{
+"w": "breakfast",
+"f": 24
+},
+{
+"w": "for",
+"f": 35
+},
+{
+"w": "decades.",
+"f": 47
+}
+],
+"type": "photo",
+"file": "assets/warren-buffett/img/buffett_mcdonalds_1.jpg",
+"bg": "assets/warren-buffett/bg/buffett_mcdonalds_1.jpg",
+"portrait": true,
+"move": "panL"
+},
+{
+"id": "06-19",
+"scene": 6,
+"startF": 21752,
+"durF": 192,
+"text": "He gave away about $66 billion while he was alive, and he left the rest with a date on it.",
+"words": [
+{
+"w": "He",
+"f": 3
+},
+{
+"w": "gave",
+"f": 8
+},
+{
+"w": "away",
+"f": 12
+},
+{
+"w": "about",
+"f": 21
+},
+{
+"w": "$66",
+"f": 32
+},
+{
+"w": "billion",
+"f": 54
+},
+{
+"w": "while",
+"f": 72
+},
+{
+"w": "he",
+"f": 90
+},
+{
+"w": "was",
+"f": 95
+},
+{
+"w": "alive,",
+"f": 99
+},
+{
+"w": "and",
+"f": 110
+},
+{
+"w": "he",
+"f": 128
+},
+{
+"w": "left",
+"f": 131
+},
+{
+"w": "the",
+"f": 135
+},
+{
+"w": "rest",
+"f": 141
+},
+{
+"w": "with",
+"f": 150
+},
+{
+"w": "a",
+"f": 159
+},
+{
+"w": "date",
+"f": 162
+},
+{
+"w": "on",
+"f": 167
+},
+{
+"w": "it.",
+"f": 173
+}
+],
+"type": "gfx",
+"kind": "split",
+"arg": "$66B|given while alive||$157B|left with a date"
+},
+{
+"id": "06-21",
+"scene": 6,
+"startF": 21944,
+"durF": 86,
+"text": "The money is not gone. It is waiting.",
+"words": [
+{
+"w": "The",
+"f": 3
+},
+{
+"w": "money",
+"f": 6
+},
+{
+"w": "is",
+"f": 11
+},
+{
+"w": "not",
+"f": 20
+},
+{
+"w": "gone.",
+"f": 28
+},
+{
+"w": "It",
+"f": 50
+},
+{
+"w": "is",
+"f": 51
+},
+{
+"w": "waiting.",
+"f": 55
+}
+],
+"type": "photo",
+"file": "assets/warren-buffett/img/buffett_recent_4.jpg",
+"bg": "assets/warren-buffett/bg/buffett_recent_4.jpg",
+"portrait": false,
+"move": "in"
+},
+{
+"id": "06-22",
+"scene": 6,
+"startF": 22030,
+"durF": 298,
+"text": "And now, for the first time in 60 years, Warren Buffett is not the one deciding what happens to it.",
+"words": [
+{
+"w": "And",
+"f": 3
+},
+{
+"w": "now,",
+"f": 7
+},
+{
+"w": "for",
+"f": 17
+},
+{
+"w": "the",
+"f": 21
+},
+{
+"w": "first",
+"f": 24
+},
+{
+"w": "time",
+"f": 34
+},
+{
+"w": "in",
+"f": 45
+},
+{
+"w": "60",
+"f": 51
+},
+{
+"w": "years,",
+"f": 63
+},
+{
+"w": "Warren",
+"f": 94
+},
+{
+"w": "Buffett",
+"f": 96
+},
+{
+"w": "is",
+"f": 105
+},
+{
+"w": "not",
+"f": 116
+},
+{
+"w": "the",
+"f": 126
+},
+{
+"w": "one",
+"f": 131
+},
+{
+"w": "deciding",
+"f": 138
+},
+{
+"w": "what",
+"f": 150
+},
+{
+"w": "happens",
+"f": 160
+},
+{
+"w": "to",
+"f": 168
+},
+{
+"w": "it.",
+"f": 176
+}
+],
+"type": "gfx",
+"kind": "final",
+"arg": "",
+"photo": "assets/warren-buffett/img/buffett_recent_4.jpg"
+},
+{
+"id": "(endscreen)",
+"scene": 6,
+"startF": 22328,
+"durF": 600,
+"text": "",
+"words": [],
+"type": "gfx",
+"kind": "endscreen",
+"arg": ""
+}
+],
+"overlays": [
+{
+"kind": "name",
+"startF": 11,
+"durF": 46,
+"text": "Warren Buffett",
+"role": "Investor · Omaha"
+},
+{
+"kind": "stat",
+"startF": 579,
+"durF": 116,
+"text": "$47B|to the Gates Foundation",
+"landF": 12
+},
+{
+"kind": "tag",
+"startF": 702,
+"durF": 110,
+"text": "His family"
+},
+{
+"kind": "tag",
+"startF": 1762,
+"durF": 112,
+"text": "2006"
+},
+{
+"kind": "tag",
+"startF": 1914,
+"durF": 90,
+"text": "The Giving Pledge · 2010"
+},
+{
+"kind": "tag",
+"startF": 2671,
+"durF": 33,
+"text": "Omaha · 1930"
+},
+{
+"kind": "name",
+"startF": 2762,
+"durF": 63,
+"text": "Howard H. Buffett",
+"role": "His father · stockbroker, congressman"
+},
+{
+"kind": "name",
+"startF": 2836,
+"durF": 77,
+"text": "Benjamin Graham",
+"role": "His teacher · Columbia"
+},
+{
+"kind": "name",
+"startF": 2924,
+"durF": 50,
+"text": "Charlie Munger",
+"role": "Partner from 1959"
+},
+{
+"kind": "tag",
+"startF": 3096,
+"durF": 91,
+"text": "1965"
+},
+{
+"kind": "tag",
+"startF": 3398,
+"durF": 80,
+"text": "Omaha"
+},
+{
+"kind": "tag",
+"startF": 4690,
+"durF": 108,
+"text": "July 2026"
+},
+{
+"kind": "tag",
+"startF": 5116,
+"durF": 79,
+"text": "Nov 16, 2026"
+},
+{
+"kind": "name",
+"startF": 6123,
+"durF": 28,
+"text": "Susan Thompson Buffett",
+"role": "His first wife · 1932–2004"
+},
+{
+"kind": "name",
+"startF": 6264,
+"durF": 70,
+"text": "Susie Buffett",
+"role": "Sherwood Foundation"
+},
+{
+"kind": "name",
+"startF": 6463,
+"durF": 92,
+"text": "Howard G. Buffett",
+"role": "Howard G. Buffett Foundation"
+},
+{
+"kind": "name",
+"startF": 6671,
+"durF": 49,
+"text": "Peter Buffett",
+"role": "NoVo Foundation"
+},
+{
+"kind": "tag",
+"startF": 7101,
+"durF": 106,
+"text": "2024"
+},
+{
+"kind": "stat",
+"startF": 8618,
+"durF": 72,
+"text": "$31,500|1958",
+"landF": 12
+},
+{
+"kind": "prices",
+"startF": 8828,
+"durF": 150,
+"prices": [
+[
+"$2.61",
+0
+],
+[
+"$2.95",
+42
+],
+[
+"$3.17",
+105
+]
+]
+},
+{
+"kind": "name",
+"startF": 10942,
+"durF": 96,
+"text": "Allison Tait",
+"role": "Law professor"
+},
+{
+"kind": "tag",
+"startF": 12099,
+"durF": 96,
+"text": "May 1, 2010"
+},
+{
+"kind": "stat",
+"startF": 12693,
+"durF": 208,
+"text": "$7B+|unused deductions",
+"landF": 12
+},
+{
+"kind": "tag",
+"startF": 13018,
+"durF": 184,
+"text": "Nov 14, 2007"
+},
+{
+"kind": "stat",
+"startF": 13652,
+"durF": 132,
+"text": "$3.17|",
+"landF": 46
+},
+{
+"kind": "tag",
+"startF": 16138,
+"durF": 73,
+"text": "July 2026"
+},
+{
+"kind": "stat",
+"startF": 16283,
+"durF": 122,
+"text": "$6B|July 2026",
+"landF": 12
+},
+{
+"kind": "tag",
+"startF": 17181,
+"durF": 26,
+"text": "CNBC · March 2026"
+},
+{
+"kind": "stat",
+"startF": 21583,
+"durF": 88,
+"text": "68 years|same house",
+"landF": 12
+},
+{
+"kind": "tag",
+"startF": 21948,
+"durF": 79,
+"text": "1930–2026"
+}
+],
+"voice": [
+{
+"file": "audio/n/Chunk1.wav",
+"startF": 6,
+"fromF": 0,
+"durF": 1552
+},
+{
+"file": "audio/n/Chunk2.wav",
+"startF": 1642,
+"fromF": 0,
+"durF": 2329
+},
+{
+"file": "audio/n/Chunk3.wav",
+"startF": 4055,
+"fromF": 0,
+"durF": 4367
+},
+{
+"file": "audio/n/Chunk4.wav",
+"startF": 8507,
+"fromF": 0,
+"durF": 4050
+},
+{
+"file": "audio/n/Chunk4.wav",
+"startF": 12693,
+"fromF": 4049,
+"durF": 509
+},
+{
+"file": "audio/n/Chunk4.wav",
+"startF": 13354,
+"fromF": 4557,
+"durF": 1633
+},
+{
+"file": "audio/n/Chunk5.wav",
+"startF": 15080,
+"fromF": 9,
+"durF": 985
+},
+{
+"file": "audio/n/Chunk5.wav",
+"startF": 16109,
+"fromF": 993,
+"durF": 1389
+},
+{
+"file": "audio/n/Chunk5.wav",
+"startF": 17663,
+"fromF": 2380,
+"durF": 437
+},
+{
+"file": "audio/n/Chunk5.wav",
+"startF": 18368,
+"fromF": 2816,
+"durF": 1441
+},
+{
+"file": "audio/n/Chunk6.wav",
+"startF": 19838,
+"fromF": 0,
+"durF": 2383
+},
+{
+"file": "audio/wb_bites/tax_dodge.wav",
+"startF": 12567,
+"fromF": 0,
+"durF": 115,
+"bite": "tax_dodge"
+},
+{
+"file": "audio/wb_bites/dynastic.wav",
+"startF": 13211,
+"fromF": 0,
+"durF": 131,
+"bite": "dynastic"
+},
+{
+"file": "audio/wb_bites/cleared_up.wav",
+"startF": 17507,
+"fromF": 0,
+"durF": 145,
+"bite": "cleared_up"
+},
+{
+"file": "audio/wb_bites/gates_denial.wav",
+"startF": 18110,
+"fromF": 0,
+"durF": 247,
+"bite": "gates_denial"
+}
+],
+"music": [
+{
+"file": "audio/n/01_investigations.mp3",
+"startF": 0,
+"durF": 1587,
+"offF": 0,
+"name": "Investigations",
+"keys": [
+[
+0.0,
+0.26
+],
+[
+12.25,
+0.26
+],
+[
+12.5,
+0.06
+],
+[
+14.04,
+0.06
+],
+[
+14.54,
+0.26
+],
+[
+51.89,
+0.26
+],
+[
+52.89,
+0.0
+]
+],
+"fadeInF": 15,
+"fadeOutF": 24
+},
+{
+"file": "audio/n/02_cleansoul.mp3",
+"startF": 1569,
+"durF": 1030,
+"offF": 0,
+"name": "Clean Soul",
+"keys": [
+[
+52.29,
+0.0
+],
+[
+53.29,
+0.06
+],
+[
+53.59,
+0.64
+],
+[
+54.29,
+0.64
+],
+[
+54.89,
+0.26
+],
+[
+85.84,
+0.26
+],
+[
+86.64,
+0.0
+]
+],
+"fadeInF": 9,
+"fadeOutF": 24
+},
+{
+"file": "audio/n/03_deliberatethought.mp3",
+"startF": 2563,
+"durF": 1434,
+"offF": 0,
+"name": "Deliberate Thought",
+"keys": [
+[
+85.44,
+0.0
+],
+[
+86.24,
+0.26
+],
+[
+132.33,
+0.26
+],
+[
+133.23,
+0.0
+]
+],
+"fadeInF": 24,
+"fadeOutF": 27
+},
+{
+"file": "audio/n/04_longroadahead.mp3",
+"startF": 3982,
+"durF": 3642,
+"offF": 0,
+"name": "Long Road Ahead",
+"keys": [
+[
+132.73,
+0.0
+],
+[
+133.73,
+0.06
+],
+[
+134.03,
+0.64
+],
+[
+134.73,
+0.64
+],
+[
+135.33,
+0.26
+],
+[
+254.143,
+0.26
+]
+],
+"fadeInF": 9,
+"fadeOutF": 36
+},
+{
+"file": "audio/n/04_longroadahead.mp3",
+"startF": 7588,
+"durF": 861,
+"offF": 3464,
+"name": "Long Road Ahead",
+"keys": [
+[
+252.943,
+0.26
+],
+[
+280.73,
+0.26
+],
+[
+281.63,
+0.0
+]
+],
+"fadeInF": 36,
+"fadeOutF": 30
+},
+{
+"file": "audio/n/05_carefree.mp3",
+"startF": 8434,
+"durF": 1222,
+"offF": 0,
+"name": "Carefree",
+"keys": [
+[
+281.13,
+0.0
+],
+[
+282.13,
+0.06
+],
+[
+282.43,
+0.64
+],
+[
+283.13,
+0.64
+],
+[
+283.73,
+0.28
+],
+[
+321.06,
+0.28
+],
+[
+321.86,
+0.0
+]
+],
+"fadeInF": 9,
+"fadeOutF": 24
+},
+{
+"file": "audio/n/06_hiddenagenda.mp3",
+"startF": 9635,
+"durF": 3306,
+"offF": 0,
+"name": "Hidden Agenda",
+"keys": [
+[
+321.16,
+0.0
+],
+[
+321.76,
+0.26
+],
+[
+418.55,
+0.26
+],
+[
+418.85,
+0.16
+],
+[
+422.7,
+0.16
+],
+[
+423.1,
+0.26
+],
+[
+431.381,
+0.26
+]
+],
+"fadeInF": 9,
+"fadeOutF": 36
+},
+{
+"file": "audio/n/06_hiddenagenda.mp3",
+"startF": 12905,
+"durF": 2108,
+"offF": 1853,
+"name": "Hidden Agenda",
+"keys": [
+[
+430.181,
+0.26
+],
+[
+440.02,
+0.26
+],
+[
+440.32,
+0.16
+],
+[
+444.72,
+0.16
+],
+[
+445.12,
+0.26
+],
+[
+499.53,
+0.26
+],
+[
+500.43,
+0.0
+]
+],
+"fadeInF": 36,
+"fadeOutF": 30
+},
+{
+"file": "audio/n/07_wistfulharp.mp3",
+"startF": 14998,
+"durF": 1084,
+"offF": 0,
+"name": "Wistful Harp",
+"keys": [
+[
+499.93,
+0.0
+],
+[
+500.93,
+0.06
+],
+[
+501.23,
+0.64
+],
+[
+501.93,
+0.64
+],
+[
+502.53,
+0.26
+],
+[
+535.18,
+0.26
+],
+[
+536.08,
+0.0
+]
+],
+"fadeInF": 9,
+"fadeOutF": 27
+},
+{
+"file": "audio/n/08_lightlessdawn.mp3",
+"startF": 16097,
+"durF": 3738,
+"offF": 0,
+"name": "Lightless Dawn",
+"keys": [
+[
+536.58,
+0.0
+],
+[
+537.38,
+0.24
+],
+[
+561.82,
+0.24
+],
+[
+562.42,
+0.14
+],
+[
+583.23,
+0.14
+],
+[
+583.53,
+0.16
+],
+[
+588.38,
+0.16
+],
+[
+588.78,
+0.14
+],
+[
+603.3,
+0.14
+],
+[
+603.6,
+0.16
+],
+[
+611.85,
+0.16
+],
+[
+612.25,
+0.14
+],
+[
+612.65,
+0.14
+],
+[
+613.85,
+0.24
+],
+[
+660.26,
+0.24
+],
+[
+661.16,
+0.0
+]
+],
+"fadeInF": 18,
+"fadeOutF": 27
+},
+{
+"file": "audio/n/09_heartbreaking.mp3",
+"startF": 19814,
+"durF": 2532,
+"offF": 0,
+"name": "Heartbreaking",
+"keys": [
+[
+660.46,
+0.0
+],
+[
+661.26,
+0.26
+],
+[
+739.05,
+0.26
+],
+[
+741.05,
+0.6
+],
+[
+744.25,
+0.6
+],
+[
+744.85,
+0.0
+]
+],
+"fadeInF": 24,
+"fadeOutF": 18
+},
+{
+"file": "audio/n/02_cleansoul.mp3",
+"startF": 22316,
+"durF": 612,
+"offF": 4500,
+"name": "Clean Soul",
+"keys": [
+[
+743.85,
+0.0
+],
+[
+745.75,
+0.7
+],
+[
+756.25,
+0.7
+],
+[
+764.25,
+0.0
+]
+],
+"fadeInF": 12,
+"fadeOutF": 3
+}
+],
+"sfx": [
+{
+"file": "assets/warren-buffett/sfx/riser.mp3",
+"startF": 145,
+"durF": 180,
+"vol": 0.12,
+"name": "riser"
+},
+{
+"file": "assets/warren-buffett/sfx/thud.mp3",
+"startF": 264,
+"durF": 31,
+"vol": 0.25,
+"name": "thud"
+},
+{
+"file": "assets/warren-buffett/sfx/tick.mp3",
+"startF": 373,
+"durF": 7,
+"vol": 0.12,
+"name": "tick"
+},
+{
+"file": "assets/warren-buffett/sfx/tick.mp3",
+"startF": 591,
+"durF": 7,
+"vol": 0.06,
+"name": "tick"
+},
+{
+"file": "assets/warren-buffett/sfx/clock.mp3",
+"startF": 1338,
+"durF": 91,
+"vol": 0.08,
+"name": "clock"
+},
+{
+"file": "assets/warren-buffett/sfx/whoosh.mp3",
+"startF": 1597,
+"durF": 29,
+"vol": 0.2,
+"name": "whoosh"
+},
+{
+"file": "assets/warren-buffett/sfx/piano_note.mp3",
+"startF": 1599,
+"durF": 75,
+"vol": 0.18,
+"name": "piano_note"
+},
+{
+"file": "assets/warren-buffett/sfx/paper.mp3",
+"startF": 2079,
+"durF": 87,
+"vol": 0.14,
+"name": "paper"
+},
+{
+"file": "assets/warren-buffett/sfx/whoosh.mp3",
+"startF": 2362,
+"durF": 29,
+"vol": 0.07,
+"name": "whoosh"
+},
+{
+"file": "assets/warren-buffett/sfx/paper.mp3",
+"startF": 3543,
+"durF": 87,
+"vol": 0.1,
+"name": "paper"
+},
+{
+"file": "assets/warren-buffett/sfx/whoosh.mp3",
+"startF": 4010,
+"durF": 29,
+"vol": 0.2,
+"name": "whoosh"
+},
+{
+"file": "assets/warren-buffett/sfx/piano_note.mp3",
+"startF": 4012,
+"durF": 75,
+"vol": 0.18,
+"name": "piano_note"
+},
+{
+"file": "assets/warren-buffett/sfx/paper.mp3",
+"startF": 4125,
+"durF": 87,
+"vol": 0.14,
+"name": "paper"
+},
+{
+"file": "assets/warren-buffett/sfx/whoosh.mp3",
+"startF": 4412,
+"durF": 29,
+"vol": 0.07,
+"name": "whoosh"
+},
+{
+"file": "assets/warren-buffett/sfx/whoosh.mp3",
+"startF": 4478,
+"durF": 29,
+"vol": 0.07,
+"name": "whoosh"
+},
+{
+"file": "assets/warren-buffett/sfx/paper.mp3",
+"startF": 4687,
+"durF": 87,
+"vol": 0.14,
+"name": "paper"
+},
+{
+"file": "assets/warren-buffett/sfx/clock.mp3",
+"startF": 4919,
+"durF": 120,
+"vol": 0.08,
+"name": "clock"
+},
+{
+"file": "assets/warren-buffett/sfx/paper.mp3",
+"startF": 5046,
+"durF": 87,
+"vol": 0.14,
+"name": "paper"
+},
+{
+"file": "assets/warren-buffett/sfx/whoosh.mp3",
+"startF": 5261,
+"durF": 29,
+"vol": 0.07,
+"name": "whoosh"
+},
+{
+"file": "assets/warren-buffett/sfx/whoosh.mp3",
+"startF": 5715,
+"durF": 29,
+"vol": 0.07,
+"name": "whoosh"
+},
+{
+"file": "assets/warren-buffett/sfx/clock.mp3",
+"startF": 7216,
+"durF": 120,
+"vol": 0.08,
+"name": "clock"
+},
+{
+"file": "assets/warren-buffett/sfx/whoosh.mp3",
+"startF": 7557,
+"durF": 29,
+"vol": 0.07,
+"name": "whoosh"
+},
+{
+"file": "assets/warren-buffett/sfx/whoosh.mp3",
+"startF": 7611,
+"durF": 29,
+"vol": 0.07,
+"name": "whoosh"
+},
+{
+"file": "assets/warren-buffett/sfx/whoosh.mp3",
+"startF": 7901,
+"durF": 29,
+"vol": 0.07,
+"name": "whoosh"
+},
+{
+"file": "assets/warren-buffett/sfx/whoosh.mp3",
+"startF": 8102,
+"durF": 29,
+"vol": 0.07,
+"name": "whoosh"
+},
+{
+"file": "assets/warren-buffett/sfx/whoosh.mp3",
+"startF": 8219,
+"durF": 29,
+"vol": 0.07,
+"name": "whoosh"
+},
+{
+"file": "assets/warren-buffett/sfx/whoosh.mp3",
+"startF": 8462,
+"durF": 29,
+"vol": 0.2,
+"name": "whoosh"
+},
+{
+"file": "assets/warren-buffett/sfx/piano_note.mp3",
+"startF": 8464,
+"durF": 75,
+"vol": 0.18,
+"name": "piano_note"
+},
+{
+"file": "assets/warren-buffett/sfx/tick.mp3",
+"startF": 8630,
+"durF": 7,
+"vol": 0.06,
+"name": "tick"
+},
+{
+"file": "assets/warren-buffett/sfx/coin.mp3",
+"startF": 8828,
+"durF": 32,
+"vol": 0.22,
+"name": "coin"
+},
+{
+"file": "assets/warren-buffett/sfx/coin.mp3",
+"startF": 8870,
+"durF": 32,
+"vol": 0.22,
+"name": "coin"
+},
+{
+"file": "assets/warren-buffett/sfx/coin.mp3",
+"startF": 8933,
+"durF": 32,
+"vol": 0.22,
+"name": "coin"
+},
+{
+"file": "assets/warren-buffett/sfx/whoosh.mp3",
+"startF": 9440,
+"durF": 29,
+"vol": 0.07,
+"name": "whoosh"
+},
+{
+"file": "assets/warren-buffett/sfx/whoosh.mp3",
+"startF": 9736,
+"durF": 29,
+"vol": 0.07,
+"name": "whoosh"
+},
+{
+"file": "assets/warren-buffett/sfx/whoosh.mp3",
+"startF": 10697,
+"durF": 29,
+"vol": 0.07,
+"name": "whoosh"
+},
+{
+"file": "assets/warren-buffett/sfx/whoosh.mp3",
+"startF": 10793,
+"durF": 29,
+"vol": 0.07,
+"name": "whoosh"
+},
+{
+"file": "assets/warren-buffett/sfx/whoosh.mp3",
+"startF": 11149,
+"durF": 29,
+"vol": 0.07,
+"name": "whoosh"
+},
+{
+"file": "assets/warren-buffett/sfx/whoosh.mp3",
+"startF": 11747,
+"durF": 29,
+"vol": 0.07,
+"name": "whoosh"
+},
+{
+"file": "assets/warren-buffett/sfx/whoosh.mp3",
+"startF": 11965,
+"durF": 29,
+"vol": 0.07,
+"name": "whoosh"
+},
+{
+"file": "assets/warren-buffett/sfx/tick.mp3",
+"startF": 12705,
+"durF": 7,
+"vol": 0.06,
+"name": "tick"
+},
+{
+"file": "assets/warren-buffett/sfx/whoosh.mp3",
+"startF": 13348,
+"durF": 29,
+"vol": 0.07,
+"name": "whoosh"
+},
+{
+"file": "assets/warren-buffett/sfx/whoosh.mp3",
+"startF": 13544,
+"durF": 29,
+"vol": 0.07,
+"name": "whoosh"
+},
+{
+"file": "assets/warren-buffett/sfx/tick.mp3",
+"startF": 13698,
+"durF": 7,
+"vol": 0.06,
+"name": "tick"
+},
+{
+"file": "assets/warren-buffett/sfx/whoosh.mp3",
+"startF": 13926,
+"durF": 29,
+"vol": 0.07,
+"name": "whoosh"
+},
+{
+"file": "assets/warren-buffett/sfx/whoosh.mp3",
+"startF": 14037,
+"durF": 29,
+"vol": 0.07,
+"name": "whoosh"
+},
+{
+"file": "assets/warren-buffett/sfx/whoosh.mp3",
+"startF": 14100,
+"durF": 29,
+"vol": 0.07,
+"name": "whoosh"
+},
+{
+"file": "assets/warren-buffett/sfx/paper.mp3",
+"startF": 14172,
+"durF": 87,
+"vol": 0.14,
+"name": "paper"
+},
+{
+"file": "assets/warren-buffett/sfx/whoosh.mp3",
+"startF": 14296,
+"durF": 29,
+"vol": 0.07,
+"name": "whoosh"
+},
+{
+"file": "assets/warren-buffett/sfx/whoosh.mp3",
+"startF": 14568,
+"durF": 29,
+"vol": 0.07,
+"name": "whoosh"
+},
+{
+"file": "assets/warren-buffett/sfx/whoosh.mp3",
+"startF": 15026,
+"durF": 29,
+"vol": 0.2,
+"name": "whoosh"
+},
+{
+"file": "assets/warren-buffett/sfx/piano_note.mp3",
+"startF": 15028,
+"durF": 75,
+"vol": 0.18,
+"name": "piano_note"
+},
+{
+"file": "assets/warren-buffett/sfx/thud.mp3",
+"startF": 15223,
+"durF": 31,
+"vol": 0.18,
+"name": "thud"
+},
+{
+"file": "assets/warren-buffett/sfx/whoosh.mp3",
+"startF": 16214,
+"durF": 29,
+"vol": 0.07,
+"name": "whoosh"
+},
+{
+"file": "assets/warren-buffett/sfx/tick.mp3",
+"startF": 16295,
+"durF": 7,
+"vol": 0.06,
+"name": "tick"
+},
+{
+"file": "assets/warren-buffett/sfx/paper.mp3",
+"startF": 16411,
+"durF": 87,
+"vol": 0.12,
+"name": "paper"
+},
+{
+"file": "assets/warren-buffett/sfx/thud.mp3",
+"startF": 16492,
+"durF": 31,
+"vol": 0.18,
+"name": "thud"
+},
+{
+"file": "assets/warren-buffett/sfx/thud.mp3",
+"startF": 16498,
+"durF": 31,
+"vol": 0.18,
+"name": "thud"
+},
+{
+"file": "assets/warren-buffett/sfx/whoosh.mp3",
+"startF": 16753,
+"durF": 29,
+"vol": 0.07,
+"name": "whoosh"
+},
+{
+"file": "assets/warren-buffett/sfx/whoosh.mp3",
+"startF": 19181,
+"durF": 29,
+"vol": 0.07,
+"name": "whoosh"
+},
+{
+"file": "assets/warren-buffett/sfx/whoosh.mp3",
+"startF": 19484,
+"durF": 29,
+"vol": 0.07,
+"name": "whoosh"
+},
+{
+"file": "assets/warren-buffett/sfx/thud.mp3",
+"startF": 20184,
+"durF": 31,
+"vol": 0.18,
+"name": "thud"
+},
+{
+"file": "assets/warren-buffett/sfx/whoosh.mp3",
+"startF": 20935,
+"durF": 29,
+"vol": 0.07,
+"name": "whoosh"
+},
+{
+"file": "assets/warren-buffett/sfx/paper.mp3",
+"startF": 21043,
+"durF": 87,
+"vol": 0.14,
+"name": "paper"
+},
+{
+"file": "assets/warren-buffett/sfx/tick.mp3",
+"startF": 21595,
+"durF": 7,
+"vol": 0.06,
+"name": "tick"
+},
+{
+"file": "assets/warren-buffett/sfx/piano_note.mp3",
+"startF": 22222,
+"durF": 180,
+"vol": 0.3,
+"name": "piano_note"
+}
+]
+}
