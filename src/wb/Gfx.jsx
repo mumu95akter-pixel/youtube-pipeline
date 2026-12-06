@@ -17,7 +17,8 @@ export const Count = ({ v, f, a, land, ease = sine, style }) => {
   const st = Math.max(a, land - 16), snap = land - 4;
   const x = p.num * interpolate(f, [st, Math.max(st + 1, snap)], [0, 1], { extrapolateLeft: 'clamp', extrapolateRight: 'clamp' }); const dec = (p.raw.split('.')[1] || '').length;
   const s = x.toLocaleString('en-US', { minimumFractionDigits: dec, maximumFractionDigits: dec, useGrouping: p.raw.includes(',') });
-  return <span style={{ fontVariantNumeric: 'tabular-nums', ...style }}>{p.pre}{f >= snap ? p.raw : s}{p.suf}</span>;
+  // before the run starts the exact figure is laid out but invisible: no '$0B' or other near-miss value is ever readable
+  return <span style={{ fontVariantNumeric: 'tabular-nums', ...style, opacity: f < st ? 0 : style?.opacity }}>{p.pre}{f >= snap ? p.raw : s}{p.suf}</span>;
 };
 
 // ---------- HOOK ----------
@@ -28,7 +29,7 @@ const Split = ({ s }) => {
   const side = (parts, i) => {
     const vf = /^\$?\d/.test(parts[0]); const val = vf ? parts[0] : parts[1]; const lab = vf ? parts[1] : parts[0]; const col = parts[2] || (i ? 'gold' : 'teal');
     const num = parse(val);
-    const land = Math.max(14, num && wf(s, num.raw.replace(/[^0-9.]/g, ''), -1) >= 0 ? wf(s, num.raw.replace(/[^0-9.]/g, '')) + 4 : 18 + i * 10);
+    const land = 18 + i * 10;                        // C5: both figures land early and hold (the spoken '$66 billion' comes at the slot's very end)
     const a = prog(f, i * 5, i * 5 + 16, p3);
     return (<div key={i} style={{ flex: 1, display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', borderLeft: i ? `2px solid ${LINE}` : 'none', opacity: a * env(f, s.durF, 1, 10) }}>
       <Label size={30} color={col === 'teal' ? TEAL : col === 'amber' ? AMBER : GOLD}>{lab}</Label>
