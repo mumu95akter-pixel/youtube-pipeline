@@ -60,8 +60,8 @@
     {
      "kind": "C",
      "key": "s09_mexico_cbs",
-     "a": 4.0,
-     "b": 10.0
+     "a": 5.6,
+     "b": 11.6
     }
    ],
    "placed": [
@@ -6433,8 +6433,8 @@
   {
    "kind": "C",
    "key": "s09_mexico_cbs",
-   "a": 4.0,
-   "b": 10.0,
+   "a": 5.6,
+   "b": 11.6,
    "start": 0.0,
    "end": 5.74,
    "slots": [
@@ -6442,10 +6442,8 @@
    ],
    "uid": "01-01.1",
    "dur": 5.74,
-   "in": 4.0,
-   "out": 9.74,
-   "file": "public/clips/scene01_s09_mexico_cbs_01-01_1.mp4",
-   "offset": 0.1
+   "in": 5.6,
+   "out": 11.34
   },
   {
    "kind": "C",
@@ -8009,7 +8007,9 @@
    "uid": "07-19.1",
    "dur": 1.58,
    "in": 16.5,
-   "out": 18.08
+   "out": 18.08,
+   "file": "public/clips/scene07_s09_mexico_cbs_07-19_1.mp4",
+   "offset": 0.5
   },
   {
    "kind": "T",

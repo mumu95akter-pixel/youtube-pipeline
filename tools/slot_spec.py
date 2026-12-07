@@ -8,7 +8,7 @@
 #   =                     the previous slot's asset continues (text/graphic changes on this beat)
 # score: 2 literal, 1 related, 0 unrelated
 SPEC = r"""
-01-01 | C s09_mexico_cbs 4-10 | Keith Raniere, the leader (CBS photo card, chyron cropped) | 2
+01-01 | C s09_mexico_cbs 5.6-11.6 | Keith Raniere, the leader (CBS photo card, chyron cropped) | 2
 01-02 | C s10_plea_ap 0-5 | Mack in the press crush outside court (not yet named) | 2
 01-03 | G wave01: generic animated waveform with "Recording described in court filings" | the recording (no real voice) | 2
 01-04 | = | waveform, caption line "marked with a symbol" | 2
