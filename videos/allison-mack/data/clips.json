@@ -1,0 +1,1229 @@
+{
+ "01-01.1": {
+  "file": "public/clips/scene01_s09_mexico_cbs_01-01_1.mp4",
+  "key": "s09_mexico_cbs",
+  "in": 4.0,
+  "out": 9.74,
+  "offset": 0.1,
+  "dur": 6.333,
+  "crop": [
+   0.75,
+   "top"
+  ],
+  "verify": "OK"
+ },
+ "01-02.1": {
+  "file": "public/clips/scene01_s10_plea_ap_01-02_1.mp4",
+  "key": "s10_plea_ap",
+  "in": 0.0,
+  "out": 3.96,
+  "offset": 0.0,
+  "dur": 4.467,
+  "crop": [
+   0.85,
+   "bottom"
+  ],
+  "verify": "OK"
+ },
+ "01-07.1": {
+  "file": "public/clips/scene01_s11_sentenced_cbsny_01-07_1.mp4",
+  "key": "s11_sentenced_cbsny",
+  "in": 57.0,
+  "out": 59.62,
+  "offset": 0.5,
+  "dur": 3.633,
+  "crop": [
+   0.8,
+   "top"
+  ],
+  "verify": "OK"
+ },
+ "01-08.1": {
+  "file": "public/clips/scene01_s01_s03_trailer_wb_01-08_1.mp4",
+  "key": "s01_s03_trailer_wb",
+  "in": 54.0,
+  "out": 56.82,
+  "offset": 0.5,
+  "dur": 3.833,
+  "crop": null,
+  "verify": "OK"
+ },
+ "01-09.1": {
+  "file": "public/clips/scene01_s09_court_global_01-09_1.mp4",
+  "key": "s09_court_global",
+  "in": 1.0,
+  "out": 4.84,
+  "offset": 0.5,
+  "dur": 4.833,
+  "crop": null,
+  "verify": "OK"
+ },
+ "01-10.1": {
+  "file": "public/clips/scene01_s11_bronfman_access_01-10_1.mp4",
+  "key": "s11_bronfman_access",
+  "in": 15.0,
+  "out": 17.2,
+  "offset": 0.5,
+  "dur": 3.2,
+  "crop": null,
+  "verify": "OK"
+ },
+ "01-11.1": {
+  "file": "public/clips/scene01_s11_sentenced_cbsny_01-11_1.mp4",
+  "key": "s11_sentenced_cbsny",
+  "in": 33.0,
+  "out": 35.86,
+  "offset": 0.5,
+  "dur": 3.866,
+  "crop": [
+   0.8,
+   "top"
+  ],
+  "verify": "OK"
+ },
+ "01-11.2": {
+  "file": "public/clips/scene01_s11_sentenced_wnyt_01-11_2.mp4",
+  "key": "s11_sentenced_wnyt",
+  "in": 58.0,
+  "out": 60.86,
+  "offset": 0.5,
+  "dur": 3.867,
+  "crop": [
+   0.8,
+   "top"
+  ],
+  "verify": "OK"
+ },
+ "01-13.1": {
+  "file": "public/clips/scene01_s11_sentenced_wnyt_01-13_1.mp4",
+  "key": "s11_sentenced_wnyt",
+  "in": 145.0,
+  "out": 149.68,
+  "offset": 0.5,
+  "dur": 5.667,
+  "crop": [
+   0.8,
+   "top"
+  ],
+  "verify": "OK"
+ },
+ "01-18.1": {
+  "file": "public/clips/scene01_s10_plea_fox_01-18_1.mp4",
+  "key": "s10_plea_fox",
+  "in": 9.0,
+  "out": 11.66,
+  "offset": 0.5,
+  "dur": 3.667,
+  "crop": [
+   0.667,
+   "top"
+  ],
+  "verify": "OK"
+ },
+ "01-19.1": {
+  "file": "public/clips/scene01_s10_plea_fox_01-19_1.mp4",
+  "key": "s10_plea_fox",
+  "in": 26.0,
+  "out": 27.08,
+  "offset": 0.5,
+  "dur": 2.067,
+  "crop": [
+   0.667,
+   "top"
+  ],
+  "verify": "OK"
+ },
+ "01-21.1": {
+  "file": "public/clips/scene01_s09_mexico_cbs_01-21_1.mp4",
+  "key": "s09_mexico_cbs",
+  "in": 9.8,
+  "out": 12.58,
+  "offset": 0.5,
+  "dur": 3.767,
+  "crop": [
+   0.75,
+   "top"
+  ],
+  "verify": "OK"
+ },
+ "02-17.1": {
+  "file": "public/clips/scene02_s10_plea_fox_02-17_1.mp4",
+  "key": "s10_plea_fox",
+  "in": 60.0,
+  "out": 63.96,
+  "offset": 0.5,
+  "dur": 4.966,
+  "crop": [
+   0.667,
+   "top"
+  ],
+  "verify": "OK"
+ },
+ "03-02.1": {
+  "file": "public/clips/scene03_s04_kreuk_cbc_recap_03-02_1.mp4",
+  "key": "s04_kreuk_cbc_recap",
+  "in": 11.3,
+  "out": 13.13,
+  "offset": 0.5,
+  "dur": 2.833,
+  "crop": [
+   0.8,
+   "top"
+  ],
+  "verify": "OK"
+ },
+ "03-02.2": {
+  "file": "public/clips/scene03_s09_arrest_thr_03-02_2.mp4",
+  "key": "s09_arrest_thr",
+  "in": 2.0,
+  "out": 3.83,
+  "offset": 0.5,
+  "dur": 2.833,
+  "crop": null,
+  "verify": "OK"
+ },
+ "03-05.1": {
+  "file": "public/clips/scene03_s08_2020_abc_03-05_1.mp4",
+  "key": "s08_2020_abc",
+  "in": 89.4,
+  "out": 91.69,
+  "offset": 0.5,
+  "dur": 3.3,
+  "crop": [
+   0.85,
+   "top"
+  ],
+  "verify": "OK"
+ },
+ "03-08.1": {
+  "file": "public/clips/scene03_s03_comiccon_tvweb_03-08_1.mp4",
+  "key": "s03_comiccon_tvweb",
+  "in": 2.0,
+  "out": 3.04,
+  "offset": 0.5,
+  "dur": 2.033,
+  "crop": null,
+  "verify": "OK"
+ },
+ "03-09.1": {
+  "file": "public/clips/scene03_s03_comiccon_latimes_03-09_1.mp4",
+  "key": "s03_comiccon_latimes",
+  "in": 0.0,
+  "out": 2.95,
+  "offset": 0.0,
+  "dur": 3.466,
+  "crop": null,
+  "verify": "OK"
+ },
+ "03-10.1": {
+  "file": "public/clips/scene03_s03_comiccon_latimes_03-10_1.mp4",
+  "key": "s03_comiccon_latimes",
+  "in": 10.0,
+  "out": 15.6,
+  "offset": 0.5,
+  "dur": 6.6,
+  "crop": null,
+  "verify": "OK"
+ },
+ "03-13.1": {
+  "file": "public/clips/scene03_s09_arrest_thr_03-13_1.mp4",
+  "key": "s09_arrest_thr",
+  "in": 9.0,
+  "out": 11.88,
+  "offset": 0.5,
+  "dur": 3.867,
+  "crop": null,
+  "verify": "OK"
+ },
+ "04-01.1": {
+  "file": "public/clips/scene04_s04_kreuk_ie_04-01_1.mp4",
+  "key": "s04_kreuk_ie",
+  "in": 64.0,
+  "out": 67.08,
+  "offset": 0.5,
+  "dur": 4.067,
+  "crop": null,
+  "verify": "OK"
+ },
+ "04-02.1": {
+  "file": "public/clips/scene04_s04_kreuk_cbc_recap_04-02_1.mp4",
+  "key": "s04_kreuk_cbc_recap",
+  "in": 40.0,
+  "out": 43.92,
+  "offset": 0.5,
+  "dur": 4.933,
+  "crop": [
+   0.8,
+   "top"
+  ],
+  "verify": "OK"
+ },
+ "04-03.1": {
+  "file": "public/clips/scene04_s04_kreuk_cbc_recap_04-03_1.mp4",
+  "key": "s04_kreuk_cbc_recap",
+  "in": 5.5,
+  "out": 9.28,
+  "offset": 0.5,
+  "dur": 4.767,
+  "crop": [
+   0.8,
+   "top"
+  ],
+  "verify": "OK"
+ },
+ "04-04.1": {
+  "file": "public/clips/scene04_s04_kreuk_denial_04-04_1.mp4",
+  "key": "s04_kreuk_denial",
+  "in": 34.0,
+  "out": 37.48,
+  "offset": 0.5,
+  "dur": 4.467,
+  "crop": [
+   0.85,
+   "top"
+  ],
+  "verify": "OK"
+ },
+ "04-05.1": {
+  "file": "public/clips/scene04_s04_kreuk_cbc_recap_04-05_1.mp4",
+  "key": "s04_kreuk_cbc_recap",
+  "in": 45.0,
+  "out": 49.32,
+  "offset": 0.5,
+  "dur": 5.333,
+  "crop": [
+   0.8,
+   "top"
+  ],
+  "verify": "OK"
+ },
+ "04-12.1": {
+  "file": "public/clips/scene04_s04_kreuk_denial_04-12_1.mp4",
+  "key": "s04_kreuk_denial",
+  "in": 20.2,
+  "out": 23.56,
+  "offset": 0.5,
+  "dur": 4.366,
+  "crop": [
+   0.85,
+   "top"
+  ],
+  "verify": "OK"
+ },
+ "04-13.1": {
+  "file": "public/clips/scene04_s04_kreuk_ie_04-13_1.mp4",
+  "key": "s04_kreuk_ie",
+  "in": 52.0,
+  "out": 55.88,
+  "offset": 0.5,
+  "dur": 4.866,
+  "crop": null,
+  "verify": "OK"
+ },
+ "05-01.1": {
+  "file": "public/clips/scene05_s10_plea_fox_05-01_1.mp4",
+  "key": "s10_plea_fox",
+  "in": 69.0,
+  "out": 71.3,
+  "offset": 0.5,
+  "dur": 3.3,
+  "crop": [
+   0.667,
+   "top"
+  ],
+  "verify": "OK"
+ },
+ "05-04.1": {
+  "file": "public/clips/scene05_s09_mexico_cbs_05-04_1.mp4",
+  "key": "s09_mexico_cbs",
+  "in": 12.6,
+  "out": 15.01,
+  "offset": 0.5,
+  "dur": 3.4,
+  "crop": [
+   0.75,
+   "top"
+  ],
+  "verify": "OK"
+ },
+ "05-04.2": {
+  "file": "public/clips/scene05_s11_nsalzman_cbsny_05-04_2.mp4",
+  "key": "s11_nsalzman_cbsny",
+  "in": 6.0,
+  "out": 8.41,
+  "offset": 0.5,
+  "dur": 3.4,
+  "crop": [
+   0.9,
+   "top"
+  ],
+  "verify": "OK"
+ },
+ "05-07.1": {
+  "file": "public/clips/scene05_s10_120y_wnyt_05-07_1.mp4",
+  "key": "s10_120y_wnyt",
+  "in": 62.0,
+  "out": 64.68,
+  "offset": 0.5,
+  "dur": 3.667,
+  "crop": [
+   0.85,
+   "top"
+  ],
+  "verify": "OK"
+ },
+ "05-08.1": {
+  "file": "public/clips/scene05_s10_120y_wnyt_05-08_1.mp4",
+  "key": "s10_120y_wnyt",
+  "in": 66.0,
+  "out": 66.78,
+  "offset": 0.5,
+  "dur": 1.767,
+  "crop": [
+   0.85,
+   "top"
+  ],
+  "verify": "OK"
+ },
+ "05-13.1": {
+  "file": "public/clips/scene05_s05_watson_access_05-13_1.mp4",
+  "key": "s05_watson_access",
+  "in": 3.6,
+  "out": 5.94,
+  "offset": 0.5,
+  "dur": 3.333,
+  "crop": [
+   0.667,
+   "top"
+  ],
+  "verify": "OK"
+ },
+ "05-16.1": {
+  "file": "public/clips/scene05_s05_watson_access_05-16_1.mp4",
+  "key": "s05_watson_access",
+  "in": 33.0,
+  "out": 37.06,
+  "offset": 0.5,
+  "dur": 5.066,
+  "crop": [
+   0.667,
+   "top"
+  ],
+  "verify": "OK"
+ },
+ "05-18.1": {
+  "file": "public/clips/scene05_s05_watson_access_05-18_1.mp4",
+  "key": "s05_watson_access",
+  "in": 6.0,
+  "out": 11.36,
+  "offset": 0.5,
+  "dur": 6.367,
+  "crop": [
+   0.667,
+   "top"
+  ],
+  "verify": "OK"
+ },
+ "05-19.1": {
+  "file": "public/clips/scene05_s09_mexico_cbs_05-19_1.mp4",
+  "key": "s09_mexico_cbs",
+  "in": 15.05,
+  "out": 17.93,
+  "offset": 0.5,
+  "dur": 3.567,
+  "crop": [
+   0.75,
+   "top"
+  ],
+  "verify": "OK"
+ },
+ "05-20.1": {
+  "file": "public/clips/scene05_s09_arrest_thr_05-20_1.mp4",
+  "key": "s09_arrest_thr",
+  "in": 36.0,
+  "out": 39.195,
+  "offset": 0.1,
+  "dur": 3.8,
+  "crop": null,
+  "verify": "OK"
+ },
+ "06-30.1": {
+  "file": "public/clips/scene06_s09_court_global_06-30_1.mp4",
+  "key": "s09_court_global",
+  "in": 6.0,
+  "out": 9.97,
+  "offset": 0.5,
+  "dur": 4.966,
+  "crop": null,
+  "verify": "OK"
+ },
+ "07-01.1": {
+  "file": "public/clips/scene07_s10_plea_access_07-01_1.mp4",
+  "key": "s10_plea_access",
+  "in": 31.5,
+  "out": 36.96,
+  "offset": 0.5,
+  "dur": 6.467,
+  "crop": [
+   0.667,
+   "top"
+  ],
+  "verify": "OK"
+ },
+ "07-08.1": {
+  "file": "public/clips/scene07_s10_verdict_cbc_07-08_1.mp4",
+  "key": "s10_verdict_cbc",
+  "in": 4.0,
+  "out": 7.56,
+  "offset": 0.5,
+  "dur": 4.566,
+  "crop": null,
+  "verify": "OK"
+ },
+ "07-19.1": {
+  "file": "public/clips/scene07_s09_mexico_cbs_07-19_1.mp4",
+  "key": "s09_mexico_cbs",
+  "in": 16.5,
+  "out": 18.08,
+  "offset": 0.5,
+  "dur": 2.1,
+  "crop": [
+   0.75,
+   "top"
+  ],
+  "verify": "OK"
+ },
+ "07-25.1": {
+  "file": "public/clips/scene07_s10_plea_fox_07-25_1.mp4",
+  "key": "s10_plea_fox",
+  "in": 0.0,
+  "out": 3.46,
+  "offset": 0.0,
+  "dur": 3.967,
+  "crop": [
+   0.667,
+   "top"
+  ],
+  "verify": "OK"
+ },
+ "08-02.1": {
+  "file": "public/clips/scene08_s08_edmondson_ie_08-02_1.mp4",
+  "key": "s08_edmondson_ie",
+  "in": 19.0,
+  "out": 23.32,
+  "offset": 0.05,
+  "dur": 4.9,
+  "crop": null,
+  "verify": "OK"
+ },
+ "08-08.1": {
+  "file": "public/clips/scene08_s08_edmondson_ie_08-08_1.mp4",
+  "key": "s08_edmondson_ie",
+  "in": 47.6,
+  "out": 51.38,
+  "offset": 0.1,
+  "dur": 4.366,
+  "crop": null,
+  "verify": "OK"
+ },
+ "08-14.1": {
+  "file": "public/clips/scene08_s08_edmondson_ie_08-14_1.mp4",
+  "key": "s08_edmondson_ie",
+  "in": 23.4,
+  "out": 26.14,
+  "offset": 0.5,
+  "dur": 3.733,
+  "crop": null,
+  "verify": "OK"
+ },
+ "08-15.1": {
+  "file": "public/clips/scene08_s08_edmondson_ie_08-15_1.mp4",
+  "key": "s08_edmondson_ie",
+  "in": 51.45,
+  "out": 53.02,
+  "offset": 0.5,
+  "dur": 2.6,
+  "crop": null,
+  "verify": "OK"
+ },
+ "09-04.1": {
+  "file": "public/clips/scene09_s13_married_e_09-04_1.mp4",
+  "key": "s13_married_e",
+  "in": 20.0,
+  "out": 23.46,
+  "offset": 0.5,
+  "dur": 4.467,
+  "crop": [
+   0.85,
+   "top"
+  ],
+  "verify": "OK"
+ },
+ "09-05.1": {
+  "file": "public/clips/scene09_s11_released_usat_09-05_1.mp4",
+  "key": "s11_released_usat",
+  "in": 28.0,
+  "out": 31.46,
+  "offset": 0.5,
+  "dur": 4.467,
+  "crop": [
+   0.85,
+   "top"
+  ],
+  "verify": "OK"
+ },
+ "09-06.1": {
+  "file": "public/clips/scene09_s09_arrest_thr_09-06_1.mp4",
+  "key": "s09_arrest_thr",
+  "in": 20.0,
+  "out": 23.62,
+  "offset": 0.5,
+  "dur": 4.633,
+  "crop": null,
+  "verify": "OK"
+ },
+ "09-10.1": {
+  "file": "public/clips/scene09_s08_2020_abc_09-10_1.mp4",
+  "key": "s08_2020_abc",
+  "in": 18.0,
+  "out": 22.14,
+  "offset": 0.5,
+  "dur": 5.133,
+  "crop": [
+   0.85,
+   "top"
+  ],
+  "verify": "OK"
+ },
+ "09-11.1": {
+  "file": "public/clips/scene09_s09_arrest_thr_09-11_1.mp4",
+  "key": "s09_arrest_thr",
+  "in": 25.0,
+  "out": 27.88,
+  "offset": 0.5,
+  "dur": 3.867,
+  "crop": null,
+  "verify": "OK"
+ },
+ "09-13.1": {
+  "file": "public/clips/scene09_s09_court_global_09-13_1.mp4",
+  "key": "s09_court_global",
+  "in": 28.0,
+  "out": 30.78,
+  "offset": 0.5,
+  "dur": 3.766,
+  "crop": null,
+  "verify": "OK"
+ },
+ "09-16.1": {
+  "file": "public/clips/scene09_s09_court_global_09-16_1.mp4",
+  "key": "s09_court_global",
+  "in": 11.0,
+  "out": 12.47,
+  "offset": 0.5,
+  "dur": 2.466,
+  "crop": null,
+  "verify": "OK"
+ },
+ "09-18.1": {
+  "file": "public/clips/scene09_s09_court_global_09-18_1.mp4",
+  "key": "s09_court_global",
+  "in": 16.0,
+  "out": 17.74,
+  "offset": 0.5,
+  "dur": 2.733,
+  "crop": null,
+  "verify": "OK"
+ },
+ "09-19.1": {
+  "file": "public/clips/scene09_s10_plea_access_09-19_1.mp4",
+  "key": "s10_plea_access",
+  "in": 38.0,
+  "out": 42.72,
+  "offset": 0.5,
+  "dur": 5.733,
+  "crop": [
+   0.667,
+   "top"
+  ],
+  "verify": "OK"
+ },
+ "09-20.1": {
+  "file": "public/clips/scene09_s09_court_global_09-20_1.mp4",
+  "key": "s09_court_global",
+  "in": 22.0,
+  "out": 24.79,
+  "offset": 0.5,
+  "dur": 3.8,
+  "crop": null,
+  "verify": "OK"
+ },
+ "10-01.1": {
+  "file": "public/clips/scene10_s10_plea_ap_10-01_1.mp4",
+  "key": "s10_plea_ap",
+  "in": 6.0,
+  "out": 8.76,
+  "offset": 0.5,
+  "dur": 3.767,
+  "crop": [
+   0.85,
+   "bottom"
+  ],
+  "verify": "OK"
+ },
+ "10-02.1": {
+  "file": "public/clips/scene10_s10_plea_fox_10-02_1.mp4",
+  "key": "s10_plea_fox",
+  "in": 13.0,
+  "out": 16.94,
+  "offset": 0.5,
+  "dur": 4.933,
+  "crop": [
+   0.667,
+   "top"
+  ],
+  "verify": "OK"
+ },
+ "10-05.1": {
+  "file": "public/clips/scene10_s10_plea_access_10-05_1.mp4",
+  "key": "s10_plea_access",
+  "in": 44.0,
+  "out": 45.78,
+  "offset": 0.5,
+  "dur": 2.767,
+  "crop": [
+   0.667,
+   "top"
+  ],
+  "verify": "OK"
+ },
+ "10-07.1": {
+  "file": "public/clips/scene10_s10_plea_fox_10-07_1.mp4",
+  "key": "s10_plea_fox",
+  "in": 29.0,
+  "out": 32.56,
+  "offset": 0.5,
+  "dur": 4.567,
+  "crop": [
+   0.667,
+   "top"
+  ],
+  "verify": "OK"
+ },
+ "10-08.1": {
+  "file": "public/clips/scene10_s07_trial_time_10-08_1.mp4",
+  "key": "s07_trial_time",
+  "in": 5.0,
+  "out": 8.66,
+  "offset": 0.5,
+  "dur": 4.667,
+  "crop": null,
+  "verify": "OK"
+ },
+ "10-15.1": {
+  "file": "public/clips/scene10_s11_bronfman_access_10-15_1.mp4",
+  "key": "s11_bronfman_access",
+  "in": 54.0,
+  "out": 57.46,
+  "offset": 0.5,
+  "dur": 4.467,
+  "crop": null,
+  "verify": "OK"
+ },
+ "10-16.1": {
+  "file": "public/clips/scene10_s10_verdict_cbc_10-16_1.mp4",
+  "key": "s10_verdict_cbc",
+  "in": 26.0,
+  "out": 31.7,
+  "offset": 0.5,
+  "dur": 6.7,
+  "crop": null,
+  "verify": "OK"
+ },
+ "10-18.1": {
+  "file": "public/clips/scene10_s10_plea_ap_10-18_1.mp4",
+  "key": "s10_plea_ap",
+  "in": 23.0,
+  "out": 27.28,
+  "offset": 0.5,
+  "dur": 5.267,
+  "crop": [
+   0.85,
+   "bottom"
+  ],
+  "verify": "OK"
+ },
+ "10-21.1": {
+  "file": "public/clips/scene10_s07_trial_time_10-21_1.mp4",
+  "key": "s07_trial_time",
+  "in": 20.0,
+  "out": 22.26,
+  "offset": 0.5,
+  "dur": 3.266,
+  "crop": null,
+  "verify": "OK"
+ },
+ "10-22.1": {
+  "file": "public/clips/scene10_s11_released_usat_10-22_1.mp4",
+  "key": "s11_released_usat",
+  "in": 33.0,
+  "out": 34.82,
+  "offset": 0.5,
+  "dur": 2.833,
+  "crop": [
+   0.85,
+   "top"
+  ],
+  "verify": "OK"
+ },
+ "10-24.1": {
+  "file": "public/clips/scene10_s07_trial_time_10-24_1.mp4",
+  "key": "s07_trial_time",
+  "in": 24.0,
+  "out": 26.79,
+  "offset": 0.5,
+  "dur": 3.8,
+  "crop": null,
+  "verify": "OK"
+ },
+ "10-29.1": {
+  "file": "public/clips/scene10_s01_cbsny_sentencing_10-29_1.mp4",
+  "key": "s01_cbsny_sentencing",
+  "in": 30.0,
+  "out": 32.02,
+  "offset": 0.5,
+  "dur": 3.033,
+  "crop": [
+   0.8,
+   "top"
+  ],
+  "verify": "OK"
+ },
+ "10-29.2": {
+  "file": "public/clips/scene10_s11_sentenced_cbsny_10-29_2.mp4",
+  "key": "s11_sentenced_cbsny",
+  "in": 65.0,
+  "out": 67.02,
+  "offset": 0.5,
+  "dur": 3.033,
+  "crop": [
+   0.8,
+   "top"
+  ],
+  "verify": "OK"
+ },
+ "10-32.1": {
+  "file": "public/clips/scene10_s11_sentenced_cbsny_10-32_1.mp4",
+  "key": "s11_sentenced_cbsny",
+  "in": 92.2,
+  "out": 93.962,
+  "offset": 0.1,
+  "dur": 2.366,
+  "crop": [
+   0.8,
+   "top"
+  ],
+  "verify": "OK"
+ },
+ "11-01.1": {
+  "file": "public/clips/scene11_s11_sentenced_cbsny_11-01_1.mp4",
+  "key": "s11_sentenced_cbsny",
+  "in": 60.2,
+  "out": 62.28,
+  "offset": 0.5,
+  "dur": 3.066,
+  "crop": [
+   0.8,
+   "top"
+  ],
+  "verify": "OK"
+ },
+ "11-10.1": {
+  "file": "public/clips/scene11_s11_sentenced_wnyt_11-10_1.mp4",
+  "key": "s11_sentenced_wnyt",
+  "in": 114.0,
+  "out": 116.38,
+  "offset": 0.5,
+  "dur": 3.367,
+  "crop": [
+   0.8,
+   "top"
+  ],
+  "verify": "OK"
+ },
+ "11-11.1": {
+  "file": "public/clips/scene11_s11_sentenced_wnyt_11-11_1.mp4",
+  "key": "s11_sentenced_wnyt",
+  "in": 118.0,
+  "out": 123.9,
+  "offset": 0.5,
+  "dur": 6.9,
+  "crop": [
+   0.8,
+   "top"
+  ],
+  "verify": "OK"
+ },
+ "11-13.1": {
+  "file": "public/clips/scene11_s11_sentenced_wnyt_11-13_1.mp4",
+  "key": "s11_sentenced_wnyt",
+  "in": 124.0,
+  "out": 127.14,
+  "offset": 0.5,
+  "dur": 4.133,
+  "crop": [
+   0.8,
+   "top"
+  ],
+  "verify": "OK"
+ },
+ "11-18.1": {
+  "file": "public/clips/scene11_s11_bronfman_access_11-18_1.mp4",
+  "key": "s11_bronfman_access",
+  "in": 0.0,
+  "out": 2.45,
+  "offset": 0.0,
+  "dur": 2.967,
+  "crop": null,
+  "verify": "OK"
+ },
+ "11-19.1": {
+  "file": "public/clips/scene11_s11_nsalzman_cbsny_11-19_1.mp4",
+  "key": "s11_nsalzman_cbsny",
+  "in": 12.0,
+  "out": 13.28,
+  "offset": 0.5,
+  "dur": 2.267,
+  "crop": [
+   0.9,
+   "top"
+  ],
+  "verify": "OK"
+ },
+ "11-25.1": {
+  "file": "public/clips/scene11_s11_released_usat_11-25_1.mp4",
+  "key": "s11_released_usat",
+  "in": 37.0,
+  "out": 40.36,
+  "offset": 0.5,
+  "dur": 4.367,
+  "crop": [
+   0.85,
+   "top"
+  ],
+  "verify": "OK"
+ },
+ "11-26.1": {
+  "file": "public/clips/scene11_s10_120y_wnyt_11-26_1.mp4",
+  "key": "s10_120y_wnyt",
+  "in": 68.0,
+  "out": 72.28,
+  "offset": 0.5,
+  "dur": 5.267,
+  "crop": [
+   0.85,
+   "top"
+  ],
+  "verify": "OK"
+ },
+ "12-03.1": {
+  "file": "public/clips/scene12_s04_kreuk_cbc_recap_12-03_1.mp4",
+  "key": "s04_kreuk_cbc_recap",
+  "in": 22.0,
+  "out": 27.0,
+  "offset": 0.5,
+  "dur": 6.0,
+  "crop": [
+   0.8,
+   "top"
+  ],
+  "verify": "OK"
+ },
+ "12-08.1": {
+  "file": "public/clips/scene12_s03_comiccon_latimes_12-08_1.mp4",
+  "key": "s03_comiccon_latimes",
+  "in": 20.0,
+  "out": 27.2,
+  "offset": 0.5,
+  "dur": 8.2,
+  "crop": null,
+  "verify": "OK"
+ },
+ "12-21.1": {
+  "file": "public/clips/scene12_s01_cbsny_sentencing_12-21_1.mp4",
+  "key": "s01_cbsny_sentencing",
+  "in": 36.0,
+  "out": 38.98,
+  "offset": 0.5,
+  "dur": 3.967,
+  "crop": [
+   0.8,
+   "top"
+  ],
+  "verify": "OK"
+ },
+ "13-03.1": {
+  "file": "public/clips/scene13_s09_mexico_cbs_13-03_1.mp4",
+  "key": "s09_mexico_cbs",
+  "in": 6.0,
+  "out": 8.94,
+  "offset": 0.5,
+  "dur": 3.933,
+  "crop": [
+   0.75,
+   "top"
+  ],
+  "verify": "OK"
+ },
+ "13-08.1": {
+  "file": "public/clips/scene13_s04_kreuk_ie_13-08_1.mp4",
+  "key": "s04_kreuk_ie",
+  "in": 28.8,
+  "out": 30.47,
+  "offset": 0.5,
+  "dur": 2.667,
+  "crop": null,
+  "verify": "OK"
+ },
+ "13-11.1": {
+  "file": "public/clips/scene13_s13_married_e_13-11_1.mp4",
+  "key": "s13_married_e",
+  "in": 6.0,
+  "out": 8.14,
+  "offset": 0.5,
+  "dur": 3.133,
+  "crop": [
+   0.85,
+   "top"
+  ],
+  "verify": "OK"
+ },
+ "13-12.1": {
+  "file": "public/clips/scene13_s13_married_e_13-12_1.mp4",
+  "key": "s13_married_e",
+  "in": 10.0,
+  "out": 11.31,
+  "offset": 0.5,
+  "dur": 2.3,
+  "crop": [
+   0.85,
+   "top"
+  ],
+  "verify": "OK"
+ },
+ "13-18.1": {
+  "file": "public/clips/scene13_s11_sentenced_cbsny_13-18_1.mp4",
+  "key": "s11_sentenced_cbsny",
+  "in": 95.1,
+  "out": 96.86,
+  "offset": 0.5,
+  "dur": 2.767,
+  "crop": [
+   0.8,
+   "top"
+  ],
+  "verify": "OK"
+ },
+ "13-19.1": {
+  "file": "public/clips/scene13_s03_comiccon_latimes_13-19_1.mp4",
+  "key": "s03_comiccon_latimes",
+  "in": 40.0,
+  "out": 44.34,
+  "offset": 0.5,
+  "dur": 5.333,
+  "crop": null,
+  "verify": "OK"
+ },
+ "13-22.1": {
+  "file": "public/clips/scene13_s13_married_e_13-22_1.mp4",
+  "key": "s13_married_e",
+  "in": 16.0,
+  "out": 17.76,
+  "offset": 0.5,
+  "dur": 2.767,
+  "crop": [
+   0.85,
+   "top"
+  ],
+  "verify": "OK"
+ },
+ "10-32.2": {
+  "file": "public/clips/scene10_s11_sentenced_wnyt_10-32_2.mp4",
+  "key": "s11_sentenced_wnyt",
+  "in": 106.0,
+  "out": 107.763,
+  "offset": 0.5,
+  "dur": 2.767,
+  "crop": [
+   0.8,
+   "top"
+  ],
+  "verify": "OK"
+ },
+ "04-15.1": {
+  "file": "public/clips/scene04_s11_released_forbes_04-15_1.mp4",
+  "key": "s11_released_forbes",
+  "in": 49.0,
+  "out": 52.875,
+  "offset": 0.5,
+  "dur": 4.867,
+  "crop": [
+   0.68,
+   "top"
+  ],
+  "verify": "OK"
+ },
+ "05-05.1": {
+  "file": "public/clips/scene05_s11_released_forbes_05-05_1.mp4",
+  "key": "s11_released_forbes",
+  "in": 217.0,
+  "out": 221.98,
+  "offset": 0.5,
+  "dur": 5.967,
+  "crop": [
+   0.68,
+   "top"
+  ],
+  "verify": "OK"
+ },
+ "08-19.1": {
+  "file": "public/clips/scene08_s12_silence_abc7_08-19_1.mp4",
+  "key": "s12_silence_abc7",
+  "in": 36.0,
+  "out": 38.2,
+  "offset": 0.5,
+  "dur": 3.2,
+  "crop": [
+   0.76,
+   "top"
+  ],
+  "verify": "OK"
+ },
+ "10-31.1": {
+  "file": "public/clips/scene10_s11_released_forbes_10-31_1.mp4",
+  "key": "s11_released_forbes",
+  "in": 12.0,
+  "out": 15.66,
+  "offset": 0.5,
+  "dur": 4.667,
+  "crop": [
+   0.68,
+   "top"
+  ],
+  "verify": "OK"
+ },
+ "11-28.1": {
+  "file": "public/clips/scene11_s11_released_forbes_11-28_1.mp4",
+  "key": "s11_released_forbes",
+  "in": 20.0,
+  "out": 22.875,
+  "offset": 0.5,
+  "dur": 3.867,
+  "crop": [
+   0.68,
+   "top"
+  ],
+  "verify": "OK"
+ },
+ "12-01.1": {
+  "file": "public/clips/scene12_s11_released_forbes_12-01_1.mp4",
+  "key": "s11_released_forbes",
+  "in": 136.0,
+  "out": 140.4,
+  "offset": 0.5,
+  "dur": 5.4,
+  "crop": [
+   0.68,
+   "top"
+  ],
+  "verify": "OK"
+ },
+ "12-02.1": {
+  "file": "public/clips/scene12_s12_silence_abc7_12-02_1.mp4",
+  "key": "s12_silence_abc7",
+  "in": 7.8,
+  "out": 12.16,
+  "offset": 0.5,
+  "dur": 5.367,
+  "crop": [
+   0.76,
+   "top"
+  ],
+  "verify": "OK"
+ },
+ "12-11.1": {
+  "file": "public/clips/scene12_s11_released_forbes_12-11_1.mp4",
+  "key": "s11_released_forbes",
+  "in": 0.0,
+  "out": 4.56,
+  "offset": 0.0,
+  "dur": 5.067,
+  "crop": [
+   0.68,
+   "top"
+  ],
+  "verify": "OK"
+ },
+ "12-15.1": {
+  "file": "public/clips/scene12_s11_released_forbes_12-15_1.mp4",
+  "key": "s11_released_forbes",
+  "in": 142.0,
+  "out": 144.64,
+  "offset": 0.5,
+  "dur": 3.633,
+  "crop": [
+   0.68,
+   "top"
+  ],
+  "verify": "OK"
+ },
+ "12-19.1": {
+  "file": "public/clips/scene12_s11_released_forbes_12-19_1.mp4",
+  "key": "s11_released_forbes",
+  "in": 146.0,
+  "out": 149.9,
+  "offset": 0.5,
+  "dur": 4.9,
+  "crop": [
+   0.68,
+   "top"
+  ],
+  "verify": "OK"
+ },
+ "13-20.1": {
+  "file": "public/clips/scene13_s11_released_forbes_13-20_1.mp4",
+  "key": "s11_released_forbes",
+  "in": 151.0,
+  "out": 154.66,
+  "offset": 0.5,
+  "dur": 4.667,
+  "crop": [
+   0.68,
+   "top"
+  ],
+  "verify": "OK"
+ },
+ "13-08.2": {
+  "file": "public/clips/scene13_s10_120y_wnyt_13-08_2.mp4",
+  "key": "s10_120y_wnyt",
+  "in": 72.4,
+  "out": 74.07,
+  "offset": 0.5,
+  "dur": 2.667,
+  "crop": [
+   0.85,
+   "top"
+  ],
+  "verify": "OK"
+ },
+ "08-15.2": {
+  "file": "public/clips/scene08_s08_edmondson_ie_08-15_2.mp4",
+  "key": "s08_edmondson_ie",
+  "in": 26.2,
+  "out": 27.77,
+  "offset": 0.5,
+  "dur": 2.567,
+  "crop": null,
+  "verify": "OK"
+ }
+}

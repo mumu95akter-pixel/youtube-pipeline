@@ -1,0 +1,10113 @@
+{
+ "fps": 30,
+ "summary": {
+  "slots": 300,
+  "score2": 249,
+  "score1": 51,
+  "score0": 0,
+  "pct2": 83.0,
+  "abstract_s": 97.8,
+  "abstract_pct": 9.6,
+  "runtime_s": 1016.32,
+  "frames": 30490,
+  "seconds_by_kind": {
+   "C": 320.1,
+   "G": 166.6,
+   "P": 30.6,
+   "S": 129.4,
+   "T": 361.3
+  },
+  "pending": 0
+ },
+ "cards": [
+  {
+   "scene": "scene_02",
+   "text": "ACT 1 · THE ACTRESS",
+   "start": 88.28,
+   "end": 89.95
+  },
+  {
+   "scene": "scene_05",
+   "text": "ACT 2 · THE STUDENT",
+   "start": 250.675,
+   "end": 252.675
+  },
+  {
+   "scene": "scene_06",
+   "text": "ACT 3 · THE MASTER",
+   "start": 317.64,
+   "end": 319.64
+  },
+  {
+   "scene": "scene_09",
+   "text": "ACT 4 · THE WITNESS",
+   "start": 569.205,
+   "end": 571.205
+  }
+ ],
+ "slots": [
+  {
+   "id": "01-01",
+   "scene": "scene_01",
+   "start": 0.0,
+   "end": 5.74,
+   "f0": 0,
+   "f1": 172,
+   "words": "The most damaging piece of evidence against the leader of Nexium didn't come from the FBI.",
+   "see": "Keith Raniere, the leader (CBS photo card, chyron cropped)",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s09_mexico_cbs",
+     "a": 4.0,
+     "b": 10.0
+    }
+   ],
+   "placed": [
+    "01-01.1"
+   ]
+  },
+  {
+   "id": "01-02",
+   "scene": "scene_01",
+   "start": 5.74,
+   "end": 9.7,
+   "f0": 172,
+   "f1": 291,
+   "words": "It came from one of the women standing closest to him.",
+   "see": "Mack in the press crush outside court (not yet named)",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s10_plea_ap",
+     "a": 0.0,
+     "b": 5.0
+    }
+   ],
+   "placed": [
+    "01-02.1"
+   ]
+  },
+  {
+   "id": "01-03",
+   "scene": "scene_01",
+   "start": 9.7,
+   "end": 11.22,
+   "f0": 291,
+   "f1": 337,
+   "words": "It was a recording,",
+   "see": "the recording (no real voice)",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "G",
+     "id": "wave01",
+     "text": "generic animated waveform with \"Recording described in court filings\""
+    }
+   ],
+   "placed": [
+    "01-03.1"
+   ]
+  },
+  {
+   "id": "01-04",
+   "scene": "scene_01",
+   "start": 11.22,
+   "end": 16.34,
+   "f0": 337,
+   "f1": 490,
+   "words": "his voice calmly explaining how a group of women should be marked with a symbol,",
+   "see": "waveform, caption line \"marked with a symbol\"",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "01-03.1"
+   ]
+  },
+  {
+   "id": "01-05",
+   "scene": "scene_01",
+   "start": 16.34,
+   "end": 19.28,
+   "f0": 490,
+   "f1": 578,
+   "words": "how they should be positioned, that it should be filmed,",
+   "see": "waveform, caption \"positioned / filmed\"",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "01-03.1"
+   ]
+  },
+  {
+   "id": "01-06",
+   "scene": "scene_01",
+   "start": 19.28,
+   "end": 23.78,
+   "f0": 578,
+   "f1": 713,
+   "words": "and that each woman should ask for it so it wouldn't look like she was being forced.",
+   "see": "waveform, caption \"ask for it\"",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "01-03.1"
+   ]
+  },
+  {
+   "id": "01-07",
+   "scene": "scene_01",
+   "start": 23.78,
+   "end": 26.4,
+   "f0": 713,
+   "f1": 792,
+   "words": "The woman who handed that tape to prosecutors had once",
+   "see": "Mack arriving at court, June 2021",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s11_sentenced_cbsny",
+     "a": 57.0,
+     "b": 60.0
+    }
+   ],
+   "placed": [
+    "01-07.1"
+   ]
+  },
+  {
+   "id": "01-08",
+   "scene": "scene_01",
+   "start": 26.4,
+   "end": 29.22,
+   "f0": 792,
+   "f1": 877,
+   "words": "been a star on one of the biggest teen shows on television.",
+   "see": "SMALLVILLE logo (≤4 s, muted)",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s01_s03_trailer_wb",
+     "a": 54.0,
+     "b": 58.0
+    }
+   ],
+   "placed": [
+    "01-08.1"
+   ]
+  },
+  {
+   "id": "01-09",
+   "scene": "scene_01",
+   "start": 29.22,
+   "end": 33.06,
+   "f0": 877,
+   "f1": 992,
+   "words": "Her name is Alison Mack.",
+   "see": "Mack walking into court, 2018 + name \"ALLISON MACK\"",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s09_court_global",
+     "a": 1.0,
+     "b": 6.0
+    }
+   ],
+   "placed": [
+    "01-09.1"
+   ]
+  },
+  {
+   "id": "01-10",
+   "scene": "scene_01",
+   "start": 33.06,
+   "end": 35.26,
+   "f0": 992,
+   "f1": 1058,
+   "words": "On June 30, 2021,",
+   "see": "U.S. Courthouse, Brooklyn + \"June 30, 2021\"",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s11_bronfman_access",
+     "a": 15.0,
+     "b": 18.0
+    }
+   ],
+   "placed": [
+    "01-10.1"
+   ]
+  },
+  {
+   "id": "01-11",
+   "scene": "scene_01",
+   "start": 35.26,
+   "end": 40.98,
+   "f0": 1058,
+   "f1": 1229,
+   "words": "she stood in a federal courtroom in Brooklyn waiting to hear how much of her life she was about to lose.",
+   "see": "courtroom sketches of Mack at sentencing",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s11_sentenced_cbsny",
+     "a": 33.0,
+     "b": 35.9
+    },
+    {
+     "kind": "C",
+     "key": "s11_sentenced_wnyt",
+     "a": 58.0,
+     "b": 62.0
+    }
+   ],
+   "placed": [
+    "01-11.1",
+    "01-11.2"
+   ]
+  },
+  {
+   "id": "01-12",
+   "scene": "scene_01",
+   "start": 40.98,
+   "end": 46.06,
+   "f0": 1229,
+   "f1": 1382,
+   "words": "The sentencing guidelines said 14 to 17 .5 years in prison.",
+   "see": "the number",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "T",
+     "id": "guide01",
+     "text": "\"Sentencing guidelines: 14–17½ years\""
+    }
+   ],
+   "placed": [
+    "01-12.1"
+   ]
+  },
+  {
+   "id": "01-13",
+   "scene": "scene_01",
+   "start": 46.06,
+   "end": 50.74,
+   "f0": 1382,
+   "f1": 1522,
+   "words": "And in his written statement that day, the judge summed her up in one line.",
+   "see": "courtroom sketch: judge and court",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s11_sentenced_wnyt",
+     "a": 145.0,
+     "b": 150.0
+    }
+   ],
+   "placed": [
+    "01-13.1"
+   ]
+  },
+  {
+   "id": "01-14",
+   "scene": "scene_01",
+   "start": 50.74,
+   "end": 55.6,
+   "f0": 1522,
+   "f1": 1668,
+   "words": "In the language of Doss, you were a slave as well as a master.",
+   "see": "the judge's line, dry",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "T",
+     "id": "quote01",
+     "text": "\"In the language of DOS, you were a slave as well as a master.\" — Sentencing statement, Judge Nicholas Garaufis, June 2021"
+    }
+   ],
+   "placed": [
+    "01-14.1"
+   ]
+  },
+  {
+   "id": "01-15",
+   "scene": "scene_01",
+   "start": 55.6,
+   "end": 58.24,
+   "f0": 1668,
+   "f1": 1747,
+   "words": "That sentence is the whole puzzle of this story.",
+   "see": "quote card: \"slave\" and \"master\" light up",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "01-14.1"
+   ]
+  },
+  {
+   "id": "01-16",
+   "scene": "scene_01",
+   "start": 58.24,
+   "end": 62.76,
+   "f0": 1747,
+   "f1": 1883,
+   "words": "Because for almost two years, she recruited women into a secret group,",
+   "see": "recruiting women into a secret group",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "G",
+     "id": "dots01",
+     "text": "dots joining one by one into a hidden group"
+    }
+   ],
+   "placed": [
+    "01-16.1"
+   ]
+  },
+  {
+   "id": "01-17",
+   "scene": "scene_01",
+   "start": 62.76,
+   "end": 67.68,
+   "f0": 1883,
+   "f1": 2030,
+   "words": "took their darkest secrets as insurance, and steered some of them toward the man at the top.",
+   "see": "secrets as insurance, steered to the top",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "G",
+     "id": "file01",
+     "text": "locked file \"collateral\", arrow up to one node at the top"
+    }
+   ],
+   "placed": [
+    "01-17.1"
+   ]
+  },
+  {
+   "id": "01-18",
+   "scene": "scene_01",
+   "start": 67.68,
+   "end": 70.34,
+   "f0": 2030,
+   "f1": 2110,
+   "words": "She admitted all of it in court.",
+   "see": "Mack with her lawyer, plea day (captions cropped)",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s10_plea_fox",
+     "a": 9.0,
+     "b": 12.0
+    }
+   ],
+   "placed": [
+    "01-18.1"
+   ]
+  },
+  {
+   "id": "01-19",
+   "scene": "scene_01",
+   "start": 70.34,
+   "end": 71.42,
+   "f0": 2110,
+   "f1": 2143,
+   "words": "So which was she?",
+   "see": "Mack close-up",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s10_plea_fox",
+     "a": 26.0,
+     "b": 28.0
+    }
+   ],
+   "placed": [
+    "01-19.1"
+   ]
+  },
+  {
+   "id": "01-20",
+   "scene": "scene_01",
+   "start": 71.42,
+   "end": 73.26,
+   "f0": 2143,
+   "f1": 2198,
+   "words": "The slave or the master?",
+   "see": "the question",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "T",
+     "id": "sm01",
+     "text": "\"SLAVE · or · MASTER\""
+    }
+   ],
+   "placed": [
+    "01-20.1"
+   ]
+  },
+  {
+   "id": "01-21",
+   "scene": "scene_01",
+   "start": 73.26,
+   "end": 76.04,
+   "f0": 2198,
+   "f1": 2281,
+   "words": "Why would she hand over the tape that sank him?",
+   "see": "Raniere (\"him\"), chyron cropped",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s09_mexico_cbs",
+     "a": 9.8,
+     "b": 12.6
+    }
+   ],
+   "placed": [
+    "01-21.1"
+   ]
+  },
+  {
+   "id": "01-22",
+   "scene": "scene_01",
+   "start": 76.04,
+   "end": 80.5,
+   "f0": 2281,
+   "f1": 2415,
+   "words": "And when the judge finally ruled, was it 14 years or three?",
+   "see": "the question",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "T",
+     "id": "yrs01",
+     "text": "\"14 years? · 3 years?\""
+    }
+   ],
+   "placed": [
+    "01-22.1"
+   ]
+  },
+  {
+   "id": "01-23",
+   "scene": "scene_01",
+   "start": 80.5,
+   "end": 81.66,
+   "f0": 2415,
+   "f1": 2450,
+   "words": "I'm a muse.",
+   "see": "channel ident",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "T",
+     "id": "ident01",
+     "text": "SENPAI ident (Amuse)"
+    }
+   ],
+   "placed": [
+    "01-23.1"
+   ]
+  },
+  {
+   "id": "01-24",
+   "scene": "scene_01",
+   "start": 81.66,
+   "end": 82.9,
+   "f0": 2450,
+   "f1": 2487,
+   "words": "This is Senpai.",
+   "see": "channel ident",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "01-23.1"
+   ]
+  },
+  {
+   "id": "01-25",
+   "scene": "scene_01",
+   "start": 82.9,
+   "end": 88.28,
+   "f0": 2487,
+   "f1": 2648,
+   "words": "And it starts with a little girl who learned very early what it feels like to be watched.",
+   "see": "\"what it feels like to be watched\" (no child)",
+   "score": 1,
+   "pieces": [
+    {
+     "kind": "S",
+     "query": "vintage television studio camera lens close up",
+     "status": "pending"
+    }
+   ],
+   "placed": [
+    "01-25.1"
+   ]
+  },
+  {
+   "id": "02-01",
+   "scene": "scene_02",
+   "start": 90.1,
+   "end": 93.76,
+   "f0": 2703,
+   "f1": 2813,
+   "words": "Alison Mack was born on July 29, 1982,",
+   "see": "the date",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "T",
+     "id": "born01",
+     "text": "\"Born July 29, 1982\""
+    }
+   ],
+   "placed": [
+    "02-01.1"
+   ]
+  },
+  {
+   "id": "02-02",
+   "scene": "scene_02",
+   "start": 93.76,
+   "end": 97.44,
+   "f0": 2813,
+   "f1": 2923,
+   "words": "in West Germany, where her father, an opera singer, was performing.",
+   "see": "father an opera singer, West Germany (+ \"West Germany\")",
+   "score": 1,
+   "pieces": [
+    {
+     "kind": "S",
+     "query": "opera house stage empty",
+     "status": "pending"
+    }
+   ],
+   "placed": [
+    "02-02.1"
+   ]
+  },
+  {
+   "id": "02-03",
+   "scene": "scene_02",
+   "start": 97.44,
+   "end": 100.72,
+   "f0": 2923,
+   "f1": 3022,
+   "words": "The family moved to California, and she grew up in Long Beach.",
+   "see": "Long Beach",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "S",
+     "query": "Long Beach California aerial",
+     "status": "pending"
+    }
+   ],
+   "placed": [
+    "02-03.1"
+   ]
+  },
+  {
+   "id": "02-04",
+   "scene": "scene_02",
+   "start": 100.72,
+   "end": 103.34,
+   "f0": 3022,
+   "f1": 3100,
+   "words": "She was working before she could really choose to,",
+   "see": "print ads",
+   "score": 1,
+   "pieces": [
+    {
+     "kind": "S",
+     "query": "vintage magazine print advertisements",
+     "status": "pending"
+    }
+   ],
+   "placed": [
+    "02-04.1"
+   ]
+  },
+  {
+   "id": "02-05",
+   "scene": "scene_02",
+   "start": 103.34,
+   "end": 108.78,
+   "f0": 3100,
+   "f1": 3263,
+   "words": "print ads and commercials as a little kid, acting school in Los Angeles by the age of seven.",
+   "see": "commercials, acting school in LA",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "S",
+     "query": "Hollywood Los Angeles skyline",
+     "status": "pending"
+    }
+   ],
+   "placed": [
+    "02-05.1"
+   ]
+  },
+  {
+   "id": "02-06",
+   "scene": "scene_02",
+   "start": 108.78,
+   "end": 110.5,
+   "f0": 3263,
+   "f1": 3315,
+   "words": "And when your job, at seven,",
+   "see": "an empty casting room",
+   "score": 1,
+   "pieces": [
+    {
+     "kind": "S",
+     "query": "empty casting room chairs",
+     "status": "pending"
+    }
+   ],
+   "placed": [
+    "02-06.1"
+   ]
+  },
+  {
+   "id": "02-07",
+   "scene": "scene_02",
+   "start": 110.5,
+   "end": 114.94,
+   "f0": 3315,
+   "f1": 3448,
+   "words": "is to walk into a room and be picked, you learn a very specific lesson.",
+   "see": "walk into a room and be picked",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "S",
+     "query": "audition room single chair spotlight",
+     "status": "pending"
+    }
+   ],
+   "placed": [
+    "02-07.1"
+   ]
+  },
+  {
+   "id": "02-08",
+   "scene": "scene_02",
+   "start": 114.94,
+   "end": 118.84,
+   "f0": 3448,
+   "f1": 3565,
+   "words": "Being liked isn't just nice, it's how you survive.",
+   "see": "being liked",
+   "score": 1,
+   "pieces": [
+    {
+     "kind": "S",
+     "query": "theater audience applause",
+     "status": "pending"
+    }
+   ],
+   "placed": [
+    "02-08.1"
+   ]
+  },
+  {
+   "id": "02-09",
+   "scene": "scene_02",
+   "start": 118.84,
+   "end": 121.98,
+   "f0": 3565,
+   "f1": 3659,
+   "words": "Recently, on Mariana Van Zeller's podcast The Hidden Third,",
+   "see": "the podcast, named on screen",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "P",
+     "query": "The Hidden Third podcast cover art",
+     "status": "pending"
+    }
+   ],
+   "placed": [
+    "02-09.1"
+   ]
+  },
+  {
+   "id": "02-10",
+   "scene": "scene_02",
+   "start": 121.98,
+   "end": 125.54,
+   "f0": 3659,
+   "f1": 3766,
+   "words": "Mack told a story from when she was 14 and working on a TV set.",
+   "see": "a TV set (objects only)",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "S",
+     "query": "empty television studio set lights",
+     "status": "pending"
+    }
+   ],
+   "placed": [
+    "02-10.1"
+   ]
+  },
+  {
+   "id": "02-11",
+   "scene": "scene_02",
+   "start": 125.54,
+   "end": 129.26,
+   "f0": 3766,
+   "f1": 3878,
+   "words": "She says an adult on that set paid her attention he shouldn't have.",
+   "see": "attribution, no faces",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "T",
+     "id": "claim01",
+     "text": "\"Her account (The Hidden Third, 2025). She didn't name the show or the people.\""
+    }
+   ],
+   "placed": [
+    "02-11.1"
+   ]
+  },
+  {
+   "id": "02-12",
+   "scene": "scene_02",
+   "start": 129.26,
+   "end": 133.14,
+   "f0": 3878,
+   "f1": 3994,
+   "words": "And she was the one who got called in and told her behavior was the problem,",
+   "see": "called in",
+   "score": 1,
+   "pieces": [
+    {
+     "kind": "S",
+     "query": "closed office door hallway",
+     "status": "pending"
+    }
+   ],
+   "placed": [
+    "02-12.1"
+   ]
+  },
+  {
+   "id": "02-13",
+   "scene": "scene_02",
+   "start": 133.14,
+   "end": 136.26,
+   "f0": 3994,
+   "f1": 4088,
+   "words": "and that she should stay in her trailer between scenes.",
+   "see": "trailers on a set",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "S",
+     "query": "film set trailers parked",
+     "status": "pending"
+    }
+   ],
+   "placed": [
+    "02-13.1"
+   ]
+  },
+  {
+   "id": "02-14",
+   "scene": "scene_02",
+   "start": 136.26,
+   "end": 138.68,
+   "f0": 4088,
+   "f1": 4160,
+   "words": "She didn't name the show or the people.",
+   "see": "card: \"didn't name the show or the people\"",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "02-13.1"
+   ]
+  },
+  {
+   "id": "02-15",
+   "scene": "scene_02",
+   "start": 138.68,
+   "end": 141.78,
+   "f0": 4160,
+   "f1": 4253,
+   "words": "Whatever happened, the message a 14 -year -old took from it was simple.",
+   "see": "the lesson",
+   "score": 1,
+   "pieces": [
+    {
+     "kind": "S",
+     "query": "empty theater seats dark",
+     "status": "pending"
+    }
+   ],
+   "placed": [
+    "02-15.1"
+   ]
+  },
+  {
+   "id": "02-16",
+   "scene": "scene_02",
+   "start": 141.78,
+   "end": 146.28,
+   "f0": 4253,
+   "f1": 4388,
+   "words": "Attention gets you work, and attention is dangerous.",
+   "see": "the lesson",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "T",
+     "id": "att01",
+     "text": "\"Attention = work · Attention = danger\""
+    }
+   ],
+   "placed": [
+    "02-16.1"
+   ]
+  },
+  {
+   "id": "02-17",
+   "scene": "scene_02",
+   "start": 146.28,
+   "end": 147.2,
+   "f0": 4388,
+   "f1": 4416,
+   "words": "Hold on to that.",
+   "see": "first adult photo of Mack (red carpet)",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s10_plea_fox",
+     "a": 60.0,
+     "b": 64.0
+    }
+   ],
+   "placed": [
+    "02-17.1"
+   ]
+  },
+  {
+   "id": "02-18",
+   "scene": "scene_02",
+   "start": 147.2,
+   "end": 150.24,
+   "f0": 4416,
+   "f1": 4507,
+   "words": "It's gonna matter more than any role she ever played.",
+   "see": "same photo, slow push",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "02-17.1"
+   ]
+  },
+  {
+   "id": "03-01",
+   "scene": "scene_03",
+   "start": 150.24,
+   "end": 152.3,
+   "f0": 4507,
+   "f1": 4569,
+   "words": "In October 2001,",
+   "see": "the date",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "T",
+     "id": "date0301",
+     "text": "\"October 2001 · The WB\""
+    }
+   ],
+   "placed": [
+    "03-01.1"
+   ]
+  },
+  {
+   "id": "03-02",
+   "scene": "scene_03",
+   "start": 152.3,
+   "end": 155.96,
+   "f0": 4569,
+   "f1": 4679,
+   "words": "the WB launched a show about Clark Kent as a teenager,",
+   "see": "Smallville cast photo; Mack + Kreuk still",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s04_kreuk_cbc_recap",
+     "a": 11.3,
+     "b": 14.0
+    },
+    {
+     "kind": "C",
+     "key": "s09_arrest_thr",
+     "a": 2.0,
+     "b": 5.0
+    }
+   ],
+   "placed": [
+    "03-02.1",
+    "03-02.2"
+   ]
+  },
+  {
+   "id": "03-03",
+   "scene": "scene_03",
+   "start": 155.96,
+   "end": 157.88,
+   "f0": 4679,
+   "f1": 4736,
+   "words": "years before he became Superman.",
+   "see": "\"before he became Superman\"",
+   "score": 1,
+   "pieces": [
+    {
+     "kind": "S",
+     "query": "vintage comic books stack",
+     "status": "pending"
+    }
+   ],
+   "placed": [
+    "03-03.1"
+   ]
+  },
+  {
+   "id": "03-04",
+   "scene": "scene_03",
+   "start": 157.88,
+   "end": 162.06,
+   "f0": 4736,
+   "f1": 4862,
+   "words": "It was called Smallville, and it was a hit.",
+   "see": "the show",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "T",
+     "id": "sv01",
+     "text": "\"SMALLVILLE · 2001–2011\""
+    }
+   ],
+   "placed": [
+    "03-04.1"
+   ]
+  },
+  {
+   "id": "03-05",
+   "scene": "scene_03",
+   "start": 162.06,
+   "end": 166.64,
+   "f0": 4862,
+   "f1": 4999,
+   "words": "Mack was cast as Chloe Sullivan, a character who didn't even exist in the comics.",
+   "see": "Mack as Chloe",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s08_2020_abc",
+     "a": 89.4,
+     "b": 92.0
+    },
+    {
+     "kind": "T",
+     "id": "chloe01",
+     "text": "\"Chloe Sullivan — created for the show\""
+    }
+   ],
+   "placed": [
+    "03-05.1",
+    "03-05.2"
+   ]
+  },
+  {
+   "id": "03-06",
+   "scene": "scene_03",
+   "start": 166.64,
+   "end": 169.38,
+   "f0": 4999,
+   "f1": 5081,
+   "words": "Chloe was Clark's best friend, she ran the school newspaper,",
+   "see": "the school paper",
+   "score": 1,
+   "pieces": [
+    {
+     "kind": "S",
+     "query": "student newspaper office desk",
+     "status": "pending"
+    }
+   ],
+   "placed": [
+    "03-06.1"
+   ]
+  },
+  {
+   "id": "03-07",
+   "scene": "scene_03",
+   "start": 169.38,
+   "end": 174.56,
+   "f0": 5081,
+   "f1": 5237,
+   "words": "and she was the one who kept asking the questions nobody else in town wanted asked.",
+   "see": "asking the questions",
+   "score": 1,
+   "pieces": [
+    {
+     "kind": "S",
+     "query": "typewriter typing close up",
+     "status": "pending"
+    }
+   ],
+   "placed": [
+    "03-07.1"
+   ]
+  },
+  {
+   "id": "03-08",
+   "scene": "scene_03",
+   "start": 174.56,
+   "end": 175.6,
+   "f0": 5237,
+   "f1": 5268,
+   "words": "Fans loved her.",
+   "see": "Mack laughing at Comic-Con",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s03_comiccon_tvweb",
+     "a": 2.0,
+     "b": 4.0
+    }
+   ],
+   "placed": [
+    "03-08.1"
+   ]
+  },
+  {
+   "id": "03-09",
+   "scene": "scene_03",
+   "start": 175.6,
+   "end": 181.5,
+   "f0": 5268,
+   "f1": 5445,
+   "words": "Mack was a series regular for 9 seasons, and came back for the finale in 2011.",
+   "see": "Mack 2008 + the numbers",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s03_comiccon_latimes",
+     "a": 0.0,
+     "b": 3.0
+    },
+    {
+     "kind": "T",
+     "id": "sv02",
+     "text": "\"9 seasons · back for the 2011 finale\""
+    }
+   ],
+   "placed": [
+    "03-09.1",
+    "03-09.2"
+   ]
+  },
+  {
+   "id": "03-10",
+   "scene": "scene_03",
+   "start": 181.5,
+   "end": 187.1,
+   "f0": 5445,
+   "f1": 5613,
+   "words": "She was in her 20s, famous, and doing exactly what she'd trained for since she was a child.",
+   "see": "Mack in her twenties, famous",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s03_comiccon_latimes",
+     "a": 10.0,
+     "b": 16.0
+    }
+   ],
+   "placed": [
+    "03-10.1"
+   ]
+  },
+  {
+   "id": "03-11",
+   "scene": "scene_03",
+   "start": 187.1,
+   "end": 189.56,
+   "f0": 5613,
+   "f1": 5687,
+   "words": "So remember the job her character had,",
+   "see": "\"the job her character had\"",
+   "score": 1,
+   "pieces": [
+    {
+     "kind": "S",
+     "query": "newspaper office vintage",
+     "status": "pending"
+    }
+   ],
+   "placed": [
+    "03-11.1"
+   ]
+  },
+  {
+   "id": "03-12",
+   "scene": "scene_03",
+   "start": 189.56,
+   "end": 192.88,
+   "f0": 5687,
+   "f1": 5786,
+   "words": "Chloe was the one who exposed other people's secrets.",
+   "see": "exposing secrets",
+   "score": 1,
+   "pieces": [
+    {
+     "kind": "S",
+     "query": "newspaper printing press",
+     "status": "pending"
+    }
+   ],
+   "placed": [
+    "03-12.1"
+   ]
+  },
+  {
+   "id": "03-13",
+   "scene": "scene_03",
+   "start": 192.88,
+   "end": 195.76,
+   "f0": 5786,
+   "f1": 5873,
+   "words": "In real life, the secret would be hers,",
+   "see": "Mack (photo)",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s09_arrest_thr",
+     "a": 9.0,
+     "b": 12.0
+    }
+   ],
+   "placed": [
+    "03-13.1"
+   ]
+  },
+  {
+   "id": "03-14",
+   "scene": "scene_03",
+   "start": 195.76,
+   "end": 198.9,
+   "f0": 5873,
+   "f1": 5967,
+   "words": "and it would be a newspaper that exposed it.",
+   "see": "a newspaper",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "P",
+     "query": "New York Times building",
+     "status": "pending"
+    }
+   ],
+   "placed": [
+    "03-14.1"
+   ]
+  },
+  {
+   "id": "04-01",
+   "scene": "scene_04",
+   "start": 198.9,
+   "end": 201.98,
+   "f0": 5967,
+   "f1": 6059,
+   "words": "By the middle of the 2000s, Mac and her co -star,",
+   "see": "Mack + Kreuk at the CW",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s04_kreuk_ie",
+     "a": 64.0,
+     "b": 68.0
+    }
+   ],
+   "placed": [
+    "04-01.1"
+   ]
+  },
+  {
+   "id": "04-02",
+   "scene": "scene_04",
+   "start": 201.98,
+   "end": 205.9,
+   "f0": 6059,
+   "f1": 6177,
+   "words": "Kristen Crook, who played Lana Lang, had become close friends.",
+   "see": "Kreuk + Mack (badge cropped) + \"Kristin Kreuk · Lana Lang\"",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s04_kreuk_cbc_recap",
+     "a": 40.0,
+     "b": 44.0
+    }
+   ],
+   "placed": [
+    "04-02.1"
+   ]
+  },
+  {
+   "id": "04-03",
+   "scene": "scene_04",
+   "start": 205.9,
+   "end": 209.68,
+   "f0": 6177,
+   "f1": 6290,
+   "words": "Years later, Mac described the conversations they were having back then.",
+   "see": "Mack photo (lower third cropped)",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s04_kreuk_cbc_recap",
+     "a": 5.5,
+     "b": 9.4
+    }
+   ],
+   "placed": [
+    "04-03.1"
+   ]
+  },
+  {
+   "id": "04-04",
+   "scene": "scene_04",
+   "start": 209.68,
+   "end": 213.16,
+   "f0": 6290,
+   "f1": 6395,
+   "words": "Two young women with everything they were supposed to want,",
+   "see": "two young women at the CW",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s04_kreuk_denial",
+     "a": 34.0,
+     "b": 38.0
+    }
+   ],
+   "placed": [
+    "04-04.1"
+   ]
+  },
+  {
+   "id": "04-05",
+   "scene": "scene_04",
+   "start": 213.16,
+   "end": 217.48,
+   "f0": 6395,
+   "f1": 6524,
+   "words": "quietly admitting to each other that it didn't feel like enough.",
+   "see": "the two of them",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s04_kreuk_cbc_recap",
+     "a": 45.0,
+     "b": 50.0
+    }
+   ],
+   "placed": [
+    "04-05.1"
+   ]
+  },
+  {
+   "id": "04-06",
+   "scene": "scene_04",
+   "start": 217.48,
+   "end": 221.52,
+   "f0": 6524,
+   "f1": 6646,
+   "words": "Crook had taken a course from a company in upstate New York and told her about it.",
+   "see": "upstate New York (+ \"upstate New York\")",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "S",
+     "query": "Albany New York aerial",
+     "status": "pending"
+    }
+   ],
+   "placed": [
+    "04-06.1"
+   ]
+  },
+  {
+   "id": "04-07",
+   "scene": "scene_04",
+   "start": 221.52,
+   "end": 224.54,
+   "f0": 6646,
+   "f1": 6736,
+   "words": "Then she suggested a weekend just for women.",
+   "see": "a weekend away",
+   "score": 1,
+   "pieces": [
+    {
+     "kind": "S",
+     "query": "cabin retreat in woods",
+     "status": "pending"
+    }
+   ],
+   "placed": [
+    "04-07.1"
+   ]
+  },
+  {
+   "id": "04-08",
+   "scene": "scene_04",
+   "start": 224.54,
+   "end": 229.74,
+   "f0": 6736,
+   "f1": 6892,
+   "words": "Mac's answer, in her own telling, was basically, Okay, if you think I'll like it, I'll do it.",
+   "see": "her answer",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "T",
+     "id": "tell01",
+     "text": "\"Okay, if you think I'll like it, I'll do it.\" (her telling)"
+    }
+   ],
+   "placed": [
+    "04-08.1"
+   ]
+  },
+  {
+   "id": "04-09",
+   "scene": "scene_04",
+   "start": 229.74,
+   "end": 231.74,
+   "f0": 6892,
+   "f1": 6952,
+   "words": "That was 2006.",
+   "see": "the year",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "G",
+     "id": "stamp01",
+     "text": "\"2006 · JNESS · NXIVM\" date stamp"
+    }
+   ],
+   "placed": [
+    "04-09.1"
+   ]
+  },
+  {
+   "id": "04-10",
+   "scene": "scene_04",
+   "start": 231.74,
+   "end": 233.74,
+   "f0": 6952,
+   "f1": 7012,
+   "words": "The women's group was called JNESS.",
+   "see": "\"JNESS\"",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "04-09.1"
+   ]
+  },
+  {
+   "id": "04-11",
+   "scene": "scene_04",
+   "start": 233.74,
+   "end": 236.9,
+   "f0": 7012,
+   "f1": 7107,
+   "words": "The company behind it was called Nexium.",
+   "see": "\"NXIVM\"",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "04-09.1"
+   ]
+  },
+  {
+   "id": "04-12",
+   "scene": "scene_04",
+   "start": 236.9,
+   "end": 240.26,
+   "f0": 7107,
+   "f1": 7208,
+   "words": "Crook, to be clear, has said she left years before any of the crimes",
+   "see": "Kristin Kreuk",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s04_kreuk_denial",
+     "a": 20.2,
+     "b": 25.8
+    }
+   ],
+   "placed": [
+    "04-12.1"
+   ]
+  },
+  {
+   "id": "04-13",
+   "scene": "scene_04",
+   "start": 240.26,
+   "end": 244.14,
+   "f0": 7208,
+   "f1": 7324,
+   "words": "in this story and that she never experienced anything illegal.",
+   "see": "Kreuk statement: \"never experienced any illegal… activity\"",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s04_kreuk_ie",
+     "a": 52.0,
+     "b": 56.0
+    }
+   ],
+   "placed": [
+    "04-13.1"
+   ]
+  },
+  {
+   "id": "04-14",
+   "scene": "scene_04",
+   "start": 244.14,
+   "end": 246.8,
+   "f0": 7324,
+   "f1": 7404,
+   "words": "Nobody has ever charged her with anything.",
+   "see": "the fact",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "T",
+     "id": "kreuk01",
+     "text": "\"Kristin Kreuk has never been charged with any crime.\""
+    }
+   ],
+   "placed": [
+    "04-14.1"
+   ]
+  },
+  {
+   "id": "04-15",
+   "scene": "scene_04",
+   "start": 246.8,
+   "end": 250.675,
+   "f0": 7404,
+   "f1": 7520,
+   "words": "But the friend she brought in stayed and kept climbing.",
+   "see": "Mack (event photo)",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s11_released_forbes",
+     "a": 49.0,
+     "b": 55.0
+    }
+   ],
+   "placed": [
+    "04-15.1"
+   ]
+  },
+  {
+   "id": "05-01",
+   "scene": "scene_05",
+   "start": 252.825,
+   "end": 255.125,
+   "f0": 7585,
+   "f1": 7654,
+   "words": "So, what was this thing?",
+   "see": "NXIVM sign",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s10_plea_fox",
+     "a": 69.0,
+     "b": 72.0
+    }
+   ],
+   "placed": [
+    "05-01.1"
+   ]
+  },
+  {
+   "id": "05-02",
+   "scene": "scene_05",
+   "start": 255.125,
+   "end": 260.265,
+   "f0": 7654,
+   "f1": 7808,
+   "words": "On paper, Nexium was a self -help company, founded in 1998 near Albany,",
+   "see": "Albany + the date",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "P",
+     "query": "Albany New York skyline",
+     "status": "pending"
+    },
+    {
+     "kind": "T",
+     "id": "found01",
+     "text": "\"Founded 1998 · near Albany, NY\""
+    }
+   ],
+   "placed": [
+    "05-02.1",
+    "05-02.2"
+   ]
+  },
+  {
+   "id": "05-03",
+   "scene": "scene_05",
+   "start": 260.265,
+   "end": 261.005,
+   "f0": 7808,
+   "f1": 7830,
+   "words": "New York,",
+   "see": "\"New York\"",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "05-02.2"
+   ]
+  },
+  {
+   "id": "05-04",
+   "scene": "scene_05",
+   "start": 261.005,
+   "end": 265.825,
+   "f0": 7830,
+   "f1": 7975,
+   "words": "by a man named Keith Renier and a nurse -turned -life coach named Nancy Saltzman.",
+   "see": "Raniere; Nancy Salzman (+ name cards)",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s09_mexico_cbs",
+     "a": 12.6,
+     "b": 15.05
+    },
+    {
+     "kind": "C",
+     "key": "s11_nsalzman_cbsny",
+     "a": 6.0,
+     "b": 9.0
+    }
+   ],
+   "placed": [
+    "05-04.1",
+    "05-04.2"
+   ]
+  },
+  {
+   "id": "05-05",
+   "scene": "scene_05",
+   "start": 265.825,
+   "end": 270.805,
+   "f0": 7975,
+   "f1": 8124,
+   "words": "It sold courses with corporate -sounding names, like the Executive Success Programs.",
+   "see": "NXIVM sign: \"Executive Success Programs\"",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s11_released_forbes",
+     "a": 217.0,
+     "b": 223.0
+    }
+   ],
+   "placed": [
+    "05-05.1"
+   ]
+  },
+  {
+   "id": "05-06",
+   "scene": "scene_05",
+   "start": 270.805,
+   "end": 275.265,
+   "f0": 8124,
+   "f1": 8258,
+   "words": "The New York Times later reported that around 16 ,000 people took them.",
+   "see": "the number",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "G",
+     "id": "count01",
+     "text": "\"≈16,000 people\" count-up (The New York Times)"
+    }
+   ],
+   "placed": [
+    "05-06.1"
+   ]
+  },
+  {
+   "id": "05-07",
+   "scene": "scene_05",
+   "start": 275.265,
+   "end": 277.945,
+   "f0": 8258,
+   "f1": 8338,
+   "words": "Inside, Renier wasn't a businessman.",
+   "see": "Raniere close-up",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s10_120y_wnyt",
+     "a": 62.0,
+     "b": 65.0
+    }
+   ],
+   "placed": [
+    "05-07.1"
+   ]
+  },
+  {
+   "id": "05-08",
+   "scene": "scene_05",
+   "start": 277.945,
+   "end": 279.505,
+   "f0": 8338,
+   "f1": 8385,
+   "words": "He was Vanguard.",
+   "see": "Raniere + his title",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s10_120y_wnyt",
+     "a": 66.0,
+     "b": 68.0
+    },
+    {
+     "kind": "T",
+     "id": "vang01",
+     "text": "\"Vanguard\""
+    }
+   ],
+   "placed": [
+    "05-08.1",
+    "05-08.2"
+   ]
+  },
+  {
+   "id": "05-09",
+   "scene": "scene_05",
+   "start": 279.505,
+   "end": 284.525,
+   "f0": 8385,
+   "f1": 8536,
+   "words": "Members wore colored sashes to show their rank the way a martial arts student wears a belt.",
+   "see": "sashes like belts",
+   "score": 1,
+   "pieces": [
+    {
+     "kind": "G",
+     "id": "sash01",
+     "text": "drawn sash colours by rank"
+    },
+    {
+     "kind": "S",
+     "query": "martial arts belts close up",
+     "status": "pending"
+    }
+   ],
+   "placed": [
+    "05-09.1",
+    "05-09.2"
+   ]
+  },
+  {
+   "id": "05-10",
+   "scene": "scene_05",
+   "start": 284.525,
+   "end": 285.505,
+   "f0": 8536,
+   "f1": 8565,
+   "words": "They bowed.",
+   "see": "the ritual",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "T",
+     "id": "bow01",
+     "text": "\"They bowed.\""
+    }
+   ],
+   "placed": [
+    "05-10.1"
+   ]
+  },
+  {
+   "id": "05-11",
+   "scene": "scene_05",
+   "start": 285.505,
+   "end": 286.845,
+   "f0": 8565,
+   "f1": 8605,
+   "words": "They thanked him.",
+   "see": "\"They thanked him.\"",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "05-10.1"
+   ]
+  },
+  {
+   "id": "05-12",
+   "scene": "scene_05",
+   "start": 286.845,
+   "end": 291.325,
+   "f0": 8605,
+   "f1": 8740,
+   "words": "Moving up meant paying for more courses and bringing in more people.",
+   "see": "moving up",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "G",
+     "id": "funnel01",
+     "text": "dots: pay for courses, bring in people"
+    }
+   ],
+   "placed": [
+    "05-12.1"
+   ]
+  },
+  {
+   "id": "05-13",
+   "scene": "scene_05",
+   "start": 291.325,
+   "end": 293.665,
+   "f0": 8740,
+   "f1": 8810,
+   "words": "Mac was very good at bringing in people.",
+   "see": "Mack (bottom third cropped)",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s05_watson_access",
+     "a": 3.6,
+     "b": 6.0
+    }
+   ],
+   "placed": [
+    "05-13.1"
+   ]
+  },
+  {
+   "id": "05-14",
+   "scene": "scene_05",
+   "start": 293.665,
+   "end": 296.005,
+   "f0": 8810,
+   "f1": 8880,
+   "words": "She even pitched famous women online.",
+   "see": "pitching online",
+   "score": 1,
+   "pieces": [
+    {
+     "kind": "S",
+     "query": "typing on smartphone social media",
+     "status": "pending"
+    }
+   ],
+   "placed": [
+    "05-14.1"
+   ]
+  },
+  {
+   "id": "05-15",
+   "scene": "scene_05",
+   "start": 296.005,
+   "end": 299.745,
+   "f0": 8880,
+   "f1": 8992,
+   "words": "When the scandal broke, people dug up old tweets in which he'd invited Emma",
+   "see": "the tweet (other handles blurred)",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "P",
+     "query": "Allison Mack tweet Emma Watson screenshot archived",
+     "status": "pending"
+    }
+   ],
+   "placed": [
+    "05-15.1"
+   ]
+  },
+  {
+   "id": "05-16",
+   "scene": "scene_05",
+   "start": 299.745,
+   "end": 303.805,
+   "f0": 8992,
+   "f1": 9114,
+   "words": "Watson to a women's movement she thought Watson would dig.",
+   "see": "Emma Watson (brief)",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s05_watson_access",
+     "a": 33.0,
+     "b": 38.0
+    }
+   ],
+   "placed": [
+    "05-16.1"
+   ]
+  },
+  {
+   "id": "05-17",
+   "scene": "scene_05",
+   "start": 303.805,
+   "end": 306.205,
+   "f0": 9114,
+   "f1": 9186,
+   "words": "There's no sign Watson ever replied.",
+   "see": "no reply",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "T",
+     "id": "watson01",
+     "text": "\"No public reply.\""
+    }
+   ],
+   "placed": [
+    "05-17.1"
+   ]
+  },
+  {
+   "id": "05-18",
+   "scene": "scene_05",
+   "start": 306.205,
+   "end": 311.565,
+   "f0": 9186,
+   "f1": 9347,
+   "words": "From the outside, it looked like a TV actress with a slightly intense self -help hobby.",
+   "see": "Mack, TV actress",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s05_watson_access",
+     "a": 6.0,
+     "b": 12.0
+    }
+   ],
+   "placed": [
+    "05-18.1"
+   ]
+  },
+  {
+   "id": "05-19",
+   "scene": "scene_05",
+   "start": 311.565,
+   "end": 314.445,
+   "f0": 9347,
+   "f1": 9433,
+   "words": "From the inside, something else was being built,",
+   "see": "Raniere (CBS photo card)",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s09_mexico_cbs",
+     "a": 15.05,
+     "b": 18.0
+    }
+   ],
+   "placed": [
+    "05-19.1"
+   ]
+  },
+  {
+   "id": "05-20",
+   "scene": "scene_05",
+   "start": 314.445,
+   "end": 317.64,
+   "f0": 9433,
+   "f1": 9529,
+   "words": "and she would be standing right next to the man at the top of it.",
+   "see": "Mack photos",
+   "score": 1,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s09_arrest_thr",
+     "a": 36.0,
+     "b": 42.0
+    }
+   ],
+   "placed": [
+    "05-20.1"
+   ]
+  },
+  {
+   "id": "06-01",
+   "scene": "scene_06",
+   "start": 319.79,
+   "end": 321.51,
+   "f0": 9594,
+   "f1": 9645,
+   "words": "In late 2015,",
+   "see": "the date",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "G",
+     "id": "pyr",
+     "text": "DOS pyramid sequence (pre-rendered, dark) — \"Late 2015\""
+    }
+   ],
+   "placed": [
+    "06-01.1"
+   ]
+  },
+  {
+   "id": "06-02",
+   "scene": "scene_06",
+   "start": 321.51,
+   "end": 324.33,
+   "f0": 9645,
+   "f1": 9730,
+   "words": "prosecutors say Renier created a group inside",
+   "see": "a small hidden circle inside the big NXIVM circle",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "06-01.1"
+   ]
+  },
+  {
+   "id": "06-03",
+   "scene": "scene_06",
+   "start": 324.33,
+   "end": 327.99,
+   "f0": 9730,
+   "f1": 9840,
+   "words": "Nexium that most Nexium members didn't even know existed.",
+   "see": "\"most members didn't know\"",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "06-01.1"
+   ]
+  },
+  {
+   "id": "06-04",
+   "scene": "scene_06",
+   "start": 327.99,
+   "end": 329.55,
+   "f0": 9840,
+   "f1": 9886,
+   "words": "It was called DOS.",
+   "see": "\"DOS\"",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "06-01.1"
+   ]
+  },
+  {
+   "id": "06-05",
+   "scene": "scene_06",
+   "start": 329.55,
+   "end": 332.93,
+   "f0": 9886,
+   "f1": 9988,
+   "words": "The letters stood for a Latin phrase the Justice Department loosely translated",
+   "see": "the Latin words",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "06-01.1"
+   ]
+  },
+  {
+   "id": "06-06",
+   "scene": "scene_06",
+   "start": 332.93,
+   "end": 336.93,
+   "f0": 9988,
+   "f1": 10108,
+   "words": "as Lord or Master of the Obedient Female Companions.",
+   "see": "\"Lord/Master of the Obedient Female Companions\" (DOJ)",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "06-01.1"
+   ]
+  },
+  {
+   "id": "06-07",
+   "scene": "scene_06",
+   "start": 336.93,
+   "end": 339.07,
+   "f0": 10108,
+   "f1": 10172,
+   "words": "Members just called it the vow.",
+   "see": "\"The Vow\"",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "06-01.1"
+   ]
+  },
+  {
+   "id": "06-08",
+   "scene": "scene_06",
+   "start": 339.07,
+   "end": 340.79,
+   "f0": 10172,
+   "f1": 10224,
+   "words": "The structure was a pyramid.",
+   "see": "the pyramid shape",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "06-01.1"
+   ]
+  },
+  {
+   "id": "06-09",
+   "scene": "scene_06",
+   "start": 340.79,
+   "end": 343.01,
+   "f0": 10224,
+   "f1": 10290,
+   "words": "At the bottom were women called slaves.",
+   "see": "bottom row: \"slaves\"",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "06-01.1"
+   ]
+  },
+  {
+   "id": "06-10",
+   "scene": "scene_06",
+   "start": 343.01,
+   "end": 345.79,
+   "f0": 10290,
+   "f1": 10374,
+   "words": "Above each of them was a woman called a master.",
+   "see": "above them: \"masters\"",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "06-01.1"
+   ]
+  },
+  {
+   "id": "06-11",
+   "scene": "scene_06",
+   "start": 345.79,
+   "end": 351.39,
+   "f0": 10374,
+   "f1": 10542,
+   "words": "Every slave was expected to recruit slaves of her own, so the pyramid kept growing downward.",
+   "see": "the pyramid grows downward",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "06-01.1"
+   ]
+  },
+  {
+   "id": "06-12",
+   "scene": "scene_06",
+   "start": 351.39,
+   "end": 353.25,
+   "f0": 10542,
+   "f1": 10598,
+   "words": "And at the very top?",
+   "see": "the top, empty",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "06-01.1"
+   ]
+  },
+  {
+   "id": "06-13",
+   "scene": "scene_06",
+   "start": 353.25,
+   "end": 354.35,
+   "f0": 10598,
+   "f1": 10630,
+   "words": "One man.",
+   "see": "one silhouette at the top",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "06-01.1"
+   ]
+  },
+  {
+   "id": "06-14",
+   "scene": "scene_06",
+   "start": 354.35,
+   "end": 355.25,
+   "f0": 10630,
+   "f1": 10658,
+   "words": "Renier.",
+   "see": "silhouette becomes Raniere's photo",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "06-01.1"
+   ]
+  },
+  {
+   "id": "06-15",
+   "scene": "scene_06",
+   "start": 355.25,
+   "end": 356.63,
+   "f0": 10658,
+   "f1": 10699,
+   "words": "Every other member was a woman,",
+   "see": "every other node is a woman",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "06-01.1"
+   ]
+  },
+  {
+   "id": "06-16",
+   "scene": "scene_06",
+   "start": 356.63,
+   "end": 361.07,
+   "f0": 10699,
+   "f1": 10832,
+   "words": "and new recruits were told it was a woman -only group with no men involved at all.",
+   "see": "\"women only. no men involved.\"",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "06-01.1"
+   ]
+  },
+  {
+   "id": "06-17",
+   "scene": "scene_06",
+   "start": 361.07,
+   "end": 364.07,
+   "f0": 10832,
+   "f1": 10922,
+   "words": "To get in, you had to hand over collateral,",
+   "see": "locked file: \"collateral\"",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "06-01.1"
+   ]
+  },
+  {
+   "id": "06-18",
+   "scene": "scene_06",
+   "start": 364.07,
+   "end": 366.59,
+   "f0": 10922,
+   "f1": 10998,
+   "words": "damaging secrets about yourself or your family,",
+   "see": "file items: damaging secrets",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "06-01.1"
+   ]
+  },
+  {
+   "id": "06-19",
+   "scene": "scene_06",
+   "start": 366.59,
+   "end": 370.93,
+   "f0": 10998,
+   "f1": 11128,
+   "words": "true or not, rights to money or property, explicit photos.",
+   "see": "items: money, property, explicit photos (words only)",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "06-01.1"
+   ]
+  },
+  {
+   "id": "06-20",
+   "scene": "scene_06",
+   "start": 370.93,
+   "end": 371.87,
+   "f0": 11128,
+   "f1": 11156,
+   "words": "The idea was simple.",
+   "see": "\"the idea was simple\"",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "06-01.1"
+   ]
+  },
+  {
+   "id": "06-21",
+   "scene": "scene_06",
+   "start": 371.87,
+   "end": 376.45,
+   "f0": 11156,
+   "f1": 11294,
+   "words": "If you ever left or ever talked, it could all come out.",
+   "see": "files open if you leave",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "06-01.1"
+   ]
+  },
+  {
+   "id": "06-22",
+   "scene": "scene_06",
+   "start": 376.45,
+   "end": 379.27,
+   "f0": 11294,
+   "f1": 11378,
+   "words": "Directly under Renier sat a handful of women.",
+   "see": "the row right under Raniere",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "06-01.1"
+   ]
+  },
+  {
+   "id": "06-23",
+   "scene": "scene_06",
+   "start": 379.27,
+   "end": 381.63,
+   "f0": 11378,
+   "f1": 11449,
+   "words": "Prosecutors called first -line masters.",
+   "see": "\"first-line masters\"",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "06-01.1"
+   ]
+  },
+  {
+   "id": "06-24",
+   "scene": "scene_06",
+   "start": 381.63,
+   "end": 383.81,
+   "f0": 11449,
+   "f1": 11514,
+   "words": "One of them was Alison Mack.",
+   "see": "Mack's photo lights up in that row",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "06-01.1"
+   ]
+  },
+  {
+   "id": "06-25",
+   "scene": "scene_06",
+   "start": 383.81,
+   "end": 387.49,
+   "f0": 11514,
+   "f1": 11625,
+   "words": "And this is where the first half of the judge's sentence comes in.",
+   "see": "first half of the sentence",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "T",
+     "id": "quote02",
+     "text": "the judge's line, \"a slave\" lit"
+    }
+   ],
+   "placed": [
+    "06-25.1"
+   ]
+  },
+  {
+   "id": "06-26",
+   "scene": "scene_06",
+   "start": 387.49,
+   "end": 391.59,
+   "f0": 11625,
+   "f1": 11748,
+   "words": "Because to be a master in DOS, you first had to be a slave.",
+   "see": "both at once",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "G",
+     "id": "pyr2",
+     "text": "Mack's node: under Raniere AND above her own slaves"
+    }
+   ],
+   "placed": [
+    "06-26.1"
+   ]
+  },
+  {
+   "id": "06-27",
+   "scene": "scene_06",
+   "start": 391.59,
+   "end": 395.91,
+   "f0": 11748,
+   "f1": 11877,
+   "words": "Mack had made her own vow to Renier, and handed over her own collateral.",
+   "see": "Mack's own locked file",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "06-26.1"
+   ]
+  },
+  {
+   "id": "06-28",
+   "scene": "scene_06",
+   "start": 395.91,
+   "end": 400.35,
+   "f0": 11877,
+   "f1": 12010,
+   "words": "So when she started recruiting, was she the one holding the leash or the one wearing it?",
+   "see": "the question",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "T",
+     "id": "leash01",
+     "text": "\"Holding the leash — or wearing it?\""
+    }
+   ],
+   "placed": [
+    "06-28.1"
+   ]
+  },
+  {
+   "id": "06-29",
+   "scene": "scene_06",
+   "start": 400.35,
+   "end": 403.47,
+   "f0": 12010,
+   "f1": 12104,
+   "words": "The honest answer is, both.",
+   "see": "the answer",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "T",
+     "id": "both01",
+     "text": "\"Both.\""
+    }
+   ],
+   "placed": [
+    "06-29.1"
+   ]
+  },
+  {
+   "id": "06-30",
+   "scene": "scene_06",
+   "start": 403.47,
+   "end": 407.44,
+   "f0": 12104,
+   "f1": 12223,
+   "words": "And that's what makes the next part so uncomfortable.",
+   "see": "Mack walking into court",
+   "score": 1,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s09_court_global",
+     "a": 6.0,
+     "b": 10.0
+    }
+   ],
+   "placed": [
+    "06-30.1"
+   ]
+  },
+  {
+   "id": "07-01",
+   "scene": "scene_07",
+   "start": 407.44,
+   "end": 412.9,
+   "f0": 12223,
+   "f1": 12387,
+   "words": "Let's be very precise here, because this is what Mack herself admitted under oath.",
+   "see": "Mack outside court, plea (top 2/3) + \"under oath\"",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s10_plea_access",
+     "a": 31.5,
+     "b": 37.0
+    }
+   ],
+   "placed": [
+    "07-01.1"
+   ]
+  },
+  {
+   "id": "07-02",
+   "scene": "scene_07",
+   "start": 412.9,
+   "end": 416.16,
+   "f0": 12387,
+   "f1": 12485,
+   "words": "From late 2015 to the middle of 2017,",
+   "see": "the period",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "G",
+     "id": "time01",
+     "text": "timeline \"late 2015 → mid-2017\""
+    }
+   ],
+   "placed": [
+    "07-02.1"
+   ]
+  },
+  {
+   "id": "07-03",
+   "scene": "scene_07",
+   "start": 416.16,
+   "end": 418.42,
+   "f0": 12485,
+   "f1": 12553,
+   "words": "she recruited women into DOS.",
+   "see": "court text",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "T",
+     "id": "doj01",
+     "text": "plea/DOJ text, the line highlighted: recruited women into DOS"
+    }
+   ],
+   "placed": [
+    "07-03.1"
+   ]
+  },
+  {
+   "id": "07-04",
+   "scene": "scene_07",
+   "start": 418.42,
+   "end": 422.44,
+   "f0": 12553,
+   "f1": 12673,
+   "words": "She told them it was a women's empowerment group, a kind of sorority.",
+   "see": "highlighted: \"a women's empowerment group\"",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "07-03.1"
+   ]
+  },
+  {
+   "id": "07-05",
+   "scene": "scene_07",
+   "start": 422.44,
+   "end": 425.08,
+   "f0": 12673,
+   "f1": 12752,
+   "words": "She told them Ranier wasn't involved.",
+   "see": "highlighted: Raniere \"not involved\"",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "07-03.1"
+   ]
+  },
+  {
+   "id": "07-06",
+   "scene": "scene_07",
+   "start": 425.08,
+   "end": 428.12,
+   "f0": 12752,
+   "f1": 12844,
+   "words": "She didn't tell them what would be expected of them.",
+   "see": "highlighted: not told what was expected",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "07-03.1"
+   ]
+  },
+  {
+   "id": "07-07",
+   "scene": "scene_07",
+   "start": 428.12,
+   "end": 429.88,
+   "f0": 12844,
+   "f1": 12896,
+   "words": "She took their collateral.",
+   "see": "highlighted: \"took their collateral\"",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "07-03.1"
+   ]
+  },
+  {
+   "id": "07-08",
+   "scene": "scene_07",
+   "start": 429.88,
+   "end": 433.44,
+   "f0": 12896,
+   "f1": 13003,
+   "words": "In his sentencing statement, the judge described what one woman handed over.",
+   "see": "courtroom sketch",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s10_verdict_cbc",
+     "a": 4.0,
+     "b": 8.0
+    }
+   ],
+   "placed": [
+    "07-08.1"
+   ]
+  },
+  {
+   "id": "07-09",
+   "scene": "scene_07",
+   "start": 433.44,
+   "end": 437.06,
+   "f0": 13003,
+   "f1": 13112,
+   "words": "An explicit video, signed credit card authorizations,",
+   "see": "the list",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "T",
+     "id": "judge01",
+     "text": "judge's statement, list appears line by line: explicit video (word only), card authorizations"
+    }
+   ],
+   "placed": [
+    "07-09.1"
+   ]
+  },
+  {
+   "id": "07-10",
+   "scene": "scene_07",
+   "start": 437.06,
+   "end": 440.36,
+   "f0": 13112,
+   "f1": 13211,
+   "words": "letters falsely accusing a close family member of abuse,",
+   "see": "letters falsely accusing a family member",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "07-09.1"
+   ]
+  },
+  {
+   "id": "07-11",
+   "scene": "scene_07",
+   "start": 440.36,
+   "end": 442.82,
+   "f0": 13211,
+   "f1": 13285,
+   "words": "and the rights to a family heirloom.",
+   "see": "rights to a family heirloom",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "07-09.1"
+   ]
+  },
+  {
+   "id": "07-12",
+   "scene": "scene_07",
+   "start": 442.82,
+   "end": 446.52,
+   "f0": 13285,
+   "f1": 13396,
+   "words": "She believed all of it would be released if she walked away.",
+   "see": "\"released if she walked away\"",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "07-09.1"
+   ]
+  },
+  {
+   "id": "07-13",
+   "scene": "scene_07",
+   "start": 446.52,
+   "end": 449.02,
+   "f0": 13396,
+   "f1": 13471,
+   "words": "Then came the assignments.",
+   "see": "heading",
+   "score": 1,
+   "pieces": [
+    {
+     "kind": "T",
+     "id": "assign01",
+     "text": "\"The assignments\""
+    }
+   ],
+   "placed": [
+    "07-13.1"
+   ]
+  },
+  {
+   "id": "07-14",
+   "scene": "scene_07",
+   "start": 449.02,
+   "end": 450.3,
+   "f0": 13471,
+   "f1": 13509,
+   "words": "According to the judge,",
+   "see": "court text",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "T",
+     "id": "judge02",
+     "text": "judge's statement: sleep and food deprivation, cut off, unpaid work"
+    }
+   ],
+   "placed": [
+    "07-14.1"
+   ]
+  },
+  {
+   "id": "07-15",
+   "scene": "scene_07",
+   "start": 450.3,
+   "end": 455.16,
+   "f0": 13509,
+   "f1": 13655,
+   "words": "Mack directed her slaves to put themselves through extreme sleep and food deprivation,",
+   "see": "\"extreme sleep and food deprivation\"",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "07-14.1"
+   ]
+  },
+  {
+   "id": "07-16",
+   "scene": "scene_07",
+   "start": 455.16,
+   "end": 458.12,
+   "f0": 13655,
+   "f1": 13744,
+   "words": "and cut them off from the places and people they knew.",
+   "see": "\"cut off from places and people\"",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "07-14.1"
+   ]
+  },
+  {
+   "id": "07-17",
+   "scene": "scene_07",
+   "start": 458.12,
+   "end": 461.66,
+   "f0": 13744,
+   "f1": 13850,
+   "words": "And they did unpaid work, often for Mack herself.",
+   "see": "\"unpaid work, often for Mack\"",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "07-14.1"
+   ]
+  },
+  {
+   "id": "07-18",
+   "scene": "scene_07",
+   "start": 461.66,
+   "end": 465.72,
+   "f0": 13850,
+   "f1": 13972,
+   "words": "And some assignments pointed in one direction.",
+   "see": "pointed in one direction",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "G",
+     "id": "arrow01",
+     "text": "an arrow climbing the pyramid"
+    }
+   ],
+   "placed": [
+    "07-18.1"
+   ]
+  },
+  {
+   "id": "07-19",
+   "scene": "scene_07",
+   "start": 465.72,
+   "end": 467.3,
+   "f0": 13972,
+   "f1": 14019,
+   "words": "Toward Ranier.",
+   "see": "Raniere",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s09_mexico_cbs",
+     "a": 16.5,
+     "b": 18.1
+    }
+   ],
+   "placed": [
+    "07-19.1"
+   ]
+  },
+  {
+   "id": "07-20",
+   "scene": "scene_07",
+   "start": 467.3,
+   "end": 470.78,
+   "f0": 14019,
+   "f1": 14123,
+   "words": "At his trial, a woman identified only as Nicole,",
+   "see": "Nicole, anonymous",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "T",
+     "id": "nicole01",
+     "text": "\"A woman identified in court only as “Nicole”\" (text only)"
+    }
+   ],
+   "placed": [
+    "07-20.1"
+   ]
+  },
+  {
+   "id": "07-21",
+   "scene": "scene_07",
+   "start": 470.78,
+   "end": 474.16,
+   "f0": 14123,
+   "f1": 14225,
+   "words": "testified that Mack recruited her with the promise that it would help her,",
+   "see": "\"recruited with the promise it would help her\"",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "07-20.1"
+   ]
+  },
+  {
+   "id": "07-22",
+   "scene": "scene_07",
+   "start": 474.16,
+   "end": 478.98,
+   "f0": 14225,
+   "f1": 14369,
+   "words": "and then sent her to Ranier, where she described being sexually abused.",
+   "see": "\"sent to Raniere\"",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "07-20.1"
+   ]
+  },
+  {
+   "id": "07-23",
+   "scene": "scene_07",
+   "start": 478.98,
+   "end": 481.06,
+   "f0": 14369,
+   "f1": 14432,
+   "words": "Another woman, called Jay in court,",
+   "see": "Jay, anonymous",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "T",
+     "id": "jay01",
+     "text": "\"Another woman, called “Jay” in court\" (text only)"
+    }
+   ],
+   "placed": [
+    "07-23.1"
+   ]
+  },
+  {
+   "id": "07-24",
+   "scene": "scene_07",
+   "start": 481.06,
+   "end": 485.64,
+   "f0": 14432,
+   "f1": 14569,
+   "words": "said Mack told her that seducing Ranier would help heal her from trauma.",
+   "see": "her testimony, one line",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "07-23.1"
+   ]
+  },
+  {
+   "id": "07-25",
+   "scene": "scene_07",
+   "start": 485.64,
+   "end": 489.1,
+   "f0": 14569,
+   "f1": 14673,
+   "words": "By the time those women took the stand, Mack had already pleaded guilty.",
+   "see": "Mack close-up, plea day 2019",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s10_plea_fox",
+     "a": 0.0,
+     "b": 4.0
+    }
+   ],
+   "placed": [
+    "07-25.1"
+   ]
+  },
+  {
+   "id": "07-26",
+   "scene": "scene_07",
+   "start": 489.1,
+   "end": 494.12,
+   "f0": 14673,
+   "f1": 14824,
+   "words": "She never disputed it, and all of that happened behind closed doors.",
+   "see": "behind closed doors",
+   "score": 1,
+   "pieces": [
+    {
+     "kind": "S",
+     "query": "closed door dark hallway",
+     "status": "pending"
+    }
+   ],
+   "placed": [
+    "07-26.1"
+   ]
+  },
+  {
+   "id": "07-27",
+   "scene": "scene_07",
+   "start": 494.12,
+   "end": 498.48,
+   "f0": 14824,
+   "f1": 14954,
+   "words": "In March 2017, one DOS ritual happened in front of witnesses,",
+   "see": "a house, at night",
+   "score": 1,
+   "pieces": [
+    {
+     "kind": "S",
+     "query": "house exterior at night",
+     "status": "pending"
+    },
+    {
+     "kind": "T",
+     "id": "date0727",
+     "text": "\"March 2017\""
+    }
+   ],
+   "placed": [
+    "07-27.1",
+    "07-27.2"
+   ]
+  },
+  {
+   "id": "07-28",
+   "scene": "scene_07",
+   "start": 498.48,
+   "end": 502.835,
+   "f0": 14954,
+   "f1": 15085,
+   "words": "and it would be the thing that finally broke the whole group open.",
+   "see": "broke the group open",
+   "score": 1,
+   "pieces": [
+    {
+     "kind": "S",
+     "query": "cracked glass slow motion",
+     "status": "pending"
+    }
+   ],
+   "placed": [
+    "07-28.1"
+   ]
+  },
+  {
+   "id": "08-01",
+   "scene": "scene_08",
+   "start": 502.835,
+   "end": 508.295,
+   "f0": 15085,
+   "f1": 15249,
+   "words": "In March 2017, a small group of Doss women were taken to a house near Albany.",
+   "see": "a house near Albany (door stays closed)",
+   "score": 1,
+   "pieces": [
+    {
+     "kind": "S",
+     "query": "suburban house at night closed front door",
+     "status": "pending"
+    }
+   ],
+   "placed": [
+    "08-01.1"
+   ]
+  },
+  {
+   "id": "08-02",
+   "scene": "scene_08",
+   "start": 508.295,
+   "end": 512.615,
+   "f0": 15249,
+   "f1": 15378,
+   "words": "One of them was a Canadian actress named Sarah Edmondson, a long -time Nexium member.",
+   "see": "Sarah Edmondson + name card",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s08_edmondson_ie",
+     "a": 19.0,
+     "b": 24.0
+    }
+   ],
+   "placed": [
+    "08-02.1"
+   ]
+  },
+  {
+   "id": "08-03",
+   "scene": "scene_08",
+   "start": 512.615,
+   "end": 517.055,
+   "f0": 15378,
+   "f1": 15512,
+   "words": "She'd been told she was getting a small tattoo as a symbol of sisterhood.",
+   "see": "what she was told",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "T",
+     "id": "tat01",
+     "text": "\"Told: a small tattoo. A symbol of sisterhood.\""
+    }
+   ],
+   "placed": [
+    "08-03.1"
+   ]
+  },
+  {
+   "id": "08-04",
+   "scene": "scene_08",
+   "start": 517.055,
+   "end": 519.135,
+   "f0": 15512,
+   "f1": 15574,
+   "words": "It wasn't a tattoo.",
+   "see": "\"It wasn't a tattoo.\"",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "08-03.1"
+   ]
+  },
+  {
+   "id": "08-05",
+   "scene": "scene_08",
+   "start": 519.135,
+   "end": 523.235,
+   "f0": 15574,
+   "f1": 15697,
+   "words": "A doctor used a cauterizing device to burn a symbol into the skin of her lower body,",
+   "see": "the fact, no image",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "T",
+     "id": "doj02",
+     "text": "DOJ text: \"a doctor used a cauterizing device\" (words only)"
+    }
+   ],
+   "placed": [
+    "08-05.1"
+   ]
+  },
+  {
+   "id": "08-06",
+   "scene": "scene_08",
+   "start": 523.235,
+   "end": 526.735,
+   "f0": 15697,
+   "f1": 15802,
+   "words": "while the other women held her still and one of them filmed it.",
+   "see": "(nothing shown)",
+   "score": 1,
+   "pieces": [
+    {
+     "kind": "S",
+     "query": "window light at night dark house",
+     "status": "pending"
+    }
+   ],
+   "placed": [
+    "08-06.1"
+   ]
+  },
+  {
+   "id": "08-07",
+   "scene": "scene_08",
+   "start": 526.735,
+   "end": 529.795,
+   "f0": 15802,
+   "f1": 15894,
+   "words": "That was the ritual, according to the Justice Department.",
+   "see": "the source",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "T",
+     "id": "doj03",
+     "text": "\"— according to the U.S. Department of Justice\""
+    }
+   ],
+   "placed": [
+    "08-07.1"
+   ]
+  },
+  {
+   "id": "08-08",
+   "scene": "scene_08",
+   "start": 529.795,
+   "end": 533.575,
+   "f0": 15894,
+   "f1": 16007,
+   "words": "Edmondson later told the New York Times she wept the whole time.",
+   "see": "Edmondson + \"she wept the whole time\" (NYT)",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s08_edmondson_ie",
+     "a": 47.6,
+     "b": 51.4
+    }
+   ],
+   "placed": [
+    "08-08.1"
+   ]
+  },
+  {
+   "id": "08-09",
+   "scene": "scene_08",
+   "start": 533.575,
+   "end": 535.435,
+   "f0": 16007,
+   "f1": 16063,
+   "words": "The symbol looked abstract.",
+   "see": "text only",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "T",
+     "id": "sym01",
+     "text": "\"The symbol is not shown in this video.\""
+    }
+   ],
+   "placed": [
+    "08-09.1"
+   ]
+  },
+  {
+   "id": "08-10",
+   "scene": "scene_08",
+   "start": 535.435,
+   "end": 540.575,
+   "f0": 16063,
+   "f1": 16217,
+   "words": "What the women weren't told, prosecutors said, was that it contained Renier's initials.",
+   "see": "text only",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "T",
+     "id": "sym02",
+     "text": "\"It contained Raniere's initials (prosecutors).\""
+    }
+   ],
+   "placed": [
+    "08-10.1"
+   ]
+  },
+  {
+   "id": "08-11",
+   "scene": "scene_08",
+   "start": 540.575,
+   "end": 543.815,
+   "f0": 16217,
+   "f1": 16314,
+   "words": "Former members later said Max's initials were worked into it too.",
+   "see": "\"…and Mack's, former members said.\"",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "08-10.1"
+   ]
+  },
+  {
+   "id": "08-12",
+   "scene": "scene_08",
+   "start": 543.815,
+   "end": 546.235,
+   "f0": 16314,
+   "f1": 16387,
+   "words": "So these women were carrying a man's initials on their",
+   "see": "(nothing shown)",
+   "score": 1,
+   "pieces": [
+    {
+     "kind": "S",
+     "query": "rain on dark window",
+     "status": "pending"
+    }
+   ],
+   "placed": [
+    "08-12.1"
+   ]
+  },
+  {
+   "id": "08-13",
+   "scene": "scene_08",
+   "start": 546.235,
+   "end": 549.735,
+   "f0": 16387,
+   "f1": 16492,
+   "words": "bodies and most of them didn't even know he was part of the group.",
+   "see": "",
+   "score": 1,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "08-12.1"
+   ]
+  },
+  {
+   "id": "08-14",
+   "scene": "scene_08",
+   "start": 549.735,
+   "end": 552.475,
+   "f0": 16492,
+   "f1": 16574,
+   "words": "When Edmondson told her husband, also a long -time member,",
+   "see": "Edmondson",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s08_edmondson_ie",
+     "a": 23.4,
+     "b": 26.2
+    }
+   ],
+   "placed": [
+    "08-14.1"
+   ]
+  },
+  {
+   "id": "08-15",
+   "scene": "scene_08",
+   "start": 552.475,
+   "end": 555.615,
+   "f0": 16574,
+   "f1": 16668,
+   "words": "what had happened, the spell broke for both of them.",
+   "see": "Edmondson",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s08_edmondson_ie",
+     "a": 51.45,
+     "b": 54.2
+    },
+    {
+     "kind": "C",
+     "key": "s08_edmondson_ie",
+     "a": 26.2,
+     "b": 28.0
+    }
+   ],
+   "placed": [
+    "08-15.1",
+    "08-15.2"
+   ]
+  },
+  {
+   "id": "08-16",
+   "scene": "scene_08",
+   "start": 555.615,
+   "end": 557.615,
+   "f0": 16668,
+   "f1": 16728,
+   "words": "Within weeks, they were planning their way out.",
+   "see": "planning their way out",
+   "score": 1,
+   "pieces": [
+    {
+     "kind": "S",
+     "query": "packing suitcase",
+     "status": "pending"
+    }
+   ],
+   "placed": [
+    "08-16.1"
+   ]
+  },
+  {
+   "id": "08-17",
+   "scene": "scene_08",
+   "start": 557.615,
+   "end": 560.875,
+   "f0": 16728,
+   "f1": 16826,
+   "words": "They complained to New York's health department about the doctor.",
+   "see": "the health department",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "P",
+     "query": "New York State Department of Health Corning Tower Albany",
+     "status": "pending"
+    }
+   ],
+   "placed": [
+    "08-17.1"
+   ]
+  },
+  {
+   "id": "08-18",
+   "scene": "scene_08",
+   "start": 560.875,
+   "end": 565.535,
+   "f0": 16826,
+   "f1": 16966,
+   "words": "The department declined to act, saying she hadn't been acting as anyone's doctor at the time.",
+   "see": "the response",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "T",
+     "id": "health01",
+     "text": "\"Declined to act.\""
+    }
+   ],
+   "placed": [
+    "08-18.1"
+   ]
+  },
+  {
+   "id": "08-19",
+   "scene": "scene_08",
+   "start": 565.535,
+   "end": 567.735,
+   "f0": 16966,
+   "f1": 17032,
+   "words": "So they did what Chloe Sullivan would have done.",
+   "see": "Mack as Chloe Sullivan",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s12_silence_abc7",
+     "a": 36.0,
+     "b": 39.0
+    }
+   ],
+   "placed": [
+    "08-19.1"
+   ]
+  },
+  {
+   "id": "08-20",
+   "scene": "scene_08",
+   "start": 567.735,
+   "end": 569.205,
+   "f0": 17032,
+   "f1": 17076,
+   "words": "They went to a reporter.",
+   "see": "a reporter",
+   "score": 1,
+   "pieces": [
+    {
+     "kind": "S",
+     "query": "reporter writing in notebook",
+     "status": "pending"
+    }
+   ],
+   "placed": [
+    "08-20.1"
+   ]
+  },
+  {
+   "id": "09-01",
+   "scene": "scene_09",
+   "start": 571.355,
+   "end": 573.915,
+   "f0": 17141,
+   "f1": 17217,
+   "words": "On October the 17th, 2017,",
+   "see": "the headline",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "T",
+     "id": "nyt01",
+     "text": "\"Inside a Secretive Group Where Women Are Branded\" — The New York Times, Oct. 17, 2017 (our own type, attributed)"
+    }
+   ],
+   "placed": [
+    "09-01.1"
+   ]
+  },
+  {
+   "id": "09-02",
+   "scene": "scene_09",
+   "start": 573.915,
+   "end": 576.355,
+   "f0": 17217,
+   "f1": 17291,
+   "words": "the New York Times published a long investigation",
+   "see": "",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "09-01.1"
+   ]
+  },
+  {
+   "id": "09-03",
+   "scene": "scene_09",
+   "start": 576.355,
+   "end": 579.815,
+   "f0": 17291,
+   "f1": 17394,
+   "words": "into a secretive group where women were branded.",
+   "see": "",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "09-01.1"
+   ]
+  },
+  {
+   "id": "09-04",
+   "scene": "scene_09",
+   "start": 579.815,
+   "end": 583.275,
+   "f0": 17394,
+   "f1": 17498,
+   "words": "For a woman who'd spent her whole life managing how she was seen,",
+   "see": "Mack with photographers",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s13_married_e",
+     "a": 20.0,
+     "b": 26.0
+    }
+   ],
+   "placed": [
+    "09-04.1"
+   ]
+  },
+  {
+   "id": "09-05",
+   "scene": "scene_09",
+   "start": 583.275,
+   "end": 586.735,
+   "f0": 17498,
+   "f1": 17602,
+   "words": "this was the one story she couldn't control.",
+   "see": "Mack, 2019",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s11_released_usat",
+     "a": 28.0,
+     "b": 32.0
+    }
+   ],
+   "placed": [
+    "09-05.1"
+   ]
+  },
+  {
+   "id": "09-06",
+   "scene": "scene_09",
+   "start": 586.735,
+   "end": 590.355,
+   "f0": 17602,
+   "f1": 17711,
+   "words": "Within months, federal prosecutors in Brooklyn were building a case.",
+   "see": "US Attorney quote card (indictment)",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s09_arrest_thr",
+     "a": 20.0,
+     "b": 24.0
+    }
+   ],
+   "placed": [
+    "09-06.1"
+   ]
+  },
+  {
+   "id": "09-07",
+   "scene": "scene_09",
+   "start": 590.355,
+   "end": 593.115,
+   "f0": 17711,
+   "f1": 17793,
+   "words": "By early 2018, Renier was in Mexico,",
+   "see": "Mexico",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "G",
+     "id": "map01",
+     "text": "map pin, Mexico"
+    }
+   ],
+   "placed": [
+    "09-07.1"
+   ]
+  },
+  {
+   "id": "09-08",
+   "scene": "scene_09",
+   "start": 593.115,
+   "end": 596.935,
+   "f0": 17793,
+   "f1": 17908,
+   "words": "staying at a luxury villa outside Puerto Vallarta with several women.",
+   "see": "Puerto Vallarta",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "S",
+     "query": "Puerto Vallarta aerial",
+     "status": "pending"
+    }
+   ],
+   "placed": [
+    "09-08.1"
+   ]
+  },
+  {
+   "id": "09-09",
+   "scene": "scene_09",
+   "start": 596.935,
+   "end": 599.235,
+   "f0": 17908,
+   "f1": 17977,
+   "words": "On March the 25th, 2018,",
+   "see": "the date",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "T",
+     "id": "date0909",
+     "text": "\"March 25, 2018\""
+    }
+   ],
+   "placed": [
+    "09-09.1"
+   ]
+  },
+  {
+   "id": "09-10",
+   "scene": "scene_09",
+   "start": 599.235,
+   "end": 603.375,
+   "f0": 17977,
+   "f1": 18101,
+   "words": "Mexican authorities picked him up there and put him on a plane back to the United States.",
+   "see": "Mexican federal police car",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s08_2020_abc",
+     "a": 18.0,
+     "b": 24.0
+    }
+   ],
+   "placed": [
+    "09-10.1"
+   ]
+  },
+  {
+   "id": "09-11",
+   "scene": "scene_09",
+   "start": 603.375,
+   "end": 609.135,
+   "f0": 18101,
+   "f1": 18274,
+   "words": "He was charged with sex trafficking, sex trafficking conspiracy, and forced labor conspiracy.",
+   "see": "Mack photo, then Raniere's charges (Donoghue quote card trimmed off)",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s09_arrest_thr",
+     "a": 25.0,
+     "b": 28.9
+    },
+    {
+     "kind": "T",
+     "id": "charge0911",
+     "text": "\"Keith Raniere, charged: sex trafficking · sex trafficking conspiracy · forced labor conspiracy\""
+    }
+   ],
+   "placed": [
+    "09-11.1",
+    "09-11.2"
+   ]
+  },
+  {
+   "id": "09-12",
+   "scene": "scene_09",
+   "start": 609.135,
+   "end": 612.075,
+   "f0": 18274,
+   "f1": 18362,
+   "words": "Less than a month later, on April the 20th, 2018,",
+   "see": "the date",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "T",
+     "id": "date0912",
+     "text": "\"April 20, 2018\""
+    }
+   ],
+   "placed": [
+    "09-12.1"
+   ]
+  },
+  {
+   "id": "09-13",
+   "scene": "scene_09",
+   "start": 612.075,
+   "end": 614.855,
+   "f0": 18362,
+   "f1": 18446,
+   "words": "the FBI arrested Alison Mack in Brooklyn.",
+   "see": "Mack at court, April 2018 (arrest era)",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s09_court_global",
+     "a": 28.0,
+     "b": 31.0
+    }
+   ],
+   "placed": [
+    "09-13.1"
+   ]
+  },
+  {
+   "id": "09-14",
+   "scene": "scene_09",
+   "start": 614.855,
+   "end": 618.155,
+   "f0": 18446,
+   "f1": 18545,
+   "words": "She was named in the same indictment on the same three charges.",
+   "see": "the charges (CHARGED)",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "T",
+     "id": "chg01",
+     "text": "\"Charged: sex trafficking · sex trafficking conspiracy · forced labor conspiracy\""
+    }
+   ],
+   "placed": [
+    "09-14.1"
+   ]
+  },
+  {
+   "id": "09-15",
+   "scene": "scene_09",
+   "start": 618.155,
+   "end": 622.035,
+   "f0": 18545,
+   "f1": 18661,
+   "words": "If she was convicted, she faced at least 15 years in prison.",
+   "see": "the stakes",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "T",
+     "id": "min01",
+     "text": "\"If convicted: at least 15 years\""
+    }
+   ],
+   "placed": [
+    "09-15.1"
+   ]
+  },
+  {
+   "id": "09-16",
+   "scene": "scene_09",
+   "start": 622.035,
+   "end": 624.975,
+   "f0": 18661,
+   "f1": 18749,
+   "words": "Four days later, a judge released her on a $5 million",
+   "see": "court + bond",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s09_court_global",
+     "a": 11.0,
+     "b": 15.0
+    },
+    {
+     "kind": "T",
+     "id": "bond01",
+     "text": "\"$5,000,000 bond\""
+    }
+   ],
+   "placed": [
+    "09-16.1",
+    "09-16.2"
+   ]
+  },
+  {
+   "id": "09-17",
+   "scene": "scene_09",
+   "start": 624.975,
+   "end": 629.135,
+   "f0": 18749,
+   "f1": 18874,
+   "words": "bond to live under house arrest at her parents' home in California.",
+   "see": "house arrest, parents' home",
+   "score": 1,
+   "pieces": [
+    {
+     "kind": "S",
+     "query": "California suburban house",
+     "status": "pending"
+    }
+   ],
+   "placed": [
+    "09-17.1"
+   ]
+  },
+  {
+   "id": "09-18",
+   "scene": "scene_09",
+   "start": 629.135,
+   "end": 630.875,
+   "f0": 18874,
+   "f1": 18926,
+   "words": "And now she had a choice.",
+   "see": "Mack",
+   "score": 1,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s09_court_global",
+     "a": 16.0,
+     "b": 19.0
+    }
+   ],
+   "placed": [
+    "09-18.1"
+   ]
+  },
+  {
+   "id": "09-19",
+   "scene": "scene_09",
+   "start": 630.875,
+   "end": 635.595,
+   "f0": 18926,
+   "f1": 19068,
+   "words": "Stay loyal to the man she'd given everything to, or tell the truth about him.",
+   "see": "Mack outside court",
+   "score": 1,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s10_plea_access",
+     "a": 38.0,
+     "b": 43.0
+    }
+   ],
+   "placed": [
+    "09-19.1"
+   ]
+  },
+  {
+   "id": "09-20",
+   "scene": "scene_09",
+   "start": 635.595,
+   "end": 638.385,
+   "f0": 19068,
+   "f1": 19152,
+   "words": "For almost a year, she stayed loyal.",
+   "see": "Mack",
+   "score": 1,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s09_court_global",
+     "a": 22.0,
+     "b": 26.0
+    }
+   ],
+   "placed": [
+    "09-20.1"
+   ]
+  },
+  {
+   "id": "10-01",
+   "scene": "scene_10",
+   "start": 638.385,
+   "end": 643.905,
+   "f0": 19152,
+   "f1": 19317,
+   "words": "On April the 8th, 2019, about a month before Renier's trial was due to start,",
+   "see": "plea day",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s10_plea_ap",
+     "a": 6.0,
+     "b": 12.0
+    },
+    {
+     "kind": "T",
+     "id": "date1001",
+     "text": "\"April 8, 2019\""
+    }
+   ],
+   "placed": [
+    "10-01.1",
+    "10-01.2"
+   ]
+  },
+  {
+   "id": "10-02",
+   "scene": "scene_10",
+   "start": 643.905,
+   "end": 647.845,
+   "f0": 19317,
+   "f1": 19435,
+   "words": "Alison Mack stood up in a Brooklyn courtroom and pleaded guilty,",
+   "see": "Mack at court, plea day",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s10_plea_fox",
+     "a": 13.0,
+     "b": 17.0
+    }
+   ],
+   "placed": [
+    "10-02.1"
+   ]
+  },
+  {
+   "id": "10-03",
+   "scene": "scene_10",
+   "start": 647.845,
+   "end": 652.565,
+   "f0": 19435,
+   "f1": 19577,
+   "words": "not to sex trafficking, to racketeering and racketeering conspiracy,",
+   "see": "the plea (S1)",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "T",
+     "id": "plea01",
+     "text": "\"Pleaded guilty: racketeering · racketeering conspiracy\""
+    }
+   ],
+   "placed": [
+    "10-03.1"
+   ]
+  },
+  {
+   "id": "10-04",
+   "scene": "scene_10",
+   "start": 652.565,
+   "end": 656.345,
+   "f0": 19577,
+   "f1": 19690,
+   "words": "with the crimes underneath them being extortion and forced labor.",
+   "see": "\"underlying: extortion · forced labor\"",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "10-03.1"
+   ]
+  },
+  {
+   "id": "10-05",
+   "scene": "scene_10",
+   "start": 656.345,
+   "end": 658.125,
+   "f0": 19690,
+   "f1": 19744,
+   "words": "She cried as she read her statement.",
+   "see": "Mack outside court",
+   "score": 1,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s10_plea_access",
+     "a": 44.0,
+     "b": 47.0
+    }
+   ],
+   "placed": [
+    "10-05.1"
+   ]
+  },
+  {
+   "id": "10-06",
+   "scene": "scene_10",
+   "start": 658.125,
+   "end": 663.285,
+   "f0": 19744,
+   "f1": 19899,
+   "words": "She said she had believed Renier's intentions were to help people, and then I was wrong.",
+   "see": "her words",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "T",
+     "id": "wrong01",
+     "text": "\"“I was wrong.”\""
+    }
+   ],
+   "placed": [
+    "10-06.1"
+   ]
+  },
+  {
+   "id": "10-07",
+   "scene": "scene_10",
+   "start": 663.285,
+   "end": 666.845,
+   "f0": 19899,
+   "f1": 20005,
+   "words": "She said she was very sorry for the",
+   "see": "Mack close-up",
+   "score": 1,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s10_plea_fox",
+     "a": 29.0,
+     "b": 33.0
+    }
+   ],
+   "placed": [
+    "10-07.1"
+   ]
+  },
+  {
+   "id": "10-08",
+   "scene": "scene_10",
+   "start": 666.845,
+   "end": 670.505,
+   "f0": 20005,
+   "f1": 20115,
+   "words": "and then she started helping the government.",
+   "see": "US Attorney Donoghue",
+   "score": 1,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s07_trial_time",
+     "a": 5.0,
+     "b": 9.0
+    }
+   ],
+   "placed": [
+    "10-08.1"
+   ]
+  },
+  {
+   "id": "10-09",
+   "scene": "scene_10",
+   "start": 670.505,
+   "end": 672.145,
+   "f0": 20115,
+   "f1": 20164,
+   "words": "Remember the recording from the start?",
+   "see": "the recording",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "G",
+     "id": "wave02",
+     "text": "waveform callback with \"Recording played to the jury\""
+    }
+   ],
+   "placed": [
+    "10-09.1"
+   ]
+  },
+  {
+   "id": "10-10",
+   "scene": "scene_10",
+   "start": 672.145,
+   "end": 673.545,
+   "f0": 20164,
+   "f1": 20206,
+   "words": "This is where it comes from.",
+   "see": "",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "10-09.1"
+   ]
+  },
+  {
+   "id": "10-11",
+   "scene": "scene_10",
+   "start": 673.545,
+   "end": 675.965,
+   "f0": 20206,
+   "f1": 20279,
+   "words": "It was a conversation between Mack and Renier.",
+   "see": "\"Mack · Raniere\" labels",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "10-09.1"
+   ]
+  },
+  {
+   "id": "10-12",
+   "scene": "scene_10",
+   "start": 675.965,
+   "end": 681.125,
+   "f0": 20279,
+   "f1": 20434,
+   "words": "In it, he walks her through how the branding ritual should go, how the women should be positioned,",
+   "see": "caption \"positioned\"",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "10-09.1"
+   ]
+  },
+  {
+   "id": "10-13",
+   "scene": "scene_10",
+   "start": 681.125,
+   "end": 683.885,
+   "f0": 20434,
+   "f1": 20517,
+   "words": "that it should be filmed to create more collateral,",
+   "see": "caption \"filmed: more collateral\"",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "10-09.1"
+   ]
+  },
+  {
+   "id": "10-14",
+   "scene": "scene_10",
+   "start": 683.885,
+   "end": 688.865,
+   "f0": 20517,
+   "f1": 20666,
+   "words": "and that the woman being branded should ask for it, so it wouldn't look forced.",
+   "see": "caption \"ask for it\"",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "10-09.1"
+   ]
+  },
+  {
+   "id": "10-15",
+   "scene": "scene_10",
+   "start": 688.865,
+   "end": 692.325,
+   "f0": 20666,
+   "f1": 20770,
+   "words": "Mack handed that tape to prosecutors, along with emails and documents.",
+   "see": "trial exhibit box",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s11_bronfman_access",
+     "a": 54.0,
+     "b": 59.0
+    }
+   ],
+   "placed": [
+    "10-15.1"
+   ]
+  },
+  {
+   "id": "10-16",
+   "scene": "scene_10",
+   "start": 692.325,
+   "end": 694.885,
+   "f0": 20770,
+   "f1": 20847,
+   "words": "The judge later said the recording became one of",
+   "see": "courtroom sketch, the trial",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s10_verdict_cbc",
+     "a": 26.0,
+     "b": 32.0
+    }
+   ],
+   "placed": [
+    "10-16.1"
+   ]
+  },
+  {
+   "id": "10-17",
+   "scene": "scene_10",
+   "start": 694.885,
+   "end": 698.025,
+   "f0": 20847,
+   "f1": 20941,
+   "words": "the most important pieces of evidence at Renier's trial.",
+   "see": "",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "10-16.1"
+   ]
+  },
+  {
+   "id": "10-18",
+   "scene": "scene_10",
+   "start": 698.025,
+   "end": 702.305,
+   "f0": 20941,
+   "f1": 21069,
+   "words": "The jury heard him plan the ritual in his own voice.",
+   "see": "sketch: Raniere at the defence table",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s10_plea_ap",
+     "a": 23.0,
+     "b": 28.0
+    }
+   ],
+   "placed": [
+    "10-18.1"
+   ]
+  },
+  {
+   "id": "10-19",
+   "scene": "scene_10",
+   "start": 702.305,
+   "end": 705.205,
+   "f0": 21069,
+   "f1": 21156,
+   "words": "Prosecutors wrote that Mack gave them, quote, significant,",
+   "see": "the quote",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "T",
+     "id": "pros01",
+     "text": "\"significant, detailed and highly corroborated information\" — prosecutors"
+    }
+   ],
+   "placed": [
+    "10-19.1"
+   ]
+  },
+  {
+   "id": "10-20",
+   "scene": "scene_10",
+   "start": 705.205,
+   "end": 709.025,
+   "f0": 21156,
+   "f1": 21271,
+   "words": "detailed and highly corroborated information.",
+   "see": "",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "10-19.1"
+   ]
+  },
+  {
+   "id": "10-21",
+   "scene": "scene_10",
+   "start": 709.025,
+   "end": 711.285,
+   "f0": 21271,
+   "f1": 21339,
+   "words": "She met with them again and again.",
+   "see": "prosecutors (Donoghue)",
+   "score": 1,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s07_trial_time",
+     "a": 20.0,
+     "b": 23.0
+    }
+   ],
+   "placed": [
+    "10-21.1"
+   ]
+  },
+  {
+   "id": "10-22",
+   "scene": "scene_10",
+   "start": 711.285,
+   "end": 713.105,
+   "f0": 21339,
+   "f1": 21393,
+   "words": "She was ready to testify.",
+   "see": "Mack",
+   "score": 1,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s11_released_usat",
+     "a": 33.0,
+     "b": 36.0
+    }
+   ],
+   "placed": [
+    "10-22.1"
+   ]
+  },
+  {
+   "id": "10-23",
+   "scene": "scene_10",
+   "start": 713.105,
+   "end": 716.205,
+   "f0": 21393,
+   "f1": 21486,
+   "words": "In the end, they never called her.",
+   "see": "the fact",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "T",
+     "id": "never01",
+     "text": "\"Never called to testify.\""
+    }
+   ],
+   "placed": [
+    "10-23.1"
+   ]
+  },
+  {
+   "id": "10-24",
+   "scene": "scene_10",
+   "start": 716.205,
+   "end": 721.785,
+   "f0": 21486,
+   "f1": 21654,
+   "words": "On June the 19th, 2019, the jury convicted Renier on every count.",
+   "see": "verdict day",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s07_trial_time",
+     "a": 24.0,
+     "b": 30.0
+    },
+    {
+     "kind": "T",
+     "id": "date1024",
+     "text": "\"June 19, 2019 · guilty on every count\""
+    }
+   ],
+   "placed": [
+    "10-24.1",
+    "10-24.2"
+   ]
+  },
+  {
+   "id": "10-25",
+   "scene": "scene_10",
+   "start": 721.785,
+   "end": 727.465,
+   "f0": 21654,
+   "f1": 21824,
+   "words": "Racketeering, sex trafficking, forced labor conspiracy, wire fraud conspiracy.",
+   "see": "the counts (Raniere)",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "T",
+     "id": "conv01",
+     "text": "Raniere convicted: racketeering · sex trafficking · forced labor conspiracy · wire fraud conspiracy"
+    }
+   ],
+   "placed": [
+    "10-25.1"
+   ]
+  },
+  {
+   "id": "10-26",
+   "scene": "scene_10",
+   "start": 727.465,
+   "end": 731.945,
+   "f0": 21824,
+   "f1": 21958,
+   "words": "Part of the racketeering case was the sexual exploitation of a 15 -year -old girl,",
+   "see": "text only",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "T",
+     "id": "minor01",
+     "text": "text only: \"…the sexual exploitation of a 15-year-old girl (court record)\""
+    }
+   ],
+   "placed": [
+    "10-26.1"
+   ]
+  },
+  {
+   "id": "10-27",
+   "scene": "scene_10",
+   "start": 731.945,
+   "end": 735.545,
+   "f0": 21958,
+   "f1": 22066,
+   "words": "which the court record lists among his crimes.",
+   "see": "",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "10-26.1"
+   ]
+  },
+  {
+   "id": "10-28",
+   "scene": "scene_10",
+   "start": 735.545,
+   "end": 737.745,
+   "f0": 22066,
+   "f1": 22132,
+   "words": "On October the 27th, 2020,",
+   "see": "the date (music out)",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "T",
+     "id": "date1028",
+     "text": "\"October 27, 2020\""
+    }
+   ],
+   "placed": [
+    "10-28.1"
+   ]
+  },
+  {
+   "id": "10-29",
+   "scene": "scene_10",
+   "start": 737.745,
+   "end": 741.785,
+   "f0": 22132,
+   "f1": 22254,
+   "words": "he was sentenced to 120 years in prison.",
+   "see": "\"120 YEARS\" sketch",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s01_cbsny_sentencing",
+     "a": 30.0,
+     "b": 33.0
+    },
+    {
+     "kind": "C",
+     "key": "s11_sentenced_cbsny",
+     "a": 65.0,
+     "b": 67.6
+    }
+   ],
+   "placed": [
+    "10-29.1",
+    "10-29.2"
+   ]
+  },
+  {
+   "id": "10-30",
+   "scene": "scene_10",
+   "start": 741.785,
+   "end": 745.105,
+   "f0": 22254,
+   "f1": 22353,
+   "words": "The man at the top of the pyramid would never get out,",
+   "see": "never gets out",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "G",
+     "id": "pyr3",
+     "text": "the pyramid callback, top node sealed"
+    }
+   ],
+   "placed": [
+    "10-30.1"
+   ]
+  },
+  {
+   "id": "10-31",
+   "scene": "scene_10",
+   "start": 745.105,
+   "end": 748.765,
+   "f0": 22353,
+   "f1": 22463,
+   "words": "and one of the women right under him had helped put him there.",
+   "see": "Mack at court",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s11_released_forbes",
+     "a": 12.0,
+     "b": 16.0
+    }
+   ],
+   "placed": [
+    "10-31.1"
+   ]
+  },
+  {
+   "id": "10-32",
+   "scene": "scene_10",
+   "start": 748.765,
+   "end": 752.29,
+   "f0": 22463,
+   "f1": 22569,
+   "words": "So what does a judge do with someone like that?",
+   "see": "judge sketch \"ESSENTIAL ACCOMPLICE\" + courtroom sketch",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s11_sentenced_cbsny",
+     "a": 92.2,
+     "b": 94.9
+    },
+    {
+     "kind": "C",
+     "key": "s11_sentenced_wnyt",
+     "a": 106.0,
+     "b": 110.0
+    }
+   ],
+   "placed": [
+    "10-32.1",
+    "10-32.2"
+   ]
+  },
+  {
+   "id": "11-01",
+   "scene": "scene_11",
+   "start": 752.29,
+   "end": 756.45,
+   "f0": 22569,
+   "f1": 22694,
+   "words": "Back to that courtroom, June the 30th, 2021.",
+   "see": "sentencing day",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s11_sentenced_cbsny",
+     "a": 60.2,
+     "b": 63.0
+    },
+    {
+     "kind": "T",
+     "id": "date1101",
+     "text": "\"June 30, 2021\""
+    }
+   ],
+   "placed": [
+    "11-01.1",
+    "11-01.2"
+   ]
+  },
+  {
+   "id": "11-02",
+   "scene": "scene_11",
+   "start": 756.45,
+   "end": 759.85,
+   "f0": 22694,
+   "f1": 22796,
+   "words": "The federal guidelines for what Mack admitted came to between",
+   "see": "the guidelines",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "G",
+     "id": "chart01",
+     "text": "sentence chart: guideline band 168–210 months"
+    }
+   ],
+   "placed": [
+    "11-02.1"
+   ]
+  },
+  {
+   "id": "11-03",
+   "scene": "scene_11",
+   "start": 759.85,
+   "end": 763.47,
+   "f0": 22796,
+   "f1": 22904,
+   "words": "168 and 210 months,",
+   "see": "\"168–210 months\"",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "11-02.1"
+   ]
+  },
+  {
+   "id": "11-04",
+   "scene": "scene_11",
+   "start": 763.47,
+   "end": 766.29,
+   "f0": 22904,
+   "f1": 22989,
+   "words": "14 to 17 and a half years.",
+   "see": "\"14–17½ years\"",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "11-02.1"
+   ]
+  },
+  {
+   "id": "11-05",
+   "scene": "scene_11",
+   "start": 766.29,
+   "end": 769.17,
+   "f0": 22989,
+   "f1": 23075,
+   "words": "Before the hearing, she wrote a letter to the judge.",
+   "see": "the letter",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "T",
+     "id": "letter01",
+     "text": "her letter to the judge (our own card)"
+    }
+   ],
+   "placed": [
+    "11-05.1"
+   ]
+  },
+  {
+   "id": "11-06",
+   "scene": "scene_11",
+   "start": 769.17,
+   "end": 773.35,
+   "f0": 23075,
+   "f1": 23200,
+   "words": "She said she had thrown herself into Renier's teachings with everything she had.",
+   "see": "\"I threw myself into the teachings…\"",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "11-05.1"
+   ]
+  },
+  {
+   "id": "11-07",
+   "scene": "scene_11",
+   "start": 773.35,
+   "end": 777.13,
+   "f0": 23200,
+   "f1": 23314,
+   "words": "She called it the biggest mistake and greatest regret of her life.",
+   "see": "\"biggest mistake and regret of my life\"",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "11-05.1"
+   ]
+  },
+  {
+   "id": "11-08",
+   "scene": "scene_11",
+   "start": 777.13,
+   "end": 781.23,
+   "f0": 23314,
+   "f1": 23437,
+   "words": "To the women she'd recruited, she wrote that she was sorry she had ever exposed them",
+   "see": "\"…from the bottom of my heart, I am so sorry\"",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "11-05.1"
+   ]
+  },
+  {
+   "id": "11-09",
+   "scene": "scene_11",
+   "start": 781.23,
+   "end": 786.35,
+   "f0": 23437,
+   "f1": 23590,
+   "words": "to the nefarious and emotionally abusive schemes of a twisted man.",
+   "see": "",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "11-05.1"
+   ]
+  },
+  {
+   "id": "11-10",
+   "scene": "scene_11",
+   "start": 786.35,
+   "end": 788.73,
+   "f0": 23590,
+   "f1": 23662,
+   "words": "Judge Nicholas Garofas didn't let her off.",
+   "see": "judge card: \"You abused your position of power and celebrity.\"",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s11_sentenced_wnyt",
+     "a": 114.0,
+     "b": 118.0
+    }
+   ],
+   "placed": [
+    "11-10.1"
+   ]
+  },
+  {
+   "id": "11-11",
+   "scene": "scene_11",
+   "start": 788.73,
+   "end": 791.29,
+   "f0": 23662,
+   "f1": 23739,
+   "words": "He told her she had been an essential accomplice",
+   "see": "judge card: \"…an essential accomplice.\"",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s11_sentenced_wnyt",
+     "a": 118.0,
+     "b": 124.0
+    }
+   ],
+   "placed": [
+    "11-11.1"
+   ]
+  },
+  {
+   "id": "11-12",
+   "scene": "scene_11",
+   "start": 791.29,
+   "end": 794.63,
+   "f0": 23739,
+   "f1": 23839,
+   "words": "and that Renier could not have done what he did without her.",
+   "see": "",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "11-11.1"
+   ]
+  },
+  {
+   "id": "11-13",
+   "scene": "scene_11",
+   "start": 794.63,
+   "end": 797.77,
+   "f0": 23839,
+   "f1": 23933,
+   "words": "But he also said her remorse was sincere",
+   "see": "judge card: remorse and contrition",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s11_sentenced_wnyt",
+     "a": 124.0,
+     "b": 128.0
+    }
+   ],
+   "placed": [
+    "11-13.1"
+   ]
+  },
+  {
+   "id": "11-14",
+   "scene": "scene_11",
+   "start": 797.77,
+   "end": 800.23,
+   "f0": 23933,
+   "f1": 24007,
+   "words": "and he gave her 36 months,",
+   "see": "the sentence",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "T",
+     "id": "m36",
+     "text": "\"36 MONTHS\""
+    }
+   ],
+   "placed": [
+    "11-14.1"
+   ]
+  },
+  {
+   "id": "11-15",
+   "scene": "scene_11",
+   "start": 800.23,
+   "end": 803.77,
+   "f0": 24007,
+   "f1": 24113,
+   "words": "three years, plus three years of supervised release,",
+   "see": "the terms",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "T",
+     "id": "terms01",
+     "text": "\"plus 3 years supervised release\""
+    }
+   ],
+   "placed": [
+    "11-15.1"
+   ]
+  },
+  {
+   "id": "11-16",
+   "scene": "scene_11",
+   "start": 803.77,
+   "end": 807.99,
+   "f0": 24113,
+   "f1": 24240,
+   "words": "a thousand hours of community service and a $20 ,000 fine.",
+   "see": "\"1,000 hours community service · $20,000 fine\"",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "11-15.1"
+   ]
+  },
+  {
+   "id": "11-17",
+   "scene": "scene_11",
+   "start": 807.99,
+   "end": 808.99,
+   "f0": 24240,
+   "f1": 24270,
+   "words": "Compare that to the others.",
+   "see": "compare",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "G",
+     "id": "chart02",
+     "text": "chart: Mack 36 vs the band"
+    }
+   ],
+   "placed": [
+    "11-17.1"
+   ]
+  },
+  {
+   "id": "11-18",
+   "scene": "scene_11",
+   "start": 808.99,
+   "end": 813.89,
+   "f0": 24270,
+   "f1": 24417,
+   "words": "Claire Bronfman, the billionaire heiress who funded Nexium, got 81 months.",
+   "see": "Clare Bronfman; chart bar 81",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s11_bronfman_access",
+     "a": 0.0,
+     "b": 6.0
+    },
+    {
+     "kind": "G",
+     "id": "chart03",
+     "text": "bar \"Clare Bronfman 81\""
+    }
+   ],
+   "placed": [
+    "11-18.1",
+    "11-18.2"
+   ]
+  },
+  {
+   "id": "11-19",
+   "scene": "scene_11",
+   "start": 813.89,
+   "end": 816.45,
+   "f0": 24417,
+   "f1": 24494,
+   "words": "Nancy Salzman, the co -founder, got 42.",
+   "see": "Nancy Salzman; chart bar 42",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s11_nsalzman_cbsny",
+     "a": 12.0,
+     "b": 18.0
+    },
+    {
+     "kind": "G",
+     "id": "chart04",
+     "text": "bar \"Nancy Salzman 42\""
+    }
+   ],
+   "placed": [
+    "11-19.1",
+    "11-19.2"
+   ]
+  },
+  {
+   "id": "11-20",
+   "scene": "scene_11",
+   "start": 816.45,
+   "end": 822.15,
+   "f0": 24494,
+   "f1": 24664,
+   "words": "Lauren Salzman, another first -line master who testified at trial, got no prison time at all.",
+   "see": "Lauren Salzman: name only, bar 0",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "G",
+     "id": "chart05",
+     "text": "\"Lauren Salzman 0\" (name only)"
+    }
+   ],
+   "placed": [
+    "11-20.1"
+   ]
+  },
+  {
+   "id": "11-21",
+   "scene": "scene_11",
+   "start": 822.15,
+   "end": 825.01,
+   "f0": 24664,
+   "f1": 24750,
+   "words": "On September the 13th, 2021,",
+   "see": "the date",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "T",
+     "id": "date1121",
+     "text": "\"September 13, 2021\""
+    }
+   ],
+   "placed": [
+    "11-21.1"
+   ]
+  },
+  {
+   "id": "11-22",
+   "scene": "scene_11",
+   "start": 825.01,
+   "end": 829.15,
+   "f0": 24750,
+   "f1": 24874,
+   "words": "Mack reported to a federal women's prison in Dublin, California.",
+   "see": "the prison (sign, then aerial)",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "P",
+     "query": "FCI Dublin federal prison California",
+     "status": "pending"
+    },
+    {
+     "kind": "P",
+     "query": "FCI Dublin aerial",
+     "status": "pending"
+    }
+   ],
+   "placed": [
+    "11-22.1",
+    "11-22.2"
+   ]
+  },
+  {
+   "id": "11-23",
+   "scene": "scene_11",
+   "start": 829.15,
+   "end": 832.89,
+   "f0": 24874,
+   "f1": 24987,
+   "words": "On July the 3rd, 2023, she walked out early.",
+   "see": "the date",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "T",
+     "id": "rel01",
+     "text": "\"Released: July 3, 2023\""
+    }
+   ],
+   "placed": [
+    "11-23.1"
+   ]
+  },
+  {
+   "id": "11-24",
+   "scene": "scene_11",
+   "start": 832.89,
+   "end": 834.83,
+   "f0": 24987,
+   "f1": 25045,
+   "words": "One year, nine months.",
+   "see": "the time served",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "T",
+     "id": "rel02",
+     "text": "\"1 year, 9 months\""
+    }
+   ],
+   "placed": [
+    "11-24.1"
+   ]
+  },
+  {
+   "id": "11-25",
+   "scene": "scene_11",
+   "start": 834.83,
+   "end": 838.19,
+   "f0": 25045,
+   "f1": 25146,
+   "words": "For a lot of people, that felt like the system rewarding the right paperwork.",
+   "see": "Mack",
+   "score": 1,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s11_released_usat",
+     "a": 37.0,
+     "b": 41.0
+    }
+   ],
+   "placed": [
+    "11-25.1"
+   ]
+  },
+  {
+   "id": "11-26",
+   "scene": "scene_11",
+   "start": 838.19,
+   "end": 842.47,
+   "f0": 25146,
+   "f1": 25274,
+   "words": "For the court, it was the price of the truth about Renieri.",
+   "see": "Raniere",
+   "score": 1,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s10_120y_wnyt",
+     "a": 68.0,
+     "b": 76.0
+    }
+   ],
+   "placed": [
+    "11-26.1"
+   ]
+  },
+  {
+   "id": "11-27",
+   "scene": "scene_11",
+   "start": 842.47,
+   "end": 847.65,
+   "f0": 25274,
+   "f1": 25430,
+   "words": "But a sentence doesn't answer the question the judge raised, slave or master.",
+   "see": "the question",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "T",
+     "id": "sm02",
+     "text": "\"SLAVE · or · MASTER\" (callback)"
+    }
+   ],
+   "placed": [
+    "11-27.1"
+   ]
+  },
+  {
+   "id": "11-28",
+   "scene": "scene_11",
+   "start": 847.65,
+   "end": 850.525,
+   "f0": 25430,
+   "f1": 25516,
+   "words": "For that, you have to listen to her.",
+   "see": "Mack",
+   "score": 1,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s11_released_forbes",
+     "a": 20.0,
+     "b": 23.0
+    }
+   ],
+   "placed": [
+    "11-28.1"
+   ]
+  },
+  {
+   "id": "12-01",
+   "scene": "scene_12",
+   "start": 850.525,
+   "end": 854.925,
+   "f0": 25516,
+   "f1": 25648,
+   "words": "For two years after prison, she said nothing publicly.",
+   "see": "Mack",
+   "score": 1,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s11_released_forbes",
+     "a": 136.0,
+     "b": 141.0
+    }
+   ],
+   "placed": [
+    "12-01.1"
+   ]
+  },
+  {
+   "id": "12-02",
+   "scene": "scene_12",
+   "start": 854.925,
+   "end": 859.285,
+   "f0": 25648,
+   "f1": 25779,
+   "words": "Then, in November 2025, she gave her first real interview,",
+   "see": "Mack, 2025",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s12_silence_abc7",
+     "a": 7.8,
+     "b": 12.2
+    }
+   ],
+   "placed": [
+    "12-02.1"
+   ]
+  },
+  {
+   "id": "12-03",
+   "scene": "scene_12",
+   "start": 859.285,
+   "end": 864.285,
+   "f0": 25779,
+   "f1": 25929,
+   "words": "a seven -part podcast series from the CBC called Alison Afternexium.",
+   "see": "CBC \"Allison After NXIVM\" cover art",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s04_kreuk_cbc_recap",
+     "a": 22.0,
+     "b": 27.0
+    }
+   ],
+   "placed": [
+    "12-03.1"
+   ]
+  },
+  {
+   "id": "12-04",
+   "scene": "scene_12",
+   "start": 864.285,
+   "end": 865.885,
+   "f0": 25929,
+   "f1": 25977,
+   "words": "She didn't play the victim.",
+   "see": "kinetic text",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "T",
+     "id": "q00",
+     "text": "\"She didn't play the victim.\""
+    }
+   ],
+   "placed": [
+    "12-04.1"
+   ]
+  },
+  {
+   "id": "12-05",
+   "scene": "scene_12",
+   "start": 865.885,
+   "end": 868.425,
+   "f0": 25977,
+   "f1": 26053,
+   "words": "I don't see myself as innocent, she said.",
+   "see": "her words",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "T",
+     "id": "q01",
+     "text": "\"“I don't see myself as innocent.”\""
+    }
+   ],
+   "placed": [
+    "12-05.1"
+   ]
+  },
+  {
+   "id": "12-06",
+   "scene": "scene_12",
+   "start": 868.425,
+   "end": 873.885,
+   "f0": 26053,
+   "f1": 26217,
+   "words": "She described herself back then as not kind, as aggressive, as abusive.",
+   "see": "her words",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "T",
+     "id": "q02",
+     "text": "\"not kind · aggressive · abusive\""
+    }
+   ],
+   "placed": [
+    "12-06.1"
+   ]
+  },
+  {
+   "id": "12-07",
+   "scene": "scene_12",
+   "start": 873.885,
+   "end": 878.925,
+   "f0": 26217,
+   "f1": 26368,
+   "words": "She talked about her fame as a power tool that I had to get people to do what I wanted.",
+   "see": "her words",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "T",
+     "id": "q03",
+     "text": "\"“a power tool”\""
+    }
+   ],
+   "placed": [
+    "12-07.1"
+   ]
+  },
+  {
+   "id": "12-08",
+   "scene": "scene_12",
+   "start": 878.925,
+   "end": 882.165,
+   "f0": 26368,
+   "f1": 26465,
+   "words": "The same celebrity that made Chloe Sullivan lovable is",
+   "see": "Mack, Smallville years",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s03_comiccon_latimes",
+     "a": 20.0,
+     "b": 28.0
+    }
+   ],
+   "placed": [
+    "12-08.1"
+   ]
+  },
+  {
+   "id": "12-09",
+   "scene": "scene_12",
+   "start": 882.165,
+   "end": 886.125,
+   "f0": 26465,
+   "f1": 26584,
+   "words": "what made strangers trust her when she said this group was safe.",
+   "see": "",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "12-08.1"
+   ]
+  },
+  {
+   "id": "12-10",
+   "scene": "scene_12",
+   "start": 886.125,
+   "end": 890.345,
+   "f0": 26584,
+   "f1": 26710,
+   "words": "She said she was very effective in moving Keith's vision forward.",
+   "see": "her words",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "T",
+     "id": "q04",
+     "text": "\"“very effective in moving Keith's vision forward”\""
+    }
+   ],
+   "placed": [
+    "12-10.1"
+   ]
+  },
+  {
+   "id": "12-11",
+   "scene": "scene_12",
+   "start": 890.345,
+   "end": 894.905,
+   "f0": 26710,
+   "f1": 26847,
+   "words": "And she admitted the part almost nobody in her position ever says out loud.",
+   "see": "Mack",
+   "score": 1,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s11_released_forbes",
+     "a": 0.0,
+     "b": 5.0
+    }
+   ],
+   "placed": [
+    "12-11.1"
+   ]
+  },
+  {
+   "id": "12-12",
+   "scene": "scene_12",
+   "start": 894.905,
+   "end": 896.985,
+   "f0": 26847,
+   "f1": 26910,
+   "words": "I was excited by the power that I felt,",
+   "see": "her words",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "T",
+     "id": "q05",
+     "text": "\"“I was excited by the power that I felt…”\""
+    }
+   ],
+   "placed": [
+    "12-12.1"
+   ]
+  },
+  {
+   "id": "12-13",
+   "scene": "scene_12",
+   "start": 896.985,
+   "end": 900.865,
+   "f0": 26910,
+   "f1": 27026,
+   "words": "having these young, beautiful women look to me and listen to me.",
+   "see": "",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "12-12.1"
+   ]
+  },
+  {
+   "id": "12-14",
+   "scene": "scene_12",
+   "start": 900.865,
+   "end": 903.765,
+   "f0": 27026,
+   "f1": 27113,
+   "words": "That's the master, in her own words.",
+   "see": "label",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "T",
+     "id": "master01",
+     "text": "\"The master.\""
+    }
+   ],
+   "placed": [
+    "12-14.1"
+   ]
+  },
+  {
+   "id": "12-15",
+   "scene": "scene_12",
+   "start": 903.765,
+   "end": 906.405,
+   "f0": 27113,
+   "f1": 27192,
+   "words": "But in the same series, she described how she got there.",
+   "see": "Mack",
+   "score": 1,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s11_released_forbes",
+     "a": 142.0,
+     "b": 145.0
+    }
+   ],
+   "placed": [
+    "12-15.1"
+   ]
+  },
+  {
+   "id": "12-16",
+   "scene": "scene_12",
+   "start": 906.405,
+   "end": 911.845,
+   "f0": 27192,
+   "f1": 27355,
+   "words": "Not all at once, slowly, over years, one small step at a time.",
+   "see": "slowly, one step at a time",
+   "score": 1,
+   "pieces": [
+    {
+     "kind": "S",
+     "query": "staircase steps slow walk",
+     "status": "pending"
+    }
+   ],
+   "placed": [
+    "12-16.1"
+   ]
+  },
+  {
+   "id": "12-17",
+   "scene": "scene_12",
+   "start": 911.845,
+   "end": 916.185,
+   "f0": 27355,
+   "f1": 27486,
+   "words": "Looking back, she called it a very stereotypical grooming process.",
+   "see": "her words",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "T",
+     "id": "q06",
+     "text": "\"“a very stereotypical grooming process”\""
+    }
+   ],
+   "placed": [
+    "12-17.1"
+   ]
+  },
+  {
+   "id": "12-18",
+   "scene": "scene_12",
+   "start": 916.185,
+   "end": 919.245,
+   "f0": 27486,
+   "f1": 27577,
+   "words": "That's the slave, also in her own words.",
+   "see": "label",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "T",
+     "id": "slave01",
+     "text": "\"The slave.\""
+    }
+   ],
+   "placed": [
+    "12-18.1"
+   ]
+  },
+  {
+   "id": "12-19",
+   "scene": "scene_12",
+   "start": 919.245,
+   "end": 920.745,
+   "f0": 27577,
+   "f1": 27622,
+   "words": "So, there's your answer.",
+   "see": "Mack",
+   "score": 1,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s11_released_forbes",
+     "a": 146.0,
+     "b": 150.0
+    }
+   ],
+   "placed": [
+    "12-19.1"
+   ]
+  },
+  {
+   "id": "12-20",
+   "scene": "scene_12",
+   "start": 920.745,
+   "end": 923.145,
+   "f0": 27622,
+   "f1": 27694,
+   "words": "Not from us, from her.",
+   "see": "",
+   "score": 1,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "12-19.1"
+   ]
+  },
+  {
+   "id": "12-21",
+   "scene": "scene_12",
+   "start": 923.145,
+   "end": 926.125,
+   "f0": 27694,
+   "f1": 27784,
+   "words": "The judge got it right in one sentence.",
+   "see": "Mack at court",
+   "score": 1,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s01_cbsny_sentencing",
+     "a": 36.0,
+     "b": 39.0
+    }
+   ],
+   "placed": [
+    "12-21.1"
+   ]
+  },
+  {
+   "id": "12-22",
+   "scene": "scene_12",
+   "start": 926.125,
+   "end": 929.825,
+   "f0": 27784,
+   "f1": 27895,
+   "words": "In the language of Das, she was a slave as well as a master.",
+   "see": "the quote",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "T",
+     "id": "quote03",
+     "text": "the judge's line (callback card)"
+    }
+   ],
+   "placed": [
+    "12-22.1"
+   ]
+  },
+  {
+   "id": "12-23",
+   "scene": "scene_12",
+   "start": 929.825,
+   "end": 936.72,
+   "f0": 27895,
+   "f1": 28102,
+   "words": "Both things are true at the same time, and neither one cancels the other out.",
+   "see": "\"Both things are true.\"",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "12-22.1"
+   ]
+  },
+  {
+   "id": "13-01",
+   "scene": "scene_13",
+   "start": 936.72,
+   "end": 939.16,
+   "f0": 28102,
+   "f1": 28175,
+   "words": "So, where is everyone now?",
+   "see": "heading",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "T",
+     "id": "now01",
+     "text": "\"Where are they now\""
+    }
+   ],
+   "placed": [
+    "13-01.1"
+   ]
+  },
+  {
+   "id": "13-02",
+   "scene": "scene_13",
+   "start": 939.16,
+   "end": 941.78,
+   "f0": 28175,
+   "f1": 28253,
+   "words": "Keith Ranieri is in a federal prison in Arizona.",
+   "see": "federal prison, Arizona",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "P",
+     "query": "United States Penitentiary Tucson",
+     "status": "pending"
+    }
+   ],
+   "placed": [
+    "13-02.1"
+   ]
+  },
+  {
+   "id": "13-03",
+   "scene": "scene_13",
+   "start": 941.78,
+   "end": 944.72,
+   "f0": 28253,
+   "f1": 28342,
+   "words": "He has spent years insisting the FBI framed him.",
+   "see": "Raniere",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s09_mexico_cbs",
+     "a": 6.0,
+     "b": 9.0
+    }
+   ],
+   "placed": [
+    "13-03.1"
+   ]
+  },
+  {
+   "id": "13-04",
+   "scene": "scene_13",
+   "start": 944.72,
+   "end": 946.28,
+   "f0": 28342,
+   "f1": 28388,
+   "words": "In October 2025,",
+   "see": "the ruling",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "T",
+     "id": "app01",
+     "text": "\"Oct 2025 · Court of Appeals: 'no merit'\""
+    }
+   ],
+   "placed": [
+    "13-04.1"
+   ]
+  },
+  {
+   "id": "13-05",
+   "scene": "scene_13",
+   "start": 946.28,
+   "end": 950.28,
+   "f0": 28388,
+   "f1": 28508,
+   "words": "an appeals court said his arguments for a new trial had no merit.",
+   "see": "",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "13-04.1"
+   ]
+  },
+  {
+   "id": "13-06",
+   "scene": "scene_13",
+   "start": 950.28,
+   "end": 953.3,
+   "f0": 28508,
+   "f1": 28599,
+   "words": "And on October 5, 2026, the U .S.",
+   "see": "the Supreme Court",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "S",
+     "query": "Supreme Court building Washington",
+     "status": "pending"
+    },
+    {
+     "kind": "T",
+     "id": "date1306",
+     "text": "\"October 5, 2026\""
+    }
+   ],
+   "placed": [
+    "13-06.1",
+    "13-06.2"
+   ]
+  },
+  {
+   "id": "13-07",
+   "scene": "scene_13",
+   "start": 953.3,
+   "end": 955.92,
+   "f0": 28599,
+   "f1": 28678,
+   "words": "Supreme Court declined to hear his case.",
+   "see": "",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "13-06.2"
+   ]
+  },
+  {
+   "id": "13-08",
+   "scene": "scene_13",
+   "start": 955.92,
+   "end": 959.26,
+   "f0": 28678,
+   "f1": 28778,
+   "words": "Barring something extraordinary, he dies in prison.",
+   "see": "Raniere (IE interview, then WNYT close-up; IE scar shot starts at 32.0, never reached incl. handles)",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s04_kreuk_ie",
+     "a": 28.8,
+     "b": 31.6
+    },
+    {
+     "kind": "C",
+     "key": "s10_120y_wnyt",
+     "a": 72.4,
+     "b": 75.0
+    }
+   ],
+   "placed": [
+    "13-08.1",
+    "13-08.2"
+   ]
+  },
+  {
+   "id": "13-09",
+   "scene": "scene_13",
+   "start": 959.26,
+   "end": 961.68,
+   "f0": 28778,
+   "f1": 28850,
+   "words": "Sarah Edmondson, the woman who went to the reporter,",
+   "see": "Edmondson (CBC photo, May 2018; caption \"Sarah Edmondson, 2018\")",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "P",
+     "query": "Sarah Edmondson",
+     "status": "pending"
+    }
+   ],
+   "placed": [
+    "13-09.1"
+   ]
+  },
+  {
+   "id": "13-10",
+   "scene": "scene_13",
+   "start": 961.68,
+   "end": 965.34,
+   "f0": 28850,
+   "f1": 28960,
+   "words": "now speaks publicly to help people get out of high -control groups.",
+   "see": "speaking publicly",
+   "score": 1,
+   "pieces": [
+    {
+     "kind": "S",
+     "query": "podcast microphone studio",
+     "status": "pending"
+    }
+   ],
+   "placed": [
+    "13-10.1"
+   ]
+  },
+  {
+   "id": "13-11",
+   "scene": "scene_13",
+   "start": 965.34,
+   "end": 967.48,
+   "f0": 28960,
+   "f1": 29024,
+   "words": "Alison Mack is 44.",
+   "see": "Mack, 44",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s13_married_e",
+     "a": 6.0,
+     "b": 9.0
+    }
+   ],
+   "placed": [
+    "13-11.1"
+   ]
+  },
+  {
+   "id": "13-12",
+   "scene": "scene_13",
+   "start": 967.48,
+   "end": 970.1,
+   "f0": 29024,
+   "f1": 29103,
+   "words": "In June 2025, she married Frank Meen,",
+   "see": "the marriage",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s13_married_e",
+     "a": 10.0,
+     "b": 14.0
+    },
+    {
+     "kind": "T",
+     "id": "wed01",
+     "text": "\"Married · June 2025\""
+    }
+   ],
+   "placed": [
+    "13-12.1",
+    "13-12.2"
+   ]
+  },
+  {
+   "id": "13-13",
+   "scene": "scene_13",
+   "start": 970.1,
+   "end": 972.36,
+   "f0": 29103,
+   "f1": 29171,
+   "words": "a former neo -Nazi skinhead who has spent",
+   "see": "Frank Meeink",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "P",
+     "query": "Frank Meeink",
+     "status": "pending"
+    }
+   ],
+   "placed": [
+    "13-13.1"
+   ]
+  },
+  {
+   "id": "13-14",
+   "scene": "scene_13",
+   "start": 972.36,
+   "end": 975.68,
+   "f0": 29171,
+   "f1": 29270,
+   "words": "decades speaking about how he got out of that world,",
+   "see": "Frank Meeink (second real photo, B3)",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "P",
+     "query": "Frank Meeink documentary",
+     "status": "pending"
+    }
+   ],
+   "placed": [
+    "13-14.1"
+   ]
+  },
+  {
+   "id": "13-15",
+   "scene": "scene_13",
+   "start": 975.68,
+   "end": 979.54,
+   "f0": 29270,
+   "f1": 29386,
+   "words": "two people whose lives are defined by the worst thing they joined.",
+   "see": "the line",
+   "score": 1,
+   "pieces": [
+    {
+     "kind": "T",
+     "id": "joined01",
+     "text": "\"Two people defined by the worst thing they joined.\""
+    }
+   ],
+   "placed": [
+    "13-15.1"
+   ]
+  },
+  {
+   "id": "13-16",
+   "scene": "scene_13",
+   "start": 979.54,
+   "end": 982.32,
+   "f0": 29386,
+   "f1": 29470,
+   "words": "She is studying for a master's degree in social work.",
+   "see": "studying social work",
+   "score": 1,
+   "pieces": [
+    {
+     "kind": "S",
+     "query": "university library studying",
+     "status": "pending"
+    }
+   ],
+   "placed": [
+    "13-16.1"
+   ]
+  },
+  {
+   "id": "13-17",
+   "scene": "scene_13",
+   "start": 982.32,
+   "end": 984.44,
+   "f0": 29470,
+   "f1": 29533,
+   "words": "And here's the part that's hard to shake.",
+   "see": "turn",
+   "score": 1,
+   "pieces": [
+    {
+     "kind": "T",
+     "id": "shake01",
+     "text": "\"…\" small title"
+    }
+   ],
+   "placed": [
+    "13-17.1"
+   ]
+  },
+  {
+   "id": "13-18",
+   "scene": "scene_13",
+   "start": 984.44,
+   "end": 986.2,
+   "f0": 29533,
+   "f1": 29586,
+   "words": "For 10 years on Smallville,",
+   "see": "Chloe Sullivan (callback)",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s11_sentenced_cbsny",
+     "a": 95.1,
+     "b": 97.2
+    }
+   ],
+   "placed": [
+    "13-18.1"
+   ]
+  },
+  {
+   "id": "13-19",
+   "scene": "scene_13",
+   "start": 986.2,
+   "end": 990.54,
+   "f0": 29586,
+   "f1": 29716,
+   "words": "Alison Mack played the girl who always found the truth and published it.",
+   "see": "Mack, Smallville years",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s03_comiccon_latimes",
+     "a": 40.0,
+     "b": 45.0
+    }
+   ],
+   "placed": [
+    "13-19.1"
+   ]
+  },
+  {
+   "id": "13-20",
+   "scene": "scene_13",
+   "start": 990.54,
+   "end": 994.2,
+   "f0": 29716,
+   "f1": 29826,
+   "words": "In real life, she spent almost two years helping bury one.",
+   "see": "Mack",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s11_released_forbes",
+     "a": 151.0,
+     "b": 155.0
+    }
+   ],
+   "placed": [
+    "13-20.1"
+   ]
+  },
+  {
+   "id": "13-21",
+   "scene": "scene_13",
+   "start": 994.2,
+   "end": 998.28,
+   "f0": 29826,
+   "f1": 29948,
+   "words": "It took a real reporter and the women she recruited to bring it out.",
+   "see": "the reporter / the truth out",
+   "score": 1,
+   "pieces": [
+    {
+     "kind": "S",
+     "query": "stack of newspapers",
+     "status": "pending"
+    }
+   ],
+   "placed": [
+    "13-21.1"
+   ]
+  },
+  {
+   "id": "13-22",
+   "scene": "scene_13",
+   "start": 998.28,
+   "end": 1000.04,
+   "f0": 29948,
+   "f1": 30001,
+   "words": "So, that's who she was.",
+   "see": "Mack with her lawyer, 2018",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "C",
+     "key": "s13_married_e",
+     "a": 16.0,
+     "b": 18.2
+    }
+   ],
+   "placed": [
+    "13-22.1"
+   ]
+  },
+  {
+   "id": "13-23",
+   "scene": "scene_13",
+   "start": 1000.04,
+   "end": 1004.0,
+   "f0": 30001,
+   "f1": 30120,
+   "words": "The harder question is whether three years was enough.",
+   "see": "the question",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "T",
+     "id": "enough01",
+     "text": "\"Was three years enough?\""
+    }
+   ],
+   "placed": [
+    "13-23.1"
+   ]
+  },
+  {
+   "id": "13-24",
+   "scene": "scene_13",
+   "start": 1004.0,
+   "end": 1005.16,
+   "f0": 30120,
+   "f1": 30155,
+   "words": "Tell me in the comments.",
+   "see": "end card",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "T",
+     "id": "end01",
+     "text": "end card SENPAI with comments prompt"
+    }
+   ],
+   "placed": [
+    "13-24.1"
+   ]
+  },
+  {
+   "id": "13-25",
+   "scene": "scene_13",
+   "start": 1005.16,
+   "end": 1006.08,
+   "f0": 30155,
+   "f1": 30182,
+   "words": "I'm Amuse.",
+   "see": "",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "13-24.1"
+   ]
+  },
+  {
+   "id": "13-26",
+   "scene": "scene_13",
+   "start": 1006.08,
+   "end": 1007.6,
+   "f0": 30182,
+   "f1": 30228,
+   "words": "This has been Senpai.",
+   "see": "",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "13-24.1"
+   ]
+  },
+  {
+   "id": "13-27",
+   "scene": "scene_13",
+   "start": 1007.6,
+   "end": 1016.32,
+   "f0": 30228,
+   "f1": 30490,
+   "words": "See you in the next one.",
+   "see": "fade to black (8 s)",
+   "score": 2,
+   "pieces": [
+    {
+     "kind": "="
+    }
+   ],
+   "placed": [
+    "13-24.1"
+   ]
+  }
+ ],
+ "assets": [
+  {
+   "kind": "C",
+   "key": "s09_mexico_cbs",
+   "a": 4.0,
+   "b": 10.0,
+   "start": 0.0,
+   "end": 5.74,
+   "slots": [
+    "01-01"
+   ],
+   "uid": "01-01.1",
+   "dur": 5.74,
+   "in": 4.0,
+   "out": 9.74,
+   "file": "public/clips/scene01_s09_mexico_cbs_01-01_1.mp4",
+   "offset": 0.1
+  },
+  {
+   "kind": "C",
+   "key": "s10_plea_ap",
+   "a": 0.0,
+   "b": 5.0,
+   "start": 5.74,
+   "end": 9.7,
+   "slots": [
+    "01-02"
+   ],
+   "uid": "01-02.1",
+   "dur": 3.96,
+   "in": 0.0,
+   "out": 3.96,
+   "file": "public/clips/scene01_s10_plea_ap_01-02_1.mp4",
+   "offset": 0.0
+  },
+  {
+   "kind": "G",
+   "id": "wave01",
+   "text": "generic animated waveform with \"Recording described in court filings\"",
+   "start": 9.7,
+   "end": 23.78,
+   "slots": [
+    "01-03",
+    "01-04",
+    "01-05",
+    "01-06"
+   ],
+   "uid": "01-03.1",
+   "dur": 14.08
+  },
+  {
+   "kind": "C",
+   "key": "s11_sentenced_cbsny",
+   "a": 57.0,
+   "b": 60.0,
+   "start": 23.78,
+   "end": 26.4,
+   "slots": [
+    "01-07"
+   ],
+   "uid": "01-07.1",
+   "dur": 2.62,
+   "in": 57.0,
+   "out": 59.62,
+   "file": "public/clips/scene01_s11_sentenced_cbsny_01-07_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "C",
+   "key": "s01_s03_trailer_wb",
+   "a": 54.0,
+   "b": 58.0,
+   "start": 26.4,
+   "end": 29.22,
+   "slots": [
+    "01-08"
+   ],
+   "uid": "01-08.1",
+   "dur": 2.82,
+   "in": 54.0,
+   "out": 56.82,
+   "file": "public/clips/scene01_s01_s03_trailer_wb_01-08_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "C",
+   "key": "s09_court_global",
+   "a": 1.0,
+   "b": 6.0,
+   "start": 29.22,
+   "end": 33.06,
+   "slots": [
+    "01-09"
+   ],
+   "uid": "01-09.1",
+   "dur": 3.84,
+   "in": 1.0,
+   "out": 4.84,
+   "file": "public/clips/scene01_s09_court_global_01-09_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "C",
+   "key": "s11_bronfman_access",
+   "a": 15.0,
+   "b": 18.0,
+   "start": 33.06,
+   "end": 35.26,
+   "slots": [
+    "01-10"
+   ],
+   "uid": "01-10.1",
+   "dur": 2.2,
+   "in": 15.0,
+   "out": 17.2,
+   "file": "public/clips/scene01_s11_bronfman_access_01-10_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "C",
+   "key": "s11_sentenced_cbsny",
+   "a": 33.0,
+   "b": 35.9,
+   "start": 35.26,
+   "end": 38.12,
+   "slots": [
+    "01-11"
+   ],
+   "uid": "01-11.1",
+   "dur": 2.86,
+   "in": 33.0,
+   "out": 35.86,
+   "file": "public/clips/scene01_s11_sentenced_cbsny_01-11_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "C",
+   "key": "s11_sentenced_wnyt",
+   "a": 58.0,
+   "b": 62.0,
+   "start": 38.12,
+   "end": 40.98,
+   "slots": [
+    "01-11"
+   ],
+   "uid": "01-11.2",
+   "dur": 2.86,
+   "in": 58.0,
+   "out": 60.86,
+   "file": "public/clips/scene01_s11_sentenced_wnyt_01-11_2.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "T",
+   "id": "guide01",
+   "text": "\"Sentencing guidelines: 14–17½ years\"",
+   "start": 40.98,
+   "end": 46.06,
+   "slots": [
+    "01-12"
+   ],
+   "uid": "01-12.1",
+   "dur": 5.08
+  },
+  {
+   "kind": "C",
+   "key": "s11_sentenced_wnyt",
+   "a": 145.0,
+   "b": 150.0,
+   "start": 46.06,
+   "end": 50.74,
+   "slots": [
+    "01-13"
+   ],
+   "uid": "01-13.1",
+   "dur": 4.68,
+   "in": 145.0,
+   "out": 149.68,
+   "file": "public/clips/scene01_s11_sentenced_wnyt_01-13_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "T",
+   "id": "quote01",
+   "text": "\"In the language of DOS, you were a slave as well as a master.\" — Sentencing statement, Judge Nicholas Garaufis, June 2021",
+   "start": 50.74,
+   "end": 58.24,
+   "slots": [
+    "01-14",
+    "01-15"
+   ],
+   "uid": "01-14.1",
+   "dur": 7.5
+  },
+  {
+   "kind": "G",
+   "id": "dots01",
+   "text": "dots joining one by one into a hidden group",
+   "start": 58.24,
+   "end": 62.76,
+   "slots": [
+    "01-16"
+   ],
+   "uid": "01-16.1",
+   "dur": 4.52
+  },
+  {
+   "kind": "G",
+   "id": "file01",
+   "text": "locked file \"collateral\", arrow up to one node at the top",
+   "start": 62.76,
+   "end": 67.68,
+   "slots": [
+    "01-17"
+   ],
+   "uid": "01-17.1",
+   "dur": 4.92
+  },
+  {
+   "kind": "C",
+   "key": "s10_plea_fox",
+   "a": 9.0,
+   "b": 12.0,
+   "start": 67.68,
+   "end": 70.34,
+   "slots": [
+    "01-18"
+   ],
+   "uid": "01-18.1",
+   "dur": 2.66,
+   "in": 9.0,
+   "out": 11.66,
+   "file": "public/clips/scene01_s10_plea_fox_01-18_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "C",
+   "key": "s10_plea_fox",
+   "a": 26.0,
+   "b": 28.0,
+   "start": 70.34,
+   "end": 71.42,
+   "slots": [
+    "01-19"
+   ],
+   "uid": "01-19.1",
+   "dur": 1.08,
+   "in": 26.0,
+   "out": 27.08,
+   "file": "public/clips/scene01_s10_plea_fox_01-19_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "T",
+   "id": "sm01",
+   "text": "\"SLAVE · or · MASTER\"",
+   "start": 71.42,
+   "end": 73.26,
+   "slots": [
+    "01-20"
+   ],
+   "uid": "01-20.1",
+   "dur": 1.84
+  },
+  {
+   "kind": "C",
+   "key": "s09_mexico_cbs",
+   "a": 9.8,
+   "b": 12.6,
+   "start": 73.26,
+   "end": 76.04,
+   "slots": [
+    "01-21"
+   ],
+   "uid": "01-21.1",
+   "dur": 2.78,
+   "in": 9.8,
+   "out": 12.58,
+   "file": "public/clips/scene01_s09_mexico_cbs_01-21_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "T",
+   "id": "yrs01",
+   "text": "\"14 years? · 3 years?\"",
+   "start": 76.04,
+   "end": 80.5,
+   "slots": [
+    "01-22"
+   ],
+   "uid": "01-22.1",
+   "dur": 4.46
+  },
+  {
+   "kind": "T",
+   "id": "ident01",
+   "text": "SENPAI ident (Amuse)",
+   "start": 80.5,
+   "end": 82.9,
+   "slots": [
+    "01-23",
+    "01-24"
+   ],
+   "uid": "01-23.1",
+   "dur": 2.4
+  },
+  {
+   "kind": "S",
+   "query": "vintage television studio camera lens close up",
+   "status": "chosen",
+   "start": 82.9,
+   "end": 88.28,
+   "slots": [
+    "01-25"
+   ],
+   "uid": "01-25.1",
+   "dur": 5.38,
+   "file": "public/stock/01-25.1.mp4",
+   "pick_score": 1,
+   "note": "camera under a hard light"
+  },
+  {
+   "kind": "T",
+   "id": "born01",
+   "text": "\"Born July 29, 1982\"",
+   "start": 90.1,
+   "end": 93.76,
+   "slots": [
+    "02-01"
+   ],
+   "uid": "02-01.1",
+   "dur": 3.66
+  },
+  {
+   "kind": "S",
+   "query": "opera house stage empty",
+   "status": "chosen",
+   "start": 93.76,
+   "end": 97.44,
+   "slots": [
+    "02-02"
+   ],
+   "uid": "02-02.1",
+   "dur": 3.68,
+   "file": "public/stock/02-02.1.mp4",
+   "pick_score": 1,
+   "note": "baroque opera house interior (not the actual German house)"
+  },
+  {
+   "kind": "S",
+   "query": "Long Beach California aerial",
+   "status": "chosen",
+   "start": 97.44,
+   "end": 100.72,
+   "slots": [
+    "02-03"
+   ],
+   "uid": "02-03.1",
+   "dur": 3.28,
+   "file": "public/stock/02-03.1.mp4",
+   "pick_score": 2,
+   "note": "Long Beach harbour aerial (Pexels title confirms Long Beach)"
+  },
+  {
+   "kind": "S",
+   "query": "vintage magazine print advertisements",
+   "status": "chosen",
+   "start": 100.72,
+   "end": 103.34,
+   "slots": [
+    "02-04"
+   ],
+   "uid": "02-04.1",
+   "dur": 2.62,
+   "file": "public/stock/02-04.1.mp4",
+   "pick_score": 1,
+   "note": "hands turning a magazine; cand 2 rejected (Playboy, S3)"
+  },
+  {
+   "kind": "S",
+   "query": "Hollywood Los Angeles skyline",
+   "status": "chosen",
+   "start": 103.34,
+   "end": 108.78,
+   "slots": [
+    "02-05"
+   ],
+   "uid": "02-05.1",
+   "dur": 5.44,
+   "file": "public/stock/02-05.1.mp4",
+   "pick_score": 2,
+   "note": "Hollywood sign aerial (whole slot; clapperboard dropped to keep abstract footage under 10%)"
+  },
+  {
+   "kind": "S",
+   "query": "empty casting room chairs",
+   "status": "chosen",
+   "start": 108.78,
+   "end": 110.5,
+   "slots": [
+    "02-06"
+   ],
+   "uid": "02-06.1",
+   "dur": 1.72,
+   "file": "public/stock/02-06.1.mp4",
+   "pick_score": 1,
+   "note": "empty room of chairs"
+  },
+  {
+   "kind": "S",
+   "query": "audition room single chair spotlight",
+   "status": "chosen",
+   "start": 110.5,
+   "end": 114.94,
+   "slots": [
+    "02-07"
+   ],
+   "uid": "02-07.1",
+   "dur": 4.44,
+   "file": "public/stock/02-07.1.mp4",
+   "pick_score": 2,
+   "note": "single chair under a spotlight"
+  },
+  {
+   "kind": "S",
+   "query": "theater audience applause",
+   "status": "chosen",
+   "start": 114.94,
+   "end": 118.84,
+   "slots": [
+    "02-08"
+   ],
+   "uid": "02-08.1",
+   "dur": 3.9,
+   "file": "public/stock/02-08.1.mp4",
+   "pick_score": 1,
+   "note": "theatre audience from behind, no faces"
+  },
+  {
+   "kind": "P",
+   "query": "The Hidden Third podcast cover art",
+   "status": "chosen",
+   "start": 118.84,
+   "end": 121.98,
+   "slots": [
+    "02-09"
+   ],
+   "uid": "02-09.1",
+   "dur": 3.14,
+   "file": "public/photos/02-09.1.jpg",
+   "pick_score": 2,
+   "note": "official The Hidden Third cover art (Apple Podcasts)"
+  },
+  {
+   "kind": "S",
+   "query": "empty television studio set lights",
+   "status": "chosen",
+   "start": 121.98,
+   "end": 125.54,
+   "slots": [
+    "02-10"
+   ],
+   "uid": "02-10.1",
+   "dur": 3.56,
+   "file": "public/stock/02-10.1.mp4",
+   "pick_score": 2,
+   "note": "TV studio floor, crew in silhouette"
+  },
+  {
+   "kind": "T",
+   "id": "claim01",
+   "text": "\"Her account (The Hidden Third, 2025). She didn't name the show or the people.\"",
+   "start": 125.54,
+   "end": 129.26,
+   "slots": [
+    "02-11"
+   ],
+   "uid": "02-11.1",
+   "dur": 3.72
+  },
+  {
+   "kind": "S",
+   "query": "closed office door hallway",
+   "status": "chosen",
+   "start": 129.26,
+   "end": 133.14,
+   "slots": [
+    "02-12"
+   ],
+   "uid": "02-12.1",
+   "dur": 3.88,
+   "file": "public/stock/02-12.1.mp4",
+   "pick_score": 1,
+   "note": "empty office corridor"
+  },
+  {
+   "kind": "S",
+   "query": "film set trailers parked",
+   "status": "chosen",
+   "start": 133.14,
+   "end": 138.68,
+   "slots": [
+    "02-13",
+    "02-14"
+   ],
+   "uid": "02-13.1",
+   "dur": 5.54,
+   "file": "public/stock/02-13.1.mp4",
+   "pick_score": 2,
+   "note": "production trailers parked on a lot"
+  },
+  {
+   "kind": "S",
+   "query": "empty theater seats dark",
+   "status": "chosen",
+   "start": 138.68,
+   "end": 141.78,
+   "slots": [
+    "02-15"
+   ],
+   "uid": "02-15.1",
+   "dur": 3.1,
+   "file": "public/stock/02-15.1.mp4",
+   "pick_score": 1,
+   "note": "rows of empty red seats"
+  },
+  {
+   "kind": "T",
+   "id": "att01",
+   "text": "\"Attention = work · Attention = danger\"",
+   "start": 141.78,
+   "end": 146.28,
+   "slots": [
+    "02-16"
+   ],
+   "uid": "02-16.1",
+   "dur": 4.5
+  },
+  {
+   "kind": "C",
+   "key": "s10_plea_fox",
+   "a": 60.0,
+   "b": 64.0,
+   "start": 146.28,
+   "end": 150.24,
+   "slots": [
+    "02-17",
+    "02-18"
+   ],
+   "uid": "02-17.1",
+   "dur": 3.96,
+   "in": 60.0,
+   "out": 63.96,
+   "file": "public/clips/scene02_s10_plea_fox_02-17_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "T",
+   "id": "date0301",
+   "text": "\"October 2001 · The WB\"",
+   "start": 150.24,
+   "end": 152.3,
+   "slots": [
+    "03-01"
+   ],
+   "uid": "03-01.1",
+   "dur": 2.06
+  },
+  {
+   "kind": "C",
+   "key": "s04_kreuk_cbc_recap",
+   "a": 11.3,
+   "b": 14.0,
+   "start": 152.3,
+   "end": 154.13,
+   "slots": [
+    "03-02"
+   ],
+   "uid": "03-02.1",
+   "dur": 1.83,
+   "in": 11.3,
+   "out": 13.13,
+   "file": "public/clips/scene03_s04_kreuk_cbc_recap_03-02_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "C",
+   "key": "s09_arrest_thr",
+   "a": 2.0,
+   "b": 5.0,
+   "start": 154.13,
+   "end": 155.96,
+   "slots": [
+    "03-02"
+   ],
+   "uid": "03-02.2",
+   "dur": 1.83,
+   "in": 2.0,
+   "out": 3.83,
+   "file": "public/clips/scene03_s09_arrest_thr_03-02_2.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "S",
+   "query": "vintage comic books stack",
+   "status": "chosen",
+   "start": 155.96,
+   "end": 157.88,
+   "slots": [
+    "03-03"
+   ],
+   "uid": "03-03.1",
+   "dur": 1.92,
+   "file": "public/stock/03-03.1.mp4",
+   "pick_score": 1,
+   "note": "stacks of old magazines/comics"
+  },
+  {
+   "kind": "T",
+   "id": "sv01",
+   "text": "\"SMALLVILLE · 2001–2011\"",
+   "start": 157.88,
+   "end": 162.06,
+   "slots": [
+    "03-04"
+   ],
+   "uid": "03-04.1",
+   "dur": 4.18
+  },
+  {
+   "kind": "C",
+   "key": "s08_2020_abc",
+   "a": 89.4,
+   "b": 92.0,
+   "start": 162.06,
+   "end": 164.35,
+   "slots": [
+    "03-05"
+   ],
+   "uid": "03-05.1",
+   "dur": 2.29,
+   "in": 89.4,
+   "out": 91.69,
+   "file": "public/clips/scene03_s08_2020_abc_03-05_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "T",
+   "id": "chloe01",
+   "text": "\"Chloe Sullivan — created for the show\"",
+   "start": 164.35,
+   "end": 166.64,
+   "slots": [
+    "03-05"
+   ],
+   "uid": "03-05.2",
+   "dur": 2.29
+  },
+  {
+   "kind": "S",
+   "query": "student newspaper office desk",
+   "status": "chosen",
+   "start": 166.64,
+   "end": 169.38,
+   "slots": [
+    "03-06"
+   ],
+   "uid": "03-06.1",
+   "dur": 2.74,
+   "file": "public/stock/03-06.1.mp4",
+   "pick_score": 2,
+   "note": "newspapers on a desk, no people"
+  },
+  {
+   "kind": "S",
+   "query": "typewriter typing close up",
+   "status": "chosen",
+   "start": 169.38,
+   "end": 174.56,
+   "slots": [
+    "03-07"
+   ],
+   "uid": "03-07.1",
+   "dur": 5.18,
+   "file": "public/stock/03-07.1.mp4",
+   "pick_score": 1,
+   "note": "hands typing on a typewriter"
+  },
+  {
+   "kind": "C",
+   "key": "s03_comiccon_tvweb",
+   "a": 2.0,
+   "b": 4.0,
+   "start": 174.56,
+   "end": 175.6,
+   "slots": [
+    "03-08"
+   ],
+   "uid": "03-08.1",
+   "dur": 1.04,
+   "in": 2.0,
+   "out": 3.04,
+   "file": "public/clips/scene03_s03_comiccon_tvweb_03-08_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "C",
+   "key": "s03_comiccon_latimes",
+   "a": 0.0,
+   "b": 3.0,
+   "start": 175.6,
+   "end": 178.55,
+   "slots": [
+    "03-09"
+   ],
+   "uid": "03-09.1",
+   "dur": 2.95,
+   "in": 0.0,
+   "out": 2.95,
+   "file": "public/clips/scene03_s03_comiccon_latimes_03-09_1.mp4",
+   "offset": 0.0
+  },
+  {
+   "kind": "T",
+   "id": "sv02",
+   "text": "\"9 seasons · back for the 2011 finale\"",
+   "start": 178.55,
+   "end": 181.5,
+   "slots": [
+    "03-09"
+   ],
+   "uid": "03-09.2",
+   "dur": 2.95
+  },
+  {
+   "kind": "C",
+   "key": "s03_comiccon_latimes",
+   "a": 10.0,
+   "b": 16.0,
+   "start": 181.5,
+   "end": 187.1,
+   "slots": [
+    "03-10"
+   ],
+   "uid": "03-10.1",
+   "dur": 5.6,
+   "in": 10.0,
+   "out": 15.6,
+   "file": "public/clips/scene03_s03_comiccon_latimes_03-10_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "S",
+   "query": "newspaper office vintage",
+   "status": "chosen",
+   "start": 187.1,
+   "end": 189.56,
+   "slots": [
+    "03-11"
+   ],
+   "uid": "03-11.1",
+   "dur": 2.46,
+   "file": "public/stock/03-11.1.mp4",
+   "pick_score": 2,
+   "note": "newspaper spread on a desk"
+  },
+  {
+   "kind": "S",
+   "query": "newspaper printing press",
+   "status": "chosen",
+   "start": 189.56,
+   "end": 192.88,
+   "slots": [
+    "03-12"
+   ],
+   "uid": "03-12.1",
+   "dur": 3.32,
+   "file": "public/stock/03-12.1.mp4",
+   "pick_score": 1,
+   "note": "printing press stacking papers"
+  },
+  {
+   "kind": "C",
+   "key": "s09_arrest_thr",
+   "a": 9.0,
+   "b": 12.0,
+   "start": 192.88,
+   "end": 195.76,
+   "slots": [
+    "03-13"
+   ],
+   "uid": "03-13.1",
+   "dur": 2.88,
+   "in": 9.0,
+   "out": 11.88,
+   "file": "public/clips/scene03_s09_arrest_thr_03-13_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "P",
+   "query": "New York Times building",
+   "status": "chosen",
+   "start": 195.76,
+   "end": 198.9,
+   "slots": [
+    "03-14"
+   ],
+   "uid": "03-14.1",
+   "dur": 3.14,
+   "file": "public/photos/03-14.1.jpg",
+   "pick_score": 2,
+   "note": "New York Times building with its logo (Commons CC BY-SA 4.0)"
+  },
+  {
+   "kind": "C",
+   "key": "s04_kreuk_ie",
+   "a": 64.0,
+   "b": 68.0,
+   "start": 198.9,
+   "end": 201.98,
+   "slots": [
+    "04-01"
+   ],
+   "uid": "04-01.1",
+   "dur": 3.08,
+   "in": 64.0,
+   "out": 67.08,
+   "file": "public/clips/scene04_s04_kreuk_ie_04-01_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "C",
+   "key": "s04_kreuk_cbc_recap",
+   "a": 40.0,
+   "b": 44.0,
+   "start": 201.98,
+   "end": 205.9,
+   "slots": [
+    "04-02"
+   ],
+   "uid": "04-02.1",
+   "dur": 3.92,
+   "in": 40.0,
+   "out": 43.92,
+   "file": "public/clips/scene04_s04_kreuk_cbc_recap_04-02_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "C",
+   "key": "s04_kreuk_cbc_recap",
+   "a": 5.5,
+   "b": 9.4,
+   "start": 205.9,
+   "end": 209.68,
+   "slots": [
+    "04-03"
+   ],
+   "uid": "04-03.1",
+   "dur": 3.78,
+   "in": 5.5,
+   "out": 9.28,
+   "file": "public/clips/scene04_s04_kreuk_cbc_recap_04-03_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "C",
+   "key": "s04_kreuk_denial",
+   "a": 34.0,
+   "b": 38.0,
+   "start": 209.68,
+   "end": 213.16,
+   "slots": [
+    "04-04"
+   ],
+   "uid": "04-04.1",
+   "dur": 3.48,
+   "in": 34.0,
+   "out": 37.48,
+   "file": "public/clips/scene04_s04_kreuk_denial_04-04_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "C",
+   "key": "s04_kreuk_cbc_recap",
+   "a": 45.0,
+   "b": 50.0,
+   "start": 213.16,
+   "end": 217.48,
+   "slots": [
+    "04-05"
+   ],
+   "uid": "04-05.1",
+   "dur": 4.32,
+   "in": 45.0,
+   "out": 49.32,
+   "file": "public/clips/scene04_s04_kreuk_cbc_recap_04-05_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "S",
+   "query": "Albany New York aerial",
+   "status": "chosen",
+   "start": 217.48,
+   "end": 221.52,
+   "slots": [
+    "04-06"
+   ],
+   "uid": "04-06.1",
+   "dur": 4.04,
+   "file": "public/stock/04-06.1.mp4",
+   "pick_score": 2,
+   "note": "Black Rock Forest, Hudson Valley NY (upstate New York)"
+  },
+  {
+   "kind": "S",
+   "query": "cabin retreat in woods",
+   "status": "chosen",
+   "start": 221.52,
+   "end": 224.54,
+   "slots": [
+    "04-07"
+   ],
+   "uid": "04-07.1",
+   "dur": 3.02,
+   "file": "public/stock/04-07.1.mp4",
+   "pick_score": 1,
+   "note": "lodge in pine woods, daylight"
+  },
+  {
+   "kind": "T",
+   "id": "tell01",
+   "text": "\"Okay, if you think I'll like it, I'll do it.\" (her telling)",
+   "start": 224.54,
+   "end": 229.74,
+   "slots": [
+    "04-08"
+   ],
+   "uid": "04-08.1",
+   "dur": 5.2
+  },
+  {
+   "kind": "G",
+   "id": "stamp01",
+   "text": "\"2006 · JNESS · NXIVM\" date stamp",
+   "start": 229.74,
+   "end": 236.9,
+   "slots": [
+    "04-09",
+    "04-10",
+    "04-11"
+   ],
+   "uid": "04-09.1",
+   "dur": 7.16
+  },
+  {
+   "kind": "C",
+   "key": "s04_kreuk_denial",
+   "a": 20.2,
+   "b": 25.8,
+   "start": 236.9,
+   "end": 240.26,
+   "slots": [
+    "04-12"
+   ],
+   "uid": "04-12.1",
+   "dur": 3.36,
+   "in": 20.2,
+   "out": 23.56,
+   "file": "public/clips/scene04_s04_kreuk_denial_04-12_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "C",
+   "key": "s04_kreuk_ie",
+   "a": 52.0,
+   "b": 56.0,
+   "start": 240.26,
+   "end": 244.14,
+   "slots": [
+    "04-13"
+   ],
+   "uid": "04-13.1",
+   "dur": 3.88,
+   "in": 52.0,
+   "out": 55.88,
+   "file": "public/clips/scene04_s04_kreuk_ie_04-13_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "T",
+   "id": "kreuk01",
+   "text": "\"Kristin Kreuk has never been charged with any crime.\"",
+   "start": 244.14,
+   "end": 246.8,
+   "slots": [
+    "04-14"
+   ],
+   "uid": "04-14.1",
+   "dur": 2.66
+  },
+  {
+   "kind": "C",
+   "key": "s11_released_forbes",
+   "a": 49.0,
+   "b": 55.0,
+   "start": 246.8,
+   "end": 250.675,
+   "slots": [
+    "04-15"
+   ],
+   "uid": "04-15.1",
+   "dur": 3.875,
+   "in": 49.0,
+   "out": 52.875,
+   "file": "public/clips/scene04_s11_released_forbes_04-15_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "C",
+   "key": "s10_plea_fox",
+   "a": 69.0,
+   "b": 72.0,
+   "start": 252.825,
+   "end": 255.125,
+   "slots": [
+    "05-01"
+   ],
+   "uid": "05-01.1",
+   "dur": 2.3,
+   "in": 69.0,
+   "out": 71.3,
+   "file": "public/clips/scene05_s10_plea_fox_05-01_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "P",
+   "query": "Albany New York skyline",
+   "status": "chosen",
+   "start": 255.125,
+   "end": 257.695,
+   "slots": [
+    "05-02"
+   ],
+   "uid": "05-02.1",
+   "dur": 2.57,
+   "file": "public/photos/05-02.1.jpg",
+   "pick_score": 2,
+   "note": "Albany aerial with the Hudson (Commons CC BY 4.0, requery)"
+  },
+  {
+   "kind": "T",
+   "id": "found01",
+   "text": "\"Founded 1998 · near Albany, NY\"",
+   "start": 257.695,
+   "end": 261.005,
+   "slots": [
+    "05-02",
+    "05-03"
+   ],
+   "uid": "05-02.2",
+   "dur": 3.31
+  },
+  {
+   "kind": "C",
+   "key": "s09_mexico_cbs",
+   "a": 12.6,
+   "b": 15.05,
+   "start": 261.005,
+   "end": 263.415,
+   "slots": [
+    "05-04"
+   ],
+   "uid": "05-04.1",
+   "dur": 2.41,
+   "in": 12.6,
+   "out": 15.01,
+   "file": "public/clips/scene05_s09_mexico_cbs_05-04_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "C",
+   "key": "s11_nsalzman_cbsny",
+   "a": 6.0,
+   "b": 9.0,
+   "start": 263.415,
+   "end": 265.825,
+   "slots": [
+    "05-04"
+   ],
+   "uid": "05-04.2",
+   "dur": 2.41,
+   "in": 6.0,
+   "out": 8.41,
+   "file": "public/clips/scene05_s11_nsalzman_cbsny_05-04_2.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "C",
+   "key": "s11_released_forbes",
+   "a": 217.0,
+   "b": 223.0,
+   "start": 265.825,
+   "end": 270.805,
+   "slots": [
+    "05-05"
+   ],
+   "uid": "05-05.1",
+   "dur": 4.98,
+   "in": 217.0,
+   "out": 221.98,
+   "file": "public/clips/scene05_s11_released_forbes_05-05_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "G",
+   "id": "count01",
+   "text": "\"≈16,000 people\" count-up (The New York Times)",
+   "start": 270.805,
+   "end": 275.265,
+   "slots": [
+    "05-06"
+   ],
+   "uid": "05-06.1",
+   "dur": 4.46
+  },
+  {
+   "kind": "C",
+   "key": "s10_120y_wnyt",
+   "a": 62.0,
+   "b": 65.0,
+   "start": 275.265,
+   "end": 277.945,
+   "slots": [
+    "05-07"
+   ],
+   "uid": "05-07.1",
+   "dur": 2.68,
+   "in": 62.0,
+   "out": 64.68,
+   "file": "public/clips/scene05_s10_120y_wnyt_05-07_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "C",
+   "key": "s10_120y_wnyt",
+   "a": 66.0,
+   "b": 68.0,
+   "start": 277.945,
+   "end": 278.725,
+   "slots": [
+    "05-08"
+   ],
+   "uid": "05-08.1",
+   "dur": 0.78,
+   "in": 66.0,
+   "out": 66.78,
+   "file": "public/clips/scene05_s10_120y_wnyt_05-08_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "T",
+   "id": "vang01",
+   "text": "\"Vanguard\"",
+   "start": 278.725,
+   "end": 279.505,
+   "slots": [
+    "05-08"
+   ],
+   "uid": "05-08.2",
+   "dur": 0.78
+  },
+  {
+   "kind": "G",
+   "id": "sash01",
+   "text": "drawn sash colours by rank",
+   "start": 279.505,
+   "end": 282.015,
+   "slots": [
+    "05-09"
+   ],
+   "uid": "05-09.1",
+   "dur": 2.51
+  },
+  {
+   "kind": "S",
+   "query": "martial arts belts close up",
+   "status": "chosen",
+   "start": 282.015,
+   "end": 284.525,
+   "slots": [
+    "05-09"
+   ],
+   "uid": "05-09.2",
+   "dur": 2.51,
+   "file": "public/stock/05-09.2.mp4",
+   "pick_score": 1,
+   "note": "hands tying a belt, no face"
+  },
+  {
+   "kind": "T",
+   "id": "bow01",
+   "text": "\"They bowed.\"",
+   "start": 284.525,
+   "end": 286.845,
+   "slots": [
+    "05-10",
+    "05-11"
+   ],
+   "uid": "05-10.1",
+   "dur": 2.32
+  },
+  {
+   "kind": "G",
+   "id": "funnel01",
+   "text": "dots: pay for courses, bring in people",
+   "start": 286.845,
+   "end": 291.325,
+   "slots": [
+    "05-12"
+   ],
+   "uid": "05-12.1",
+   "dur": 4.48
+  },
+  {
+   "kind": "C",
+   "key": "s05_watson_access",
+   "a": 3.6,
+   "b": 6.0,
+   "start": 291.325,
+   "end": 293.665,
+   "slots": [
+    "05-13"
+   ],
+   "uid": "05-13.1",
+   "dur": 2.34,
+   "in": 3.6,
+   "out": 5.94,
+   "file": "public/clips/scene05_s05_watson_access_05-13_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "S",
+   "query": "typing on smartphone social media",
+   "status": "chosen",
+   "start": 293.665,
+   "end": 296.005,
+   "slots": [
+    "05-14"
+   ],
+   "uid": "05-14.1",
+   "dur": 2.34,
+   "file": "public/stock/05-14.1.mp4",
+   "pick_score": 1,
+   "note": "hands typing on a phone"
+  },
+  {
+   "kind": "P",
+   "query": "Allison Mack tweet Emma Watson screenshot archived",
+   "status": "chosen",
+   "start": 296.005,
+   "end": 299.745,
+   "slots": [
+    "05-15"
+   ],
+   "uid": "05-15.1",
+   "dur": 3.74,
+   "file": "public/photos/05-15.1.jpg",
+   "pick_score": 2,
+   "note": "screenshot of Mack's @EmWatson tweet (blur the retweeter avatars)"
+  },
+  {
+   "kind": "C",
+   "key": "s05_watson_access",
+   "a": 33.0,
+   "b": 38.0,
+   "start": 299.745,
+   "end": 303.805,
+   "slots": [
+    "05-16"
+   ],
+   "uid": "05-16.1",
+   "dur": 4.06,
+   "in": 33.0,
+   "out": 37.06,
+   "file": "public/clips/scene05_s05_watson_access_05-16_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "T",
+   "id": "watson01",
+   "text": "\"No public reply.\"",
+   "start": 303.805,
+   "end": 306.205,
+   "slots": [
+    "05-17"
+   ],
+   "uid": "05-17.1",
+   "dur": 2.4
+  },
+  {
+   "kind": "C",
+   "key": "s05_watson_access",
+   "a": 6.0,
+   "b": 12.0,
+   "start": 306.205,
+   "end": 311.565,
+   "slots": [
+    "05-18"
+   ],
+   "uid": "05-18.1",
+   "dur": 5.36,
+   "in": 6.0,
+   "out": 11.36,
+   "file": "public/clips/scene05_s05_watson_access_05-18_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "C",
+   "key": "s09_mexico_cbs",
+   "a": 15.05,
+   "b": 18.0,
+   "start": 311.565,
+   "end": 314.445,
+   "slots": [
+    "05-19"
+   ],
+   "uid": "05-19.1",
+   "dur": 2.88,
+   "in": 15.05,
+   "out": 17.93,
+   "file": "public/clips/scene05_s09_mexico_cbs_05-19_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "C",
+   "key": "s09_arrest_thr",
+   "a": 36.0,
+   "b": 42.0,
+   "start": 314.445,
+   "end": 317.64,
+   "slots": [
+    "05-20"
+   ],
+   "uid": "05-20.1",
+   "dur": 3.195,
+   "in": 36.0,
+   "out": 39.195,
+   "file": "public/clips/scene05_s09_arrest_thr_05-20_1.mp4",
+   "offset": 0.1
+  },
+  {
+   "kind": "G",
+   "id": "pyr",
+   "text": "DOS pyramid sequence (pre-rendered, dark) — \"Late 2015\"",
+   "start": 319.79,
+   "end": 383.81,
+   "slots": [
+    "06-01",
+    "06-02",
+    "06-03",
+    "06-04",
+    "06-05",
+    "06-06",
+    "06-07",
+    "06-08",
+    "06-09",
+    "06-10",
+    "06-11",
+    "06-12",
+    "06-13",
+    "06-14",
+    "06-15",
+    "06-16",
+    "06-17",
+    "06-18",
+    "06-19",
+    "06-20",
+    "06-21",
+    "06-22",
+    "06-23",
+    "06-24"
+   ],
+   "uid": "06-01.1",
+   "dur": 64.02
+  },
+  {
+   "kind": "T",
+   "id": "quote02",
+   "text": "the judge's line, \"a slave\" lit",
+   "start": 383.81,
+   "end": 387.49,
+   "slots": [
+    "06-25"
+   ],
+   "uid": "06-25.1",
+   "dur": 3.68
+  },
+  {
+   "kind": "G",
+   "id": "pyr2",
+   "text": "Mack's node: under Raniere AND above her own slaves",
+   "start": 387.49,
+   "end": 395.91,
+   "slots": [
+    "06-26",
+    "06-27"
+   ],
+   "uid": "06-26.1",
+   "dur": 8.42
+  },
+  {
+   "kind": "T",
+   "id": "leash01",
+   "text": "\"Holding the leash — or wearing it?\"",
+   "start": 395.91,
+   "end": 400.35,
+   "slots": [
+    "06-28"
+   ],
+   "uid": "06-28.1",
+   "dur": 4.44
+  },
+  {
+   "kind": "T",
+   "id": "both01",
+   "text": "\"Both.\"",
+   "start": 400.35,
+   "end": 403.47,
+   "slots": [
+    "06-29"
+   ],
+   "uid": "06-29.1",
+   "dur": 3.12
+  },
+  {
+   "kind": "C",
+   "key": "s09_court_global",
+   "a": 6.0,
+   "b": 10.0,
+   "start": 403.47,
+   "end": 407.44,
+   "slots": [
+    "06-30"
+   ],
+   "uid": "06-30.1",
+   "dur": 3.97,
+   "in": 6.0,
+   "out": 9.97,
+   "file": "public/clips/scene06_s09_court_global_06-30_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "C",
+   "key": "s10_plea_access",
+   "a": 31.5,
+   "b": 37.0,
+   "start": 407.44,
+   "end": 412.9,
+   "slots": [
+    "07-01"
+   ],
+   "uid": "07-01.1",
+   "dur": 5.46,
+   "in": 31.5,
+   "out": 36.96,
+   "file": "public/clips/scene07_s10_plea_access_07-01_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "G",
+   "id": "time01",
+   "text": "timeline \"late 2015 → mid-2017\"",
+   "start": 412.9,
+   "end": 416.16,
+   "slots": [
+    "07-02"
+   ],
+   "uid": "07-02.1",
+   "dur": 3.26
+  },
+  {
+   "kind": "T",
+   "id": "doj01",
+   "text": "plea/DOJ text, the line highlighted: recruited women into DOS",
+   "start": 416.16,
+   "end": 429.88,
+   "slots": [
+    "07-03",
+    "07-04",
+    "07-05",
+    "07-06",
+    "07-07"
+   ],
+   "uid": "07-03.1",
+   "dur": 13.72
+  },
+  {
+   "kind": "C",
+   "key": "s10_verdict_cbc",
+   "a": 4.0,
+   "b": 8.0,
+   "start": 429.88,
+   "end": 433.44,
+   "slots": [
+    "07-08"
+   ],
+   "uid": "07-08.1",
+   "dur": 3.56,
+   "in": 4.0,
+   "out": 7.56,
+   "file": "public/clips/scene07_s10_verdict_cbc_07-08_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "T",
+   "id": "judge01",
+   "text": "judge's statement, list appears line by line: explicit video (word only), card authorizations",
+   "start": 433.44,
+   "end": 446.52,
+   "slots": [
+    "07-09",
+    "07-10",
+    "07-11",
+    "07-12"
+   ],
+   "uid": "07-09.1",
+   "dur": 13.08
+  },
+  {
+   "kind": "T",
+   "id": "assign01",
+   "text": "\"The assignments\"",
+   "start": 446.52,
+   "end": 449.02,
+   "slots": [
+    "07-13"
+   ],
+   "uid": "07-13.1",
+   "dur": 2.5
+  },
+  {
+   "kind": "T",
+   "id": "judge02",
+   "text": "judge's statement: sleep and food deprivation, cut off, unpaid work",
+   "start": 449.02,
+   "end": 461.66,
+   "slots": [
+    "07-14",
+    "07-15",
+    "07-16",
+    "07-17"
+   ],
+   "uid": "07-14.1",
+   "dur": 12.64
+  },
+  {
+   "kind": "G",
+   "id": "arrow01",
+   "text": "an arrow climbing the pyramid",
+   "start": 461.66,
+   "end": 465.72,
+   "slots": [
+    "07-18"
+   ],
+   "uid": "07-18.1",
+   "dur": 4.06
+  },
+  {
+   "kind": "C",
+   "key": "s09_mexico_cbs",
+   "a": 16.5,
+   "b": 18.1,
+   "start": 465.72,
+   "end": 467.3,
+   "slots": [
+    "07-19"
+   ],
+   "uid": "07-19.1",
+   "dur": 1.58,
+   "in": 16.5,
+   "out": 18.08
+  },
+  {
+   "kind": "T",
+   "id": "nicole01",
+   "text": "\"A woman identified in court only as “Nicole”\" (text only)",
+   "start": 467.3,
+   "end": 478.98,
+   "slots": [
+    "07-20",
+    "07-21",
+    "07-22"
+   ],
+   "uid": "07-20.1",
+   "dur": 11.68
+  },
+  {
+   "kind": "T",
+   "id": "jay01",
+   "text": "\"Another woman, called “Jay” in court\" (text only)",
+   "start": 478.98,
+   "end": 485.64,
+   "slots": [
+    "07-23",
+    "07-24"
+   ],
+   "uid": "07-23.1",
+   "dur": 6.66
+  },
+  {
+   "kind": "C",
+   "key": "s10_plea_fox",
+   "a": 0.0,
+   "b": 4.0,
+   "start": 485.64,
+   "end": 489.1,
+   "slots": [
+    "07-25"
+   ],
+   "uid": "07-25.1",
+   "dur": 3.46,
+   "in": 0.0,
+   "out": 3.46,
+   "file": "public/clips/scene07_s10_plea_fox_07-25_1.mp4",
+   "offset": 0.0
+  },
+  {
+   "kind": "S",
+   "query": "closed door dark hallway",
+   "status": "chosen",
+   "start": 489.1,
+   "end": 494.12,
+   "slots": [
+    "07-26"
+   ],
+   "uid": "07-26.1",
+   "dur": 5.02,
+   "file": "public/stock/07-26.1.mp4",
+   "pick_score": 1,
+   "note": "dark empty corridor"
+  },
+  {
+   "kind": "S",
+   "query": "house exterior at night",
+   "status": "chosen",
+   "start": 494.12,
+   "end": 496.3,
+   "slots": [
+    "07-27"
+   ],
+   "uid": "07-27.1",
+   "dur": 2.18,
+   "file": "public/stock/07-27.1.mp4",
+   "pick_score": 1,
+   "note": "lone lit house at night"
+  },
+  {
+   "kind": "T",
+   "id": "date0727",
+   "text": "\"March 2017\"",
+   "start": 496.3,
+   "end": 498.48,
+   "slots": [
+    "07-27"
+   ],
+   "uid": "07-27.2",
+   "dur": 2.18
+  },
+  {
+   "kind": "S",
+   "query": "cracked glass slow motion",
+   "status": "chosen",
+   "start": 498.48,
+   "end": 502.835,
+   "slots": [
+    "07-28"
+   ],
+   "uid": "07-28.1",
+   "dur": 4.355,
+   "file": "public/stock/07-28.1.mp4",
+   "pick_score": 1,
+   "note": "shattered glass"
+  },
+  {
+   "kind": "S",
+   "query": "suburban house at night closed front door",
+   "status": "chosen",
+   "start": 502.835,
+   "end": 508.295,
+   "slots": [
+    "08-01"
+   ],
+   "uid": "08-01.1",
+   "dur": 5.46,
+   "file": "public/stock/08-01.1.mp4",
+   "pick_score": 1,
+   "note": "street of houses at night, no people (requery; old pick showed two women in a lit window = re-enactment, S3/S5)"
+  },
+  {
+   "kind": "C",
+   "key": "s08_edmondson_ie",
+   "a": 19.0,
+   "b": 24.0,
+   "start": 508.295,
+   "end": 512.615,
+   "slots": [
+    "08-02"
+   ],
+   "uid": "08-02.1",
+   "dur": 4.32,
+   "in": 19.0,
+   "out": 23.32,
+   "file": "public/clips/scene08_s08_edmondson_ie_08-02_1.mp4",
+   "offset": 0.05
+  },
+  {
+   "kind": "T",
+   "id": "tat01",
+   "text": "\"Told: a small tattoo. A symbol of sisterhood.\"",
+   "start": 512.615,
+   "end": 519.135,
+   "slots": [
+    "08-03",
+    "08-04"
+   ],
+   "uid": "08-03.1",
+   "dur": 6.52
+  },
+  {
+   "kind": "T",
+   "id": "doj02",
+   "text": "DOJ text: \"a doctor used a cauterizing device\" (words only)",
+   "start": 519.135,
+   "end": 523.235,
+   "slots": [
+    "08-05"
+   ],
+   "uid": "08-05.1",
+   "dur": 4.1
+  },
+  {
+   "kind": "S",
+   "query": "window light at night dark house",
+   "status": "chosen",
+   "start": 523.235,
+   "end": 526.735,
+   "slots": [
+    "08-06"
+   ],
+   "uid": "08-06.1",
+   "dur": 3.5,
+   "file": "public/stock/08-06.1.mp4",
+   "pick_score": 1,
+   "note": "lit windows of a dark building, no people (old pick had a figure behind a barred window)"
+  },
+  {
+   "kind": "T",
+   "id": "doj03",
+   "text": "\"— according to the U.S. Department of Justice\"",
+   "start": 526.735,
+   "end": 529.795,
+   "slots": [
+    "08-07"
+   ],
+   "uid": "08-07.1",
+   "dur": 3.06
+  },
+  {
+   "kind": "C",
+   "key": "s08_edmondson_ie",
+   "a": 47.6,
+   "b": 51.4,
+   "start": 529.795,
+   "end": 533.575,
+   "slots": [
+    "08-08"
+   ],
+   "uid": "08-08.1",
+   "dur": 3.78,
+   "in": 47.6,
+   "out": 51.38,
+   "file": "public/clips/scene08_s08_edmondson_ie_08-08_1.mp4",
+   "offset": 0.1
+  },
+  {
+   "kind": "T",
+   "id": "sym01",
+   "text": "\"The symbol is not shown in this video.\"",
+   "start": 533.575,
+   "end": 535.435,
+   "slots": [
+    "08-09"
+   ],
+   "uid": "08-09.1",
+   "dur": 1.86
+  },
+  {
+   "kind": "T",
+   "id": "sym02",
+   "text": "\"It contained Raniere's initials (prosecutors).\"",
+   "start": 535.435,
+   "end": 543.815,
+   "slots": [
+    "08-10",
+    "08-11"
+   ],
+   "uid": "08-10.1",
+   "dur": 8.38
+  },
+  {
+   "kind": "S",
+   "query": "rain on dark window",
+   "status": "chosen",
+   "start": 543.815,
+   "end": 549.735,
+   "slots": [
+    "08-12",
+    "08-13"
+   ],
+   "uid": "08-12.1",
+   "dur": 5.92,
+   "file": "public/stock/08-12.1.mp4",
+   "pick_score": 1,
+   "note": "rain on a dark window"
+  },
+  {
+   "kind": "C",
+   "key": "s08_edmondson_ie",
+   "a": 23.4,
+   "b": 26.2,
+   "start": 549.735,
+   "end": 552.475,
+   "slots": [
+    "08-14"
+   ],
+   "uid": "08-14.1",
+   "dur": 2.74,
+   "in": 23.4,
+   "out": 26.14,
+   "file": "public/clips/scene08_s08_edmondson_ie_08-14_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "C",
+   "key": "s08_edmondson_ie",
+   "a": 51.45,
+   "b": 54.2,
+   "start": 552.475,
+   "end": 554.045,
+   "slots": [
+    "08-15"
+   ],
+   "uid": "08-15.1",
+   "dur": 1.57,
+   "in": 51.45,
+   "out": 53.02,
+   "file": "public/clips/scene08_s08_edmondson_ie_08-15_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "C",
+   "key": "s08_edmondson_ie",
+   "a": 26.2,
+   "b": 28.0,
+   "start": 554.045,
+   "end": 555.615,
+   "slots": [
+    "08-15"
+   ],
+   "uid": "08-15.2",
+   "dur": 1.57,
+   "in": 26.2,
+   "out": 27.77,
+   "file": "public/clips/scene08_s08_edmondson_ie_08-15_2.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "S",
+   "query": "packing suitcase",
+   "status": "chosen",
+   "start": 555.615,
+   "end": 557.615,
+   "slots": [
+    "08-16"
+   ],
+   "uid": "08-16.1",
+   "dur": 2.0,
+   "file": "public/stock/08-16.1.mp4",
+   "pick_score": 1,
+   "note": "hands packing a suitcase"
+  },
+  {
+   "kind": "P",
+   "query": "New York State Department of Health Corning Tower Albany",
+   "status": "chosen",
+   "start": 557.615,
+   "end": 560.875,
+   "slots": [
+    "08-17"
+   ],
+   "uid": "08-17.1",
+   "dur": 3.26,
+   "file": "public/photos/08-17.1.jpg",
+   "pick_score": 2,
+   "note": "Corning Tower, Empire State Plaza, Albany (Commons CC BY-SA 4.0)"
+  },
+  {
+   "kind": "T",
+   "id": "health01",
+   "text": "\"Declined to act.\"",
+   "start": 560.875,
+   "end": 565.535,
+   "slots": [
+    "08-18"
+   ],
+   "uid": "08-18.1",
+   "dur": 4.66
+  },
+  {
+   "kind": "C",
+   "key": "s12_silence_abc7",
+   "a": 36.0,
+   "b": 39.0,
+   "start": 565.535,
+   "end": 567.735,
+   "slots": [
+    "08-19"
+   ],
+   "uid": "08-19.1",
+   "dur": 2.2,
+   "in": 36.0,
+   "out": 38.2,
+   "file": "public/clips/scene08_s12_silence_abc7_08-19_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "S",
+   "query": "reporter writing in notebook",
+   "status": "chosen",
+   "start": 567.735,
+   "end": 569.205,
+   "slots": [
+    "08-20"
+   ],
+   "uid": "08-20.1",
+   "dur": 1.47,
+   "file": "public/stock/08-20.1.mp4",
+   "pick_score": 1,
+   "note": "hand writing in a notebook"
+  },
+  {
+   "kind": "T",
+   "id": "nyt01",
+   "text": "\"Inside a Secretive Group Where Women Are Branded\" — The New York Times, Oct. 17, 2017 (our own type, attributed)",
+   "start": 571.355,
+   "end": 579.815,
+   "slots": [
+    "09-01",
+    "09-02",
+    "09-03"
+   ],
+   "uid": "09-01.1",
+   "dur": 8.46
+  },
+  {
+   "kind": "C",
+   "key": "s13_married_e",
+   "a": 20.0,
+   "b": 26.0,
+   "start": 579.815,
+   "end": 583.275,
+   "slots": [
+    "09-04"
+   ],
+   "uid": "09-04.1",
+   "dur": 3.46,
+   "in": 20.0,
+   "out": 23.46,
+   "file": "public/clips/scene09_s13_married_e_09-04_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "C",
+   "key": "s11_released_usat",
+   "a": 28.0,
+   "b": 32.0,
+   "start": 583.275,
+   "end": 586.735,
+   "slots": [
+    "09-05"
+   ],
+   "uid": "09-05.1",
+   "dur": 3.46,
+   "in": 28.0,
+   "out": 31.46,
+   "file": "public/clips/scene09_s11_released_usat_09-05_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "C",
+   "key": "s09_arrest_thr",
+   "a": 20.0,
+   "b": 24.0,
+   "start": 586.735,
+   "end": 590.355,
+   "slots": [
+    "09-06"
+   ],
+   "uid": "09-06.1",
+   "dur": 3.62,
+   "in": 20.0,
+   "out": 23.62,
+   "file": "public/clips/scene09_s09_arrest_thr_09-06_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "G",
+   "id": "map01",
+   "text": "map pin, Mexico",
+   "start": 590.355,
+   "end": 593.115,
+   "slots": [
+    "09-07"
+   ],
+   "uid": "09-07.1",
+   "dur": 2.76
+  },
+  {
+   "kind": "S",
+   "query": "Puerto Vallarta aerial",
+   "status": "chosen",
+   "start": 593.115,
+   "end": 596.935,
+   "slots": [
+    "09-08"
+   ],
+   "uid": "09-08.1",
+   "dur": 3.82,
+   "file": "public/stock/09-08.1.mp4",
+   "pick_score": 2,
+   "note": "Puerto Vallarta aerial (Pexels title confirms)"
+  },
+  {
+   "kind": "T",
+   "id": "date0909",
+   "text": "\"March 25, 2018\"",
+   "start": 596.935,
+   "end": 599.235,
+   "slots": [
+    "09-09"
+   ],
+   "uid": "09-09.1",
+   "dur": 2.3
+  },
+  {
+   "kind": "C",
+   "key": "s08_2020_abc",
+   "a": 18.0,
+   "b": 24.0,
+   "start": 599.235,
+   "end": 603.375,
+   "slots": [
+    "09-10"
+   ],
+   "uid": "09-10.1",
+   "dur": 4.14,
+   "in": 18.0,
+   "out": 22.14,
+   "file": "public/clips/scene09_s08_2020_abc_09-10_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "C",
+   "key": "s09_arrest_thr",
+   "a": 25.0,
+   "b": 28.9,
+   "start": 603.375,
+   "end": 606.255,
+   "slots": [
+    "09-11"
+   ],
+   "uid": "09-11.1",
+   "dur": 2.88,
+   "in": 25.0,
+   "out": 27.88,
+   "file": "public/clips/scene09_s09_arrest_thr_09-11_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "T",
+   "id": "charge0911",
+   "text": "\"Keith Raniere, charged: sex trafficking · sex trafficking conspiracy · forced labor conspiracy\"",
+   "start": 606.255,
+   "end": 609.135,
+   "slots": [
+    "09-11"
+   ],
+   "uid": "09-11.2",
+   "dur": 2.88
+  },
+  {
+   "kind": "T",
+   "id": "date0912",
+   "text": "\"April 20, 2018\"",
+   "start": 609.135,
+   "end": 612.075,
+   "slots": [
+    "09-12"
+   ],
+   "uid": "09-12.1",
+   "dur": 2.94
+  },
+  {
+   "kind": "C",
+   "key": "s09_court_global",
+   "a": 28.0,
+   "b": 31.0,
+   "start": 612.075,
+   "end": 614.855,
+   "slots": [
+    "09-13"
+   ],
+   "uid": "09-13.1",
+   "dur": 2.78,
+   "in": 28.0,
+   "out": 30.78,
+   "file": "public/clips/scene09_s09_court_global_09-13_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "T",
+   "id": "chg01",
+   "text": "\"Charged: sex trafficking · sex trafficking conspiracy · forced labor conspiracy\"",
+   "start": 614.855,
+   "end": 618.155,
+   "slots": [
+    "09-14"
+   ],
+   "uid": "09-14.1",
+   "dur": 3.3
+  },
+  {
+   "kind": "T",
+   "id": "min01",
+   "text": "\"If convicted: at least 15 years\"",
+   "start": 618.155,
+   "end": 622.035,
+   "slots": [
+    "09-15"
+   ],
+   "uid": "09-15.1",
+   "dur": 3.88
+  },
+  {
+   "kind": "C",
+   "key": "s09_court_global",
+   "a": 11.0,
+   "b": 15.0,
+   "start": 622.035,
+   "end": 623.505,
+   "slots": [
+    "09-16"
+   ],
+   "uid": "09-16.1",
+   "dur": 1.47,
+   "in": 11.0,
+   "out": 12.47,
+   "file": "public/clips/scene09_s09_court_global_09-16_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "T",
+   "id": "bond01",
+   "text": "\"$5,000,000 bond\"",
+   "start": 623.505,
+   "end": 624.975,
+   "slots": [
+    "09-16"
+   ],
+   "uid": "09-16.2",
+   "dur": 1.47
+  },
+  {
+   "kind": "S",
+   "query": "California suburban house",
+   "status": "chosen",
+   "start": 624.975,
+   "end": 629.135,
+   "slots": [
+    "09-17"
+   ],
+   "uid": "09-17.1",
+   "dur": 4.16,
+   "file": "public/stock/09-17.1.mp4",
+   "pick_score": 1,
+   "note": "California residential street"
+  },
+  {
+   "kind": "C",
+   "key": "s09_court_global",
+   "a": 16.0,
+   "b": 19.0,
+   "start": 629.135,
+   "end": 630.875,
+   "slots": [
+    "09-18"
+   ],
+   "uid": "09-18.1",
+   "dur": 1.74,
+   "in": 16.0,
+   "out": 17.74,
+   "file": "public/clips/scene09_s09_court_global_09-18_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "C",
+   "key": "s10_plea_access",
+   "a": 38.0,
+   "b": 43.0,
+   "start": 630.875,
+   "end": 635.595,
+   "slots": [
+    "09-19"
+   ],
+   "uid": "09-19.1",
+   "dur": 4.72,
+   "in": 38.0,
+   "out": 42.72,
+   "file": "public/clips/scene09_s10_plea_access_09-19_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "C",
+   "key": "s09_court_global",
+   "a": 22.0,
+   "b": 26.0,
+   "start": 635.595,
+   "end": 638.385,
+   "slots": [
+    "09-20"
+   ],
+   "uid": "09-20.1",
+   "dur": 2.79,
+   "in": 22.0,
+   "out": 24.79,
+   "file": "public/clips/scene09_s09_court_global_09-20_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "C",
+   "key": "s10_plea_ap",
+   "a": 6.0,
+   "b": 12.0,
+   "start": 638.385,
+   "end": 641.145,
+   "slots": [
+    "10-01"
+   ],
+   "uid": "10-01.1",
+   "dur": 2.76,
+   "in": 6.0,
+   "out": 8.76,
+   "file": "public/clips/scene10_s10_plea_ap_10-01_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "T",
+   "id": "date1001",
+   "text": "\"April 8, 2019\"",
+   "start": 641.145,
+   "end": 643.905,
+   "slots": [
+    "10-01"
+   ],
+   "uid": "10-01.2",
+   "dur": 2.76
+  },
+  {
+   "kind": "C",
+   "key": "s10_plea_fox",
+   "a": 13.0,
+   "b": 17.0,
+   "start": 643.905,
+   "end": 647.845,
+   "slots": [
+    "10-02"
+   ],
+   "uid": "10-02.1",
+   "dur": 3.94,
+   "in": 13.0,
+   "out": 16.94,
+   "file": "public/clips/scene10_s10_plea_fox_10-02_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "T",
+   "id": "plea01",
+   "text": "\"Pleaded guilty: racketeering · racketeering conspiracy\"",
+   "start": 647.845,
+   "end": 656.345,
+   "slots": [
+    "10-03",
+    "10-04"
+   ],
+   "uid": "10-03.1",
+   "dur": 8.5
+  },
+  {
+   "kind": "C",
+   "key": "s10_plea_access",
+   "a": 44.0,
+   "b": 47.0,
+   "start": 656.345,
+   "end": 658.125,
+   "slots": [
+    "10-05"
+   ],
+   "uid": "10-05.1",
+   "dur": 1.78,
+   "in": 44.0,
+   "out": 45.78,
+   "file": "public/clips/scene10_s10_plea_access_10-05_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "T",
+   "id": "wrong01",
+   "text": "\"“I was wrong.”\"",
+   "start": 658.125,
+   "end": 663.285,
+   "slots": [
+    "10-06"
+   ],
+   "uid": "10-06.1",
+   "dur": 5.16
+  },
+  {
+   "kind": "C",
+   "key": "s10_plea_fox",
+   "a": 29.0,
+   "b": 33.0,
+   "start": 663.285,
+   "end": 666.845,
+   "slots": [
+    "10-07"
+   ],
+   "uid": "10-07.1",
+   "dur": 3.56,
+   "in": 29.0,
+   "out": 32.56,
+   "file": "public/clips/scene10_s10_plea_fox_10-07_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "C",
+   "key": "s07_trial_time",
+   "a": 5.0,
+   "b": 9.0,
+   "start": 666.845,
+   "end": 670.505,
+   "slots": [
+    "10-08"
+   ],
+   "uid": "10-08.1",
+   "dur": 3.66,
+   "in": 5.0,
+   "out": 8.66,
+   "file": "public/clips/scene10_s07_trial_time_10-08_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "G",
+   "id": "wave02",
+   "text": "waveform callback with \"Recording played to the jury\"",
+   "start": 670.505,
+   "end": 688.865,
+   "slots": [
+    "10-09",
+    "10-10",
+    "10-11",
+    "10-12",
+    "10-13",
+    "10-14"
+   ],
+   "uid": "10-09.1",
+   "dur": 18.36
+  },
+  {
+   "kind": "C",
+   "key": "s11_bronfman_access",
+   "a": 54.0,
+   "b": 59.0,
+   "start": 688.865,
+   "end": 692.325,
+   "slots": [
+    "10-15"
+   ],
+   "uid": "10-15.1",
+   "dur": 3.46,
+   "in": 54.0,
+   "out": 57.46,
+   "file": "public/clips/scene10_s11_bronfman_access_10-15_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "C",
+   "key": "s10_verdict_cbc",
+   "a": 26.0,
+   "b": 32.0,
+   "start": 692.325,
+   "end": 698.025,
+   "slots": [
+    "10-16",
+    "10-17"
+   ],
+   "uid": "10-16.1",
+   "dur": 5.7,
+   "in": 26.0,
+   "out": 31.7,
+   "file": "public/clips/scene10_s10_verdict_cbc_10-16_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "C",
+   "key": "s10_plea_ap",
+   "a": 23.0,
+   "b": 28.0,
+   "start": 698.025,
+   "end": 702.305,
+   "slots": [
+    "10-18"
+   ],
+   "uid": "10-18.1",
+   "dur": 4.28,
+   "in": 23.0,
+   "out": 27.28,
+   "file": "public/clips/scene10_s10_plea_ap_10-18_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "T",
+   "id": "pros01",
+   "text": "\"significant, detailed and highly corroborated information\" — prosecutors",
+   "start": 702.305,
+   "end": 709.025,
+   "slots": [
+    "10-19",
+    "10-20"
+   ],
+   "uid": "10-19.1",
+   "dur": 6.72
+  },
+  {
+   "kind": "C",
+   "key": "s07_trial_time",
+   "a": 20.0,
+   "b": 23.0,
+   "start": 709.025,
+   "end": 711.285,
+   "slots": [
+    "10-21"
+   ],
+   "uid": "10-21.1",
+   "dur": 2.26,
+   "in": 20.0,
+   "out": 22.26,
+   "file": "public/clips/scene10_s07_trial_time_10-21_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "C",
+   "key": "s11_released_usat",
+   "a": 33.0,
+   "b": 36.0,
+   "start": 711.285,
+   "end": 713.105,
+   "slots": [
+    "10-22"
+   ],
+   "uid": "10-22.1",
+   "dur": 1.82,
+   "in": 33.0,
+   "out": 34.82,
+   "file": "public/clips/scene10_s11_released_usat_10-22_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "T",
+   "id": "never01",
+   "text": "\"Never called to testify.\"",
+   "start": 713.105,
+   "end": 716.205,
+   "slots": [
+    "10-23"
+   ],
+   "uid": "10-23.1",
+   "dur": 3.1
+  },
+  {
+   "kind": "C",
+   "key": "s07_trial_time",
+   "a": 24.0,
+   "b": 30.0,
+   "start": 716.205,
+   "end": 718.995,
+   "slots": [
+    "10-24"
+   ],
+   "uid": "10-24.1",
+   "dur": 2.79,
+   "in": 24.0,
+   "out": 26.79,
+   "file": "public/clips/scene10_s07_trial_time_10-24_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "T",
+   "id": "date1024",
+   "text": "\"June 19, 2019 · guilty on every count\"",
+   "start": 718.995,
+   "end": 721.785,
+   "slots": [
+    "10-24"
+   ],
+   "uid": "10-24.2",
+   "dur": 2.79
+  },
+  {
+   "kind": "T",
+   "id": "conv01",
+   "text": "Raniere convicted: racketeering · sex trafficking · forced labor conspiracy · wire fraud conspiracy",
+   "start": 721.785,
+   "end": 727.465,
+   "slots": [
+    "10-25"
+   ],
+   "uid": "10-25.1",
+   "dur": 5.68
+  },
+  {
+   "kind": "T",
+   "id": "minor01",
+   "text": "text only: \"…the sexual exploitation of a 15-year-old girl (court record)\"",
+   "start": 727.465,
+   "end": 735.545,
+   "slots": [
+    "10-26",
+    "10-27"
+   ],
+   "uid": "10-26.1",
+   "dur": 8.08
+  },
+  {
+   "kind": "T",
+   "id": "date1028",
+   "text": "\"October 27, 2020\"",
+   "start": 735.545,
+   "end": 737.745,
+   "slots": [
+    "10-28"
+   ],
+   "uid": "10-28.1",
+   "dur": 2.2
+  },
+  {
+   "kind": "C",
+   "key": "s01_cbsny_sentencing",
+   "a": 30.0,
+   "b": 33.0,
+   "start": 737.745,
+   "end": 739.765,
+   "slots": [
+    "10-29"
+   ],
+   "uid": "10-29.1",
+   "dur": 2.02,
+   "in": 30.0,
+   "out": 32.02,
+   "file": "public/clips/scene10_s01_cbsny_sentencing_10-29_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "C",
+   "key": "s11_sentenced_cbsny",
+   "a": 65.0,
+   "b": 67.6,
+   "start": 739.765,
+   "end": 741.785,
+   "slots": [
+    "10-29"
+   ],
+   "uid": "10-29.2",
+   "dur": 2.02,
+   "in": 65.0,
+   "out": 67.02,
+   "file": "public/clips/scene10_s11_sentenced_cbsny_10-29_2.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "G",
+   "id": "pyr3",
+   "text": "the pyramid callback, top node sealed",
+   "start": 741.785,
+   "end": 745.105,
+   "slots": [
+    "10-30"
+   ],
+   "uid": "10-30.1",
+   "dur": 3.32
+  },
+  {
+   "kind": "C",
+   "key": "s11_released_forbes",
+   "a": 12.0,
+   "b": 16.0,
+   "start": 745.105,
+   "end": 748.765,
+   "slots": [
+    "10-31"
+   ],
+   "uid": "10-31.1",
+   "dur": 3.66,
+   "in": 12.0,
+   "out": 15.66,
+   "file": "public/clips/scene10_s11_released_forbes_10-31_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "C",
+   "key": "s11_sentenced_cbsny",
+   "a": 92.2,
+   "b": 94.9,
+   "start": 748.765,
+   "end": 750.527,
+   "slots": [
+    "10-32"
+   ],
+   "uid": "10-32.1",
+   "dur": 1.762,
+   "in": 92.2,
+   "out": 93.962,
+   "file": "public/clips/scene10_s11_sentenced_cbsny_10-32_1.mp4",
+   "offset": 0.1
+  },
+  {
+   "kind": "C",
+   "key": "s11_sentenced_wnyt",
+   "a": 106.0,
+   "b": 110.0,
+   "start": 750.527,
+   "end": 752.29,
+   "slots": [
+    "10-32"
+   ],
+   "uid": "10-32.2",
+   "dur": 1.763,
+   "in": 106.0,
+   "out": 107.763,
+   "file": "public/clips/scene10_s11_sentenced_wnyt_10-32_2.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "C",
+   "key": "s11_sentenced_cbsny",
+   "a": 60.2,
+   "b": 63.0,
+   "start": 752.29,
+   "end": 754.37,
+   "slots": [
+    "11-01"
+   ],
+   "uid": "11-01.1",
+   "dur": 2.08,
+   "in": 60.2,
+   "out": 62.28,
+   "file": "public/clips/scene11_s11_sentenced_cbsny_11-01_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "T",
+   "id": "date1101",
+   "text": "\"June 30, 2021\"",
+   "start": 754.37,
+   "end": 756.45,
+   "slots": [
+    "11-01"
+   ],
+   "uid": "11-01.2",
+   "dur": 2.08
+  },
+  {
+   "kind": "G",
+   "id": "chart01",
+   "text": "sentence chart: guideline band 168–210 months",
+   "start": 756.45,
+   "end": 766.29,
+   "slots": [
+    "11-02",
+    "11-03",
+    "11-04"
+   ],
+   "uid": "11-02.1",
+   "dur": 9.84
+  },
+  {
+   "kind": "T",
+   "id": "letter01",
+   "text": "her letter to the judge (our own card)",
+   "start": 766.29,
+   "end": 786.35,
+   "slots": [
+    "11-05",
+    "11-06",
+    "11-07",
+    "11-08",
+    "11-09"
+   ],
+   "uid": "11-05.1",
+   "dur": 20.06
+  },
+  {
+   "kind": "C",
+   "key": "s11_sentenced_wnyt",
+   "a": 114.0,
+   "b": 118.0,
+   "start": 786.35,
+   "end": 788.73,
+   "slots": [
+    "11-10"
+   ],
+   "uid": "11-10.1",
+   "dur": 2.38,
+   "in": 114.0,
+   "out": 116.38,
+   "file": "public/clips/scene11_s11_sentenced_wnyt_11-10_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "C",
+   "key": "s11_sentenced_wnyt",
+   "a": 118.0,
+   "b": 124.0,
+   "start": 788.73,
+   "end": 794.63,
+   "slots": [
+    "11-11",
+    "11-12"
+   ],
+   "uid": "11-11.1",
+   "dur": 5.9,
+   "in": 118.0,
+   "out": 123.9,
+   "file": "public/clips/scene11_s11_sentenced_wnyt_11-11_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "C",
+   "key": "s11_sentenced_wnyt",
+   "a": 124.0,
+   "b": 128.0,
+   "start": 794.63,
+   "end": 797.77,
+   "slots": [
+    "11-13"
+   ],
+   "uid": "11-13.1",
+   "dur": 3.14,
+   "in": 124.0,
+   "out": 127.14,
+   "file": "public/clips/scene11_s11_sentenced_wnyt_11-13_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "T",
+   "id": "m36",
+   "text": "\"36 MONTHS\"",
+   "start": 797.77,
+   "end": 800.23,
+   "slots": [
+    "11-14"
+   ],
+   "uid": "11-14.1",
+   "dur": 2.46
+  },
+  {
+   "kind": "T",
+   "id": "terms01",
+   "text": "\"plus 3 years supervised release\"",
+   "start": 800.23,
+   "end": 807.99,
+   "slots": [
+    "11-15",
+    "11-16"
+   ],
+   "uid": "11-15.1",
+   "dur": 7.76
+  },
+  {
+   "kind": "G",
+   "id": "chart02",
+   "text": "chart: Mack 36 vs the band",
+   "start": 807.99,
+   "end": 808.99,
+   "slots": [
+    "11-17"
+   ],
+   "uid": "11-17.1",
+   "dur": 1.0
+  },
+  {
+   "kind": "C",
+   "key": "s11_bronfman_access",
+   "a": 0.0,
+   "b": 6.0,
+   "start": 808.99,
+   "end": 811.44,
+   "slots": [
+    "11-18"
+   ],
+   "uid": "11-18.1",
+   "dur": 2.45,
+   "in": 0.0,
+   "out": 2.45,
+   "file": "public/clips/scene11_s11_bronfman_access_11-18_1.mp4",
+   "offset": 0.0
+  },
+  {
+   "kind": "G",
+   "id": "chart03",
+   "text": "bar \"Clare Bronfman 81\"",
+   "start": 811.44,
+   "end": 813.89,
+   "slots": [
+    "11-18"
+   ],
+   "uid": "11-18.2",
+   "dur": 2.45
+  },
+  {
+   "kind": "C",
+   "key": "s11_nsalzman_cbsny",
+   "a": 12.0,
+   "b": 18.0,
+   "start": 813.89,
+   "end": 815.17,
+   "slots": [
+    "11-19"
+   ],
+   "uid": "11-19.1",
+   "dur": 1.28,
+   "in": 12.0,
+   "out": 13.28,
+   "file": "public/clips/scene11_s11_nsalzman_cbsny_11-19_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "G",
+   "id": "chart04",
+   "text": "bar \"Nancy Salzman 42\"",
+   "start": 815.17,
+   "end": 816.45,
+   "slots": [
+    "11-19"
+   ],
+   "uid": "11-19.2",
+   "dur": 1.28
+  },
+  {
+   "kind": "G",
+   "id": "chart05",
+   "text": "\"Lauren Salzman 0\" (name only)",
+   "start": 816.45,
+   "end": 822.15,
+   "slots": [
+    "11-20"
+   ],
+   "uid": "11-20.1",
+   "dur": 5.7
+  },
+  {
+   "kind": "T",
+   "id": "date1121",
+   "text": "\"September 13, 2021\"",
+   "start": 822.15,
+   "end": 825.01,
+   "slots": [
+    "11-21"
+   ],
+   "uid": "11-21.1",
+   "dur": 2.86
+  },
+  {
+   "kind": "P",
+   "query": "FCI Dublin federal prison California",
+   "status": "chosen",
+   "start": 825.01,
+   "end": 827.08,
+   "slots": [
+    "11-22"
+   ],
+   "uid": "11-22.1",
+   "dur": 2.07,
+   "file": "public/photos/11-22.1.jpg",
+   "pick_score": 2,
+   "note": "FCI Dublin entrance sign (Commons CC BY-SA 4.0)"
+  },
+  {
+   "kind": "P",
+   "query": "FCI Dublin aerial",
+   "status": "chosen",
+   "start": 827.08,
+   "end": 829.15,
+   "slots": [
+    "11-22"
+   ],
+   "uid": "11-22.2",
+   "dur": 2.07,
+   "file": "public/photos/11-22.2.jpg",
+   "pick_score": 2,
+   "note": "FCI Dublin aerial, front of the prison (Commons CC BY-SA 4.0); splits the 4.1 s still (B3)"
+  },
+  {
+   "kind": "T",
+   "id": "rel01",
+   "text": "\"Released: July 3, 2023\"",
+   "start": 829.15,
+   "end": 832.89,
+   "slots": [
+    "11-23"
+   ],
+   "uid": "11-23.1",
+   "dur": 3.74
+  },
+  {
+   "kind": "T",
+   "id": "rel02",
+   "text": "\"1 year, 9 months\"",
+   "start": 832.89,
+   "end": 834.83,
+   "slots": [
+    "11-24"
+   ],
+   "uid": "11-24.1",
+   "dur": 1.94
+  },
+  {
+   "kind": "C",
+   "key": "s11_released_usat",
+   "a": 37.0,
+   "b": 41.0,
+   "start": 834.83,
+   "end": 838.19,
+   "slots": [
+    "11-25"
+   ],
+   "uid": "11-25.1",
+   "dur": 3.36,
+   "in": 37.0,
+   "out": 40.36,
+   "file": "public/clips/scene11_s11_released_usat_11-25_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "C",
+   "key": "s10_120y_wnyt",
+   "a": 68.0,
+   "b": 76.0,
+   "start": 838.19,
+   "end": 842.47,
+   "slots": [
+    "11-26"
+   ],
+   "uid": "11-26.1",
+   "dur": 4.28,
+   "in": 68.0,
+   "out": 72.28,
+   "file": "public/clips/scene11_s10_120y_wnyt_11-26_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "T",
+   "id": "sm02",
+   "text": "\"SLAVE · or · MASTER\" (callback)",
+   "start": 842.47,
+   "end": 847.65,
+   "slots": [
+    "11-27"
+   ],
+   "uid": "11-27.1",
+   "dur": 5.18
+  },
+  {
+   "kind": "C",
+   "key": "s11_released_forbes",
+   "a": 20.0,
+   "b": 23.0,
+   "start": 847.65,
+   "end": 850.525,
+   "slots": [
+    "11-28"
+   ],
+   "uid": "11-28.1",
+   "dur": 2.875,
+   "in": 20.0,
+   "out": 22.875,
+   "file": "public/clips/scene11_s11_released_forbes_11-28_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "C",
+   "key": "s11_released_forbes",
+   "a": 136.0,
+   "b": 141.0,
+   "start": 850.525,
+   "end": 854.925,
+   "slots": [
+    "12-01"
+   ],
+   "uid": "12-01.1",
+   "dur": 4.4,
+   "in": 136.0,
+   "out": 140.4,
+   "file": "public/clips/scene12_s11_released_forbes_12-01_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "C",
+   "key": "s12_silence_abc7",
+   "a": 7.8,
+   "b": 12.2,
+   "start": 854.925,
+   "end": 859.285,
+   "slots": [
+    "12-02"
+   ],
+   "uid": "12-02.1",
+   "dur": 4.36,
+   "in": 7.8,
+   "out": 12.16,
+   "file": "public/clips/scene12_s12_silence_abc7_12-02_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "C",
+   "key": "s04_kreuk_cbc_recap",
+   "a": 22.0,
+   "b": 27.0,
+   "start": 859.285,
+   "end": 864.285,
+   "slots": [
+    "12-03"
+   ],
+   "uid": "12-03.1",
+   "dur": 5.0,
+   "in": 22.0,
+   "out": 27.0,
+   "file": "public/clips/scene12_s04_kreuk_cbc_recap_12-03_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "T",
+   "id": "q00",
+   "text": "\"She didn't play the victim.\"",
+   "start": 864.285,
+   "end": 865.885,
+   "slots": [
+    "12-04"
+   ],
+   "uid": "12-04.1",
+   "dur": 1.6
+  },
+  {
+   "kind": "T",
+   "id": "q01",
+   "text": "\"“I don't see myself as innocent.”\"",
+   "start": 865.885,
+   "end": 868.425,
+   "slots": [
+    "12-05"
+   ],
+   "uid": "12-05.1",
+   "dur": 2.54
+  },
+  {
+   "kind": "T",
+   "id": "q02",
+   "text": "\"not kind · aggressive · abusive\"",
+   "start": 868.425,
+   "end": 873.885,
+   "slots": [
+    "12-06"
+   ],
+   "uid": "12-06.1",
+   "dur": 5.46
+  },
+  {
+   "kind": "T",
+   "id": "q03",
+   "text": "\"“a power tool”\"",
+   "start": 873.885,
+   "end": 878.925,
+   "slots": [
+    "12-07"
+   ],
+   "uid": "12-07.1",
+   "dur": 5.04
+  },
+  {
+   "kind": "C",
+   "key": "s03_comiccon_latimes",
+   "a": 20.0,
+   "b": 28.0,
+   "start": 878.925,
+   "end": 886.125,
+   "slots": [
+    "12-08",
+    "12-09"
+   ],
+   "uid": "12-08.1",
+   "dur": 7.2,
+   "in": 20.0,
+   "out": 27.2,
+   "file": "public/clips/scene12_s03_comiccon_latimes_12-08_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "T",
+   "id": "q04",
+   "text": "\"“very effective in moving Keith's vision forward”\"",
+   "start": 886.125,
+   "end": 890.345,
+   "slots": [
+    "12-10"
+   ],
+   "uid": "12-10.1",
+   "dur": 4.22
+  },
+  {
+   "kind": "C",
+   "key": "s11_released_forbes",
+   "a": 0.0,
+   "b": 5.0,
+   "start": 890.345,
+   "end": 894.905,
+   "slots": [
+    "12-11"
+   ],
+   "uid": "12-11.1",
+   "dur": 4.56,
+   "in": 0.0,
+   "out": 4.56,
+   "file": "public/clips/scene12_s11_released_forbes_12-11_1.mp4",
+   "offset": 0.0
+  },
+  {
+   "kind": "T",
+   "id": "q05",
+   "text": "\"“I was excited by the power that I felt…”\"",
+   "start": 894.905,
+   "end": 900.865,
+   "slots": [
+    "12-12",
+    "12-13"
+   ],
+   "uid": "12-12.1",
+   "dur": 5.96
+  },
+  {
+   "kind": "T",
+   "id": "master01",
+   "text": "\"The master.\"",
+   "start": 900.865,
+   "end": 903.765,
+   "slots": [
+    "12-14"
+   ],
+   "uid": "12-14.1",
+   "dur": 2.9
+  },
+  {
+   "kind": "C",
+   "key": "s11_released_forbes",
+   "a": 142.0,
+   "b": 145.0,
+   "start": 903.765,
+   "end": 906.405,
+   "slots": [
+    "12-15"
+   ],
+   "uid": "12-15.1",
+   "dur": 2.64,
+   "in": 142.0,
+   "out": 144.64,
+   "file": "public/clips/scene12_s11_released_forbes_12-15_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "S",
+   "query": "staircase steps slow walk",
+   "status": "chosen",
+   "start": 906.405,
+   "end": 911.845,
+   "slots": [
+    "12-16"
+   ],
+   "uid": "12-16.1",
+   "dur": 5.44,
+   "file": "public/stock/12-16.1.mp4",
+   "pick_score": 1,
+   "note": "empty stone staircase, slow push (requery, no people)"
+  },
+  {
+   "kind": "T",
+   "id": "q06",
+   "text": "\"“a very stereotypical grooming process”\"",
+   "start": 911.845,
+   "end": 916.185,
+   "slots": [
+    "12-17"
+   ],
+   "uid": "12-17.1",
+   "dur": 4.34
+  },
+  {
+   "kind": "T",
+   "id": "slave01",
+   "text": "\"The slave.\"",
+   "start": 916.185,
+   "end": 919.245,
+   "slots": [
+    "12-18"
+   ],
+   "uid": "12-18.1",
+   "dur": 3.06
+  },
+  {
+   "kind": "C",
+   "key": "s11_released_forbes",
+   "a": 146.0,
+   "b": 150.0,
+   "start": 919.245,
+   "end": 923.145,
+   "slots": [
+    "12-19",
+    "12-20"
+   ],
+   "uid": "12-19.1",
+   "dur": 3.9,
+   "in": 146.0,
+   "out": 149.9,
+   "file": "public/clips/scene12_s11_released_forbes_12-19_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "C",
+   "key": "s01_cbsny_sentencing",
+   "a": 36.0,
+   "b": 39.0,
+   "start": 923.145,
+   "end": 926.125,
+   "slots": [
+    "12-21"
+   ],
+   "uid": "12-21.1",
+   "dur": 2.98,
+   "in": 36.0,
+   "out": 38.98,
+   "file": "public/clips/scene12_s01_cbsny_sentencing_12-21_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "T",
+   "id": "quote03",
+   "text": "the judge's line (callback card)",
+   "start": 926.125,
+   "end": 936.72,
+   "slots": [
+    "12-22",
+    "12-23"
+   ],
+   "uid": "12-22.1",
+   "dur": 10.595
+  },
+  {
+   "kind": "T",
+   "id": "now01",
+   "text": "\"Where are they now\"",
+   "start": 936.72,
+   "end": 939.16,
+   "slots": [
+    "13-01"
+   ],
+   "uid": "13-01.1",
+   "dur": 2.44
+  },
+  {
+   "kind": "P",
+   "query": "United States Penitentiary Tucson",
+   "status": "chosen",
+   "start": 939.16,
+   "end": 941.78,
+   "slots": [
+    "13-02"
+   ],
+   "uid": "13-02.1",
+   "dur": 2.62,
+   "file": "public/photos/13-02.1.jpg",
+   "pick_score": 2,
+   "note": "USP Tucson (Commons, public domain)"
+  },
+  {
+   "kind": "C",
+   "key": "s09_mexico_cbs",
+   "a": 6.0,
+   "b": 9.0,
+   "start": 941.78,
+   "end": 944.72,
+   "slots": [
+    "13-03"
+   ],
+   "uid": "13-03.1",
+   "dur": 2.94,
+   "in": 6.0,
+   "out": 8.94,
+   "file": "public/clips/scene13_s09_mexico_cbs_13-03_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "T",
+   "id": "app01",
+   "text": "\"Oct 2025 · Court of Appeals: 'no merit'\"",
+   "start": 944.72,
+   "end": 950.28,
+   "slots": [
+    "13-04",
+    "13-05"
+   ],
+   "uid": "13-04.1",
+   "dur": 5.56
+  },
+  {
+   "kind": "S",
+   "query": "Supreme Court building Washington",
+   "status": "chosen",
+   "start": 950.28,
+   "end": 951.79,
+   "slots": [
+    "13-06"
+   ],
+   "uid": "13-06.1",
+   "dur": 1.51,
+   "file": "public/stock/13-06.1.mp4",
+   "pick_score": 2,
+   "note": "US Supreme Court building"
+  },
+  {
+   "kind": "T",
+   "id": "date1306",
+   "text": "\"October 5, 2026\"",
+   "start": 951.79,
+   "end": 955.92,
+   "slots": [
+    "13-06",
+    "13-07"
+   ],
+   "uid": "13-06.2",
+   "dur": 4.13
+  },
+  {
+   "kind": "C",
+   "key": "s04_kreuk_ie",
+   "a": 28.8,
+   "b": 31.6,
+   "start": 955.92,
+   "end": 957.59,
+   "slots": [
+    "13-08"
+   ],
+   "uid": "13-08.1",
+   "dur": 1.67,
+   "in": 28.8,
+   "out": 30.47,
+   "file": "public/clips/scene13_s04_kreuk_ie_13-08_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "C",
+   "key": "s10_120y_wnyt",
+   "a": 72.4,
+   "b": 75.0,
+   "start": 957.59,
+   "end": 959.26,
+   "slots": [
+    "13-08"
+   ],
+   "uid": "13-08.2",
+   "dur": 1.67,
+   "in": 72.4,
+   "out": 74.07,
+   "file": "public/clips/scene13_s10_120y_wnyt_13-08_2.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "P",
+   "query": "Sarah Edmondson",
+   "status": "chosen",
+   "start": 959.26,
+   "end": 961.68,
+   "slots": [
+    "13-09"
+   ],
+   "uid": "13-09.1",
+   "dur": 2.42,
+   "file": "public/photos/13-09.1.jpg",
+   "pick_score": 2,
+   "note": "Sarah Edmondson, recent interview frame (requery; date unverified)"
+  },
+  {
+   "kind": "S",
+   "query": "podcast microphone studio",
+   "status": "chosen",
+   "start": 961.68,
+   "end": 965.34,
+   "slots": [
+    "13-10"
+   ],
+   "uid": "13-10.1",
+   "dur": 3.66,
+   "file": "public/stock/13-10.1.mp4",
+   "pick_score": 1,
+   "note": "podcast microphone, no people"
+  },
+  {
+   "kind": "C",
+   "key": "s13_married_e",
+   "a": 6.0,
+   "b": 9.0,
+   "start": 965.34,
+   "end": 967.48,
+   "slots": [
+    "13-11"
+   ],
+   "uid": "13-11.1",
+   "dur": 2.14,
+   "in": 6.0,
+   "out": 8.14,
+   "file": "public/clips/scene13_s13_married_e_13-11_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "C",
+   "key": "s13_married_e",
+   "a": 10.0,
+   "b": 14.0,
+   "start": 967.48,
+   "end": 968.79,
+   "slots": [
+    "13-12"
+   ],
+   "uid": "13-12.1",
+   "dur": 1.31,
+   "in": 10.0,
+   "out": 11.31,
+   "file": "public/clips/scene13_s13_married_e_13-12_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "T",
+   "id": "wed01",
+   "text": "\"Married · June 2025\"",
+   "start": 968.79,
+   "end": 970.1,
+   "slots": [
+    "13-12"
+   ],
+   "uid": "13-12.2",
+   "dur": 1.31
+  },
+  {
+   "kind": "P",
+   "query": "Frank Meeink",
+   "status": "chosen",
+   "start": 970.1,
+   "end": 972.36,
+   "slots": [
+    "13-13"
+   ],
+   "uid": "13-13.1",
+   "dur": 2.26,
+   "file": "public/photos/13-13.1.jpg",
+   "pick_score": 2,
+   "note": "Frank Meeink interview portrait; tattoo/symbol candidates rejected (S3)"
+  },
+  {
+   "kind": "P",
+   "query": "Frank Meeink documentary",
+   "status": "chosen",
+   "start": 972.36,
+   "end": 975.68,
+   "slots": [
+    "13-14"
+   ],
+   "uid": "13-14.1",
+   "dur": 3.32,
+   "file": "public/photos/13-14.1.jpg",
+   "pick_score": 2,
+   "note": "Frank Meeink, documentary interview frame with his name strap; splits the 5.6 s still (B3)"
+  },
+  {
+   "kind": "T",
+   "id": "joined01",
+   "text": "\"Two people defined by the worst thing they joined.\"",
+   "start": 975.68,
+   "end": 979.54,
+   "slots": [
+    "13-15"
+   ],
+   "uid": "13-15.1",
+   "dur": 3.86
+  },
+  {
+   "kind": "S",
+   "query": "university library studying",
+   "status": "chosen",
+   "start": 979.54,
+   "end": 982.32,
+   "slots": [
+    "13-16"
+   ],
+   "uid": "13-16.1",
+   "dur": 2.78,
+   "file": "public/stock/13-16.1.mp4",
+   "pick_score": 1,
+   "note": "empty library aisle (requery; old pick showed students = S5 stand-in risk)"
+  },
+  {
+   "kind": "T",
+   "id": "shake01",
+   "text": "\"…\" small title",
+   "start": 982.32,
+   "end": 984.44,
+   "slots": [
+    "13-17"
+   ],
+   "uid": "13-17.1",
+   "dur": 2.12
+  },
+  {
+   "kind": "C",
+   "key": "s11_sentenced_cbsny",
+   "a": 95.1,
+   "b": 97.2,
+   "start": 984.44,
+   "end": 986.2,
+   "slots": [
+    "13-18"
+   ],
+   "uid": "13-18.1",
+   "dur": 1.76,
+   "in": 95.1,
+   "out": 96.86,
+   "file": "public/clips/scene13_s11_sentenced_cbsny_13-18_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "C",
+   "key": "s03_comiccon_latimes",
+   "a": 40.0,
+   "b": 45.0,
+   "start": 986.2,
+   "end": 990.54,
+   "slots": [
+    "13-19"
+   ],
+   "uid": "13-19.1",
+   "dur": 4.34,
+   "in": 40.0,
+   "out": 44.34,
+   "file": "public/clips/scene13_s03_comiccon_latimes_13-19_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "C",
+   "key": "s11_released_forbes",
+   "a": 151.0,
+   "b": 155.0,
+   "start": 990.54,
+   "end": 994.2,
+   "slots": [
+    "13-20"
+   ],
+   "uid": "13-20.1",
+   "dur": 3.66,
+   "in": 151.0,
+   "out": 154.66,
+   "file": "public/clips/scene13_s11_released_forbes_13-20_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "S",
+   "query": "stack of newspapers",
+   "status": "chosen",
+   "start": 994.2,
+   "end": 998.28,
+   "slots": [
+    "13-21"
+   ],
+   "uid": "13-21.1",
+   "dur": 4.08,
+   "file": "public/stock/13-21.1.mp4",
+   "pick_score": 1,
+   "note": "newspaper press run (different Pexels video from 03-12)"
+  },
+  {
+   "kind": "C",
+   "key": "s13_married_e",
+   "a": 16.0,
+   "b": 18.2,
+   "start": 998.28,
+   "end": 1000.04,
+   "slots": [
+    "13-22"
+   ],
+   "uid": "13-22.1",
+   "dur": 1.76,
+   "in": 16.0,
+   "out": 17.76,
+   "file": "public/clips/scene13_s13_married_e_13-22_1.mp4",
+   "offset": 0.5
+  },
+  {
+   "kind": "T",
+   "id": "enough01",
+   "text": "\"Was three years enough?\"",
+   "start": 1000.04,
+   "end": 1004.0,
+   "slots": [
+    "13-23"
+   ],
+   "uid": "13-23.1",
+   "dur": 3.96
+  },
+  {
+   "kind": "T",
+   "id": "end01",
+   "text": "end card SENPAI with comments prompt",
+   "start": 1004.0,
+   "end": 1016.32,
+   "slots": [
+    "13-24",
+    "13-25",
+    "13-26",
+    "13-27"
+   ],
+   "uid": "13-24.1",
+   "dur": 12.32
+  }
+ ],
+ "scene_titles": {
+  "scene_01": "Cold open",
+  "scene_02": "A child in the casting room",
+  "scene_03": "Chloe Sullivan",
+  "scene_04": "Something missing",
+  "scene_05": "What NXIVM actually was",
+  "scene_06": "The secret inside the secret",
+  "scene_07": "What she admitted",
+  "scene_08": "The mark",
+  "scene_09": "The story she couldn't control",
+  "scene_10": "The tape",
+  "scene_11": "Fourteen years, or three",
+  "scene_12": "In her own words",
+  "scene_13": "The reporter, finally"
+ },
+ "errors": [],
+ "warnings": [
+  "02-02: score 2 -> 1 after pick (baroque opera house interior (not the actual German house))",
+  "02-06: score 2 -> 1 after pick (empty room of chairs)",
+  "03-12: score 2 -> 1 after pick (printing press stacking papers)",
+  "05-09: score 2 -> 1 after pick (hands tying a belt, no face)",
+  "08-01: score 2 -> 1 after pick (street of houses at night, no people (requery; old pick showed two women in a lit window = re-enactment, S3/S5))"
+ ]
+}

@@ -1,0 +1,427 @@
+{
+ "end": 1016.32,
+ "tail": 8.0,
+ "levels_note": "gain dB = key + trim + (-16 - track_lufs); key None = silent",
+ "track_lufs": {
+  "Hidden Agenda": -21.7,
+  "Clean Soul": -25.6,
+  "Deliberate Thought": -17.7,
+  "Investigations": -18.7,
+  "Lightless Dawn": -24.3,
+  "Unanswered Questions": -15.5,
+  "Long Note Four": -27.3,
+  "Heartbreaking": -31.2
+ },
+ "tracks": [
+  {
+   "title": "Hidden Agenda",
+   "file": "01_open_HiddenAgenda.mp3",
+   "start": 0.0,
+   "end": 90.09,
+   "offset": 0.0,
+   "fadeIn": 1.5,
+   "fadeOut": 2.0,
+   "trim": 0.0,
+   "keys": [
+    [
+     0,
+     -13.0
+    ],
+    [
+     49.44,
+     -13.0
+    ],
+    [
+     49.74,
+     null
+    ],
+    [
+     54.82,
+     null
+    ],
+    [
+     55.62,
+     -13.0
+    ]
+   ],
+   "note": "scene_01 bed; silent 1 s before 'In the language of DOS', quote dry, back after 'master'",
+   "track_len": 135.1
+  },
+  {
+   "title": "Clean Soul",
+   "file": "02_smallville_CleanSoul.mp3",
+   "start": 88.09,
+   "end": 196.06,
+   "offset": 0.0,
+   "fadeIn": 2.0,
+   "fadeOut": 0.5,
+   "trim": 0.0,
+   "keys": [
+    [
+     88.09,
+     -13.0
+    ],
+    [
+     88.58,
+     -6.0
+    ],
+    [
+     89.75,
+     -6.0
+    ],
+    [
+     90.05,
+     -10.0
+    ],
+    [
+     149.64,
+     -10.0
+    ],
+    [
+     150.14,
+     -13.0
+    ],
+    [
+     195.56,
+     -13.0
+    ],
+    [
+     196.06,
+     null
+    ]
+   ],
+   "note": "ACT 1 card swell; swell after 'Fans loved her.'; drops out on 'And it would be a newspaper that exposed it.'",
+   "track_len": 306.7
+  },
+  {
+   "title": "Deliberate Thought",
+   "file": "03_unsettled_DeliberateThought.mp3",
+   "start": 199.0,
+   "end": 252.562,
+   "offset": 0.0,
+   "fadeIn": 1.5,
+   "fadeOut": 2.0,
+   "trim": 0.0,
+   "keys": [
+    [
+     199.0,
+     -13.0
+    ]
+   ],
+   "note": "scene_04 bed (starts after the 1 s silence that ends scene_03); 2 s crossfade in the ACT 2 gap",
+   "track_len": 177.4
+  },
+  {
+   "title": "Investigations",
+   "file": "04_nxivm_Investigations.mp3",
+   "start": 250.562,
+   "end": 319.608,
+   "offset": 0.0,
+   "fadeIn": 2.0,
+   "fadeOut": 2.0,
+   "trim": 0.0,
+   "keys": [
+    [
+     250.562,
+     -13.0
+    ],
+    [
+     250.9,
+     -6.0
+    ],
+    [
+     252.475,
+     -6.0
+    ],
+    [
+     252.775,
+     -13.0
+    ]
+   ],
+   "note": "from the pause after 'And kept climbing.' through scene_05; ACT 2 card swell",
+   "track_len": 93.5
+  },
+  {
+   "title": "Lightless Dawn",
+   "file": "05_dos_LightlessDawn.mp3",
+   "start": 317.608,
+   "end": 407.725,
+   "offset": 0.0,
+   "fadeIn": 2.0,
+   "fadeOut": 2.0,
+   "trim": 2.0,
+   "keys": [
+    [
+     317.608,
+     -13.0
+    ],
+    [
+     318.025,
+     -6.0
+    ],
+    [
+     319.44,
+     -6.0
+    ],
+    [
+     319.74,
+     -13.0
+    ],
+    [
+     381.23,
+     -13.0
+    ],
+    [
+     381.63,
+     -32.0
+    ],
+    [
+     384.19,
+     -32.0
+    ],
+    [
+     384.59,
+     -13.0
+    ]
+   ],
+   "note": "ACT 3 card swell; near silence on 'One of them was Allison Mack.' + 1 s hold",
+   "track_len": 379.8
+  },
+  {
+   "title": "Unanswered Questions",
+   "file": "06_admitted_UnansweredQuestions.mp3",
+   "start": 405.725,
+   "end": 503.317,
+   "offset": 0.0,
+   "fadeIn": 2.0,
+   "fadeOut": 2.0,
+   "trim": 0.0,
+   "keys": [
+    [
+     405.725,
+     -16.0
+    ]
+   ],
+   "note": "whole scene very low (-32 LUFS)",
+   "track_len": 165.6
+  },
+  {
+   "title": "Long Note Four",
+   "file": "07_mark_LongNoteFour.mp3",
+   "start": 501.317,
+   "end": 571.065,
+   "offset": 47.0,
+   "fadeIn": 2.0,
+   "fadeOut": 2.0,
+   "trim": 0.0,
+   "keys": [
+    [
+     501.317,
+     -15.0
+    ],
+    [
+     533.105,
+     -15.0
+    ],
+    [
+     533.355,
+     null
+    ],
+    [
+     534.355,
+     null
+    ],
+    [
+     534.855,
+     -15.0
+    ]
+   ],
+   "note": "low drone from 47 s (steadiest stretch; the track swells at 7-13 s), no swells; 1 s silence after 'she wept the whole time.'",
+   "track_len": 600.0
+  },
+  {
+   "title": "Hidden Agenda",
+   "file": "01_open_HiddenAgenda.mp3",
+   "start": 569.065,
+   "end": 638.83,
+   "offset": 0.0,
+   "fadeIn": 2.0,
+   "fadeOut": 2.0,
+   "trim": 0.0,
+   "keys": [
+    [
+     569.065,
+     -13.0
+    ],
+    [
+     569.375,
+     -6.0
+    ],
+    [
+     571.005,
+     -6.0
+    ],
+    [
+     571.305,
+     -13.0
+    ]
+   ],
+   "note": "callback to the open; ACT 4 card swell; NYT headline",
+   "track_len": 135.1
+  },
+  {
+   "title": "Investigations",
+   "file": "04_nxivm_Investigations.mp3",
+   "start": 636.83,
+   "end": 705.743,
+   "offset": 0.0,
+   "fadeIn": 2.0,
+   "fadeOut": 1.2,
+   "trim": 0.0,
+   "keys": [
+    [
+     636.83,
+     -13.0
+    ],
+    [
+     734.245,
+     -13.0
+    ],
+    [
+     734.545,
+     null
+    ],
+    [
+     741.405,
+     null
+    ],
+    [
+     742.305,
+     -13.0
+    ]
+   ],
+   "note": "scene_10 pass 1 (track 0-68.3s, leaves on a downbeat)",
+   "track_len": 93.5
+  },
+  {
+   "title": "Investigations",
+   "file": "04_nxivm_Investigations.mp3",
+   "start": 704.543,
+   "end": 752.787,
+   "offset": 42.705,
+   "fadeIn": 1.2,
+   "fadeOut": 2.0,
+   "trim": 0.0,
+   "keys": [
+    [
+     636.83,
+     -13.0
+    ],
+    [
+     734.245,
+     -13.0
+    ],
+    [
+     734.545,
+     null
+    ],
+    [
+     741.405,
+     null
+    ],
+    [
+     742.305,
+     -13.0
+    ]
+   ],
+   "note": "scene_10 pass 2 re-enters at 43.3s of the track (downbeat), 1.2 s crossfade",
+   "track_len": 93.5
+  },
+  {
+   "title": "Deliberate Thought",
+   "file": "03_unsettled_DeliberateThought.mp3",
+   "start": 750.787,
+   "end": 851.067,
+   "offset": 0.0,
+   "fadeIn": 2.0,
+   "fadeOut": 2.0,
+   "trim": 0.0,
+   "keys": [
+    [
+     750.787,
+     -13.0
+    ],
+    [
+     796.77,
+     -13.0
+    ],
+    [
+     797.07,
+     null
+    ],
+    [
+     801.21,
+     null
+    ],
+    [
+     802.01,
+     -13.0
+    ]
+   ],
+   "note": "1 s silence before 'he gave her thirty-six months', back after 'three years'",
+   "track_len": 177.4
+  },
+  {
+   "title": "Heartbreaking",
+   "file": "08_ownwords_Heartbreaking.mp3",
+   "start": 849.067,
+   "end": 936.213,
+   "offset": 0.0,
+   "fadeIn": 2.0,
+   "fadeOut": 2.0,
+   "trim": 0.0,
+   "keys": [
+    [
+     849.067,
+     -13.0
+    ],
+    [
+     933.755,
+     -13.0
+    ],
+    [
+     934.105,
+     -6.0
+    ],
+    [
+     936.37,
+     -6.0
+    ],
+    [
+     936.67,
+     -13.0
+    ]
+   ],
+   "note": "only swell: after 'And neither one cancels the other out.'",
+   "track_len": 96.0
+  },
+  {
+   "title": "Clean Soul",
+   "file": "02_smallville_CleanSoul.mp3",
+   "start": 934.213,
+   "end": 1016.32,
+   "offset": 0.0,
+   "fadeIn": 2.0,
+   "fadeOut": 8.0,
+   "trim": 0.0,
+   "keys": [
+    [
+     934.213,
+     -10.0
+    ]
+   ],
+   "note": "callback to the Smallville years; 8 s fade after 'See you in the next one.'",
+   "track_len": 306.7
+  }
+ ]
+}
