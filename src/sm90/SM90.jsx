@@ -237,12 +237,14 @@ const Badge = ({ o }) => {
     <span style={{ fontFamily: mono, fontWeight: 600, fontSize: 28, letterSpacing: 4, opacity: 0.85 }}>NOW</span>{o.text}</div>);
 };
 const Label = ({ o }) => {
-  const f = useCurrentFrame(); const y = interpolate(f, [0, 12, o.durF - 9, o.durF], [110, 0, 0, -110], { ...clamp, easing: p3 });
+  const f = useCurrentFrame(); const y = interpolate(f, slideIn(o.durF), [110, 0, 0, -110], { ...clamp, easing: p3 });
   return <div style={{ position: 'absolute', left: 70, top: 46 }}><Mask y={y}><div style={{ fontFamily: sans, fontWeight: 700, fontSize: 34, color: '#fff', textShadow: shadow,
     background: 'rgba(10,10,10,0.5)', padding: '6px 18px', borderLeft: `6px solid ${ERA[o.era].acc}` }}>{o.text}</div></Mask></div>;
 };
+// in/out keyframes that stay strictly increasing for any overlay length (a 21-frame src crashed run 48954015355)
+const slideIn = (d) => { const a = Math.min(12, Math.floor(d / 2)); const b = Math.max(a + 1, d - 9); return [0, a, b, Math.max(b + 1, d)]; };
 const Src = ({ o }) => {
-  const f = useCurrentFrame(); const y = interpolate(f, [0, 12, o.durF - 9, o.durF], [110, 0, 0, -110], { ...clamp, easing: p3 });
+  const f = useCurrentFrame(); const y = interpolate(f, slideIn(o.durF), [110, 0, 0, -110], { ...clamp, easing: p3 });
   return <div style={{ position: 'absolute', left: 90, bottom: 40 }}><Mask y={y}><div style={{ fontFamily: sans, fontSize: 22, color: '#fff', opacity: 0.9, textShadow: shadow, background: 'rgba(0,0,0,0.35)', padding: '2px 10px' }}>{`Source: ${o.text}`}</div></Mask></div>;
 };
 const Overlay = ({ o }) => (o.kind === 'badge' ? <Badge o={o} /> : o.kind === 'label' ? <Label o={o} /> : o.kind === 'src' ? <Src o={o} /> : null);
