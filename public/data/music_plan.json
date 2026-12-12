@@ -1,0 +1,237 @@
+{
+ "total": 1651.7,
+ "frames": 49551,
+ "beds": [
+  {
+   "track": "01_opening_Funkorama.mp3",
+   "g0": -0.25,
+   "g1": 62.425,
+   "segments": [
+    [
+     1.231,
+     -0.25,
+     62.425
+    ]
+   ]
+  },
+  {
+   "track": "02_era1_BossaAntigua.mp3",
+   "g0": 62.425,
+   "g1": 479.235,
+   "segments": [
+    [
+     0.464,
+     62.425,
+     326.436
+    ],
+    [
+     17.624,
+     326.436,
+     479.235
+    ]
+   ]
+  },
+  {
+   "track": "03_era2_CoolVibes.mp3",
+   "g0": 479.235,
+   "g1": 838.895,
+   "segments": [
+    [
+     0.0,
+     479.235,
+     654.221
+    ],
+    [
+     36.2,
+     654.221,
+     793.006
+    ],
+    [
+     36.2,
+     793.006,
+     838.895
+    ]
+   ]
+  },
+  {
+   "track": "05_era3_Wallpaper.mp3",
+   "g0": 838.895,
+   "g1": 1265.72,
+   "segments": [
+    [
+     0.0,
+     838.895,
+     1042.813
+    ],
+    [
+     38.754,
+     1042.813,
+     1177.001
+    ],
+    [
+     28.421,
+     1177.001,
+     1265.72
+    ]
+   ]
+  },
+  {
+   "track": "06_era4_LocalForecastElevator.mp3",
+   "g0": 1265.72,
+   "g1": 1605.97,
+   "segments": [
+    [
+     0.789,
+     1265.72,
+     1442.076
+    ],
+    [
+     32.067,
+     1442.076,
+     1561.519
+    ],
+    [
+     25.217,
+     1561.519,
+     1605.97
+    ]
+   ]
+  },
+  {
+   "track": "07_close_CleanSoul.mp3",
+   "g0": 1605.97,
+   "g1": 1651.7,
+   "segments": [
+    [
+     0.372,
+     1605.97,
+     1651.7
+    ]
+   ]
+  },
+  {
+   "track": "04_soft_GymnopedieNo1.mp3",
+   "g0": 603.085,
+   "g1": 612.345,
+   "scene": "17"
+  },
+  {
+   "track": "04_soft_GymnopedieNo1.mp3",
+   "g0": 703.185,
+   "g1": 711.815,
+   "scene": "21"
+  },
+  {
+   "track": "04_soft_GymnopedieNo1.mp3",
+   "g0": 1311.24,
+   "g1": 1318.35,
+   "scene": "42"
+  }
+ ],
+ "soft": [
+  [
+   "17",
+   603.09,
+   612.35
+  ],
+  [
+   "21",
+   703.18,
+   711.81
+  ],
+  [
+   "42",
+   1311.24,
+   1318.35
+  ]
+ ],
+ "swells": [
+  [
+   "02",
+   62.42,
+   63.42
+  ],
+  [
+   "14",
+   479.24,
+   480.24
+  ],
+  [
+   "26",
+   838.89,
+   839.89
+  ],
+  [
+   "41 card",
+   1265.72,
+   1267.57
+  ]
+ ],
+ "era4_card": 1265.72,
+ "fade_out": [
+  1643.2,
+  1651.7
+ ],
+ "log": [
+  "01_opening_Funkorama.mp3: 201.4s, -16.1 LUFS -> gain -12.9 dB, 328 beats",
+  "02_era1_BossaAntigua.mp3: 283.3s, -21.7 LUFS -> gain -7.3 dB, 643 beats",
+  "03_era2_CoolVibes.mp3: 218.3s, -29.6 LUFS -> gain +0.6 dB, 287 beats",
+  "04_soft_GymnopedieNo1.mp3: 187.0s, -20.0 LUFS -> gain -9.0 dB, 218 beats",
+  "05_era3_Wallpaper.mp3: 220.0s, -11.3 LUFS -> gain -17.7 dB, 320 beats",
+  "06_era4_LocalForecastElevator.mp3: 189.1s, -19.3 LUFS -> gain -9.7 dB, 331 beats",
+  "07_close_CleanSoul.mp3: 306.7s, -25.7 LUFS -> gain -3.3 dB, 774 beats",
+  "bossa: loop at 326.44s (src 264.48 -> 17.62), pause distance 0.00s",
+  "cool: loop at 654.22s (src 174.99 -> 36.20), pause distance 0.12s",
+  "cool: loop at 793.01s (src 174.99 -> 36.20), pause distance 0.31s",
+  "wall: loop at 1042.81s (src 203.92 -> 38.75), pause distance 0.00s",
+  "wall: loop at 1177.00s (src 172.94 -> 28.42), pause distance 0.00s",
+  "fore: loop at 1442.08s (src 177.15 -> 32.07), pause distance 0.15s",
+  "fore: loop at 1561.52s (src 151.51 -> 25.22), pause distance 0.44s",
+  "pre-limiter peak -2.07 dBFS; 0 samples above -1.5 dBFS -> alimiter -1.6 dB (3 ms attack)"
+ ],
+ "mix_lufs": -16.16,
+ "spans": [
+  {
+   "name": "scene_01 Funkorama",
+   "start": 0.0,
+   "end": 63.42,
+   "lufs": -28.5,
+   "peak_db": -7.6
+  },
+  {
+   "name": "Era 1 Bossa Antigua",
+   "start": 63.42,
+   "end": 480.24,
+   "lufs": -28.9,
+   "peak_db": -6.9
+  },
+  {
+   "name": "Era 2 Cool Vibes",
+   "start": 480.24,
+   "end": 839.89,
+   "lufs": -29.1,
+   "peak_db": -9.9
+  },
+  {
+   "name": "Era 3 Wallpaper",
+   "start": 839.89,
+   "end": 1265.72,
+   "lufs": -29.0,
+   "peak_db": -13.1
+  },
+  {
+   "name": "Era 4 Local Forecast",
+   "start": 1265.72,
+   "end": 1606.22,
+   "lufs": -28.6,
+   "peak_db": -6.8
+  },
+  {
+   "name": "Close Clean Soul",
+   "start": 1606.22,
+   "end": 1651.7,
+   "lufs": -34.1,
+   "peak_db": -16.8
+  }
+ ]
+}
