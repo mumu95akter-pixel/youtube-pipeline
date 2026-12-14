@@ -1,0 +1,1452 @@
+{
+"totalF": 20009,
+"fps": 30,
+"slots": [
+{
+"f0": 0,
+"len": 90,
+"file": "clips/dt_g_warm_px_phone_dark.mp4",
+"startFrom": 0,
+"fadeIn": 0
+},
+{
+"f0": 80,
+"len": 57,
+"file": "clips/dt_huss_a.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 137,
+"len": 86,
+"file": "clips/dt_g_warm_roblox_me.mp4",
+"startFrom": 0,
+"fadeIn": 0
+},
+{
+"f0": 213,
+"len": 44,
+"file": "clips/dt_g_warm_roblox_court.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 247,
+"len": 71,
+"file": "clips/dt_g_warm_roblox_party.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 318,
+"len": 47,
+"file": "clips/dt_g_warm_roblox_town.mp4",
+"startFrom": 0,
+"fadeIn": 0
+},
+{
+"f0": 365,
+"len": 136,
+"file": "clips/dt_pre_huss01.mp4",
+"startFrom": 0,
+"fadeIn": 0
+},
+{
+"f0": 491,
+"len": 55,
+"file": "clips/dt_g_warm_copycat_red.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 546,
+"len": 51,
+"file": "clips/dt_g_warm_copycat_blue.mp4",
+"startFrom": 0,
+"fadeIn": 0
+},
+{
+"f0": 597,
+"len": 69,
+"file": "clips/dt_g_warm_copycat_purple.mp4",
+"startFrom": 0,
+"fadeIn": 0
+},
+{
+"f0": 656,
+"len": 65,
+"file": "clips/dt_huss_c.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 711,
+"len": 61,
+"file": "clips/dt_g_warm_px_typing_hands.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 762,
+"len": 162,
+"file": "clips/dt_pre_comments01.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 914,
+"len": 131,
+"file": "clips/dt_pre_novgrid.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 1035,
+"len": 119,
+"file": "clips/dt_pre_comments01b.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 1154,
+"len": 13,
+"file": null,
+"startFrom": 0,
+"fadeIn": 0
+},
+{
+"f0": 1167,
+"len": 63,
+"file": "clips/dt_kb_photo_portrait_flower.mp4",
+"startFrom": 0,
+"fadeIn": 0
+},
+{
+"f0": 1220,
+"len": 86,
+"file": "clips/dt_kb_photo_bar.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 1296,
+"len": 89,
+"file": "clips/dt_kb_photo_red_window.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 1375,
+"len": 86,
+"file": "clips/dt_kb_photo_pink_braid.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 1451,
+"len": 56,
+"file": "clips/dt_pre_ch_02.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 1497,
+"len": 69,
+"file": "clips/dt_glam_petals.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 1566,
+"len": 113,
+"file": "clips/dt_kb_shot_profile.mp4",
+"startFrom": 0,
+"fadeIn": 0
+},
+{
+"f0": 1669,
+"len": 159,
+"file": "clips/dt_pre_namecard.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 1818,
+"len": 234,
+"file": "clips/dt_pre_counter.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 2042,
+"len": 99,
+"file": "clips/dt_g_warm_px_hcmc_night.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 2131,
+"len": 96,
+"file": "clips/dt_transform_dark.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 2217,
+"len": 73,
+"file": "clips/dt_bts_makeup.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 2280,
+"len": 91,
+"file": "clips/dt_transform_adidas.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 2361,
+"len": 155,
+"file": "clips/dt_transform_angel.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 2506,
+"len": 98,
+"file": "clips/dt_glam_corridor.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 2594,
+"len": 127,
+"file": "clips/dt_kb_shot_grid.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 2711,
+"len": 75,
+"file": "clips/dt_glam_brunette.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 2776,
+"len": 131,
+"file": "clips/dt_glam_red.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 2897,
+"len": 58,
+"file": "clips/dt_portrait_sunset.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 2945,
+"len": 104,
+"file": "clips/dt_drink_street.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 3039,
+"len": 60,
+"file": "clips/dt_gma_redcap.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 3089,
+"len": 110,
+"file": "clips/dt_kb_photo_launion.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 3189,
+"len": 55,
+"file": "clips/dt_kb_photo_raeinhyer.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 3234,
+"len": 67,
+"file": "clips/dt_kb_photo_october.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 3291,
+"len": 207,
+"file": "clips/dt_pre_award.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 3488,
+"len": 71,
+"file": "clips/dt_kb_photo_awards.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 3549,
+"len": 70,
+"file": "clips/dt_gma_camera.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 3609,
+"len": 42,
+"file": "clips/dt_glam_bridal.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 3641,
+"len": 57,
+"file": "clips/dt_pre_ch_03.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 3688,
+"len": 164,
+"file": "clips/dt_flowers_white.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 3842,
+"len": 33,
+"file": "clips/dt_gown_laugh.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 3875,
+"len": 97,
+"file": "clips/dt_pre_justchill.mp4",
+"startFrom": 0,
+"fadeIn": 0
+},
+{
+"f0": 3962,
+"len": 67,
+"file": "clips/dt_glam_transform_bluetee.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 4029,
+"len": 151,
+"file": "clips/dt_portrait_close.mp4",
+"startFrom": 0,
+"fadeIn": 0
+},
+{
+"f0": 4170,
+"len": 77,
+"file": "clips/dt_pre_leukemia.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 4237,
+"len": 38,
+"file": "clips/dt_glam_purple.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 4275,
+"len": 226,
+"file": "clips/dt_pre_quote1.mp4",
+"startFrom": 0,
+"fadeIn": 0
+},
+{
+"f0": 4491,
+"len": 160,
+"file": "clips/dt_transform_minnie.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 4641,
+"len": 179,
+"file": "clips/dt_pre_quote2.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 4810,
+"len": 59,
+"file": "clips/dt_shave_before.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 4869,
+"len": 69,
+"file": "clips/dt_shave_after_calm.mp4",
+"startFrom": 0,
+"fadeIn": 0
+},
+{
+"f0": 4938,
+"len": 71,
+"file": "clips/dt_shave_after_look.mp4",
+"startFrom": 0,
+"fadeIn": 0
+},
+{
+"f0": 4999,
+"len": 47,
+"file": "clips/dt_bald_smile.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 5046,
+"len": 125,
+"file": "clips/dt_pre_late.mp4",
+"startFrom": 0,
+"fadeIn": 0
+},
+{
+"f0": 5161,
+"len": 69,
+"file": "clips/dt_g_warm_px_bubbletea.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 5220,
+"len": 80,
+"file": "clips/dt_g_warm_px_matcha.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 5290,
+"len": 108,
+"file": "clips/dt_g_warm_px_phone_tap.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 5388,
+"len": 104,
+"file": "clips/dt_pre_doctors.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 5482,
+"len": 209,
+"file": "clips/dt_pre_risk.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 5681,
+"len": 124,
+"file": "clips/dt_transform_hijab.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 5795,
+"len": 75,
+"file": "clips/dt_gma_whitecap.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 5860,
+"len": 111,
+"file": "clips/dt_pre_views30.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 5961,
+"len": 105,
+"file": "clips/dt_gma_whitecap_shop.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 6056,
+"len": 50,
+"file": "clips/dt_bunny_hood.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 6096,
+"len": 57,
+"file": "clips/dt_pre_ch_04.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 6143,
+"len": 114,
+"file": "clips/dt_pre_summer.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 6247,
+"len": 47,
+"file": "clips/dt_dance_red.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 6284,
+"len": 142,
+"file": "clips/dt_birthday_bald_to_glam.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 6416,
+"len": 89,
+"file": "clips/dt_g_warm_px_makeup.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 6495,
+"len": 67,
+"file": "clips/dt_dance_black_dress.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 6552,
+"len": 149,
+"file": "clips/dt_pre_comments04.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 6691,
+"len": 87,
+"file": "clips/dt_g_warm_px_phone_warm.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 6768,
+"len": 160,
+"file": "clips/dt_gma_bob.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 6918,
+"len": 207,
+"file": "clips/dt_pre_treatment.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 7115,
+"len": 185,
+"file": "clips/dt_pre_cost.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 7290,
+"len": 103,
+"file": "clips/dt_g_warm_px_hcmc_tower.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 7383,
+"len": 107,
+"file": "clips/dt_g_warm_px_river_night.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 7480,
+"len": 244,
+"file": "clips/dt_pre_quote3.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 7714,
+"len": 58,
+"file": "clips/dt_polo_to_blonde.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 7762,
+"len": 88,
+"file": "clips/dt_g_warm_px_curtain_light.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 7840,
+"len": 123,
+"file": "clips/dt_transform_cute_dark.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 7953,
+"len": 156,
+"file": "clips/dt_pre_novmark.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 8099,
+"len": 57,
+"file": "clips/dt_pre_ch_05.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 8146,
+"len": 108,
+"file": "clips/dt_g_warm_px_typing_blue.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 8244,
+"len": 58,
+"file": "clips/dt_g_warm_roblox_close.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 8302,
+"len": 50,
+"file": "clips/dt_g_warm_roblox_court.mp4",
+"startFrom": 0,
+"fadeIn": 0
+},
+{
+"f0": 8352,
+"len": 202,
+"file": "clips/dt_pre_town.mp4",
+"startFrom": 0,
+"fadeIn": 0
+},
+{
+"f0": 8544,
+"len": 71,
+"file": "clips/dt_g_warm_roblox_dribble.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 8615,
+"len": 73,
+"file": "clips/dt_g_warm_roblox_party.mp4",
+"startFrom": 0,
+"fadeIn": 0
+},
+{
+"f0": 8688,
+"len": 66,
+"file": "clips/dt_g_warm_remix_daw.mp4",
+"startFrom": 0,
+"fadeIn": 0
+},
+{
+"f0": 8754,
+"len": 39,
+"file": "clips/dt_g_warm_copycat_pink.mp4",
+"startFrom": 0,
+"fadeIn": 0
+},
+{
+"f0": 8783,
+"len": 67,
+"file": "clips/dt_g_warm_copycat_night.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 8850,
+"len": 105,
+"file": "clips/dt_pre_plays.mp4",
+"startFrom": 0,
+"fadeIn": 0
+},
+{
+"f0": 8945,
+"len": 49,
+"file": "clips/dt_g_warm_copycat_house.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 8994,
+"len": 103,
+"file": "clips/dt_g_warm_px_city_dark.mp4",
+"startFrom": 0,
+"fadeIn": 0
+},
+{
+"f0": 9087,
+"len": 84,
+"file": "clips/dt_g_warm_px_landmark81.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 9161,
+"len": 145,
+"file": "clips/dt_pre_rewrite.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 9296,
+"len": 55,
+"file": "clips/dt_huss_b.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 9351,
+"len": 54,
+"file": "clips/dt_huss_a.mp4",
+"startFrom": 0,
+"fadeIn": 0
+},
+{
+"f0": 9405,
+"len": 66,
+"file": "clips/dt_huss_c.mp4",
+"startFrom": 0,
+"fadeIn": 0
+},
+{
+"f0": 9461,
+"len": 110,
+"file": "clips/dt_transform_geisha.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 9561,
+"len": 98,
+"file": "clips/dt_gma_dayofdead.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 9659,
+"len": 281,
+"file": "clips/dt_pre_further.mp4",
+"startFrom": 0,
+"fadeIn": 0
+},
+{
+"f0": 9930,
+"len": 73,
+"file": "clips/dt_g_warm_px_typing_nails.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 9993,
+"len": 57,
+"file": "clips/dt_pre_ch_06.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 10040,
+"len": 83,
+"file": "clips/dt_g_desat_px_phone_hold.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 10113,
+"len": 95,
+"file": "clips/dt_pre_comments06a.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 10198,
+"len": 145,
+"file": "clips/dt_g_desat_px_phone_scroll.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 10343,
+"len": 101,
+"file": "clips/dt_g_desat_px_rain_dark.mp4",
+"startFrom": 0,
+"fadeIn": 0
+},
+{
+"f0": 10434,
+"len": 184,
+"file": "clips/dt_pre_abouther.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 10608,
+"len": 146,
+"file": "clips/dt_pre_feed06.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 10744,
+"len": 465,
+"file": "clips/dt_pre_calA.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 11199,
+"len": 82,
+"file": "clips/dt_happy_rollers.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 11271,
+"len": 91,
+"file": "clips/dt_g_desat_px_rain_bokeh.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 11352,
+"len": 98,
+"file": "clips/dt_g_desat_px_rain_green.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 11440,
+"len": 258,
+"file": "clips/dt_pre_calB.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 11688,
+"len": 96,
+"file": "clips/dt_g_desat_px_sky_dusk.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 11774,
+"len": 138,
+"file": "clips/dt_g_desat_px_city_lights.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 11902,
+"len": 102,
+"file": "clips/dt_pre_wall.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 12004,
+"len": 166,
+"file": "clips/dt_pre_alien.mp4",
+"startFrom": 0,
+"fadeIn": 0
+},
+{
+"f0": 12160,
+"len": 79,
+"file": "clips/dt_g_desat_px_street_night.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 12229,
+"len": 171,
+"file": "clips/dt_pre_aface.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 12390,
+"len": 83,
+"file": "clips/dt_g_desat_px_saigon_aerial.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 12463,
+"len": 164,
+"file": "clips/dt_pre_feed07.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 12617,
+"len": 214,
+"file": "clips/dt_pre_quirky.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 12821,
+"len": 123,
+"file": "clips/dt_g_desat_px_phone_table.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 12934,
+"len": 169,
+"file": "clips/dt_pre_comments07.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 13093,
+"len": 52,
+"file": "clips/dt_g_desat_px_window_dark.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 13135,
+"len": 146,
+"file": "clips/dt_transform_angel.mp4",
+"startFrom": 27,
+"fadeIn": 10
+},
+{
+"f0": 13281,
+"len": 90,
+"file": "clips/dt_transform_cute_green.mp4",
+"startFrom": 0,
+"fadeIn": 0
+},
+{
+"f0": 13361,
+"len": 132,
+"file": "clips/dt_g_desat_px_bokeh_color.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 13483,
+"len": 76,
+"file": "clips/dt_g_desat_px_rain_window.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 13559,
+"len": 46,
+"file": null,
+"startFrom": 0,
+"fadeIn": 0
+},
+{
+"f0": 13605,
+"len": 57,
+"file": "clips/dt_pre_ch_08.mp4",
+"startFrom": 0,
+"fadeIn": 0
+},
+{
+"f0": 13652,
+"len": 139,
+"file": "clips/dt_pre_calC.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 13781,
+"len": 76,
+"file": "clips/dt_g_desat_px_river_skyline.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 13847,
+"len": 138,
+"file": "clips/dt_pre_age23.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 13975,
+"len": 129,
+"file": "clips/dt_kb_shot_announcement.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 14094,
+"len": 242,
+"file": "clips/dt_pre_family.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 14326,
+"len": 170,
+"file": "clips/dt_pre_privacy.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 14486,
+"len": 142,
+"file": "clips/dt_g_desat_px_petals_rose.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 14618,
+"len": 126,
+"file": "clips/dt_kb_photo_vince.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 14734,
+"len": 364,
+"file": "clips/dt_pre_tributes.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 15088,
+"len": 84,
+"file": "clips/dt_pre_commentsoff.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 15162,
+"len": 80,
+"file": "clips/dt_g_desat_px_bokeh_dark.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 15232,
+"len": 108,
+"file": "clips/dt_g_desat_px_city_far.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 15330,
+"len": 57,
+"file": "clips/dt_pre_ch_09.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 15377,
+"len": 120,
+"file": "clips/dt_g_desat_px_street_aerial.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 15487,
+"len": 106,
+"file": "clips/dt_g_desat_px_cloud_sea.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 15583,
+"len": 235,
+"file": "clips/dt_pre_comments09a.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 15808,
+"len": 225,
+"file": "clips/dt_pre_comments09b.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 16023,
+"len": 91,
+"file": "clips/dt_pre_mocked.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 16104,
+"len": 158,
+"file": "clips/dt_glam_red.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 16252,
+"len": 106,
+"file": "clips/dt_g_desat_px_hcmc_lights.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 16348,
+"len": 112,
+"file": "clips/dt_pre_comments09c.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 16450,
+"len": 82,
+"file": "clips/dt_g_desat_px_sun_clouds.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 16522,
+"len": 225,
+"file": "clips/dt_pre_pushback.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 16737,
+"len": 88,
+"file": "clips/dt_g_desat_px_flowers_pink.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 16815,
+"len": 86,
+"file": "clips/dt_g_desat_px_flowers_peony.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 16891,
+"len": 160,
+"file": "clips/dt_pre_notnow.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 17041,
+"len": 124,
+"file": "clips/dt_pre_daughter.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 17155,
+"len": 67,
+"file": "clips/dt_g_desat_px_sky_sunset.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 17212,
+"len": 146,
+"file": "clips/dt_pre_someones.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 17348,
+"len": 71,
+"file": "clips/dt_g_desat_px_waves_dusk.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 17409,
+"len": 57,
+"file": "clips/dt_pre_ch_10.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 17456,
+"len": 68,
+"file": "clips/dt_g_warm_px_sky_horizon.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 17514,
+"len": 221,
+"file": "clips/dt_pre_cringefact.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 17725,
+"len": 199,
+"file": "clips/dt_pre_attractive.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 17914,
+"len": 214,
+"file": "clips/dt_pre_comments10.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 18118,
+"len": 71,
+"file": "clips/dt_happy_laugh.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 18189,
+"len": 78,
+"file": "clips/dt_happy_angel.mp4",
+"startFrom": 0,
+"fadeIn": 0
+},
+{
+"f0": 18267,
+"len": 33,
+"file": "clips/dt_dance_uniform.mp4",
+"startFrom": 0,
+"fadeIn": 0
+},
+{
+"f0": 18300,
+"len": 174,
+"file": "clips/dt_pre_brave.mp4",
+"startFrom": 0,
+"fadeIn": 0
+},
+{
+"f0": 18464,
+"len": 218,
+"file": "clips/dt_pre_askedmay.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 18672,
+"len": 80,
+"file": "clips/dt_portrait_close.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 18742,
+"len": 160,
+"file": "clips/dt_gma_redglasses.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 18892,
+"len": 64,
+"file": "clips/dt_shave_after_calm.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 18946,
+"len": 91,
+"file": "clips/dt_transform_minnie.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 19027,
+"len": 60,
+"file": "clips/dt_huss_b.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 19087,
+"len": 203,
+"file": "clips/dt_pre_endcard.mp4",
+"startFrom": 0,
+"fadeIn": 0
+},
+{
+"f0": 19280,
+"len": 110,
+"file": "clips/dt_g_warm_px_sky_blue.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 19380,
+"len": 148,
+"file": "clips/dt_pre_help.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 19518,
+"len": 167,
+"file": "clips/dt_pre_tellme.mp4",
+"startFrom": 0,
+"fadeIn": 10
+},
+{
+"f0": 19675,
+"len": 334,
+"file": "clips/dt_pre_endscreen.mp4",
+"startFrom": 0,
+"fadeIn": 10
+}
+],
+"overlays": [
+{
+"kind": "lower",
+"text": "ROBLOX ANIMATION · @LARPNIVERSE",
+"f0": 141,
+"f1": 243
+},
+{
+"kind": "name",
+"text": "Đan Thy",
+"f0": 1168,
+"f1": 1216
+},
+{
+"kind": "lower",
+"text": "AMUSE · SENPAI",
+"f0": 1380,
+"f1": 1446
+},
+{
+"kind": "lower",
+"text": "4–5 SUGARY DRINKS A DAY",
+"f0": 5223,
+"f1": 5286
+},
+{
+"kind": "lower",
+"text": "NOVEMBER 13, 2026",
+"f0": 8166,
+"f1": 8241
+},
+{
+"kind": "lower",
+"text": "ORIGINAL VIDEO · @LARPNIVERSE · 106M+ PLAYS",
+"f0": 8247,
+"f1": 8349
+},
+{
+"kind": "words",
+"words": [
+[
+"soft",
+3
+],
+[
+"sharp",
+23
+],
+[
+"cute",
+42
+],
+[
+"fierce",
+58
+]
+],
+"f0": 13278,
+"f1": 13344
+},
+{
+"kind": "sub",
+"text": "“Don’t be careless like me.”",
+"f0": 18674,
+"f1": 18740
+},
+{
+"kind": "sub",
+"text": "doing what she loved",
+"f0": 18894,
+"f1": 18945
+}
+],
+"audio": "audio/dt_mix.flac",
+"scenes": [
+{
+"scene": "scene_01",
+"f": 0
+},
+{
+"scene": "scene_02",
+"f": 1451
+},
+{
+"scene": "scene_03",
+"f": 3641
+},
+{
+"scene": "scene_04",
+"f": 6096
+},
+{
+"scene": "scene_05",
+"f": 8099
+},
+{
+"scene": "scene_06",
+"f": 9993
+},
+{
+"scene": "scene_07",
+"f": 12004
+},
+{
+"scene": "scene_08",
+"f": 13605
+},
+{
+"scene": "scene_09",
+"f": 15330
+},
+{
+"scene": "scene_10",
+"f": 17409
+}
+]
+}
